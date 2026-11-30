@@ -1,0 +1,64 @@
+{
+ "id": "syn-a23",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a23.json",
+ "limite_caracteres": 2705,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 2705 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : Le Monde\nRubrique : France\nDate du flux : 29/11/2026\nAuteur : Le Monde; Eléa Pommiers\nTitre d'origine : Affaire Saint-Genès : le procès d’un enseignant d’une prestigieuse école privée catholique pour une série de viols et d’agressions sexuelles sur mineurs s’ouvre à Bordeaux\n\nARTICLE :\nSOURCE 1 (Le Monde) :\nLorsque les enquêteurs de la sûreté départementale de la Gironde frappent à la porte du domicile de Gilles Delignac, au matin du 21 juin 2023, c’est un homme accusé de voyeurisme qu’ils viennent interpeller. Il a 51 ans, il est marié, père de trois garçons, et professeur des écoles dans l’un des plus prestigieux établissements privés catholiques de Bordeaux, l’ensemble scolaire Saint-Genès-La Salle.\nDeux jours plus tôt, des élèves de CM2 qu’il accompagnait en classe de mer ont signalé avoir vu l’enseignant passer son téléphone sous les portes des cabines de douche pendant qu’elles s’y lavaient. Le point de départ d’une enquête qui, en quelques semaines, a mis au jour une affaire d’une ampleur telle qu’elle est devenue l’un des plus importants dossiers de pédocriminalité en milieu scolaire des deux dernières décennies.\nLe procès de Gilles Delignac s’ouvre lundi 30 novembre devant la cour criminelle de la Gironde. L’ancien professeur, 55 ans aujourd’hui, est mis en accusation pour dix-huit viols sur mineurs, six agressions sexuelles sur mineurs, neuf atteintes à l’intimité de la vie privée par enregistrement d’image à caractère sexuel et six faits de voyeurisme sur mineur. Trente-six victimes ont été identifiées durant les deux ans et demi de procédure. Toutes des élèves de Saint-Genès. Toutes des filles, âgées de 7 à 12 ans au moment des faits, qui se sont tous déroulés dans le cadre scolaire et s’étirent sur une période allant de 2008 à 2023.\nGilles Delignac enseigne depuis 2000 et exerce à Saint-Genès depuis quinze ans lorsque les élèves le dénoncent durant la classe de mer de juin 2023. En garde à vue, il évoque une « pulsion ». Les images prises dans les douches ne sont cependant pas les seules que les enquêteurs découvrent sur les supports numériques qu’ils saisissent chez lui.\nIl vous reste 76.15% de cet article à lire. La suite est réservée aux abonnés.\n\nSOURCE 2 (Le Figaro) :\nQuinze ans de violences sexuelles : le procès hors norme d’un instituteur d’une école catholique accusé de 18 viols sur ses élèves\nGilles Delignac enseignait dans une école catholique de Bordeaux jusqu’en juin 2023, lorsque des fillettes ont dénoncé ses agissements à l’occasion d’une sortie scolaire. Trente-six anciennes élèves l’ont depuis mis en cause. Son procès s’ouvre lundi devant la cour d’assises de la Gironde.\nPasser la publicité\nPour ces fillettes, l’horreur s’est jouée jusque dans leur salle de classe. Gilles Delignac, un ex-instituteur de l’école catholique Saint-Genès La Salle à Bordeaux, doit comparaître devant la cour d’assises de la Gironde du 30 novembre au 11 décembre. Il est accusé de 18 viols, six agressions sexuelles, six actes de voyeurisme et neuf atteintes à la vie privée. Ce sont 36 fillettes, scolarisées dans l’école du réseau lasallien entre 2008 et 2023, qui l’ont dénoncé. D’après l’établissement scolaire, d’autres victimes qui n’auraient pas trouvé la force de parler pourraient encore se manifester.\nLes faits, d’une gravité et d’une ampleur rares, ont été mis au jour le 20 juin 2023, grâce à des élèves de CM1 qui ont révélé avoir été filmées nues sous leur douche par leur professeur au cours d’une sortie scolaire à Andernos-les-Bains. Signalé au procureur de la République par son chef d’établissement, qui s’est ôté la vie trois jours plus tard en se jetant sous un train, Gilles Delignac a été…",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

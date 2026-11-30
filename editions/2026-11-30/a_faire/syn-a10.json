@@ -1,0 +1,64 @@
+{
+ "id": "syn-a10",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a10.json",
+ "limite_caracteres": 3976,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 3976 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : The Decoder\nRubrique : IA\nDate du flux : 28/11/2026\nAuteur : Matthias Bastian\nTitre d'origine : UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence\n\nARTICLE :\nSOURCE 1 (The Decoder) :\nUK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence\nThe UK Parliament wants Anthropic to hand over the unredacted version of an AI safety report. Liam Byrne, who chairs the House of Commons Business, Innovation, Science and Trade Committee, made the request in a letter dated November 27. It went to Pip White, Anthropic's head of UK and Ireland. Byrne wants a complete, unredacted copy of METR's November 5 report on how fast AI research and development at Anthropic was accelerating in October.\nMETR, an AI safety organization, has said publicly that Anthropic cut major parts of the report before publication, including much of the evidence the group called \"most informative.\" Byrne, whose inquiry centers on AI safety, wants the redacted material by December 4, along with an explanation of why it was redacted.\nMETR's report described a substantial risk that AI development at Anthropic could speed up further by a factor of 1.3 to 3, and the group found no clear bottlenecks. METR says the public has to rely on the evaluators' judgment more than would be ideal because Anthropic redacted most of the evidence.\nTHE DECODER+\nAI News Without the Hype – Curated by Humans\n- Every Plus article and the full archive\n- No ad banners\n- Frontier Radar: 6 deep dives a year\nWhat is included\nAlready a subscriber? Sign in\n\nSOURCE 2 (Crypto Briefing) :\nLawmakers want the full version of an evaluation that found AI may be speeding up Anthropic's own research\nA British parliamentary committee has asked for the unredacted version of a report on how fast AI research is accelerating inside Anthropic. The report was written by the nonprofit Model Evaluation & Threat Research, better known as METR.\nThe public version is already out. It is missing most of the parts lawmakers would want to read.\nWhat the METR report says\nMETR’s assessment looked at AI research and development acceleration at Anthropic. Its central finding is that AI assistance appears to be speeding up the company’s own work.\nThe public report estimates a roughly 1.9x acceleration in AI capabilities since October 2025. The 95% confidence interval runs from 1.5 to 2.8x.\nThe research describes this as Anthropic potentially doubling its model capabilities for specific tasks since October 2025. AI help is described as a major factor, with the acceleration estimated at approximately 1.9 to 2 times previous rates.\nThe evaluation ran between August 12 and October 29, 2026. The unredacted report went to Anthropic on October 22, and a heavily redacted public version was released on November 5, 2026.\nThe redactions are the story\nAnthropic redacted most of the evidence about what is causing the acceleration and where it might be heading.\nSignificant material on compute allocation was also omitted. Compute, the raw processing power used to train and run models, is one of the main levers any AI lab pulls.\nThe crypto and markets news you actually need—every morning.\nDaily. Free. Join 34,000+ readers across crypto, finance, and policy.\nAnthropic co-founder Sam McCandlish confirmed on social media that the redactions are meant to protect sensitive commercial details.\nIt also makes it hard for anyone outside to check METR’s work. Third parties cannot easily verify findings when the supporting evidence stays locked away.\nThe assessment was itself described as unprecedented. METR was given an unusual level of access to internal metrics and interviews.\nWith Anthropic holding back the bulk of the evidence, METR is now in effect the main source of information on what is happening inside the company.\nBackground: oversight by invitation\nThe UK has relied on a cooperative model for AI safety. The AI Security Institute, or AISI, works with labs through collaborative access rather than legal compulsion.\nAISI does not have statutory authority to force companies to hand over information. Its reach depends on labs agreeing to open the door.\nA parliamentary committee asking for the full document pushes on that arrangement from a different direction. Parliament is not a voluntary partner in the way an evaluation body is.\nWhat this means\nFor Anthropic, the request creates an awkward choice. Handing over the full report could expose details the company has called commercially sensitive, while declining could look like a lab dodging scrutiny from lawmakers.\nAn evaluation that is rigorous in private but opaque in public delivers only part of its value. Regulators, researchers and the public all rely on being able to check the reasoning behind a conclusion as well as the conclusion itself.\nThe open questions are whether Anthropic provides the full report, under what conditions, and whether the committee’s request becomes a template for future oversight of frontier AI labs in the UK.\nDisclosure: This article was edited by John Chen. For more information on how we create and review content, see our Editorial Policy.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

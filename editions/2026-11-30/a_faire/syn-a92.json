@@ -1,0 +1,64 @@
+{
+ "id": "syn-a92",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a92.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : Al Jazeera\nRubrique : Monde\nDate du flux : 30/11/2026\nAuteur : Al Jazeera Staff\nTitre d'origine : Israel approves pilot entry of foreign force in Gaza for ‘disarming Hamas’\n\nARTICLE :\nSOURCE 1 (Al Jazeera) :\nIsrael has approved the entry of an “initial pilot” of the US-backed International Stabilization Force (ISF) into Gaza, “with one mission: disarming Hamas”.\nIn a post on X, the Israeli Foreign Ministry said the cabinet decided on the multinational peacekeeping force on Sunday.\nThe force, part of the US-brokered “ceasefire” in October 2025, was given various goals, including facilitating aid, training police and demilitarising the territory.\n“Israel’s goal is clear and has not changed: the disarmament of Hamas,” the ministry said. It claimed Hamas “is violating the agreements” set out in the 2025 peace plan and “is the only obstacle to progress in Gaza”.\n“No reconstruction in Gaza will begin before Hamas is disarmed and the entire Strip is demilitarized,” it added.\nThe Foreign Ministry thanked US President Donald Trump and the Board of Peace, the US-led body overseeing the plan, and said Israel was working to meet civilians’ needs, “including sanitation and winter preparedness”.\nNational Security Minister Itamar Ben-Gvir was the only minister to vote against the deployment, arguing that foreign forces should not enter before Hamas gives up its weapons, Israeli media reported.\nNickolay Mladenov, the Board of Peace’s high representative for Gaza, welcomed Israel’s announcement, calling it “a critical and meaningful step on the long and difficult road ahead”.\n“It paves the way for the initial deployment and brings us closer to the practical work of demilitarization, transition and recovery,” he said on X.\nMladenov is expected to brief the United Nations Security Council on Monday.\nThe announcement about the ISF’s entry comes from Israel’s caretaker government, as coalition talks continue in the country after last month’s elections.\nIsrael approved the force’s entry in July, but Prime Minister Benjamin Netanyahu withdrew the approval within weeks under pressure from far-right ministers Bezalel Smotrich and Orit Strock.\nWho is in the force?\nThe force was authorised by UN Security Council Resolution 2803, adopted in November 2025, which endorsed Trump’s 20-point peace plan.\nThe resolution lets the Board of Peace and member states set up a temporary force “to use all necessary measures” to carry out its mandate, including demilitarising Gaza and the “permanent decommissioning of weapons from non-state armed groups”.\nUS Major-General Jasper Jeffers was appointed as the ISF’s commander in January. Indonesia, Morocco, Kazakhstan, Kosovo and Albania pledged troops in February, and Uganda has since joined. However, Indonesia announced in March that it had paused its deployment.\nJeffers has said the ISF would ultimately comprise 20,000 foreign troops and 12,000 Palestinian police. US troops are not going into Gaza.\nIn July, an Israeli official told the Reuters news agency that the first contingent would include about 200 troops from “friendly countries such as Uganda and Morocco”. Each contingent needs separate Israeli approval, the official said. Plans have centred on a pilot zone in Rafah, in Gaza’s south.\nDespite the October 2025 “ceasefire”, Israeli attacks have continued, killing and displacing thousands of Palestinians across the enclave.\nGaza’s Ministry of Health says Israel has killed at least 1,720 Palestinians and wounded 6,201 since the ceasefire began.\nOn Friday, Israel struck a Doctors Without Borders (known by its French initials MSF) clinic in Gaza City, killing two employees of the charity group. The Israeli military said in a statement the two were Hamas members, without providing evidence. MSF said they were watchmen.\n\nSOURCE 2 (Al Jazeera) :\nIsrael has approved the entry of an “initial pilot” of the US-backed International Stabilization Force (ISF) into Gaza, “with one mission: disarming Hamas”.\nIn a post on X, the Israeli Foreign Ministry said the cabinet decided on the multinational peacekeeping force on Sunday.\nThe force, part of the US-brokered “ceasefire” in October 2025, was given various goals, including facilitating aid, training police and demilitarising the territory.\n“Israel’s goal is clear and has not changed: the disarmament of Hamas,” the ministry said. It claimed Hamas “is violating the agreements” set out in the 2025 peace plan and “is the only obstacle to progress in Gaza”.\n“No reconstruction in Gaza will begin before Hamas is disarmed and the entire Strip is demilitarized,” it added.\nThe Foreign Ministry thanked US President Donald Trump and the Board of Peace, the US-led body overseeing the plan, and said Israel was working to meet civilians’ needs, “including sanitation and winter preparedness”.\nNational Security Minister Itamar Ben-Gvir was the only minister to vote against the deployment, arguing that foreign forces should not enter before Hamas gives up its weapons, Israeli media reported.\nNickolay Mladenov, the Board of Peace’s high representative for Gaza, welcomed Israel’s announcement, calling it “a critical and meaningful step on the long and difficult road ahead”.\n“It paves the way for the initial deployment and brings us closer to the practical work of demilitarization, transition and recovery,” he said on X.\nMladenov is expected to brief the United Nations Security Council on Monday.\nThe announcement about the ISF’s entry comes from Israel’s caretaker government, as coalition talks continue in the country after last month’s elections.\nIsrael approved the force’s entry in July, but Prime Minister Benjamin Netanyahu withdrew the approval within weeks under pressure from far-right ministers Bezalel Smotrich and Orit Strock.\nWho is in the force?\nThe force was authorised by UN Security Council Resolution 2803, adopted in November 2025, which endorsed Trump’s 20-point peace plan.\nThe resolution lets the Board of Peace and member states set up a temporary force “to use all necessary measures” to carry out its mandate, including demilitarising Gaza and the “permanent decommissioning of weapons from non-state armed groups”.\nUS Major-General Jasper Jeffers was appointed as the ISF’s commander in January. Indonesia, Morocco, Kazakhstan, Kosovo and Albania pledged troops in February, and Uganda has since joined. However, Indonesia announced in March that it had paused its deployment.\nJeffers has said the ISF would ultimately comprise 20,000 foreign troops and 12,000 Palestinian police. US troops are not going into Gaza.\nIn July, an Israeli official told the Reuters news agency that the first contingent would include about 200 troops from “friendly countries such as Uganda and Morocco”. Each contingent needs separate Israeli approval, the official said. Plans have centred on a pilot zone in Rafah, in Gaza’s south.\nDespite the October 2025 “ceasefire”, Israeli attacks have continued, killing and displacing thousands of Palestinians across the enclave.\nGaza’s Ministry of Health says Israel has killed at least 1,720 Palestinians and wounded 6,201 since the ceasefire began.\nOn Friday, Israel struck a Doctors Without Borders (known by its French initials MSF) clinic in Gaza City, killing two employees of the charity group. The Israeli military said in a statement the two were Hamas members, without providing evidence. MSF said they were watchmen.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "id": "syn-a64",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a64.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : Politico Europe\nRubrique : Europe\nDate du flux : 30/11/2026\nAuteur : Sebastian Starcevic\nTitre d'origine : Costa bets his legacy on EU fear\n\nARTICLE :\nSOURCE 1 (Politico Europe) :\nEuropean Council President António Costa has just weeks to secure the defining achievement of his time in office: a deal on the €2 trillion 7-year EU budget. He’s betting that fear of what 2027 might bring will ultimately convince leaders of the bloc’s 27 countries to yield a little for the greater good.\nWith France facing a seismic presidential election; its president, Emmanuel Macron, nearing the end of his decade in charge; and several other capitals heading toward domestic political upheaval, Costa is trying to persuade leaders they have less than a month to strike a deal.\nFor the former Portuguese prime minister, who seeks a second term at the European Council when his mandate expires in May, the stakes are personal as well as institutional. The next few weeks will determine whether he is remembered as a president who oversaw one of the EU’s most consequential financial agreements, or one associated with failure.\n\nSOURCE 2 (Mezha.net) :\nCosta bets EU leaders will fear what 2027 brings\nPhoto source: Politico\nCosta is wagering that the prospect of political upheaval across the EU next year will persuade its 27 leaders to accept a budget compromise before year-end.\nThe European Council president has only weeks to secure a deal on the bloc’s €2 trillion, seven-year budget, which could define his time in office. He is seeking a second term when his mandate expires in May.\nThis is reported by Politico.\nCosta argues that leaders have less than a month to reach an agreement, with France facing a presidential election, Emmanuel Macron nearing the end of his decade in office and several other capitals heading toward domestic political upheaval.\nThe next few weeks will shape whether Costa is remembered as the president who oversaw one of the EU’s most consequential financial agreements or one associated with failure. Months of difficult negotiations had not brought leaders closer to a compromise by the end of last week’s EU summit. They remained sharply divided over the budget’s overall size and how much funding should go to priorities including defense, economic growth and development aid.\nThe leaders are effectively each on a different “planet,”\n- Andris Kulbergs\nThe Latvian prime minister made the remark to POLITICO. The publication spoke with five European diplomats and two EU officials about Costa’s strategy and chances of success. They were granted anonymity to discuss a confidential negotiation held behind closed doors.\nAccording to the diplomats and officials, Costa’s approach last week was to let leaders air grievances among themselves and later in the media, appealing to voters at home. After that “phony war,” they said, real decisions and compromise-making would take place at a multi-day summit in Brussels beginning Dec. 17.\nIt is disputed whether events went according to plan. Seven leaders left the talks to protest what they saw as Costa’s attempt to “divide” them, according to a separate European diplomat who spoke that night.\nThere’s no knife to the throat,\n- A European diplomat\nThe diplomat meant that leaders had no impetus to reach a deal. Greek Prime Minister Kyriakos Mitsotakis said that if the EU waited until the first half of 2027, an agreement would be “practically impossible,” citing elections and political strife across the bloc. Irish Prime Minister Micheál Martin said the odds of being able to “reconcile the irreconcilable” in the New Year were “very dim.”\nCosta’s calculation is that the 27 governments will find it easier to accept an imperfect compromise now than risk negotiating the bloc’s finances in a more unpredictable political landscape next year. The talks were always expected to go down to the wire.\nUltimately always there has to be this summit that people go to where the deal has to be done and people can’t go home,\n- Leo Varadkar\nThe former Irish leader, who took part in the European Council negotiations on the previous budget, told POLITICO he was referring to expectations for the pre-Christmas gathering.\nWe used to call them three-shirt or four-shirt meetings because, you know, you might have to stay an extra day, change the shirt and the deal has to be made, of course, even if it has to be at 4 a.m. or 5 a.m. It’s part of the dance of politics, in order to convince all your stakeholders that you fought to the last moment, that not a euro is left on the table.\n- Leo Varadkar\nA second European diplomat said leaders would not be idle in the coming weeks. Costa will spend the next 20-odd days in intensive discussions with capitals, broadly divided between seven countries seeking a smaller budget and 17 that want to retain funding for agriculture and regional development, known as “cohesion.”\nA third European diplomat said there was no single powerful leader able to command consensus and unite the bloc, as former German Chancellor Angela Merkel and France’s François Mitterrand had done. Germany’s Friedrich Merz is struggling domestically amid the rise of the far right. Macron is nearing the end of his term and has warned that he might not have a mandate to negotiate for France by the New Year. Marine Le Pen’s growing campaign for president adds to the uncertainty.\nSometimes it feels like Le Pen is already in the building,\n- A European diplomat\nElections are also due in Italy, Poland and Greece, and Spain is to have a new government. Costa is relying on that looming electoral uncertainty to encourage leaders to reach a deal before the balance around the European Council table shifts again.\nmagically\n- A fourth European diplomat\nThe diplomat predicted that, with the right motivation, a deal would be reached around Dec. 17. The EU will have to reach an agreement eventually; the question is whether Costa can secure one sooner rather than later or become the European Council president who let the talks slip away.\nThursday’s talks came close to the latter outcome when the so-called frugal countries refused to join small breakaway groups and boycotted further discussions. Four European diplomats sharply criticized the format. One said their capital had lost confidence in Costa and wanted someone else to lead the budget negotiations.\nNot all leaders believe Costa’s gamble will work. Hungarian Prime Minister Peter Magyar said after hearing their positions that “an agreement around Christmas looks unlikely.” Italy’s Giorgia Meloni also said Rome was willing to wait longer for a better deal.\nYou might be interested in:\n- Ukrainian President Volodymyr Zelensky and European Council President António Costa discussed Russian attacks, EU assistance, winter energy support and Ukraine’s accession negotiations.\n- Dutch Prime Minister Rob Jetten met European Parliament President Roberta Metsola in The Hague to discuss support for Ukraine, the EU’s multiannual budget, and the bloc’s competitiveness.\n- German Chancellor Friedrich Merz is seeking additional air defense supplies for Ukraine and coordinating with European partners to help protect the country ahead of winter.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

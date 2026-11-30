@@ -1,0 +1,64 @@
+{
+ "id": "syn-a19",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a19.json",
+ "limite_caracteres": 4459,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4459 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : Le Monde\nRubrique : France\nDate du flux : 29/11/2026\nAuteur : Le Monde; Franck Johannès\nTitre d'origine : Nicolas Sarkozy, après deux procès et vingt jours de prison, sera-t-il de nouveau condamné dans l’affaire libyenne ?\n\nARTICLE :\nSOURCE 1 (Le Monde) :\nNicolas Sarkozy l’avait dit, le 27 mai, au dernier jour de son procès en appel. « Je vais attendre comme un homme, pas comme un ancien président de la République, qui ne va se demander qu’une chose en se réveillant, tous les soirs en se couchant : est-ce que je vais y retourner ? »\nRetourner en détention, où il a passé vingt jours après sa condamnation, le 25 septembre 2025, à cinq ans de prison avec exécution provisoire, 100 000 euros d’amende, une interdiction de tout emploi public et une inéligibilité de cinq ans, également avec exécution provisoire. L’ancien chef de l’Etat sera fixé sur son sort lundi 30 novembre dans l’après-midi, à la lecture de l’arrêt de la cour d’appel sur les accusations de financement par la Libye de sa campagne présidentielle de 2007.\nNicolas Sarkozy était poursuivi pour « association de malfaiteurs », « recel de détournement de fonds publics », « corruption passive » et « financement illégal de campagne » : le tribunal, en 2025, ne l’a condamné que pour l’association de malfaiteurs. Pour des raisons purement juridiques : le détournement de fonds publics par « un agent public étranger », Bechir Saleh, le grand argentier du colonel Mouammar Kadhafi, n’est pas, à ce jour, sanctionné par le droit français, ont estimé les juges – donc le recel de ce délit non plus.\nIl vous reste 86.26% de cet article à lire. La suite est réservée aux abonnés.\n\nSOURCE 2 (LCP-Assemblée nationale) :\nL'ancien président de la République Nicolas Sarkozy saura ce lundi s'il doit retourner en prison, dans le cadre de l'affaire du présumé financement libyen de sa campagne de 2007. Le parquet a requis sept ans de prison ferme pour association de malfaiteurs, corruption et financement illégal de campagne électorale.\nNicolas Sarkozy va-t-il devoir retourner à la prison de la Santé ? L'ancien président de la République connaîtra ce lundi la décision de la cour d'appel de Paris dans l'affaire du financement libyen de sa campagne victorieuse de 2007.\nL'ancien président de la République, qui clame son innocence depuis quinze ans, a été condamné en première instance à cinq ans de prison. Il lui est reproché d'avoir cherché un financement occulte de sa campagne présidentielle victorieuse de 2007 en échange d'un examen de la situation judiciaire d'Abdallah Senoussi, un hiérarque du régime libyen du dictateur Mouammar Kadhafi. Abdallah Senoussi avait été condamné à la perpétuité en France pour l'attentat contre le DC-10 d'UTA qui avait tué 170 personnes au Niger en 1989.\nCette première condamnation avait valu à Nicolas Sarkozy de passer l'an dernier vingt jours à la prison de la Santé. Le parquet a cette fois requis sept ans de prison ferme pour association de malfaiteurs, corruption et financement illégal de campagne électorale. En cas de condamnation, il ne lui resterait qu'un pourvoi devant la Cour de cassation, qui portera uniquement sur le respect du droit et non le fond de l'affaire.\nOui. En cas de peine égale ou supérieure à un an de prison ferme, la cour d'appel peut décerner un mandat de dépôt, \"par décision spéciale et motivée\". Ce mandat peut être immédiat, \"à la barre\". Il peut aussi être différé avec exécution provisoire : la cour accorde alors au condamné un délai pour s'organiser avant son incarcération, mais il ne peut y échapper.\nSi la cour condamne sans décerner de mandat de dépôt, immédiat ou différé avec exécution provisoire, un pourvoi suspendrait l'exécution de la peine : Nicolas Sarkozy resterait libre jusqu'à ce que la Cour de cassation tranche, quelques mois plus tard.\nSi la partie de prison ferme est inférieure ou égale à deux ans (règle en cours à la date des faits reprochés à Nicolas Sarkozy), la peine pourrait être aménagée avec, par exemple, un bracelet électronique.\nLa cour pourrait décider de cet aménagement dont les modalités sont fixées par un juge de l'application des peines. En cas de pourvoi, cet aménagement ne s'appliquerait qu'une fois la condamnation définitive, c'est-à-dire après l'arrêt de la Cour de cassation, sauf si la cour d'appel l'a assorti de l'exécution provisoire.\nSi la partie ferme dépasse deux ans, aucun aménagement n'est possible à l'audience. Dans ce cas, si Nicolas Sarkozy est incarcéré en vertu d'un mandat de dépôt, il pourrait, dans l'attente du résultat d'un éventuel pourvoi en cassation, demander sa mise en liberté à la cour d'appel, éventuellement sous assignation à résidence avec surveillance électronique (ARSE). Il ne s'agirait alors pas d'un aménagement de peine, mais d'une alternative à la détention avant une décision définitive de la justice.\nSaisie en 2023 par un homme écroué après sa condamnation en appel assortie d'un mandat de dépôt différé, la Cour de cassation avait tranché : l'\"incarcération se poursuit jusqu'à ce que la décision de condamnation soit exécutoire\", c'est-à-dire définitive.\nDans l'attente de la décision sur son pourvoi, Nicolas Sarkozy pourrait toutefois déposer devant la cour d'appel une demande de mise en liberté (DML). La cour d'appel aurait alors quatre mois pour trancher mais pourrait le faire plus rapidement, comme cela avait été le cas pour l'ancien chef de l'Etat en première instance, incarcéré trois semaines.\nLa cour prendrait alors en compte les risques de fuite, de pression sur des victimes ou des témoins et de récidive, les garanties de représentation (logement, emploi, soutien familial...), la faisabilité de mesures alternatives comme le maintien à domicile sous bracelet électronique, et la compatibilité d'une détention avec la santé du condamné.\n(M.K. avec AFP)",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

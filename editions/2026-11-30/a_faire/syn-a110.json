@@ -1,0 +1,64 @@
+{
+ "id": "syn-a110",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a110.json",
+ "limite_caracteres": 2889,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 2889 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : EU Perspectives\nRubrique : Sanctions et export\nDate du flux : 28/11/2026\nAuteur : Media Networks; Anna Marvanová\nTitre d'origine : Can EU sanctions tie lawyers’ hands? Court adviser backs ban on legal advice to Russians\n\nARTICLE :\nSanctions measures designed to squeeze Moscow is testing the limits of lawyers’ professional freedom. An Advocate General at the EU Court of Justice says the restriction should stay.\nThe European Union wants to make it as difficult as possible for Russia to access European services and resources. Its sanctions therefore include a ban on providing legal advisory services to the Russian government and companies based in Russia.\nSeveral European bar associations have challenged the restriction. They argue that it interferes with the practice of their profession and could undermine the right to legal protection. But Laila Medina, an Advocate General at the EU Court of Justice, has now recommended that the court dismiss their appeals.\nNot a blanket ban\nThe EU introduced the ban in 2022 as part of its response to Russia’s invasion of Ukraine. It covers both direct and indirect legal advisory services to the Russian government and legal entities, companies or institutions established in Russia.\nYou might be interested\nHowever, this is not a blanket ban on providing legal assistance to Russian clients. Exemptions cover services necessary for legal representation in court proceedings or to ensure access to justice. National authorities can also authorise further exceptions, including on humanitarian grounds or to secure critical energy supplies.\nThe dispute centres on where to draw the line between permissible legal assistance and prohibited advice. Bar associations in Belgium and France, together with several lawyers, challenged the sanctions rules before the EU General Court. The court dismissed their cases in October 2024, prompting them to appeal to the Court of Justice.\nDefence rights or ordinary legal advice?\nAdvocate General Medina acknowledges that everyone has the right to legal assistance and representation. However, she argues that this right belongs to those seeking a defence or legal protection, not lawyers wishing to provide services in their own professional capacity.\nMs Medina is clear about where to draw the line. “The right to effective judicial protection does not confer a general right to receive legal advice in situations having no link with judicial proceedings,” she wrote. In her view, the EU ban does not prevent lawyers from assessing a client’s legal position, for example, or determining whether they need assistance over an anticipated dispute.\nThe bar associations also raised concerns about the confidentiality of the lawyer-client relationship. Here, too, Ms Medina recognises that professional secrecy protects legal advice in general, not just communications relating to court proceedings.\nHowever, she argues that confidentiality alone does not create an unlimited right to provide services prohibited by the sanctions. Nor do the exemptions mean lawyers must disclose protected information. “The derogations do not suggest, either explicitly or even by implication, that a lawyer is required to share with the competent authorities his or her identity or information that is covered by professional secrecy without his or her client’s consent.”\nThe final word rests with the court\nMs Medina also rejects the argument that the ban lacks clarity and predictability. She believes those affected can easily identify which legal services they must not provide to Russian entities.\nHer opinion is not a ruling. Advocates General at the Court of Justice offer independent legal assessments to help judges resolve disputes. Their opinions are not binding, although the court often follows their reasoning. The final judgment in this case is still to come.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

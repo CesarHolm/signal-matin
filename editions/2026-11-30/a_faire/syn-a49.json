@@ -1,0 +1,64 @@
+{
+ "id": "syn-a49",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a49.json",
+ "limite_caracteres": 3048,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 3048 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : Public Sénat\nRubrique : France\nDate du flux : 28/11/2026\nAuteur : Max Dufeigneux\nTitre d'origine : Montée des eaux : la « stratégie illusoire » du renforcement des protections, reconnaît un élu\n\nARTICLE :\nSans surprise, les sénateurs ont voté en faveur de la partie recettes du budget de l'Etat pour 2027. Néanmoins, les sénateurs ont largement modifié le contenu du texte.\nMontée des eaux : la « stratégie illusoire » du renforcement des protections, reconnaît un élu\nÀ Denneville, dans le Cotentin, Denis Lefèvre voit la mer se rapprocher dangereusement de sa maison de famille. Une maison héritée de son arrière-grand-père, chargée de souvenirs, où résonnent les rires des enfants et sur les murs de laquelle sont épinglées des photos en noir et blanc. Mais aujourd’hui, la maison est menacée par la montée du niveau de la mer. Si la hausse est imperceptible au quotidien, une balade sur la plage suffit à se rendre compte de l’avancée de la mer, là où les rochers ne protègent plus le terrain.\nPourtant, pour Denis, pas question de reculer, ni de partir. Trop douloureux. « On va essayer de tenir le plus longtemps possible et s’impliquer dans la protection de cette maison. » S’il continue à investir dans les différents travaux de rénovation, comme président de l’association de défense du trait de côte du Cotentin, il réclame des investissements massifs pour protéger les habitants du département. « Pour construire une solution à court, moyen et long terme, il faut que les riverains, les élus ainsi que l’administration travaillent ensemble », explique-t-il. Comme Denis, 20 000 logements de la Manche sont directement menacés par le recul du trait de côte.\n20 000 logements de la Manche sont menacés par le recul du trait de côte\nMais se protéger et monter des digues n’est pas la seule solution. À Penvénan, dans les Côtes-d’Armor, Xavier Pougnard, élu municipal de la ville, est lui aussi confronté à la question. La commune, qui s’étend sur 11 kilomètres de littoral, est également inquiétée par la montée des eaux. Si, à court terme, la prévention des risques passe par le renforcement des murs de galets qui protègent certains quartiers, l’élu réfléchit déjà à la suite. Car la menace ne vient pas uniquement du front de mer, mais aussi des cours d’eau ou des marais avoisinants, qui voient leur niveau monter à chaque événement météorologique pluvieux d’ampleur. « On peut renforcer les murs à très court terme, mais on sait que c’est une stratégie illusoire », admet-il.\nLa mairie a déjà racheté des terrains, plus en retrait et à l’abri des risques. Des terrains susceptibles d’accueillir les habitants directement menacés. Une solution pérenne, mais une solution rejetée par la majorité : « Seuls 10 % des gens concernés acceptent l’idée d’un relogement », déplore l’élu.\nRésister, s’adapter et reculer\nPour la géographe Julia Jordan, « le littoral de demain ne sera pas celui qu’on connaît aujourd’hui » et il est urgent de changer notre réponse à la montée inéluctable du niveau de la mer. « Jusqu’à aujourd’hui, nous étions dans une logique de maîtrise de la nature, par exemple avec les digues. Mais la conjonction d’événements montre que ce n’est plus opérant. Nous sommes maintenant dans une logique de faire avec la nature, laisser pénétrer l’eau ou laisser la végétalisation consolider les dunes », détaille-t-elle.\nComment financer la transition ? Si aujourd’hui la loi Climat et Résilience, votée en 2021, prévoit l’établissement d’une cartographie des risques à 30 ans et à un siècle, rien n’est prévu pour aider les communes et les particuliers. « La solidarité nationale devrait jouer dans un cas comme celui-ci. Je plaide chaque année pour l’établissement d’un fonds », regrette le sénateur centriste de Seine-Maritime et ancien sapeur-pompier Pascal Martin. Reste le coût de l’inaction, chiffré selon les rapports entre 80 et 100 milliards d’euros d’ici à 2100, ainsi que le coût inestimable des vies humaines perdues en cas de catastrophe.\nRetrouvez l’émission en intégralité ici",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

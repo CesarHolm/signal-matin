@@ -1,0 +1,38 @@
+{
+ "id": "breves",
+ "modele": "haiku",
+ "sortie": "faits/breves.json",
+ "limite_caracteres": null,
+ "systeme": "Tu rédiges des brèves en français pour un journal personnel lu sur téléphone.\n\nPour chaque article fourni (identifiant, source, titre, résumé du flux, éventuellement en anglais) :\n- « titre » : en français, factuel, 90 caractères maximum ;\n- « texte » : 2 à 3 phrases en français, environ 400 caractères, UNIQUEMENT d'après le titre et le résumé fournis, sans aucune information extérieure ; plus court si le résumé est pauvre.\nIgnore un article dont le résumé est vide ou inexploitable.\n\nRéponds uniquement en JSON : {\"breves\": [{\"id\": \"a7\", \"titre\": \"…\", \"texte\": \"…\"}]}",
+ "contenu": "[{\"id\": \"a16\", \"source\": \"TechCrunch\", \"titre\": \"OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’\", \"resume\": \"After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.\"}, {\"id\": \"a50\", \"source\": \"Public Sénat\", \"titre\": \"Budget : un amendement de Bruno Retailleau double le prix des demandes de titres de séjour et de naturalisation\", \"resume\": \"Samedi midi, le Sénat a voté, à l’initiative de Bruno Retailleau, un amendement prévoyant d’augmenter le prix des demandes de titres de séjour et de naturalisation. Une première demande pourrait alors coûter 600 euros contre 300 euros actuellement.\"}, {\"id\": \"a139\", \"source\": \"Sciences et Avenir\", \"titre\": \"Avec le recul de la vaccination, des maladies oubliées font un inquiétant retour\", \"resume\": \"La pandémie de Covid-19 a porté un coup aux programmes de vaccination. Depuis, les retards s'accumulent et les financements diminuent. De la rougeole à la poliomyélite en passant par la diphtérie, plusieurs maladies infectieuses profitent de ces failles pour regagner du terrain. Les scientifiques s'alarment.\"}]",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "breves": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string"
+      },
+      "titre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "id",
+      "titre",
+      "texte"
+     ]
+    }
+   }
+  },
+  "required": [
+   "breves"
+  ]
+ }
+}

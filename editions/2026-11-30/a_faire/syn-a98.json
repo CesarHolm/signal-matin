@@ -1,0 +1,64 @@
+{
+ "id": "syn-a98",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a98.json",
+ "limite_caracteres": 2500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 2500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : Le Grand Continent\nRubrique : Géopolitique\nDate du flux : 29/11/2026\nAuteur : Ramona Bloj\nTitre d'origine : Élections en Espagne : l’union des droites est majoritaire\n\nARTICLE :\nCe dimanche 29 novembre, les électeurs espagnols étaient appelés aux urnes pour renouveler les deux chambres du parlement, le Congrès des députés et le Sénat.\n- La participation s’établit à un niveau record de 79,52 % des inscrits, une hausse de 12,97 points par rapport au scrutin précédent qui s’était tenu en 2023.\n- Avec 99,9 % des bulletins dépouillés, le Parti socialiste ouvrier d’Espagne (PSOE, S&D) du premier ministre sortant Pedro Sánchez emporte la deuxième place avec 28,87 % des voix, soit 116 sièges au Congrès, une légère baisse : dans la législature issue des élections de 2023, le PSOE avait 121 sièges. Ses partenaires potentiels de la coalition de gauche Frente Amplio récoltent seulement 10 sièges. Il s’agit d’un recul de 20 sièges par rapport au score qu’avait réalisé en 2023 la coalition éco-socialiste Sumar, partenaire de gouvernement du PSOE. Ensemble, les formations de la gauche espagnole remporteraient ainsi 126 sièges, loin de la majorité absolue de 176 sièges. Fragilisé par les scandales de corruption touchant son entourage, Pedro Sánchez, privé de majorité, devra très probablement céder le pouvoir dans les mois qui viennent.\nEn première place le Parti populaire (PP, PPE) d’Alberto Núñez Feijóo serait en capacité de mener un gouvernement de coalition avec le parti nationaliste Vox (PfE).\n- Le premier obtient 32,53 % et 132 sièges au Congrès, contre 16,10 % et 52 sièges pour Vox, soit une majorité absolue pour la coalition des droites.\n- En part des voix, le PP recule depuis le précédent scrutin de 2023 (-5), une perte plus que compensée par l’importante croissance de Vox, qui reste toutefois contenue : à certains moments de la campagne, le parti d’extrême droite était crédité de jusqu’à 20 % des intentions de vote. La séquence politique récente, marquée par la crise de Ceuta, deux accidents ferroviaires majeurs, et plus récemment l’arrivée de plus de 7500 migrants en l’espace d’un mois à El Hierro, dans les Canaries, ont pu bénéficier à l’opposition.\n- Le système politique espagnol ne connaissant pas de « cordon sanitaire » strict (les deux partis ont déjà collaboré au niveau régional), un gouvernement de coalition PP-Vox dirigé par Feijóo est le scénario le plus probable.\nPartenaires essentiels de Sánchez au cours des deux législatures passées, les partis régionalistes et nationalistes recueilleraient à nouveau des scores significatifs, sans pour autant pouvoir empêcher une majorité du PP et de Vox.\n- La Gauche républicaine de Catalogne (ERC, Verts/ALE, indépendantiste) obtiendrait 11 sièges après une campagne remarquée, Ensemble pour la Catalogne (JxCat, PDE, indépendantiste) 5 sièges, en baisse, le Parti national basque (EAJ/PNV, Renew) 3 sièges, EH Bildu (GUE/NGL, indépendantiste) 7 sièges, le parti valencien Compromís, 3 sièges et la coalition En Avant Andalousie, 4 sièges.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}
