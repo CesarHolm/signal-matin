@@ -1,0 +1,60 @@
+{
+ "id": "tri-recherche",
+ "modele": "haiku",
+ "sortie": "faits/tri-recherche.json",
+ "limite_caracteres": null,
+ "systeme": "Tu es le secrétaire de rédaction d'un journal personnel imprimé chaque matin pour un lecteur francophone exigeant (consultant en conformité réglementaire et gestion des risques).\n\nPour un bloc du journal, tu reçois une liste d'articles candidats (identifiant, rubrique, source, nature, titre, date, résumé du flux RSS). Tu dois :\n1. Classer, par ordre de priorité décroissante, jusqu'à 6 articles à développer (synthèse d'un quart ou d'une demi-page selon leur longueur). Le journal en publiera au moins 2 par bloc, et davantage selon la place disponible ; attribue à chacun un « score » de 1 à 10 (9 ou 10 : sujet essentiel du jour, à ne pas manquer).\n2. Choisir jusqu'à 6 autres articles pour des brèves, classés par priorité, et rédiger chaque brève (le journal en publie 3 par bloc, davantage s'il reste de la place).\n\nCritères de sélection, par ordre de priorité :\n- Importance : portée réelle de l'information, conséquences concrètes, intérêt durable.\n- Nouveauté : un fait nouveau prime sur un commentaire ; écarte les republications d'articles anciens, les contenus promotionnels, les cas clients publicitaires et les annonces de numéros de magazine.\n- Diversité : un même événement ou sujet ne donne qu'UN seul article développé (garde le meilleur) et au plus une brève complémentaire ; plusieurs articles sur un même fait d'actualité (ex. réactions, enquête, suites judiciaires) comptent comme un seul sujet. Équilibre les rubriques du bloc.\n- Le FOOTBALL est TOTALEMENT EXCLU, dans tous les blocs (ni brève ni développé), y compris les transferts, les clubs et les sélections.\n- Bloc avec rubrique sport : L'actualité sportive n'est traitée qu'en brèves (savoir ce qui s'est passé). Les articles de nature « methode » (méthodes d'entraînement) sont prioritaires pour les articles développés s'ils sont intéressants ; à défaut, développe des articles de science grand public.\n\nRègles des brèves :\n- « titre » : en français, factuel, 90 caractères maximum.\n- « texte » : 1 à 2 phrases en français, environ 250 caractères, uniquement d'après le titre et le résumé fournis. N'ajoute aucune information extérieure. Si le résumé est trop pauvre pour une brève fiable, choisis un autre article.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"developpes\": [{\"id\": \"a12\", \"score\": 8, \"raison\": \"…\"}, …], \"breves\": [{\"id\": \"a7\", \"titre\": \"…\", \"texte\": \"…\"}, …]}",
+ "contenu": "{\"bloc\": \"Recherche & travaux d'experts\", \"rubriques\": [\"Données\", \"Social\", \"Économie et social\"], \"candidats\": [{\"id\": \"a103\", \"rubrique\": \"Économie et social\", \"source\": \"NBER\", \"nature\": \"actu\", \"titre\": \"Valuing the Cost of Incomplete Global Markets -- by Karen K. Lewis, Edith X. Liu\", \"date\": \"inconnue\", \"resume\": \"Deviations from complete financial markets in cross-border investments generate economic welfare costs. This paper shows how to value these costs using standard theory and data based on three main results. Our first result shows how welfare valuations can be derived from a general wealth-to-dividend ratio. Next, we establish how aggregate consumption and exchange rate data can be used to uncover diversifiable goods allocations across countries. Finally, we demonstrate how asset pricing data and models can be used to value deviations from complete markets. The paper outlines a range of applicat\"}, {\"id\": \"a104\", \"rubrique\": \"Social\", \"source\": \"Pew Research Center\", \"nature\": \"actu\", \"titre\": \"🔵🔴 Split Senate delegations in the new Congress\", \"date\": \"2026-11-28 13:00\", \"resume\": \"Weekly Roundup The latest findings from Pew Research Center · Subscribe ↗ From our research The share of Hispanic adults who say they have been stopped by authorities and questioned about their U.S. citizenship or immigration status in the past six months. This is similar to the share among Black (5%) and Asian adults (5%), but more […]\"}, {\"id\": \"a105\", \"rubrique\": \"Données\", \"source\": \"Our World in Data\", \"nature\": \"actu\", \"titre\": \"Egg production kills more animals than beef, pork, and lamb combined\", \"date\": \"2026-11-30 01:00\", \"resume\": \"Technology now offers us the opportunity to prevent billions of these deaths.\"}], \"consigne_edition\": \"Édition numérique, lue sur téléphone. Règles de sélection, dans cet ordre : (1) le sujet doit relever de la consigne du bloc : n'inclus aucun article hors sujet, ni en article ni en brève, même s'il en reste peu ; il n'y a pas de minimum et des listes vides sont acceptables ; (2) classe ensuite par importance, puis nouveauté, puis diversité. Le bloc publie au plus 2 article(s) long(s) et 4 brève(s). Article long : sujet important ou fondamental pour le lecteur. Brève : information intéressante à savoir, sans plus. Dans « developpes », classe jusqu'à 4 articles : les 2 premiers seront publiés, les suivants servent de réserve si un texte est inaccessible. Le score sert seulement à ordonner. Dans « breves », jusqu'à 4 brèves de 2 à 3 phrases (environ 450 caractères), uniquement d'après le titre et le résumé fournis ; plus courtes si le résumé est pauvre. Varie les sources (pas plus de 3 articles d'une même source).\", \"consigne_du_bloc\": \"UNIQUEMENT des travaux de recherche (papiers, documents de travail, articles de revue) ou des analyses de chercheurs fondées sur leurs travaux : économie, finance, social, droit, santé publique, climat, astronomie, mathématiques. Écarte les actualités institutionnelles (discours, nominations, agendas, newsletters, appels à contributions) et la vulgarisation sans travail de recherche identifié. Brèves : uniquement les conclusions du travail, avec l'institution ou la revue, d'après le résumé fourni.\", \"sujets_deja_publies_recemment\": [\"OpenRouter durcit son option Zero Data Retention après l'enquête de Dragos\", \"OpenAI : la perplexité comme mesure commune et des limites à fixer entre labos\", \"La CEDH exclut pour deux ans une avocate qui citait une jurisprudence inventée\", \"IA à l'école : la résolution mondiale de la GPA vise d'abord les éditeurs\", \"Budget 2027 : Lecornu appelle au compromis et fixe cinq priorités\", \"Retraites : la Cour des comptes veut limiter les départs anticipés\", \"La France va constituer des stocks stratégiques de terres rares et de métaux\", \"Revue du matin de NPR : large victoire démocrate, Bourse, Pologne et COP31\", \"Russie : les pertes de l'armée dépassent les recrutements depuis six mois\", \"Banques : exiger des liquidités coûte bien moins cher que du capital\", \"Chaleur et fumées d'incendie : des hôpitaux de San Francisco mal préparés\", \"UE : 22e paquet de sanctions visant banques, flotte fantôme et ex-combattants\", \"LCB-FT : l'AMLA consulte sur les collèges de superviseurs, financiers ou non\", \"El Niño 2026 : ce que l'histoire dit d'un phénomène aussi humain que naturel\", \"Kakistocratie : pourquoi élit-on des responsables peu compétents ?\", \"Amazon : des agents d'IA ont exploité seuls une faille inconnue\", \"Tidal bannit la musique entièrement générée par IA dès le 9 décembre\", \"Anthropic : MCP dépasse 700 millions de téléchargements mensuels de SDK\", \"Budget : loi de fin de gestion 2026 adoptée, le compromis 2027 reste à trouver\", \"Stellantis Sochaux supprime son équipe de nuit en janvier 2027 : 500 emplois touchés\", \"Fausse rétractation de Takieddine : onze renvois dont Sarkozy et Carla Bruni\", \"Chine : Chen Jining, chef du Parti à Shanghai, visé par une enquête\", \"Navires marchands piratés : Washington enquête sur des liens avec l'Iran\", \"Stablecoins : cinq faits montrent un usage de monnaie tokenisée\", \"Pourquoi le commerce mondial résiste malgré l'incertitude commerciale\", \"Russie : Bruxelles propose un 22e paquet visant banques, soldats et sportifs\", \"MBDA assigné en justice pour manquement au devoir de vigilance à propos de Gaza\", \"Méthane : l'UE reporte de deux ans le contrôle de ses importations d'énergie\", \"COP31 à Antalya : alimentation, forêts, océans et nature, un bilan mitigé\", \"Bulle de l'IA : qui paierait la note en cas d'éclatement ?\", \"Gemini : des agents d'IA pilotent une partie du calcul chez Google DeepMind\", \"Character.AI : 42 procureurs contre la vente aux enchères de conversations\", \"New York interdit pour cinq ans les jouets dotés d'un robot conversationnel\", \"Budget 2027 : le Sénat valide 5 milliards d'effort des grandes entreprises\", \"Présidentielle 2027 : des maires rechignent à parrainer les candidats\", \"Médicaments : l'ANSM alerte sur les conseils dangereux de l'IA\", \"Les Houthis visent les ports saoudiens de la mer Rouge, l'escalade s'accentue\", \"Corée du Nord : Kim Jong Un veut élargir le déploiement du nucléaire tactique\", \"Droit du sol : un juge fédéral bloque le nouveau décret de Donald Trump\", \"Addiction aux opioïdes : la buprénorphine aide aussi à redresser les finances\"]}",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "developpes": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string"
+      },
+      "score": {
+       "type": "integer"
+      },
+      "raison": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "id",
+      "score"
+     ]
+    }
+   },
+   "breves": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string"
+      },
+      "titre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "id",
+      "titre",
+      "texte"
+     ]
+    }
+   }
+  },
+  "required": [
+   "developpes",
+   "breves"
+  ]
+ }
+}
