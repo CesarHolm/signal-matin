@@ -1,0 +1,64 @@
+{
+ "id": "syn-a8",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a8.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : The Decoder\nRubrique : IA\nDate du flux : 30/11/2026\nAuteur : Maximilian Schreiner\nTitre d'origine : Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation\n\nARTICLE :\nAnthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation\nKey Points\n- Anthropic is pushing back pretraining of its next AI generation by at least six weeks to strengthen safeguards against misuse and improve the security of its model weights. The company is pulling more than 100 staffers into safety projects to make it happen.\n- As an internal safeguard, Anthropic is setting up heavily isolated compute clusters and enforcing a 14-day hold on new frontier models, during which they can't be used to research their own successors. The goal is to prevent uncontrolled recursive self-improvement.\n- CEO Dario Amodei is also calling for binding legislation targeting leading AI developers. He's proposed five guidelines that include government authority to test and block releases over safety concerns, independent auditors modeled after banking regulators, and legally mandated development pauses.\nAnthropic is delaying training for its next generation of AI models and moving more than 100 specialists into safety teams. CEO Dario Amodei is also proposing five principles for binding AI legislation, including mandatory waiting periods to slow self-improving AI.\nIn his essay \"We Must Pace the Frontier, Part 2,\" Dario Amodei writes that Anthropic is slowing development of its most powerful AI models. The company delayed pretraining for its next generation by at least six weeks, from November to January. Amodei cites stricter requirements for alignment and for protecting model weights. If progress isn't enough by January, Anthropic plans to extend the pause.\nAnthropic also paused broad releases of new frontier models and delayed several launches, Amodei writes, because its internal misuse safeguards didn't yet meet the demands of stronger models. The company limited full internal use of a new frontier model to expand monitoring and oversight. Those moves line up with earlier reports of internal concerns over much more capable models.\nSix weeks is a major delay in a race where leading US AI companies are rarely more than a few months apart, Amodei writes. Chinese models typically trail by only six to 12 months. The pause, he stresses, was a precautionary decision rather than a response to a safety incident.\nAt the same time, Amodei qualifies the move, writing that most of the measures are experiments for now rather than permanent commitments. Smaller internal research projects are continuing during the pause, which could let Anthropic make up at least some of the lost time.\nAnthropic moves over 100 staff to safety and adds a 14-day self-improvement pause\nAnthropic says it is using the extra time for a major internal reshuffle. Over the past few months, dozens of technical staff from core pretraining, reinforcement learning, and model operations teams were moved into safety projects with no end date. The company is now moving more than 100 other employees into those efforts, including several senior leaders from the development teams.\nAnthropic built highly isolated compute clusters to train and run its most sensitive models. Amodei writes that this makes model weights harder to steal. According to Amodei, the company used its own models to find and fix more than 18,000 security vulnerabilities in internal systems. That figure isn't a sign of unusual insecurity, he argues. It reflects what AI-assisted vulnerability hunting is turning up across the industry. Anthropic is replacing external software dependencies with in-house programs built with Claude, cleaning up training data, and checking major algorithmic changes for risks beforehand.\nAnthropic is also testing an experimental speed limit on recursive self-improvement. After training a new frontier model, the company plans to wait 14 days before using it for research that boosts future models' capabilities. That window is much shorter than the 60 to 90 days Amodei proposes in legislation. Still, the goal is to break the tightest loop, a new model immediately helping to upgrade its successor. Safety and alignment work remain exempt from the delay.\nRisk assessments now cover internal training and internal use, not just commercial releases documented in long system cards. Amodei says OpenAI already began the same step in the summer. Anthropic sends these reports to its board, its Long-Term Benefit Trust, and external evaluators. Its Responsible Scaling Officer has to sign off before stronger training runs. The company conducts independent testing with METR, the UK AISI, and the US agency CAISSI, and the first embedded evaluators are getting access close to that of employees.\nAmodei proposes five principles for binding AI legislation\nOver the long run, Amodei considers voluntary commitments insufficient. Even if nearly all leading developers act cautiously, a single outlier is enough to endanger the public. As in aviation or the pharmaceutical industry, AI needs binding laws, he writes. Building on his first essay from last fall, he outlines five principles that would apply only to companies at or near the frontier of the technology.\n- Mandatory risk assessments: Existing state-level rules, such as SB 53 and New York's S8828 bill, should be strengthened and expanded to cover internal training and internal use. Serious incidents would have to be reported publicly, while sensitive details would go to regulators or independent evaluators.\n- Government testing and the power to halt: Agencies or government-licensed organizations would conduct mandatory tests of frontier models for risks in biology, cybersecurity, loss of control, and national security. If risks are unacceptable, regulators could halt both releases and internal training through a formal process. That oversight would include targeted red teaming to test how well companies protect model weights and algorithms.\n- Embedded evaluators modeled on bank supervision: Leading AI companies would give outside evaluators near employee-level access so they can verify safety commitments in day-to-day operations. Amodei points to Federal Reserve supervision as a model.\n- A \"control rod\" against unchecked self-improvement: A legal waiting period, initially 60 to 90 days, would keep AI models from autonomously building their successors without human understanding. A specialized agency could extend that pause much further, and Amodei supports narrow exceptions for safety research. For now, Anthropic has committed to a 14-day waiting period with those same safety exceptions.\n- Pacing through safety thresholds: Rather than capping compute across the board, Amodei favors letting a specialized agency like CAISSI set capability thresholds and safety requirements. If a planned model crosses a threshold without matching safeguards, regulators could block its training in advance. Anthropic is considering its own contributions to possible metrics and praises OpenAI's recently unveiled perplexity-based measure.\nAmodei rejects liability shields and calls for tighter chip controls on China\nAmodei argues that federal AI legislation shouldn't broadly preempt stricter state laws and should serve as a floor instead. The Trump administration has repeatedly tried to block tougher state-level AI rules. AI regulation, he writes, must not replace or weaken existing civil product liability. Companies that follow the law but still cause harm through negligence should remain liable.\nHe rejects a full pause on AI development as unrealistic and harmful, in part because democracies can't cede the field to autocratic regimes. To counter concerns that strict domestic rules could let China catch up, he favors tighter export controls on chips and semiconductor equipment. He also backs bans on remote access to data centers from China and stronger protections against theft. A wider technological lead would create a buffer that the US and its allies could partly use to develop AI more safely, he writes.\nAmodei urges Congress to pass the bipartisan MATCH, AI OVERWATCH, and Chip Security bills as part of the defense authorization act. He praises the White House Accord on Super Intelligence and steps the White House has taken toward an incident hotline with China. Anthropic plans to gradually fold parts of its own measures into its Responsible Scaling Policy and keep the public regularly informed about changes.\nTHE DECODER+\nAI News Without the Hype – Curated by Humans\n- Every Plus article and the full archive\n- No ad banners\n- Frontier Radar: 6 deep dives a year\nWhat is included\nAlready a subscriber? Sign in",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "id": "syn-a187",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a187.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : The Conversation\nRubrique : Idées\nDate du flux : 30/11/2026\nAuteur : Peter Alexander; Roslyn Henry\nTitre d'origine : Et si les nouveaux médicaments antiobésité permettaient à terme de libérer une surface agricole plus vaste que l’Italie ?\n\nARTICLE :\nL’ESSENTIEL\n- Les nouveaux médicaments antiobésité, type Wegovy ou Mounjaro, pourraient éviter jusqu’à 6,6 millions de décès par an d’ici à 2050.\n- Moins de demande alimentaire ferait baisser les prix, au risque de pousser ceux qui n’en prennent pas à manger davantage.\n- Pour en tirer le plus grand bénéfice, il faudrait aussi rendre l’alimentation saine plus abordable, sans culpabiliser les personnes vivant avec l’obésité.\nLes médicaments amaigrissants de la famille des analogues du GLP-1 (agonistes des récepteurs du glucagon-like peptide-1), comme Ozempic (prescrit dans le diabète de type 2 insuffisamment contrôlé, ndlr) et Wegovy (indiqué dans certaines situations d’obésité, ndlr), pourraient avoir des effets bien au-delà du tour de taille des personnes qui les prennent. S’ils étaient largement utilisés, notre nouvelle recherche donne à penser que ces médicaments qui régulent l’appétit pourraient transformer le système alimentaire mondial et libérer de vastes superficies de terres agricoles.\nLe système alimentaire mondial est, en dernière analyse, gouverné par la demande. Si les gens mangent moins, les producteurs s’adaptent, ce qui influe sur la production, les prix, les échanges commerciaux et les surfaces nécessaires. Nous avons utilisé une puissante simulation informatique pour explorer des scénarios allant d’un usage des analogues GLP-1 concentré dans les pays à revenu élevé jusqu’à un accès généralisé dans le monde entier.\nEn cas d’usage généralisé de ces médicaments chez les adultes en situation d’obésité, nous estimons qu’une baisse des apports caloriques pourrait, à l’horizon 2050, éviter jusqu’à 6,6 millions de décès par an, tout en libérant pour d’autres usages jusqu’à 32 millions d’hectares de terres agricoles, une superficie un peu plus vaste que l’Italie.\nLes effets les plus importants, toutefois, sont apparus lorsque la baisse des apports caloriques allait de pair avec un passage à une alimentation plus saine. Dans ce scénario, jusqu’à 7 millions de décès pourraient être évités chaque année à l’horizon 2050, tandis qu’environ 46 millions d’hectares de terres agricoles seraient alors devenus disponibles pour d’autres usages. Cela donne à penser qu’en parallèle de ces médicaments amaigrissants, il faut rendre les options plus saines plus largement disponibles, plus abordables et plus attrayantes.\nLe système alimentaire pourrait réagir de manière inattendue\nLes systèmes alimentaires sont interconnectés d’un pays à l’autre. Si la demande recule dans une région du monde, cela peut se répercuter sur l’agriculture, le commerce et les prix alimentaires ailleurs, avec des conséquences pour des personnes qui ne prennent pas du tout ces médicaments.\nUne baisse de la demande de la part des personnes sous analogue du GLP-1, par exemple, pourrait faire baisser le prix des aliments. Cela paraît positif, mais des aliments moins chers pourraient aussi encourager une consommation plus importante chez celles et ceux qui ne prennent pas ces médicaments, contrebalançant une partie de l’effet recherché. Les conséquences d’un usage généralisé des analogues du GLP-1, autrement dit, ne peuvent pas se comprendre en ne regardant que la perte de poids individuelle des patients. Elles se répercutent à travers le système alimentaire mondial.\nRead more: Mieux nourrir ne signifie pas produire plus : comment repenser la sécurité alimentaire ?\nIl est tentant de lire ces résultats comme un argument pour mettre davantage de personnes sous médicament amaigrissant. Ce serait passer à côté du tableau d’ensemble.\nL’obésité a souvent été présentée comme une « maladie liée au mode de vie », en rejetant la faute sur les individus, accusés de manquer de volonté. Or l’alimentation est façonnée par ce qui est disponible, par son prix, par le marketing dont elle fait l’objet, par l’emplacement des magasins et par ce qui est le plus pratique. Dans de nombreux pays à revenu élevé, il est remarquablement facile de consommer de grandes quantités d’aliments bon marché et à forte densité énergétique. La société demande aux gens de faire des choix plus sains, tout en les entourant d’un environnement qui encourage souvent le contraire.\nLa stratégie alimentaire nationale commandée par le gouvernement britannique, finalisée en 2021, le disait clairement : améliorer l’alimentation ne peut pas consister simplement à demander aux individus de mieux choisir. C’est l’environnement alimentaire dans son ensemble qui doit changer, afin que le meilleur choix devienne le plus facile.\n(En France, la stratégie nationale pour l’alimentation, la nutrition et le climat pilotée par le ministère de l’agriculture va dans le même sens : « permettre à tous les Français d’accéder à une alimentation plus saine, plus durable et plus locale, tout en renforçant la souveraineté agricole et alimentaire du pays », ndlr).\nIl ne faudrait pas conclure de nos résultats que les personnes vivant avec l’obésité ont la responsabilité de perdre du poids pour réduire les effets environnementaux de la production alimentaire. Notre recherche examine plutôt les conséquences plus larges que des changements de la demande alimentaire pourraient avoir sur l’ensemble du système alimentaire.\nChanger le système alimentaire en parallèle du médicament\nUne alimentation plus saine n’est pas nécessairement une alimentation simplement moins calorique. Elle pourrait signifier davantage de fruits, de légumes et d’autres aliments nutritifs, ainsi qu’une consommation moins excessive d’aliments associés à une mauvaise santé. Ces changements touchent non seulement la santé humaine, mais aussi l’agriculture, l’utilisation des terres et l’environnement.\nAu lieu de se demander si les médicaments de type analogues du GLP-1 ou une alimentation plus saine constituent la solution, demandons-nous comment les deux peuvent agir ensemble. Imaginons un système alimentaire où les aliments plus sains sont abordables et accessibles, où les options peu saines ne sont pas promues sans relâche, où la politique agricole soutient une production d’aliments nutritifs et durables, et où les personnes qui ont besoin d’un traitement médical peuvent y accéder. Cette combinaison pourrait être bien plus puissante que n’importe quelle intervention isolée.\nLes médicaments de type analogues du GLP-1 peuvent jouer un rôle important dans la lutte contre l’obésité, mais ils ne devraient pas devenir un expédient technologique permettant au système alimentaire dans son ensemble d’échapper à l’examen. Ils peuvent aider les gens à manger moins dans un environnement alimentaire peu sain, mais l’objectif à long terme devrait être de rendre plus facile et plus abordable une alimentation plus saine et plus durable.\nCe qu’il y a de remarquable avec les médicaments de type analogues du GLP-1, ce n’est peut-être pas qu’ils changent la quantité de nourriture que les gens consomment. C’est peut-être qu’ils nous montrent, avec une clarté nouvelle, à quel point la santé humaine, la production alimentaire et la santé de l’environnement sont étroitement liées, et tout ce que l’on pourrait gagner si l’on s’attaquait aux trois ensemble.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

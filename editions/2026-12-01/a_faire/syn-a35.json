@@ -1,0 +1,64 @@
+{
+ "id": "syn-a35",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a35.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : Le Monde\nRubrique : France\nDate du flux : 30/11/2026\nAuteur : Le Monde\nTitre d'origine : Présidentielle 2027 : Marine Tondelier annonce un « accord de coalition » avec LFI qui sera soumis au vote des adhérents\n\nARTICLE :\nSOURCE 1 (Le Monde) :\nLa candidate des Ecologistes à la présidentielle, Marine Tondelier, a annoncé, lundi 30 novembre sur France 2, un « accord de coalition gouvernementale » avec La France insoumise (LFI) en vue de l’élection présidentielle.\n« Pendant douze jours, on a travaillé sereinement, studieusement et sincèrement, et j’ai la fierté de vous annoncer que cet après-midi, nous sommes tombés d’accord sur une coalition gouvernementale, programmatique, législative pour l’élection présidentielle », a-t-elle affirmé sur le plateau de France 2 dans la soirée. « C’est un accord qui sera soumis aux adhérents qui auront à se prononcer d’ici au 13 décembre. »\nLa candidate a assuré que les « marqueurs de campagne » des Ecologistes, parmi lesquels la « solitude », le « pays à hauteur d’enfants », le « congé climatique », un « Etat-providence climatique », ont été « intégrés » dans l’accord de coalition. « Nous avons trouvé des terrains d’entente sur chacun de ces sujets », a-t-elle assuré.\n« Pour la première fois depuis quinze ans, on va avoir un candidat de gauche au deuxième tour de la présidentielle, et ce sera lui ou Marine Le Pen, donc quand on a un candidat qui a cette dynamique, notre responsabilité est de le soutenir, d’appeler à voter pour lui, de faire campagne pour lui mais avec nos spécificités écologistes », a-t-elle plaidé.\nLe 18 novembre, la candidate, mal placée dans les sondages, avait ouvert la porte à un soutien de la candidature de l’Insoumis. « La dynamique de campagne de Jean-Luc Mélenchon, elle est indéniable. Donc, moi, je le dis très clairement, je suis prête, et les Ecologistes sont prêts à travailler à une coalition autour de la candidature de Jean-Luc Mélenchon », avait-elle alors déclaré sur France 2. Son annonce avait reçu une réponse positive des Insoumis, qui y ont vu l’occasion d’affirmer encore plus leur leadership à gauche.\nLundi soir, Jean-Luc Mélenchon a qualifié l’accord conclu entre Les Ecologistes et le mouvement insoumis de « très bonne nouvelle pour notre pays et notre peuple ». « À présent, les adhérents du parti Les Écologistes vont voter. Ayons bon espoir », a écrit le candidat sur X.\nSoutien à l’Ukraine\nLa moitié du groupe Gauche démocrate et républicaine à l’Assemblée nationale, dont son président Stéphane Peu, a déjà annoncé au début du mois soutenir l’Insoumis pour la présidentielle. Le 23 novembre, le parti de gauche Génération.s, fondé par Benoît Hamon, annonçait également soutenir la candidature de Jean-Luc Mélenchon et avoir conclu un accord pour les législatives avec LFI.\nPlusieurs élus du parti vert, dont la députée Sandrine Rousseau, poussent également pour un soutien à la candidature du leader LFI. Mais d’autres, comme le sénateur et ancien candidat à la présidentielle Yannick Jadot – qui soutient le social-démocrate Raphaël Glucksmann –, ont annoncé quitter le parti Les Ecologistes. Qualifiant de « trahison » le choix de Mme Tondelier, M. Jadot a accusé son parti, « le plus pro-européen », de tourner « le dos à son engagement européen pour ouvrir les bras à Jean-Luc Mélenchon », à qui il reproche le « choix de faire plutôt Poutine que l’Ukraine ».\nS’agissant de l’Ukraine, Mme Tondelier a déclaré lundi soir avoir travaillé à des « convergences » avec les Insoumis. « On a précisé les choses de manière extrêmement claire pour les Ukrainiens. Par exemple, le soutien financier, les livraisons d’armes, l’intangibilité des frontières ukrainiennes », a-t-elle déclaré. « C’est dans l’accord programmatique et c’est écrit très clairement. »\n« Comme au deuxième tour, on sera vraisemblablement face à Marine Le Pen, qui, elle, clairement, a dit qu’elle irait rogner, limiter les soutiens à l’Ukraine, je pense que c’est un geste très fort pour les Ukrainiens, cet accord programmatique, parce qu’ils sauront qu’au deuxième tour, ils auront un candidat en soutien de la résistance ukrainienne et que nous ferons tout pour le faire gagner », a-t-elle assuré.\n\nSOURCE 2 (l'Opinion) :\nEcologistes : Marine Tondelier annonce un accord de coalition avec la France insoumise\nLes Ecologistes actent un peu plus leur effacement de la course présidentielle. La secrétaire nationale du parti, Marine Tondelier, a annoncé ce lundi soir sur France 2 avoir trouvé un accord de coalition avec la France insoumise, désormais soumis au vote des militants du parti écologiste.\n« J’ai la fierté de vous annoncer que cet après-midi, nous sommes tombés d’accord sur une coalition gouvernementale, programmatique et législative pour l’élection présidentielle », a-t-elle déclaré au « 20 heures » de France 2, après avoir « travaillé sereinement, studieusement et sincèrement pendant douze jours » avec des représentants de la France insoumise. « Nous allons faire campagne de toutes nos forces pour que Jean-Luc Mélenchon gagne », a-t-elle assuré, avant de préciser que les adhérents du parti seront amenés à trancher sur leur participation à la course présidentielle en marge du conseil fédéral des Ecologistes, prévu le 13 décembre.\n- \n                        J-152. A Bruxelles, les regards commencent à se tourner vers l’élection présidentielle, d'autant que les propositions des candidats sur l'Europe rencontrent peu d'écho\n- \n                        LibertésLes électeurs veulent de la clarté dans la ligne politique. Ils l’ont chez LFI, au RN et même au PS. Ils doivent l’avoir aussi pour les candidats du centre et de la droite\n- \n                        La France insoumise et le Rassemblement national s’échangent les coups après les violences contre les participants au banquet du Canon français à Biarritz (Pyrénées-Atlantiques).\n- \n                        En mars, la juriste franco-palestinienne avait cité l’auteur d’un attentat antisémite. Le parquet avait considéré que cette publication glorifiait le tueur\n- \n                        La dynamique du maire de Cannes au détriment d’Edouard Philippe se confirme alors que le président du Sénat Gérard Larcher s’apprête à recevoir les quatre candidats de la droite et du centre.\n- \n                        A la fois confronté à une incursion plus âpre des banques dans la sphère assurantielle et victime involontaire du jeu de consolidation bancaire en cours en Italie, Axa prépare activement l’après-MPS. L'assureur français entend bien défendre sa place sur le marché transalpin de l’assurance.\n- \n                        Le spécialiste des produits de contraste gagne plus de 20% en Bourse lundi à mi-séance. Il dévoile ses objectifs financiers, en rebond, pour 2027 et 2030.\n- \n                        La matérialisation du sourire du dollar dépend en partie de l’équilibre entre deux forces opposées : les ventes de dollars liées au désengagement des investisseurs étrangers des actifs américains et la demande de dollars générée par les passifs en dollars des intermédiaires financiers non bancaires, analyse Michala Marcussen, Chef économiste du groupe Société Générale.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

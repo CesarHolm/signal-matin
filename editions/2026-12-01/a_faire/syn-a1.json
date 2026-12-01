@@ -1,0 +1,64 @@
+{
+ "id": "syn-a1",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a1.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : MIT Technology Review\nRubrique : IA\nDate du flux : 30/11/2026\nAuteur : Will Douglas Heaven\nTitre d'origine : AI has helped crack the No. 1 problem in math. What now?\n\nARTICLE :\nThis story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here.\nAt a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in 1998, reflected on the news that Levent Alpöge, a mathematician at the AI firm Anthropic, had used the chatbot Claude to help crack the Riemann hypothesis, perhaps the most famous unsolved problem in math.\n“It is an amazing moment in the history of mathematics,” Gowers said. And yet after a summer of shock and awe, he admitted to feeling a little numb: “It’s a surprise, but it’s a surprise of a kind that I’ve got used to.”\nThe question now, Gowers said, is what’s next. Anthropic and OpenAI have been chasing down harder and harder math problems in an apparent attempt to win kudos for their respective models. “Because the Riemann hypothesis was regarded as the No. 1 problem, that line of progression has maybe reached its end,” he said. “It’s not clear what’s going to happen now.”\nGowers is not the only person wondering. The internet is awash with wild-eyed speculation. In one current argument, this year’s rapid drumbeat of superhuman breakthroughs in math is a sure sign that AGI has arrived, and we are on the cusp of some very real, possibly painful upsets to everyday life.\nJust days after Alpöge announced his solution to the Riemann hypothesis, rumors emerged that the top AI companies may be sitting on new math results that could break encryption, the crucial mechanism underpinning internet security. If that’s true (and, please note, that’s a big “if)”, then everything from web browsing to banking to Pete Hegseth’s private Signal chats could be derailed overnight. Read my colleague Amit’s explainer to get up to speed on everything you need to know.\nOn a brighter note, many are betting that AI will now come for biology as well. The hope is that the technology could soon help smash through long-standing roadblocks in medicine. That’s certainly the stated goal of all the main labs. “If today we look at things like cancer, Alzheimer’s, heart disease, mental illness—these will be relics of the past in, I think, less than a decade,” Anthropic CEO Dario Amodei said in a recent IPO promo reel.\nAmodei’s words echo those of DeepMind cofounder Demis Hassabis, now CEO of the drug-development spinout Isomorphic. Last year, Hassabis told Scott Pelley on 60 Minutes that with the help of AI we might be able to cure all diseases within the next decade or so.\nTo that end, AI firms are hiring biologists and buying startups with expertise in the messy and painstaking parts of drug development. Anthropic has set up its own wet lab. In October, OpenAI bought Orchestra Bio, a startup that builds agents that help monitor and manage the drug development pipeline.\nThe last few years have seen a lot of money thrown at AI-assisted drug development. AI can help select the most promising molecules, saving time in the early stages of the process. Dozens of fast-tracked drugs designed with the help of AI are now going through clinical trials. But that’s where many could fail.\nThe trouble is that medicine is nothing like math. Checking that a math result is correct can be done relatively quickly with a computer; checking that a drug works in human bodies takes years (as well as actual human bodies). As Yann LeCun, former chief AI scientist at Meta and now CEO of the startup Advanced Machine Intelligence Labs, wrote on LinkedIn last week: “The speed of progress we’ve seen in games, mathematics, coding, and robot simulation, where evaluation is entirely automated, DOES NOT carry over to tasks in which evaluation involves real-world experiments.”\nVas Narasimhan, CEO of the pharma giant Novartis (and a board member at Anthropic), has also poured cold water on the hype. AI won’t cure cancer in the next 10 years, he told the Financial Times last week: “The real underlying issue we face is that we only understand about, we would argue, 5% of what goes on in the human body.”\nIn other words, there is no way to avoid running trials to learn exactly what a drug does. There just isn’t the data to train models to jump straight to an answer in biology the way there is in math. At best it might be possible to cut the average time it takes to develop a drug from 12 years to eight, said Narasimhan.\nHere’s one way to think about what math means for medicine. Perhaps the AI industry is at a threshold similar to the one it was at in 2016. DeepMind had just taken game-playing AI as far as it could go with AlphaZero, a model that stunned the world by beating a human grand master at the complex boardgame Go. Nobody had seen this coming. What would be next?\nOn the back of that win, DeepMind switched gears and started to apply its technology to the problem of protein folding. The result was AlphaFold (and a Nobel Prize for Hassabis and co-creator John Jumper). It was a clear breakthrough. AlphaFold has since become an everyday tool for scientists around the world. But it has not by itself helped cure any diseases.\n“We’ve had a summer of very significant surprises, it just felt like a natural next step,” Gower said at last week’s conference, speaking about the Riemann hypothesis. But medicine is not the next step after math. It will require slow and careful work to bridge that gap.\nDeep Dive\nArtificial intelligence\nDon’t be fooled—LLMs don’t reason\nTen years after AlphaGo’s match against Go champion Lee Sedol, today’s AI still isn’t tapping into the machinery that made that win possible.\n“We were looking at it wrong”: The explosive claim that’s upended the AI world\nAn exclusive interview with Nick Cammarata, the researcher whose 26,000-word viral blog post has AI safety folks celebrating.\nThe agentic web is here\nWith the rise of personal AI assistants, the internet isn't just for humans anymore.\nI watched a humanoid robot clean my apartment. It felt like a taste of the future.\nThe startup Tau Robotics is sending humanoid robots to clean San Francisco homes. They still need lots of human guidance, but they’re learning.\nStay connected\nGet the latest updates from\nMIT Technology Review\nDiscover special offers, top stories, upcoming events, and more.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

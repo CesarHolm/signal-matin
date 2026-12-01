@@ -1,0 +1,64 @@
+{
+ "id": "syn-a161",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a161.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : NVIDIA Newsroom\nRubrique : Sanctions et export\nDate du flux : 30/11/2026\nTitre d'origine : NVIDIA Announces Expanded National Security and Export Controls Compliance Programs\n\nARTICLE :\nSOURCE 1 (NVIDIA Newsroom) :\nNVIDIA (NASDAQ: NVDA) today announced an expansion of its national security and export control compliance programs to strengthen oversight of how its technology is sold, deployed and accessed worldwide. These new programs will enhance NVIDIA’s end-to-end compliance programs, training and operations, enabling deep integration with the customer, partner and sales, operations and finance teams’ functions globally.\n“Protecting U.S. national security and advancing U.S. technological leadership are core priorities for NVIDIA,” said Jensen Huang, President and CEO of NVIDIA. “We are expanding our compliance programs and safeguards while working with Congress and the Administration to protect American technology and sustain America’s ability to compete and lead.”\nSupporting America First-and-Best Supply \nNVIDIA has always supported first and best access to leading U.S. chips for customers in the U.S. and allied countries. We have confidence in Congress, working with the Administration, to establish appropriate limits – including which chips can be exported to countries of concern and in what quantities – and to adapt those limits as technology advances to protect national security and sustain America’s ability to compete and lead.\nDeploying Fleet Intelligence: Technology to Combat Smuggling and Diversion \nTo help combat the complex issue of possible smuggling and diversion, NVIDIA will require Fleet Intelligence, a secure tool that enables customers to verify the identity and location of their products for BIS audits, for non-US Neocloud providers. Introduced in 2025, Fleet Intelligence today covers over 100,000 datacenter GPUs in the field and the number is growing. We look forward to working with Congress and the Administration to combat smuggling and diversion.\nNVIDIA will continue conducting post-shipment verifications at customer sites to ensure that products remain where they are permitted to be.\nImplementing Remote Cloud Access Protections \nNVIDIA is implementing the U.S. Department of Commerce’s new remote access rules worldwide. NVIDIA will work across the industry to comply with the evolving rules regarding cloud services, while competing to build American infrastructure in every approved region. NVIDIA supports efforts by Congress to pass legislation to provide statutory authorization for the new remote access rules.\nElevating Compliance, Security and National Security Leadership \nBuilding on the Board’s creation of the National Security and Export Control Oversight Committee, NVIDIA is announcing new compliance and security senior leadership roles:\n- Chief Compliance Officer: NVIDIA has created a new role, chief compliance officer, who will report to the CEO and Board of Directors and oversee company-wide compliance including export controls and trade compliance. NVIDIA is evaluating external candidates for the role.\n- Chief Security Officer: NVIDIA’s chief security officer will report directly to the CEO.\n- Vice President of Global Intelligence/National Security (GINS): NVIDIA has a new vice president for global intelligence, reporting to the CEO, to lead a new National Security focused team. The GINS team, with deep experience from prior government positions, will engage stakeholders in the Intelligence and National Security community and conduct national security risk evaluation of products, services and customers.\n\nSOURCE 2 (Breaking News, Latest News and Videos) :\nNvidia announces new measures on national security, export control compliance\nCEO Jensen Huang is scheduled to appear before Congress beginning Tuesday.\nNvidia on Monday announced new measures addressing national security and export control compliance that it said were \"to strengthen oversight of how its technology is sold, deployed and accessed worldwide.\"\nThe announcement comes one day before CEO Jensen Huang is scheduled to appear before Congress to answer questions from lawmakers, including regarding his reported association with an alleged Chinese government intelligence asset.\nNvidia, a tech giant behind the most advanced artificial intelligence chips, has drawn scrutiny over its compliance with U.S. export controls and a possible national security threat posed by Huang's reported relationship with the alleged asset.\nThe company said in Monday's statement that it will establish a new executive role of chief compliance officer, who will report to Huang. Chief Security Officer Saša Zdjelar will also begin reporting directly to Huang, Nvidia said.\nThe chip giant also said it will mandate the use of Fleet Intelligence, a technology that it said allows customers to confirm the identity and location of their products.\n\"These new programs will enhance NVIDIAs end-to-end compliance programs, training and operations, enabling deep integration with the customer, partner and sales, operations and finance teams’ functions globally,\" Nvidia's statement said.\nPrior to Huang's resignation, the U.S. had already restricted exports of some computer chips, including chips made by Nvidia, in an effort to preserve the nation's leadership in the AI sector, especially its edge over Chinese firms.\nEarlier this month, the U.S. Commerce Department issued a new rule to \"address remote access\" to advanced AI chips of the type made by Nvidia, in the wake of Nvidia's executive shake-up and increasing scrutiny of the AI industry.\nOn Monday, Nvidia said it is \"implementing the U.S. Department of Commerce’s new remote access rules worldwide.\"\nIn Monday's statement, Huang vowed to safeguard the company's technology.\n“Protecting U.S. national security and advancing U.S. technological leadership are core priorities for NVIDIA,” Huang said in the statement. “We are expanding our compliance programs and safeguards while working with Congress and the Administration to protect American technology and sustain America’s ability to compete and lead.”\nHuang was reinstated as CEO on Nov. 23, less than two weeks after he resigned amid reports of his association with the alleged Chinese asset. Nvidia said at the time that it had \"received input from senior levels of the United States government, and based on that input, the Board is confident that Mr. Huang's reinstatement poses no national security risk.\"\nPresident Donald Trump took credit for Huang's return, telling CNBC he had spoken \"directly and indirectly\" to the company's board members about bringing back Huang.\nThe move elicited bipartisan backlash from some lawmakers on Capitol Hill, who criticized the role Trump played and warned of a possible national security risk posed by Nvidia.\nNvidia, the world's third-largest company as measured by market capitalization, following Apple and Microsoft, soared to prominence in recent years by selling most of the advanced chips behind the artificial intelligence boom.\nIn Monday's statement, the company voiced support for the role of Congress in policing chip exports.\n\"We have confidence in Congress, working with the Administration, to establish appropriate limits – including which chips can be exported to countries of concern and in what quantities – and to adapt those limits as technology advances to protect national security and sustain America’s ability to compete and lead,\" Nvidia said in the statement.\nHuang is set to address lawmakers in a pair of hearings in Washington, D.C., this week.\nOn Tuesday, Huang is scheduled to provide testimony behind closed doors to a top Republican and Democrat on each of the House Foreign Affairs Committee and the House Select Committee on the Chinese Communist Party. Two days later, he is scheduled to testify in public before the U.S. Senate Committee on Banking, Housing and Urban Affairs.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}
