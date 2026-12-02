@@ -1,0 +1,64 @@
+{
+ "id": "syn-a149",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a149.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : Council, European Union\nRubrique : Sanctions et export\nDate du flux : 01/12/2026\nTitre d'origine : Human Rights: Council renews EU sanctions regime for five years\n\nARTICLE :\nSOURCE 1 (Council, European Union) :\nHuman Rights: Council renews EU sanctions regime for five years Council, European Union\n\nSOURCE 2 (Mirage News) :\nThe Security Council today adopted a resolution extending maritime interdiction authorizations and specified arms-control measures under the Al-Shabaab sanctions regime concerning Somalia until 30 November 2027.\nUnanimously adopting resolution 2839 (2026) (to be issued as document S/RES/2839(2026) ) under Chapter VII of the Charter of the United Nations, the 15-member organ also renewed until 31 December 2027 the mandate of the Panel of Experts assisting that sanctions regime.\nStrengthening Arms Controls, Disrupting Al-Shabaab's Finances\nBy the terms of that text, the Council recalled its previous decisions which imposed targeted sanctions and expanded the listing criteria and recalled that all Member States shall take the necessary measures to prevent the direct or indirect supply, sale or transfer of weapons and military equipment and the direct or indirect supply of technical assistance or training, financial and other assistance including investment, brokering or other financial services, related to military activities or to the supply, sale, transfer, manufacture, maintenance or use of weapons and military equipment, to Al-Shabaab.\nFurther terms affirm that the Government of Somalia, in cooperation with the African Union Support and Stabilization Mission (AUSSOM), shall register all weapons, ammunition and military equipment captured or seized from Al-Shabaab in the National Captured Weapons Database and, with the assistance of the Panel of Experts, investigate their origin.\nThe text also requested that Government, working with international partners as appropriate, continue to develop and implement a comprehensive and coordinated plan to disrupt Al-Shabaab's financial operations.\nThe Council also called on Member States to take reasonable steps to prevent smuggling of weapons and ammunition into Somalia and called on Member States to share data with the Government of Somalia, through the Central Monitoring Department, the Al-Shabaab Committee, the Panel of Experts and AUSSOM.\nSomalia Welcomes Greater National Ownership of Sanctions Regime\nSeveral Council members took the floor after the adoption, among them Somalia's delegate, who spoke also for Liberia and Democratic Republic of the Congo. The text represents \"a decisive and historic evolution in the Council's approach\" to the Al-Shabaab sanctions regime, he said. It empowers his Government to assume primary responsibility, he said, noting that the text makes the territorial arms embargo measures explicitly time bound.\nHe also highlighted the closure of loopholes that previously allowed weapon deliveries without the Somali Government's oversight as well as the text's recognition of Somalia's sovereign right to govern the entry of weapons into its territory.\nRegretting that his group's proposal for a Somali-owned and Somali-led approach on maritime interdiction was not fully taken on board at this time, he welcomed the safeguards upholding Somali maritime sovereignty. While the resolution just adopted represents an improvement, this progress was the result of his group's firm advocacy. \"Future renewals of this resolution must not regress from the standards set today,\" he stressed.\nSomali Sovereignty Must Be Respected\nChina's delegate noted Somalia's concerns over the authorization of maritime interdiction and called on the Council to respect its national sovereignty. He welcomed the resolution's exclusion of Somali territorial waters from the applicable scope of maritime interdiction and noted that, for the first time, the resolution sets a time limit for the arms embargo against Al-Shabaab. \"Such an institutional change is not only a recognition of Somalia's own counter-terrorism efforts, but also helps ensure the Council's timely adjustment of sanctions measures in light of changing dynamics,\" he said.\nThe Russian Federation's delegate said the unanimous adoption of the resolution is yet another confirmation that the Council should listen more carefully to the opinions of countries on the agenda, especially on sensitive sanctions issues. She, too, welcomed the strict timeframes regarding the arms embargo measures and the provisions aimed at strengthening control by the Somali Government over the import of weapons and ammunition. Noting her delegation's efforts to ensure focus on countering Al-Shabaab as the main threat to peace and security in Somalia, she expressed concern about counterproductive attempts by individual Council members to artificially expand the geographic scope of the resolution and \"to regionalize the threat posed by Al-Shabaab\".\nMembers Underscore Need for Robust Sanctions\nThe United Kingdom's representative, however, expressed continuing concern about the links between Al-Shabaab and the Houthis in Yemen. \"Terrorism does not recognize borders,\" she said, encouraging the relevant sanctions committees to work together to monitor and counter this threat.\nThe current resolution \"provides a powerful package of measures to support Somalia and the wider region in their fight against Al-Shabaab\", she said, noting that the text renews the arms embargo targeting Al-Shabaab, alongside targeted sanctions and restrictions on access to components used to make improvised explosive devices. It also strengthens efforts to disrupt the group's finances, including \"tackling exploitation of the legitimate financial system, as well as the revenue it raises through illicit trade and charcoal.\" Furthermore, the resolution renews the mandate of the Panel of Experts, which ensures the Council continues to receive independent reporting on Al-Shabaab's activities as well as the implementation of sanctions.\nThe representative of the United States said that United Nations sanctions are targeted to counter the threat of Al-Shabaab, yet \"some Council members are working to weaken the sanctions, particularly the arms embargo and related reporting on illicit arms flows, suggesting these measures impede Somalia's sovereignty.\" She underscored that, on the contrary, \"every exception, carve out or loosening of language weakens the embargo, which ultimately makes Somalia less secure\".\nShe welcomed the renewal of the Panel of Experts, noting its reporting was vital for informing both the sanctions Committee and the Security Council on the implementation of measures to address threats posed by Al-Shabaab. She urged Somalia's leadership to use the sanctions as a tool for advancing its own security, rather than any infringement on its sovereignty. \"It is shameful that some Security Council member States continually try to weaken sanctions regimes for political gain under the false pretence of defending sovereignty,\" she stressed.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

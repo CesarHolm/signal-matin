@@ -1,0 +1,64 @@
+{
+ "id": "syn-a200",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a200.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : Carbon Brief\nRubrique : Climat\nDate du flux : 01/12/2026\nAuteur : Ayesha Tandon\nTitre d'origine : Climate change has made powerful El Niño ‘6.5 times more likely’\n\nARTICLE :\nThe “super El Niño” currently underway in the Pacific Ocean has been made stronger and more likely by human-caused climate change.\nThis is according to new research, published in Environmental Research Letters, that uses the science of “extreme event attribution” to determine the impact of climate change on the event.\nUsing models to forecast how the climate pattern will unfold in the coming months, the authors determine that the “exceptional” 2026-27 El Niño will peak at a record-breaking 3.23C.\nThe study uses a measure of strength that removes the background effect of warming on the world’s oceans, allowing the authors to isolate how the other effects of climate change – such as changes in atmospheric and oceanic circulation – are affecting the ongoing El Niño.\nThe study shows that “there is a clear human fingerprint on this event”, the lead author tells Carbon Brief.\nThe forecasted event was made 6.5 times more likely and 0.61C “stronger” due to human-caused climate change, according to the study.\nAn expert who was not involved in the research says the results should be taken with “more than a pinch of salt”, warning that there is a “well-known” discrepancy between historical observations of El Niño and the simulations of the event produced by models.\n‘Super El Niño’\nEl Niño is the warm phase of a recurring climate pattern in the tropical Pacific called the El Niño-Southern Oscillation (ENSO).\nThe ongoing “super El Niño” has already broken a number of records and fuelled wildfires in Indonesia and “super typhoons” in the west Pacific. The event is also expected to contribute to record – or near-record – global temperatures in 2026 and 2027.\nScientists have historically tracked the strength of an El Niño by monitoring temperatures in a section of the central Pacific called the Niño3.4. Traditionally, this deviation is measured using the Oceanic Niño index (ONI), which tracks how far conditions in Niño3.4 depart from normal on a three-month running average.\nHowever, many forecasting centres are switching to a new index called the relative Oceanic Niño index (RONI), which also calculates a three-month average, but adjusts for tropical ocean warming linked to human-caused climate change.\nLead study author Aditya Sengupta, a PhD student at the University of Melbourne’s school of geography, tells Carbon Brief that the researchers used the RONI index because it allowed the authors to better compare the present-day El Niño event with those in a pre-industrial world. This, he says, is because it removes “background warming in the tropics”.\nTo simulate the unfolding El Niño, the authors ran a series of seasonal forecasts from the North American Multi-Model Ensemble – which brings together multiple models from North American modelling centres. They ran the simulations from October 2026 for several months.\nThey forecast that the event will reach a chart-topping maximum magnitude of 3.23C, marking the highest peak three-month average RONI for any El Niño event on record. For comparison, the 2015-16 El Niño had a peak RONI just under 2.5C.\nThe plot below shows the peak RONI for every El Nino since 1870 that topped out above 1C, based on four different sea surface temperature datasets.\nHuman influence\nThe authors use attribution methods to calculate the impact of climate change on the record-breaking El Niño.\nAttribution is a fast-growing field of climate science that aims to identify the “fingerprint” of climate change on extreme-weather events, by using models to compare the world as it is today to a “counterfactual” world without the influence of human-caused climate change.\nSengupta tells Carbon Brief this study marks the first attribution of the 2026-27 El Niño, adding that “to the best of our knowledge, it is also one of the first attributions of an El Niño event in itself”.\nThe authors selected models from the fifth and sixth coupled model intercomparison projects (CMIP) – groups of model simulations used by scientists around the world, which feed into assessment reports of the Intergovernmental Panel on Climate Change (IPCC).\nTo understand more about the impact of climate change on El Niño, the scientists first needed to find models that could accurately simulate all three components of ENSO – the warm El Niño phase, cool La Niña phase and the neutral phase.\nThey study authors selected models that could accurately reproduce a characteristic of ENSO called “skewness”, which quantifies how El Niño and La Niña differ in strength and frequency.\nFrom these 18 models, the authors ran simulations hundreds of times under both pre-industrial climatic conditions and today’s conditions, to determine how likely an El Niño event as strong as the one currently unfolding in the Pacific would be in each.\nBy comparing these values, the authors were able determine the impact of climate change on the event.\nThey find that an El Niño event as strong as the one currently unfolding is 6.5 times more likely and RONI is 0.61C higher as a result of human-caused climate change.\nSengupta tells Carbon Brief that “there is a clear human fingerprint on this event”. However, he cautions that there is a “huge range” in results across the 18 models – from 3.2 times more likely up to 17.8 times.\nThe study, he says, is “purely a statistical” exercise that asks how warming “shifts the odds” of the ENSO being in a certain state. He emphasises that the analysis does not shed light on how a warming climate makes El Niño events more likely.\nDr Wenju Cai is a chief research scientist at Australia’s Commonwealth Scientific and Industrial Research Organisation, who was not involved in the study. He tells Carbon Brief that the study’s methodology is “sound and simple”.\nHe adds that “despite earlier debates”, it is now “reasonably accepted” that El Niño events are “more likely and stronger under current greenhouse warming than in the pre-industrial period”.\nProf Michael Tippett is an associate professor of applied physics and applied mathematics at Columbia Engineering, who was also not involved in the study. He tells Carbon Brief that he would be interested to see “analysis of the actual event, rather than of forecasts from models, which are known to be flawed in many ways including their representation of trends”.\nModelling El Niño\nThe influence of climate change on El Niño is an area of active scientific debate.\nThe latest assessment from the IPCC, published in 2021, said that the intensity of El Niño has increased since 1950, when compared to periods in the past stretching back to 1400. It also stated that “high-magnitude” El Niño events – which have particularly high temperatures in the Niño3.4 region – have become more frequent.\nIn June 2026, the New York Times spoke to 16 climate scientists about the likelihood of warming influencing the ENSO cycle. Half said “they see compelling evidence that climate change is likely increasing the intensity of El Niño events”.\nDr Nicholas Leach is a postdoctoral researcher at the University of Oxford’s predictability of weather and climate research group and was not involved in the new study.\nHe tells Carbon Brief that the statistical approach used in the study “seems robust”. However, he warns that there is a “well-known” discrepancy between the historical changes in El Niño events recorded through observations and the trends suggested by global climate models, which simulate the phenomenon.\nObserved trends in the ENSO region of the Pacific Ocean show that the “mean state has trended, over the historical record, towards a more La Niña” state, he explains. However, “nearly every” model in CMIP5 and CMIP6 “shows the opposite – a trend towards El Nino”.\nAs a result, he says that “the headline conclusions [of the study] are too confidently stated”, suggesting that “the quantitative conclusions should be taken with more than a little pinch of salt”.\nNevertheless, Leach tells Carbon Brief that understanding the impact of climate change on ENSO is “incredibly important” and says he is “cautiously optimistic” that recent advances in climate modelling could bring a “more conclusive understanding of the impact of human influence on ENSO over the next few years”.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

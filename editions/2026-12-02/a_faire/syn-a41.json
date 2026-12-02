@@ -1,0 +1,64 @@
+{
+ "id": "syn-a41",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a41.json",
+ "limite_caracteres": 3671,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 3671 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : Le Monde\nRubrique : France\nDate du flux : 02/12/2026\nAuteur : Le Monde avec AFP\nTitre d'origine : Sébastien Lecornu prêt à recourir au 49.3 pour faire passer les budgets de l’Etat et de la Sécurité sociale\n\nARTICLE :\nSébastien Lecornu se dit prêt à engager sa responsabilité, et donc à utiliser le 49.3, pour faire passer les budgets de l’Etat et de la Sécurité sociale, sans totalement exclure de recourir aux ordonnances, qui sont toutefois à ses yeux un « outil d’ultime recours ».\nDans un entretien au Figaro, publié en ligne mardi 1er décembre au soir, le premier ministre affirme qu’il va demander mercredi au conseil des ministres l’autorisation de recourir éventuellement à l’article 49 alinéa 3 de la Constitution, qui lui permet de faire adopter un texte mais l’expose à la censure.\nQuel que soit l’outil utilisé, Sébastien Lecornu répète vouloir un budget « dans les temps, avant Noël », qui respecte la cible que s’est donnée le gouvernement de ramener le déficit public à 5 % en 2027, avec une « stabilité fiscale ». Or, le contexte économique s’est dégradé et la France, entrée en récession, « n’atteindra pas 1 % de croissance en 2027 », a averti le locataire de Matignon, révisant à la baisse la prévision initiale du gouvernement.\nFace à ces perspectives dégradées, le ministre de l’économie, Roland Lescure, avait estimé qu’un effort supérieur aux 43 milliards d’euros d’économies initialement prévus dans le budget 2027 serait « probablement » nécessaire. Le chef du gouvernement pense pouvoir « encore refroidir la dépense dans certains ministères » et « renégocier les vieux contrats de l’Etat avec le secteur des énergies renouvelables », ce qui permettrait d’économiser « près de 1,8 milliard d’euros », selon lui.\nSi Sébastien Lecornu s’est préparé à « tous les scénarios », y compris une loi spéciale en cas d’absence de budget, il semble davantage pencher pour l’hypothèse du 49.3, comme l’ont rapporté également des parlementaires qu’il a reçus la semaine du 30 novembre. Ecartant l’idée d’un vote alors qu’il est privé de majorité, il estime que les ordonnances sont « un outil d’ultime recours, qui ne peut pas être un outil de confort ».\nRecherche de compromis\nEn outre, il est désormais « acté » pour le premier ministre que « le texte initial du gouvernement ne peut pas devenir le texte final pour solde de tout compte », car « certaines dispositions sont caduques [quand] d’autres au contraire sont apparues depuis le mois d’octobre ». C’est le cas par exemple du plan de relance agricole et de certaines mesures pour le logement ou pour les fonctionnaires. Les ordonnances reprenant nécessairement, selon lui, la version initiale du budget, il faudrait donc les accompagner d’un texte complémentaire.\nUn scénario complexe à mettre en œuvre, tant sur le plan du calendrier que sur le plan politique, même si Sébastien Lecornu, parant à toute éventualité, a déjà saisi le Conseil d’Etat d’un « texte rectificatif ». Problème, si le premier ministre recourt au 49.3 pour faire adopter le budget puis est censuré, le gouvernement tombe et le texte, qui n’est pas adopté, repart dans la navette parlementaire.\nSon seul moyen d’éviter ce scénario est de négocier en amont un compromis avec les forces politiques susceptibles de l’épargner, en l’occurrence le Parti socialiste (PS) ou le Rassemblement national (RN). Ce qu’il a commencé à faire en recevant, la semaine du 30 novembre, les groupes politiques. Les nouvelles mesures devraient « [dépasser] le milliard d’euros » mais sans creuser le déficit, selon M. Lecornu.\nLe premier ministre soutient qu’« il faut que le budget de la Sécurité sociale soit adopté » pour que le chantier de l’augmentation des salaires puisse aboutir. Si les négociations entre partenaires sociaux « débouchent sur de vraies augmentations, l’Etat est prêt à alléger davantage les cotisations » patronales et ce, jusqu’à « deux milliards d’euros », fait-il valoir. Ce sont surtout les mesures pour les retraités qui pourraient « guider le compromis final », selon M. Lecornu, qui juge « courageux » le vote du Sénat en faveur d’une réduction de l’abattement pour frais professionnels et d’une indexation des pensions sur l’inflation.\nLe chef du gouvernement a reçu lundi les socialistes qu’il reverra d’ici peu, selon le chef de file des sénateurs PS, Patrick Kanner. « Il y a le sentiment qu’ils veulent plutôt essayer d’avoir un 49.3 comme l’année dernière [en 2025], mais il faut avoir des choses à donner », a-t-il déclaré à l’Agence France-Presse, évoquant « plusieurs pistes » de « justice fiscale ».\nLe RN, de son côté, semble enclin à la clémence. Le parti « ne s’interdit rien », mais garde en tête « l’esprit de responsabilité », alors que la France est entrée en récession, a affirmé dimanche le patron des députés RN, Sébastien Chenu.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

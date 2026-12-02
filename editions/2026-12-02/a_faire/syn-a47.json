@@ -1,0 +1,64 @@
+{
+ "id": "syn-a47",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a47.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : franceinfo\nRubrique : France\nDate du flux : 01/12/2026\nAuteur : Violaine Jaussent\nTitre d'origine : Pourquoi Nicolas Sarkozy, Claude Guéant et Brice Hortefeux sont condamnés à verser 5 millions d'euros à l'Etat libyen et des dommages et intérêts aux autres parties civiles\n\nARTICLE :\nPourquoi Nicolas Sarkozy, Claude Guéant et Brice Hortefeux sont condamnés à verser 5 millions d'euros à l'Etat libyen et des dommages et intérêts aux autres parties civiles\nLa cour d'appel de Paris a considéré que le régime libyen qui a succédé à Mouammar Kadhafi \"était légitime à demander des comptes\". Elle a aussi condamné l'ex-chef de l'Etat et ses anciens collaborateurs à verser 7 000 euros à chaque proche de victime de l'attentat du DC-10.\n\"L'Etat de Libye est donc bien victime d'un préjudice.\" C'est ce que la cour d'appel de Paris a reconnu, lundi 30 novembre, en rendant son arrêt dans l'affaire du financement libyen de la campagne présidentielle de Nicolas Sarkozy en 2007. Une mauvaise surprise pour l'ancien chef de l'Etat, condamné à cinq ans de prison ferme en appel, ainsi que pour ses deux proches collaborateurs, Claude Guéant et Brice Hortefeux, coprévenus dans ce dossier et reconnus en appel coupables, comme lui, d'association de malfaiteurs. Tous les trois sont condamnés \"solidairement\" à verser 5 millions d'euros à l'Etat libyen, au titre de son préjudice matériel et moral. En première instance, il n'avait pas été déclaré recevable.\nCette fois, la cour d'appel estime que le préjudice matériel \"résulte\" de deux virements – dont il a été longuement question lors des deux procès – effectués en janvier et en novembre 2006 par les autorités libyennes sur le compte Rossfield, qui appartenait à Ziad Takieddine. Les poursuites de la justice française à l'encontre de l'homme d'affaires franco-libanais se sont éteintes à sa mort, en septembre 2025. Néanmoins, la cour d'appel met en évidence son rôle central dans cette affaire. Selon elle, les \"multiples comptes\" de cet intermédiaire sulfureux sont des \"éléments matériels constitutifs de l'association de malfaiteurs\". En particulier le compte Rossfield, par lequel aurait transité l'argent pour financer la campagne électorale 2007 de Nicolas Sarkozy.\n\"Deux virements litigieux\"\nLe régime libyen demandait la reconnaissance de son préjudice pour ces deux virements effectués sur le compte Rossfield durant la dictature mise en place par Mouammar Kadhafi, à la tête du pays de 1969 jusqu'en 2011. Dans son arrêt rendu lundi, la cour d'appel a répondu favorablement à cette requête, estimant que ces \"versements étaient effectivement en lien avec les infractions reprochées et constituaient notamment la contrepartie anticipée de la partie libyenne dans la conclusion du pacte corruptif\" entre Nicolas Sarkozy et la Libye de Mouammar Kadhafi.\nCes \"deux virements litigieux\" sont \"une conséquence directe de l'association de malfaiteurs\" pour laquelle sont déclarés coupables Nicolas Sarkozy, Claude Guéant et Brice Hortefeux. C'est la raison pour laquelle ils doivent verser à l'Etat libyen précisément 4 999 380 euros, la somme sollicitée pour le préjudice matériel, et 100 000 euros, montant évalué par la cour pour le préjudice moral.\nDes sommes que l'ex-président de la République et ses anciens collaborateurs doivent verser même s'ils se pourvoient en cassation. Car, en matière civile, un tel recours ne suspend pas la peine prononcée par une cour d'appel, contrairement à la peine de cinq ans de prison ferme prononcée contre Nicolas Sarkozy. Les avocats de l'Etat libyen peuvent donc demander, dès à présent, au prévenu considéré comme le plus solvable de régler l'intégralité de la condamnation. Charge à lui de demander aux autres prévenus condamnés de le rembourser des deux tiers.\nDes dommages et intérêts pour chaque proche des victimes de l'attentat du DC-10\nL'Etat libyen n'est pas la seule partie civile reconnue. Les proches des personnes tuées dans l'attentat contre le vol DC-10 d'UTA, qui avait fait 170 morts au Niger en 1989, le sont aussi. Car c'est avec l'homme considéré comme le commanditaire de cet attentat, le haut dignitaire libyen Abdallah Senoussi, que Nicolas Sarkozy n'a pas hésité à organiser \"des discussions occultes\", souligne la cour d'appel dans son arrêt. La cour estime qu'elles portaient \"notamment sur le financement de la campagne électorale de Nicolas Sarkozy par le régime libyen\", ainsi que sur la \"situation pénale\" d'Abdallah Senoussi, condamné en France par contumace à la perpétuité, dix ans après l'attentat.\nLa cour a considéré \"que l'infraction d'association de malfaiteurs en lien avec la campagne électorale de 2007\", en offrant la possibilité à Abdallah Senoussi \"de ne pas subir les conséquences de sa condamnation\", avait causé \"un préjudice moral direct aux proches des victimes décédées dans l'attentat perpétré contre le DC10 d'UTA, justifiant les condamnations solidaires de Nicolas Sarkozy, Claude Guéant et Brice Hortefeux à les indemniser de celui-ci\". Ils doivent verser au total 7 000 euros à chacune des parties civiles, dont 3 000 euros au titre du préjudice moral, et des indemnités complémentaires représentatives des frais d'avocats déboursés pour la procédure.\nUne centaine de parties civiles s'est constituée dans ce dossier. L'une d'elles, Yohanna Brette, membre du collectif Les filles du DC-10 – et dont la mère, hôtesse de l'air, est morte dans l'attentat –, a confié lundi être \"soulagée\" par la décision en appel. Son avocat, Vincent Ollivier, précise à franceinfo mardi qu'il fera la demande de versement des dommages et intérêts \"d'ici la fin de la semaine\". La condamnation de la cour d'appel de Paris est \"à hauteur de nos demandes\", déclare l'avocat, qui représente 17 parties civiles. \"Même si le préjudice subi dans cette affaire est largement supérieur\", souligne-t-il.\nEn outre, la cour a également confirmé la recevabilité des constitutions de parties civiles des associations Sherpa, Anticor et Transparency International France, qui luttent contre les atteintes à la probité. Plusieurs prévenus condamnés, et pas seulement Nicolas Sarkozy, Claude Guéant et Brice Hortefeux, vont devoir payer les frais que les trois associations ont engagés pour la procédure judiciaire.\n- L'Assemblée adopte en première lecture une majoration des pensions alimentaires en cas de non-respect du droit de visite\n- \n        \nvidéo Le Premier ministre, Sébastien Lecornu, assure que le droit de vote à 16 ans est un \"débat noble\"\n- Le maire de Béziers, Robert Ménard, condamné à 10 000 euros d'amende et un an d'inéligibilité pour avoir refusé de célébrer le mariage d'un étranger sous OQTF\n- \n        \nvidéo \"La condamnation de Nicolas Sarkozy est très lourde, mais il faut respecter l'État de droit\" (Jordan Bardella)\n- \n        \nvidéo: Vidéo L'absence d'exécution provisoire est \"un soulagement\", pour Sébastien Schapira, avocat de Nicolas Sarkozy, mais \"ce que nous attendons toujours, c'est que son innocence soit reconnue\"",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

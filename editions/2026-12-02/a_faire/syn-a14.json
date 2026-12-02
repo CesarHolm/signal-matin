@@ -1,0 +1,64 @@
+{
+ "id": "syn-a14",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a14.json",
+ "limite_caracteres": 2500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 2500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : The Decoder\nRubrique : IA\nDate du flux : 01/12/2026\nAuteur : Matthias Bastian\nTitre d'origine : OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss\n\nARTICLE :\nOpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss\nOpenAI is reportedly struggling to close a planned $20 billion funding round, even though it has already scaled back its original target.\nInvestors are growing concerned about the company's valuation and capital needs, the Financial Times reports, citing several people familiar with the matter. Their caution comes after rival Anthropic raised more than $100 billion in the largest AI IPO ever.\nOpenAI originally aimed to raise $30 billion at a valuation of at least $1.4 trillion, but weak demand forced it to lower the target. It's now seeking up to $20 billion at a $1.25 trillion valuation and has extended the deadline for investors, according to the FT.\nOpenAI told the FT that its annualized revenue run rate grew more than 70 percent in the third quarter, while its enterprise run rate doubled. The company says it has 1.2 billion weekly active users and nearly 100 million paying users. That's far more than Claude, which Sensor Tower estimated at about 245 million monthly users in May. Anthropic doesn't publish user numbers.\nOpenAI expects revenue to triple in 2027\nAccording to the report, OpenAI projects $105 billion in revenue for 2027, up from $35 billion in 2026. After roughly tripling its revenue to about $13 billion in 2025, the company expects 2026 growth to fall slightly short of tripling, so hitting the 2027 forecast would mean growth is accelerating again.\nSeveral investors who back both companies say OpenAI's operating losses far exceed Anthropic's. Including stock-based compensation, OpenAI lost about $13.5 billion last quarter, compared with $567 million at Anthropic.\nBoth companies' current two-year forecasts sit well above leaked projections from late 2025 and early 2026. OpenAI had reportedly forecast revenue of $30 billion for 2026 and $60 billion for 2027, rising to $100 billion in 2028. Anthropic originally didn't expect to reach $70 billion in revenue until 2028, with an optimistic scenario of about $39 billion for 2027. At about $55 billion for 2026, the company is already well past that 2027 figure and far above the optimistic $15 billion scenario it forecast in November 2025.\nIt's still not clear whether that growth justifies the huge sums spent on data centers, a question Anthropic and OpenAI aren't alone in facing.\nTHE DECODER+\nAI News Without the Hype – Curated by Humans\n- Every Plus article and the full archive\n- No ad banners\n- Frontier Radar: 6 deep dives a year\nWhat is included\nAlready a subscriber? Sign in",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

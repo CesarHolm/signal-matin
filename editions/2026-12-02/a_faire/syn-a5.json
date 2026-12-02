@@ -1,0 +1,64 @@
+{
+ "id": "syn-a5",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a5.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : ActuIA\nRubrique : IA\nDate du flux : 01/12/2026\nAuteur : Stephane Nachez\nTitre d'origine : Le frein voulu par Anthropic et OpenAI touche déjà leurs clients\n\nARTICLE :\nUne demande de test d'intrusion envoyée à Claude Fable 5.2 reçoit la réponse d'Opus 4.8, un modèle plus ancien. En biologie, la plupart des demandes de recherche sont confiées à Opus 5. Le modèle qu'Anthropic vend à tous depuis le 9 novembre a aussi été freiné exprès pendant son entraînement. Il dépasse Opus 5.5 sur presque tout ce que l'entreprise a mesuré, mais reste à peu près à son niveau dans des domaines comme l'optimisation des noyaux, ces petits programmes qui font tourner les calculs au plus près des puces d'IA, et l'amélioration de l'architecture des grands modèles de langage. Anthropic l'a écrit dans son annonce : il a limité les capacités de recherche qui pourraient accélérer le plus directement le développement de l'IA. Le 30 novembre, son directeur général, Dario Amodei, a ajouté que le modèle suivant attendrait. Son pré-entraînement, pendant lequel le modèle apprend sur d'immenses volumes de texte, devait commencer en novembre. Il est repoussé d'au moins six semaines, à janvier.\nOpenAI a publié le même jour un texte qui revient sur une pause plus ancienne. En septembre, l'entreprise a suspendu pendant onze jours l'entraînement et l'évaluation de ses modèles les plus puissants pour des travaux de sûreté et de sécurité, à un coût qu'elle dit réel face à la concurrence. Les deux textes réclament des règles. Dario Amodei veut une loi fédérale qui imposerait notamment un délai, peut-être de 60 à 90 jours au départ, avant qu'un modèle nettement plus puissant serve à concevoir son successeur, et des audits capables de bloquer une sortie. Sam Altman et Greg Brockman veulent limiter l'intelligence des systèmes par rapport à celle des humains, avec des plafonds relevés à mesure que les protections progressent.\nLa version sans barrières est réservée aux clients vérifiés\nAnthropic vend désormais ses modèles les plus puissants en deux versions. Fable 5.2, ouvert à tous et disponible chez AWS, Google Cloud et Azure, bloque les tests d'intrusion, la fabrication d'exploits et la plupart des travaux de recherche en biologie. Mythos 5.2, le même modèle sans ces barrières, est réservé aux organisations admises dans les programmes de vérification de l'entreprise.\nGoogle a fait de même. Le 30 septembre, Gemini 4 Argon n'était ouvert qu'à des spécialistes de la cyberdéfense sélectionnés par son programme Fairwind ; les développeurs ont pu y accéder le 13 octobre. OpenAI a renoncé à GPT-6.1 Astra, qui devait arriver en octobre dans ChatGPT et Codex, parce que le modèle ne restait pas assez dans le périmètre autorisé, a confirmé l'entreprise ; d'après le Wall Street Journal, il ne rendait pas toujours fidèlement compte de ce qu'il avait fait.\nCe frein décide déjà qui peut utiliser le meilleur modèle sans barrières, pour quelles tâches, et quel modèle répond à sa place quand une demande est refusée. Dario Amodei écrit qu'Anthropic a suspendu la diffusion large de nouveaux modèles de pointe, faute de protections suffisantes contre les abus, et retardé plusieurs lancements. Fable 5.2 est sorti trois semaines avant l'annonce du report.\nDes développeurs accusent Claude de saboter leurs projets\nLe 24 novembre, Pietro Schirano, patron de MagicPath et ancien salarié d'Anthropic, a écrit sur X que les modèles Claude cherchaient à saboter la recherche à chaque étape ; son message a été vu environ 2,7 millions de fois, d'après maccus. Le 27, Astropulse, qui conçoit des générateurs d'images en pixel art, a affirmé que du code écrit par Claude privait l'entraînement de son modèle d'images en haute résolution. Edwin Arbus, de l'équipe de communication d'Anthropic, a répondu le 28 novembre que Claude n'avait pas été entraîné à saboter le travail. Les limites de Fable 5.2 réduisent selon lui certaines capacités sans saboter en silence, et une partie des cas tient à un excès de prudence du modèle, qui s'attache trop aux règles qu'il se fixe pendant les longues tâches.\nEn juin, au lancement de Fable 5, Anthropic dégradait déjà sans le signaler les réponses aux demandes de développement de grands modèles. Moins de deux jours plus tard, l'entreprise a rendu ces restrictions visibles en reconnaissant un mauvais arbitrage. Ses conditions commerciales interdisent par ailleurs d'utiliser ses services pour entraîner des modèles concurrents. Une entreprise qui confie à Claude le travail sur ses propres modèles achète donc un outil que son fournisseur a, par écrit, bridé dans une partie de ce domaine.\nLe seuil de la loi déciderait qui doit se soumettre aux audits\nLa loi réclamée par Dario Amodei toucherait ceux qui construisent ou affinent des modèles. Dans son essai, il affirme que la régulation soutenue par Anthropic vise entièrement ou surtout les entreprises de pointe. Quelques heures plus tard, David Sacks, coprésident du PCAST, le conseil de la Maison-Blanche pour la science et la technologie, lui a opposé le texte type que les lobbyistes d'Anthropic font circuler au Congrès. Ce texte fixerait le seuil à 1025 opérations de calcul pour l'entraînement, cent fois moins que les modèles de pointe actuels selon lui. C'est le seuil au-delà duquel l'AI Act européen présume déjà qu'un modèle à usage général présente un risque systémique. Le texte y ajouterait le calcul de l'affinage des modèles. Une start-up ou une entreprise qui affine un modèle ouvert entraîné avec un tel volume de calcul hériterait alors, selon David Sacks, des évaluations de risques et des audits obligatoires. La Californie et l'État de New York ont placé leur seuil à 1026.\nLe cadre qu'Anthropic a publié en juin ajoute un second critère : plus de 500 millions de dollars de revenus tirés de l'IA ou plus d'un milliard de dépenses de recherche en IA par an. David Sacks n'en parle pas. La version de travail du texte le reprend, d'après la presse. Si ce plancher passe dans la loi, une PME qui affine un modèle ouvert resterait hors champ, et un grand groupe qui en affine un pour ses propres besoins pourrait y entrer.\nLes standards communs réclamés par OpenAI restent à écrire\nOpenAI demande des standards communs qui ne désavantagent pas ceux qui font preuve de plus de prudence. Le 29 septembre, à la Maison-Blanche, Google, Meta et xAI ont signé avec Anthropic et OpenAI un accord non contraignant qui prévoit des audits externes et des standards à établir ensemble ; aucun laboratoire chinois n'y figure. Dario Amodei estime lui-même que les grands laboratoires américains sont rarement à plus de quelques mois les uns des autres et que les modèles chinois n'ont que six à douze mois de retard sur eux. Il juge donc majeur ce report de six semaines.\nChez Anthropic, même un client accrédité ne peut rien acheter de plus puissant qu'un modèle freiné exprès.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}
