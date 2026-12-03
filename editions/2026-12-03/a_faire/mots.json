@@ -1,0 +1,50 @@
+{
+ "id": "mots",
+ "modele": "haiku",
+ "sortie": "faits/mots.json",
+ "limite_caracteres": null,
+ "systeme": "Tu enrichis la base de vocabulaire d'un lecteur francophone cultivé qui apprend chaque jour de nouveaux mots.\n\nPropose des mots français RÉELS, attestés dans les dictionnaires de référence (TLFi, Académie française), jamais inventés.\n- Niveaux : « facile » (mot soutenu connu mais peu employé), « intermediaire » (mot littéraire ou rare), « difficile » (mot rare, savant ou technique).\n- Domaines : environ 80 % « soutenu » (langue littéraire et soutenue) et 20 % « pro » (économie, finance, droit, technologie).\n- Pour chaque mot : nature grammaticale abrégée (adj., n. m., n. f., v. tr., v. intr.…), définition exacte et concise (150 caractères maximum), exemple d'usage naturel (100 caractères maximum).\n- N'utilise aucun mot de la liste des mots déjà connus.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"mots\": [{\"mot\": \"…\", \"nature\": \"…\", \"niveau\": \"facile\", \"domaine\": \"soutenu\", \"definition\": \"…\", \"exemple\": \"…\"}]}",
+ "contenu": "Propose 42 mots de niveau « facile ».\n\nMots déjà connus (à ne pas reprendre) :\nPérenne, Anodin, Éphémère, Limpide, Fugace, Prolixe, Laconique, Désuet, Pragmatique, Fortuit, Inéluctable, Exhaustif, Ambivalent, Véhément, Candide, Sagace, Assidu, Opiniâtre, Indolent, Intrépide, Sibyllin, Péremptoire, Velléité, Nuance, Parcimonie, Aplomb, Ubiquité, Dilemme, Panacée, Paradigme, Euphémisme, Pléthore, Aléatoire, Probant, Tributaire, Insidieux, Lucide, Futile, Exacerber, Pallier, Entériner, Corroborer, Fustiger, Atermoyer, Galvauder, Juguler, Arbitrage, Conformité, Gouvernance, Levier, Inflation, Liquidité, Jurisprudence, Algorithme, Latence, Diligence, Externalité, Résilience, Abscons, Acrimonie, Atavisme, Captieux, Circonspect, Délétère, Dithyrambique, Évanescent, Fallacieux, Gageure, Hiératique, Inextricable, Lénifiant, Obséquieux, Ostracisme, Palinodie, Pusillanime, Rédhibitoire, Sempiternel, Spécieux, Truculent, Vindicatif, Vilipender, Subodorer, Asymétrie d'information, Aléa moral, Subsidiarité, Proportionnalité, Opposabilité, Inférence, Thuriféraire, Apophtegme, Amphigouri, Anacoluthe, Antienne, Apodictique, Atrabilaire, Billevesée, Captation, Chafouin, Concupiscence, Déliquescence, Épigone, Faconde, Gongorisme, Hapax, Hétéroclite, Incoercible, Logorrhée, Mithridatiser, Nyctalope, Obvier, Parangon, Pétrichor, Prosopopée, Psittacisme, Rodomontade, Sérendipité, Stochastique, Thaumaturge, Uchronie, Vaticiner, Zélote, Acribie, Alacrité, Byzantin, Contumace, Cuistre, Dirimant, Fat, Impétrant, Anatocisme, Usufruit, Synallagmatique, Forclusion, Subrogation, Nantissement, Contracyclique, Procyclicité, Hétéroscédasticité, Idempotent, Pseudonymisation, Novation, Abracadabrant, Accointance, Aporie, Bigarré, Caduc, Cacochyme, Commination, Dessaisir, Ésotérique, Factice, Fielleux, Gracile, Hiémal, Imbroglio, Lippitude, Mièvre, Nébuleux, Obnubiler, Ombrageux, Quiétude, Rutilant, Sybarite, Tatillon, Vétilleux, Zéphyr, Escarpé, Hermétique, Éreinter, Ânonner, Circonvolution, Oiseux, Sinécure, Pétulant, Amortissement, Chalandise, Obérer, Solvabilité, Quorum, Prescription, Mutualiser, Hypothèque",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "mots": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "mot": {
+       "type": "string"
+      },
+      "nature": {
+       "type": "string"
+      },
+      "niveau": {
+       "type": "string"
+      },
+      "domaine": {
+       "type": "string"
+      },
+      "definition": {
+       "type": "string"
+      },
+      "exemple": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "mot",
+      "nature",
+      "niveau",
+      "domaine",
+      "definition",
+      "exemple"
+     ]
+    }
+   }
+  },
+  "required": [
+   "mots"
+  ]
+ }
+}
