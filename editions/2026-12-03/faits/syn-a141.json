@@ -1,0 +1,28 @@
+{
+ "titre": "Cloud, courriel, télétravail : quand l'accès numérique devient une exportation",
+ "chapo": "Le cabinet Friling Law explique comment un courriel, un accès au cloud ou une assistance à distance peuvent enfreindre les contrôles américains à l'exportation et les sanctions.",
+ "sections": [
+  {
+   "intertitre": "Sans expédition physique",
+   "texte": "Les règlements EAR (biens, logiciels et technologies) et ITAR (défense) couvrent la transmission numérique hors des États-Unis, mais aussi la divulgation à un étranger sur le sol américain, dite « exportation réputée » sous l'EAR. Un plan collé dans une messagerie, un code vu par bureau à distance ou des consignes données en visioconférence peuvent exiger la même analyse qu'un envoi de fichier. En février 2024, Boeing a conclu avec le département d'État un accord de 51 millions de dollars portant sur 199 violations reprochées de l'ITAR. La lettre d'accusation proposée décrivait notamment des employés et sous-traitants étrangers, sur des sites hors des États-Unis, téléchargeant à plus de 100 reprises des données contrôlées. L'entreprise avait elle-même signalé les faits, réglés par accord et non jugés."
+  },
+  {
+   "intertitre": "Deux régimes distincts",
+   "texte": "Le BIS, rattaché au département du Commerce, applique l'EAR ; l'OFAC, au Trésor, administre les sanctions. Une licence du BIS n'autorise pas ce que l'OFAC interdit, et une autorisation de l'OFAC ne dispense pas de respecter l'EAR. Même un article classé EAR99 peut être soumis à restriction si l'usage final est prohibé ou si une partie figure sur une liste telle que l'Entity List. La règle des 50 % étend les restrictions de l'OFAC aux entités détenues à au moins 50 %, au total, par des personnes bloquées : il faut donc aussi examiner bénéficiaires effectifs, intermédiaires, administrateurs de comptes, utilisateurs réels, localisation et usage final."
+  },
+  {
+   "intertitre": "Les voies oubliées",
+   "texte": "Transferts automatiques, archives, sauvegardes, liens publics, droits hérités ou outils d'IA conservant les requêtes peuvent exposer des données. En 2023, le département d'État a reproché à 3D Systems la copie automatique de courriels vers un serveur non chiffré en Allemagne, des allégations réglées par voie administrative, sans jugement. Un VPN ne change pas la position physique d'un salarié ni n'autorise le destinataire. La nationalité compte aussi, appréciée différemment par l'EAR et l'ITAR. En juin 2025, le département de la Justice a décrit des travailleurs à l'étranger se faisant passer pour résidents via de fausses identités et des « fermes d'ordinateurs » aux États-Unis ; certains auraient accédé à des technologies militaires contrôlées. Les personnes mises en cause restent présumées innocentes."
+  },
+  {
+   "intertitre": "Chiffrement et identifiants",
+   "texte": "Les exclusions liées au chiffrement (EAR § 734.18, ITAR § 120.54) ne valent que si toutes leurs conditions sont réunies, notamment sur les pays de stockage ou de destination. Elles ne permettent pas à une personne interdite de déchiffrer. Un chiffrement géré par un fournisseur capable de lire les données en clair mérite examen. Transmettre des accès en sachant qu'il en résultera une divulgation non autorisée requiert aussi une autorisation, et les clés logicielles sont généralement contrôlées comme les logiciels ou matériels associés. Arrivées, réexamens des listes et départs devraient donc couvrir sessions actives, jetons, liens partagés, comptes de service ou copies en cache."
+  },
+  {
+   "intertitre": "Que faire",
+   "texte": "Le cabinet recommande de cartographier les actifs sensibles, de lier les droits à l'identité vérifiée, à la citoyenneté, au lieu et à l'usage, d'examiner l'architecture réelle (un « hébergement aux États-Unis » ne suffit pas), de journaliser les accès, de tester les contournements possibles, de revoir les droits à chaque embauche, voyage ou changement de poste, et de répartir les responsabilités entre juristes, RH, informatique et achats. En cas d'accès suspect : le contenir sans détruire les preuves, conserver les journaux, établir qui a vu quoi, d'où et avec quels identifiants, puis évaluer avec un conseil l'opportunité d'une déclaration volontaire."
+  }
+ ],
+ "synthese": "Le risque à l'exportation naît de l'accès à l'information, et non seulement de son expédition matérielle. Pour Friling Law, les entreprises doivent savoir, avant d'ouvrir un accès, qui consultera quoi, d'où, dans quel but et avec quelle autorisation.",
+ "republication": ""
+}

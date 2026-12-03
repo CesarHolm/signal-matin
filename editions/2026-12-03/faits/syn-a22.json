@@ -1,0 +1,25 @@
+{
+ "titre": "Google lance Gemini 4 Live et Live Translate, des modèles vocaux plus rapides",
+ "chapo": "Après les premiers modèles textuels Gemini 4 cet automne, Google renouvelle ses modèles audio en temps réel, avec la vitesse de réponse pour argument principal.",
+ "sections": [
+  {
+   "intertitre": "Ce qui est annoncé",
+   "texte": "Gemini 4 Live et Gemini 4 Live Translate remplacent Gemini 3.8 Live et Gemini 3.5 Live Translate dans l'écosystème d'IA de Google, y compris dans ses lunettes intelligentes à venir. Selon l'entreprise, les agents vocaux peinaient à concilier rapidité et précision. Grâce à ses deux nouveaux modèles, Google dit avoir nettement progressé. Gemini 4 Live livre une première réponse courte en 0,39 seconde, plus de trois fois plus vite que son prédécesseur. Le gain est moindre pour la traduction, note Ars Technica : l'attente initiale passe de 3,2 à 1,83 seconde, sur plus de 70 langues, ce qui permettrait, selon Google, de ne pas prendre un retard notable sur le locuteur."
+  },
+  {
+   "intertitre": "Ce que ça change",
+   "texte": "Pour rendre les échanges plus fluides, Google use d'un petit tour de passe-passe, selon Ars Technica : quand une demande exige plus de calcul ou plusieurs outils, le modèle en accuse aussitôt réception, histoire de meubler, pendant que la tâche s'exécute en parallèle. Les développeurs peuvent ajuster le niveau de raisonnement, et le modèle peut intervenir de lui-même quand l'image de la caméra ou l'écran change : Aira teste cette fonction pour signaler des détails nouveaux aux personnes aveugles ou malvoyantes. Dans l'outil de programmation Antigravity, il permet de gérer à la voix des tâches sur plusieurs fichiers. Search Live affiche des comparatifs de produits ou des guides en complément des réponses parlées."
+  },
+  {
+   "intertitre": "Les performances",
+   "texte": "Sur le test de service client Tau-Voice 2.0, Artificial Analysis attribue 79,6 % à Gemini 4 Live, quatrième derrière Phonic 1.1 (87,1 %), LingX-Live-1 (80,7 %) et GPT-Live-1 Astra (80,4 %), devant Grok Voice 3.0 (66,9 %). Pour la traduction, Google annonce une précision en hausse, y compris entre langues de structures très différentes comme l'anglais et le hindi. Ses propres tests automatisés, sur 1 500 segments de parole et 12 paires de langues issus des référentiels FLORAS, ACL 60/60 et MCIF, placent le modèle en tête des systèmes évalués pour le compromis entre qualité et faible latence. L'entreprise revendique aussi le démarrage le plus rapide, une parole naturelle, la plus grande fidélité à la voix d'origine et une voix de sortie constante."
+  },
+  {
+   "intertitre": "Disponibilité et tarifs",
+   "texte": "Gemini 4 Live est dès à présent disponible dans l'application Gemini et Antigravity, puis arrivera dans Search Live dans les prochaines semaines. Live Translate se déploie mondialement dans Google Traduction sur Android et iOS ; des abonnés éligibles à Google AI peuvent aussi l'utiliser dans Meet. Les lunettes d'IA de Google auront les deux modèles dès le 10 décembre, la traduction en direct d'abord aux États-Unis et en Corée du Sud. Les développeurs accèdent aux modèles et à plus de 2 000 voix via Google AI Studio et l'API Gemini Live, les entreprises bientôt via Gemini for Business. Les tarifs audio restent ceux des modèles précédents. Par million de jetons, il faut compter 3 dollars en entrée et 12 en sortie pour Live (l'image et la vidéo en entrée coûtant 1 dollar en plus), puis 3,50 et 21 dollars pour Live Translate, soit environ 0,0368 dollar la minute selon Google."
+  }
+ ],
+ "synthese": "Google mise sur des réponses nettement plus rapides pour rendre les échanges vocaux et la traduction en direct plus fluides, sans aucune hausse des tarifs audio. Au test cité de service client, Gemini 4 Live ne se classe toutefois que quatrième.",
+ "republication": "",
+ "sources_ecartees": []
+}

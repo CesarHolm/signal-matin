@@ -1,0 +1,28 @@
+{
+ "titre": "Partage équitable : un contre-exemple prend en défaut le critère EFX",
+ "chapo": "Une équipe en Allemagne montre qu'il est parfois impossible de répartir des biens indivisibles selon le critère d'équité jugé le plus prometteur depuis 2016.",
+ "sections": [
+  {
+   "intertitre": "La question",
+   "texte": "Héritage, divorce, créneaux dans un atelier de poterie : il faut souvent répartir des biens indivisibles, et l'envie est alors fréquemment inévitable. En 2016, des chercheurs ont proposé le critère EFX, ou « absence d'envie à un objet quelconque près » : on peut envier le lot d'autrui, mais cette envie doit disparaître si l'on en retire n'importe quel objet, même le moins prisé. Il est plus exigeant que le critère EF1, où l'objet retiré peut être le plus apprécié. Ioannis Caragiannis, de l'université d'Aarhus, l'un de ses auteurs, y voit la propriété la plus proche de l'équité. Mais ni lui ni ses collaborateurs ne pouvaient prouver qu'une telle répartition existe toujours."
+  },
+  {
+   "intertitre": "Dix ans de recherches",
+   "texte": "Selon Ruta Mehta, de l'université de l'Illinois à Urbana-Champaign, toutes les personnes qu'elle a rencontrées dans ce domaine se sont essayées à EFX. Des centaines d'articles ont suivi, signés de mathématiciens, d'informaticiens, d'ingénieurs, d'économistes et de chercheurs en sciences sociales. L'existence d'une répartition EFX a été établie dans des cas particuliers : deux participants, des préférences identiques, ou trois personnes dont au moins une a des valeurs additives, c'est-à-dire que la valeur d'un lot est la somme de celles de ses objets. Ce n'est pas le cas si quelqu'un ne veut des clubs de golf qu'en série complète. Beaucoup en ont conclu qu'elle devait toujours exister, sans réussir à le démontrer, même pour trois participants en général. Pour Tim Roughgarden, de l'Institute for Advanced Study de Princeton, la question semblait posée à la frontière entre vrai et faux."
+  },
+  {
+   "intertitre": "La méthode",
+   "texte": "Fin 2024, Kurt Mehlhorn, de l'Institut Max-Planck d'informatique, lit une preuve valable quand le nombre d'objets dépasse d'au plus trois celui des participants. Ne parvenant pas à l'étendre, il traduit le problème en une vaste formule logique qui renvoie « vrai » s'il n'existe aucune répartition EFX, puis le soumet à un solveur de satisfiabilité avec son collègue Christoph Weidenbach, Hannaneh Akrami et deux autres chercheurs. Le cas de trois personnes et six objets, déjà connu, est confirmé en 30 secondes ; celui à sept objets, nouveau, demande deux jours et demi, plus de 5 000 fois plus longtemps. Passer à huit semble alors sans espoir."
+  },
+  {
+   "intertitre": "La surprise",
+   "texte": "Weidenbach découpe ensuite le problème en sous-cas et lance le calcul pour huit objets. En une demi-heure, le solveur livre un résultat contraire aux attentes : un ensemble de préférences sans aucune répartition EFX. Selon Mehlhorn, la surprise a été complète : tous, lui compris, cherchaient à prouver l'existence de ces répartitions. L'équipe l'a généralisé à tout nombre de participants, dès lors qu'il y a au moins cinq biens de plus qu'eux. Peu après, Mashbat Suzuki et Simon Mackenzie, de l'université de Nouvelle-Galles du Sud, ont trouvé avec l'aide de ChatGPT un contre-exemple plus simple. Les deux équipes ont réuni leurs résultats dans un même article."
+  },
+  {
+   "intertitre": "Les réserves",
+   "texte": "Même dans la version simplifiée, les préférences sont bien moins naturelles que dans les situations réelles courantes. Aucun contre-exemple n'est connu avec des valeurs additives : il reste possible qu'une répartition EFX existe toujours dans ce cadre, même si Mackenzie ne le tient plus pour évident. Certains chercheurs anticipent, sans pouvoir le prouver, que la plupart des cas concrets permettront encore une répartition EFX. Akrami juge qu'il ne faut pas abandonner la notion au seul motif qu'elle n'est pas toujours réalisable. Parmi les prétendants plus faibles, comme l'absence d'envie à deux objets près ou après le don de quelques objets à une œuvre, aucun n'apparaît aussi naturel, et Ruta Mehta voit là un « second départ » pour le problème."
+  }
+ ],
+ "synthese": "Un solveur informatique a révélé des situations où aucune répartition EFX n'est possible, contrairement à ce qu'espéraient de nombreux chercheurs. Le critère perd son statut de référence universelle, sans successeur évident, mais la question reste ouverte pour les valeurs additives.",
+ "republication": ""
+}
