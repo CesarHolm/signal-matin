@@ -1,0 +1,64 @@
+{
+ "id": "syn-a22",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a22.json",
+ "limite_caracteres": 3880,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 3880 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : Ars Technica\nRubrique : IA\nDate du flux : 02/12/2026\nAuteur : Ryan Whitwam\nTitre d'origine : Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost\n\nARTICLE :\nSOURCE 1 (Ars Technica) :\nGoogle began rolling out its first Gemini 4 text models this fall, and now it’s time for the audio models to get an upgrade. The company has announced Gemini 4 Live and Gemini 4 Live Translate, which will replace Gemini 3.8 Live and Gemini 3.5 Live Translate across the Google AI ecosystem, including in Google’s soon-to-be-released intelligent eyewear.\nAccording to Google, voice-based agents have struggled to balance speed with accuracy, but the company has made major strides with both new models. Gemini 4 Live, which is rolling out in the Gemini app and Antigravity, is more than three times faster than Gemini 3.8 Live, dropping the latency for first reply to just 0.39 seconds.\nGoogle is using a little sleight of hand to make Gemini 4 Live interactions feel more fluid. When a request requires more processing or calling multiple tools, the model will acknowledge the user immediately to kill a little time while the task runs in parallel. Developers working with the model can also adjust thinking levels on the fly. Gemini 4 Live also has enhanced vision processing, allowing it to proactively speak up when a scene changes.\nGemini 4 Live Translate, which works across more than 70 languages, doesn’t make as much progress as the standard Live model, but Google says it replies almost twice as fast as Gemini 3.5 Live Translate. The initial wait time for translation has dropped from 3.2 seconds with the last-gen model to 1.83 seconds with Gemini 4. This purportedly gets close enough to the cadence of normal human conversation that it won’t fall significantly behind the speaker.\n\nSOURCE 2 (The Decoder) :\nGoogle launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate\nGoogle is launching two new real-time audio models, Gemini 4 Live and Gemini 4 Live Translate, both faster than their predecessors.\nGoogle writes that Gemini 4 Live gets out a short first response in 0.39 seconds, more than three times faster than Gemini 3.8 Live. It supports adjustable reasoning levels, and its proactive video feature lets it speak up unprompted when the camera view or screen changes.\nArtificial Analysis scores Gemini 4 Live at 79.6 percent on the Tau-Voice 2.0 customer service benchmark. That puts it fourth, behind Phonic 1.1 (87.1 percent), LingX-Live-1 (80.7 percent), and GPT-Live-1 Astra (80.4 percent), but ahead of Grok Voice 3.0 (66.9 percent).\nGoogle says that Gemini 4 Live Translate nearly halves startup time to under two seconds for live translation across more than 70 languages. The company also says overall translation accuracy improves, even for language pairs with very different sentence structures, such as English and Hindi.\nGoogle ran its own automated tests on 1,500 speech segments across 12 language pairs from the FLORAS, ACL 60/60, and MCIF benchmarks. Its results put the model first among the systems tested for its combination of translation quality and low latency. According to Google, it pairs the fastest startup with natural-sounding speech, the closest match to the original voice, and consistent voice output.\nGoogle brings Gemini Live to Antigravity\nAira, for example, is testing proactive video to alert blind and low-vision people to new details in the camera view without being prompted. In Google's Antigravity coding tool, developers use Gemini 4 Live to manage tasks across multiple files hands-free by voice. Search Live displays relevant product comparisons or guides alongside spoken answers.\nGemini 4 Live is available now in the Gemini app and will reach Search Live over the coming weeks. Gemini 4 Live Translate is rolling out worldwide in Google Translate on Android and iOS. Gemini 4 Live Translate is rolling out worldwide in Google Translate on Android and iOS.\nEligible Google AI subscribers can also use it in Google Meet. Both models will be available on Google's AI glasses starting December 10, though live translation will launch first in the US and South Korea. Developers can access both models and more than 2,000 voices through Google AI Studio and the Gemini Live API. Businesses will get access soon through Gemini for Business.\nAudio pricing is unchanged, according to the Gemini API pricing page. Audio input for Gemini 4 Live costs $3 per million tokens and audio output costs $12 per million tokens, the same rates as Gemini 3.8 Live. Image and video input costs an additional $1 per million tokens.\nGemini 4 Live Translate costs the same as its predecessor, Gemini 3.5 Live Translate. Audio input costs $3.50 per million tokens, and audio output costs $21 per million tokens. Google puts the total at about $0.0368 per minute.\nTHE DECODER+\nAI News Without the Hype – Curated by Humans\n- Every Plus article and the full archive\n- No ad banners\n- Frontier Radar: 6 deep dives a year\nWhat is included\nAlready a subscriber? Sign in",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

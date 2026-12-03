@@ -1,0 +1,64 @@
+{
+ "id": "syn-a129",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a129.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : Commission européenne (numérique)\nRubrique : AI Act et NIS 2\nDate du flux : 02/12/2026\nTitre d'origine : EU ban on AI ‘nudification' apps starts to apply\n\nARTICLE :\nSOURCE 1 (Commission européenne (numérique)) :\nSuch AI systems cannot be placed on the market of the European Union, put into service, or used in the EU.\nFrom day one, the European Commission is also acting under the Digital Services Act. It has sent requests for information to Google Play, the Apple App Store, Google Search and Meta about the potential availability and dissemination of ‘nudification' apps on their services and how they have ensured that effective mitigating measures have been taken to prevent such dissemination.\nApp stores are often the main way users access these apps, while search engines are another route. The Commission has asked whether these services have properly assessed the risks of potentially fuelling gender-based violence, what they are doing to stop users, including minors, from downloading illegal apps, and how they are addressing related risks on their services.\nUnder the AI Act, these bans will be enforced by Member States' national authorities and the AI Office. Individuals and organisations can submit a complaint to the competent authorities or enforce them directly in court. A dedicated complaint tool is available for AI systems that fall within the AI Office's remit. Violations can be sanctioned with fines of up to €35 million or, for an undertaking, up to 7% of its total worldwide annual turnover.\nHenna Virkkunen, Executive Vice-President for Tech Sovereignty, Security and Democracy, said:\n“Non-consensual deepfake nudes are a form of gender-based violence, mainly targeting women and girls. Removing content after the harm is done, or being transparent about it, is not nearly enough. The AI Act bans tools behind this abuse and strengthens the protection of women and children. If providers are not doing enough, the Commission will not hesitate to hold them to account.”\nTo support implementation, the Commission has also published draft guidelines for stakeholder feedback until 8 January 2027. The guidelines explain how the bans apply and complement the existing Commission guidelines on prohibited AI practices.\n\nSOURCE 2 (European Commission) :\nFrom 2 December 2026, the ban on nudification apps starts applying. It targets AI systems that generate or manipulate realistic images, videos or audio showing an identifiable person's intimate parts or depicting them in sexually explicit activities without their consent.\nThe growing availability of nudification apps has created an urgent need for an explicit legal ban. Non-consensual intimate material is a form of sexual violence and abuse, particularly against women. Such content poses serious risks to health, safety and fundamental rights, including victims’ dignity, personal autonomy, and privacy. It can cause serious and lasting psychological and other harm and enables abuse at scale.\nChild sexual abuse material is a grave threat to children’s safety and fundamental rights. Such material risks normalising, amplifying, and perpetuating sexual violence against children.\nFrom now on, those who provided the apps that made nudification possible are no longer allowed to place these systems on the EU market unless they include adequate technical safeguards to prevent the creation of non-consensual sexual and intimate content or child sexual abuse material. The prohibition also applies to anyone who runs or uses these apps for this purpose.\nFor more information\n- Publication date\n  2 December 2026\n- Author\n  Directorate-General for Communication\n\nSOURCE 3 (The Sofia Globe) :\nStarting from December 2, the EU’s Artificial Intelligence (AI) Act applies to AI systems that generate non-consensual sexually explicit and intimate content, including “nudification” apps, and child sexual abuse material, the European Commission (EC) said.\nSuch AI systems cannot be placed on the market of the European Union, put into service, or used in the EU.\nFrom day one, the European Commission is also acting under the Digital Services Act. It has sent requests for information to Google Play, the Apple App Store, Google Search and Meta about the potential availability and dissemination of “nudification” apps on their services and how they have ensured that effective mitigating measures have been taken to prevent such dissemination.\nApp stores are often the main way users access these apps, while search engines are another route. The Commission has asked whether these services have properly assessed the risks of potentially fuelling gender-based violence, what they are doing to stop users, including minors, from downloading illegal apps, and how they are addressing related risks on their services.\nUnder the AI Act, these bans will be enforced by Member States’ national authorities and the AI Office. Individuals and organisations can submit a complaint to the competent authorities or enforce them directly in court. A dedicated complaint tool is available for AI systems that fall within the AI Office’s remit. Violations can be sanctioned with fines of up to 35 million euro or, for an undertaking, up to seven per cent of its total worldwide annual turnover.\nHenna Virkkunen, Executive Vice-President for Tech Sovereignty, Security and Democracy, said: “Non-consensual deepfake nudes are a form of gender-based violence, mainly targeting women and girls. Removing content after the harm is done, or being transparent about it, is not nearly enough. The AI Act bans tools behind this abuse and strengthens the protection of women and children. If providers are not doing enough, the Commission will not hesitate to hold them to account.”\nTo support implementation, the Commission has also published draft guidelines for stakeholder feedback until January 8 2027. The guidelines explain how the bans apply and complement the existing Commission guidelines on prohibited AI practices.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

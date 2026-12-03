@@ -1,0 +1,64 @@
+{
+ "id": "syn-a3",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a3.json",
+ "limite_caracteres": 4378,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4378 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : The Decoder\nRubrique : IA\nDate du flux : 02/12/2026\nAuteur : Manuel Uth\nTitre d'origine : Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof\n\nARTICLE :\nSOURCE 1 (The Decoder) :\nPre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof\nThe Clay Mathematics Institute isn't sure Anthropic mathematician Levent Alpöge can claim the $1 million prize for solving the 167-year-old Riemann hypothesis, given AI's major role in the proof. According to the BBC, Alpöge said in November that he solved the prime-number puzzle with chatbot Claude, supplying the initial ideas while the AI far outperformed him on the details.\nInstitute president Martin Bridson told the BBC a decision is pending because the rules predate AI. They require publication, a two-year wait, and broad field acceptance—leaving it pure speculation until then whether Alpöge, Anthropic, both, or neither will get the money.\nIn September, OpenAI proposed a solution to another Millennium Problem, the Navier-Stokes equation. Like the Riemann proof, it has so far only been verified via Lean, a verification language that checks formal logic without making proofs human-readable. The institute's review is ongoing and likely lengthy, and this comprehension bottleneck is splitting mathematicians over whether AI helps or hurts the field.\nTHE DECODER+\nAI News Without the Hype – Curated by Humans\n- Every Plus article and the full archive\n- No ad banners\n- Frontier Radar: 6 deep dives a year\nWhat is included\nAlready a subscriber? Sign in\n\nSOURCE 2 (BBC) :\n- Published\nThe organisers of one of maths' most prestigious awards are unsure whether to give a $1m prize to a mathematician who heavily used AI to work out the discipline's most famous unsolved problem.\nFor more than a quarter of a century, the Clay Mathematics Institute has promised $1m (£790,000), external to anyone who could solve the Riemann hypothesis.\nIn November, a maths expert announced he had used an unreleased version of Anthropic's Claude chatbot to finally crack the problem.\nIt was most powerful example yet of AI breaking new ground in maths, and has given rise to a series of difficult questions including who deserves the credit when AI plays a central role in a major new discovery?\nThe Riemann Hypothesis had baffled experts for more than 160 years before the solution was provided by Turkish-American mathematician Levent Alpöge and Claude.\nThe moment puts the Clay Mathematics Institute into unchartered territory about who to award the prize to once the formal verification process is completed.\n\"The conversations are ongoing. We haven't decided,\" Prof Martin Bridson, president of the Institute, told BBC News, explaining it was an unprecedented situation.\n\"The rules of the prize were drawn up in a pre-AI era,\" he said describing the last few months of AI progress in maths as heralding a \"new epoch\".\n'Outpaced and in awe'\nThe Riemann hypothesis concerns the hidden patterns governing prime numbers, an important problem in pure maths and something which has important implications for modern cryptography and computer science.\nIt was chosen in 2000 as one of the Clay Mathematics Institute's Millennium Prize Problems, seven of the subject's thorniest questions - with anyone who solved one of them entitled to a $1m prize.\nAlpöge, who works for Anthropic, has been open about Claude's role in his breakthrough, saying publicly that the AI system often \"outpaced\" him during the research process, leaving him \"in awe\".\nAs well as Riemann, another of the Millenium Problems - the Navier-Stokes Equation - was potentially cracked using AI in September.\nOpenAI announced, external that it had potentially solved it but that announcement received a more hostile reception.\nThere have been claims that OpenAI drew more heavily on the work of others than they acknowledged, and the solution has not yet been humanly verified with the same confidence that Riemann has.\nIt's estimated that these AI giants are spending tens of millions of dollars on AI compute to solve these prestigious maths problems.\nBut nonetheless it underscored the profound way in which AI is transforming maths - a trend also evident when Anthropic announced on Monday more ground-breaking research in cryptography.\nThe events have sent shockwaves through mathematics and beyond with some like Elon Musk suggesting that it heralds a new era in the capabilities of AI.\nWithin the maths community though feelings are more mixed.\n\"There's a mixture of emotions,\" said Prof James Maynard a mathematician at Oxford University who has won the subject's most celebrated award, the Fields Medal, external.\n\"I'm super excited to hear that this problem has been solved and I really want to know what this deep mystery is and the explanation for the Riemann Hypothesis being true,\" he told BBC News.\nBut he added it was \"slightly unsatisfying\" that it was \"a proof by AI\" which he said no human currently really fully understood.\nProf Bridson believes the implications stretch far beyond mathematics.\n\"In some sense mathematics is the canary in the coal mine here,\" he said.\n\"AI's capabilities should not be underestimated. In terms of raw intellectual power there is really nothing that a human can do that these AIs cannot do and it's going to hit science and society broadly.\"\nHe said scientific breakthroughs once thought decades away may arrive much sooner through the use of artificial intelligence.\n\"Like many people, I'm excited by it as well,\" he said. \"At the same time, I share many people's concerns about AI safety and alignment.\nThis is an enormous power.\"",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

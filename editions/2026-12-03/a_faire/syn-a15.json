@@ -1,0 +1,64 @@
+{
+ "id": "syn-a15",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a15.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : TechCrunch\nRubrique : IA\nDate du flux : 02/12/2026\nAuteur : Rebecca Bellan\nTitre d'origine : Nvidia CEO Jensen Huang’s hearing in a word: Yikes\n\nARTICLE :\nNvidia CEO Jensen Huang testified for nearly 12 hours behind closed doors before House lawmakers on Tuesday, facing questions about his relationship with alleged Chinese spy Alice Huang, AI chip diversion to China, and his recent reinstatement as CEO.\nNvidia General Counsel Tim Teter is scheduled for his own closed-door questioning with leaders from the same groups — the House Foreign Affairs Committee and the House Select Committee on China — on Wednesday. And given the number of hospital passes Huang threw at him the day before, Teter is in for it.\nHuang will also appear Thursday to deliver public testimony before the Senate Banking Committee.\nWhile we’re still waiting for the transcript to be released, here are the main takeaways so far from Huang’s testimony.\nChip diversion to China\nHuang acknowledged under oath that some Nvidia chips had been diverted to China, despite previously denying it. In 2025, Huang stated under oath that there was “no evidence of any AI chip diversion.” And in his prepared remarks before the hearing, Huang said Megaspeed didn’t divert chips to China, to the best of his knowledge, and that Nvidia did not knowingly sell restricted chips to customers who were diverting them.\nWhen the committees pressed Huang to see if he’d stand by his previous statements from 2025, Huang dodged, pointing instead to Nvidia’s “strong” export compliance procedures, according to a statement from the Committee on Foreign Affairs.\n“Willful blindness”\nHouse Foreign Affairs Chair Brian Mast criticized Huang for “willful blindness” and frequently answering even basic questions with “I do not recall” or “I don’t know,” despite having had 27 days to prepare for the hearing.\n“Yet he told two Congressional committees that he did not recall or know the following basic facts: how many AI chips NVIDIA sold to Megaspeed, whether Megaspeed had any subsidiaries, what due diligence on Megaspeed or Alice Huang that NVIDIA undertook, why NVIDIA stopped selling chips to Megaspeed, and how much revenue NVIDIA derived from sales to Megaspeed,” stated a readout from the Foreign Affairs Committee.\nHuang also said he didn’t recall whether he had an active security clearance, what level or kind of clearance he held, or if he disclosed his extramarital affairs to the U.S. government while holding a clearance, which is required. He also didn’t remember receiving training for his clearance, which he likely would have done.\nAccording to the committee, Huang also testified that he wasn’t aware China would be interested in his technology, nor was he aware of the public FBI warnings regarding Chinese spying. Incredibly, he denied knowing that his technology could be used for national security or military purposes, that the Chinese military used Nvidia chips, or that China’s national security law requires Chinese nationals to comply with Beijing’s demands.\nThese denials occurred despite Washington expressing concerns to Nvidia about the black market for its products since at least 2022.\nIn a statement, House Select Committee on China Chair John Moolenaar called Huang “naive” about the challenges the U.S. faces from China and said he had a “hard time believing” the executive’s “professed obliviousness to the threat of Chinese espionage targeting our nation’s most advanced technology.”\n“These answers show one of America’s most important companies is led by a CEO with no understanding of how the products his company makes are a target of Chinese espionage,” Moolenaar said. “Huang claims that NVIDIA considers national security in its decisions. However, it is very clear from his testimony that NVIDIA does not take national security considerations seriously.”\nHow many chips, Jensen?\nHuang didn’t provide Congress with information about how many chips Nvidia sold to Megaspeed. Whether he would not or could not is another question. Huang told Bloomberg in October that Nvidia had studied all of Megaspeed’s deployments with its GPUs and “counted every one.” As Chris McGuire, a senior fellow at the Council on Foreign Relations, pointed out: “Both statements can’t be true.”\n“There is no chance that Jensen did not anticipate that Congress would ask him how many chips Nvidia sold to Megaspeed — that is literally the #1 fact that Congress needs an answer to,” McGuire said. “The most important goal of this congressional investigation is to determine how many advanced Nvidia AI chips China obtained access to, and how badly national security was compromised.”\nOr as Secretary of State Marco Rubio put it Wednesday morning: “The national security issue involves restrictions on exports of chips. If these chips wound up in places they should not have been, we need to know why that happened, how that happened, so that there’s accountability, but more importantly, so that it never happens again.”\nWhile Huang may not know, others have found some answers. Reuters reported this week that Megaspeed recorded $13.3 billion in contracts for Nvidia hardware subject to U.S. export controls on China.\nTalk to my lawyer\nTeter might be the one left holding the bag in this whole saga.\nHuang repeatedly testified yesterday that Teter was responsible for export-control compliance, customer due diligence, and liaising with government entities. He also pointed to Teter as the responsible party for key details of Nvidia’s business, its relationship with Megaspeed, and any chip smuggling.\nWhite House meddling\nRep. Ro Khanna, one of the members of the House Select Committee on China who interviewed Huang, said that the Nvidia CEO admitted that Vice President JD Vance called the company’s board to convince them to reinstate him after his brief ouster.\nPresident Donald Trump has also been vocal in his support for Huang, despite bipartisan pushback, comparing Huang to baseball player Babe Ruth and saying the CEO was vital to American technology leadership. (Trump’s accounts have held up to $53 million in Nvidia stock as of 2025.)\nAlone, with a phone\nIn his prepared statements, Huang said he didn’t believe Alice Huang was a spy. Perhaps that’s why he admitted to leaving her alone with his devices, including a smartphone and PC, at least once while in China. The devices would have held sensitive Nvidia business information.\nHuang also testified on Tuesday that he was in “sporadic” communication with Alice Huang between late 2023 and until they stopped talking a few months ago. He said he doesn’t know Alice Huang’s alleged husband, Kang Wei.\nThis story is developing. Please check back for updates.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

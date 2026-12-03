@@ -1,0 +1,38 @@
+{
+ "id": "breves",
+ "modele": "haiku",
+ "sortie": "faits/breves.json",
+ "limite_caracteres": null,
+ "systeme": "Tu rédiges des brèves en français pour un journal personnel lu sur téléphone.\n\nPour chaque article fourni (identifiant, source, titre, résumé du flux, éventuellement en anglais) :\n- « titre » : en français, factuel, 90 caractères maximum ;\n- « texte » : 2 à 3 phrases en français, environ 400 caractères, UNIQUEMENT d'après le titre et le résumé fournis, sans aucune information extérieure ; plus court si le résumé est pauvre.\nIgnore un article dont le résumé est vide ou inexploitable.\n\nRéponds uniquement en JSON : {\"breves\": [{\"id\": \"a7\", \"titre\": \"…\", \"texte\": \"…\"}]}",
+ "contenu": "[{\"id\": \"a34\", \"source\": \"Le Monde\", \"titre\": \"L’Elysée promeut une « équipe d’Europe » de l’IA industrielle, face à la domination sino-américaine\", \"resume\": \"Emmanuel Macron a célébré, mercredi 2 décembre à Paris, des annonces d’investissements dans l’intelligence artificielle, au sommet Tech Creators réunissant entreprises et dirigeants européens. Les huit plus gros projets généreraient « jusqu’à 150 milliards d’euros de PIB européen supplémentaire par an » à l’horizon 2030-2035, assure l’Elysée, sans préciser les modalités de son calcul.\"}, {\"id\": \"a76\", \"source\": \"Politico Europe\", \"titre\": \"NATO’s fear of escalation divides allies on responding to Russia\", \"resume\": \"Alliance foreign ministers failed to agree on any measures to deter Russia during their meeting on Wednesday.\"}, {\"id\": \"a107\", \"source\": \"Al Jazeera\", \"titre\": \"Iran war live: Houthi missile debris hits Riyadh office tower; four injured\", \"resume\": \"Saudi-led coalition says four injured after intercepted Houthi cruise missile debris hits Riyadh office tower.\"}, {\"id\": \"a161\", \"source\": \"Sciences et Avenir\", \"titre\": \"Réchauffement climatique : novembre 2026 pulvérise tous les records\", \"resume\": \"Les températures préindustrielles ont été dépassées de plus de 2°C en novembre 2026, une première depuis le début des relevés, selon les données du programme européen Copernicus analysées mercredi par l'AFP.\"}]",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "breves": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string"
+      },
+      "titre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "id",
+      "titre",
+      "texte"
+     ]
+    }
+   }
+  },
+  "required": [
+   "breves"
+  ]
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "id": "syn-a41",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a41.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : franceinfo\nRubrique : France\nDate du flux : 02/12/2026\nAuteur : Franceinfo Avec Afp\nTitre d'origine : L'ex-général syrien Bassam al-Hassan, soupçonné de complicité de crimes contre l'humanité et de guerre, est arrivé en France et a été placé en rétention\n\nARTICLE :\nSOURCE 1 (franceinfo) :\nL'ex-général syrien Bassam al-Hassan, soupçonné de complicité de crimes contre l'humanité et de guerre, est arrivé en France et a été placé en rétention\nCet ancien conseiller de l'ex-président syrien Bachar Al-Assad est suspecté d'avoir joué un rôle dans les attaques chimiques contre la population syrienne en 2013.\nL'ex-général syrien Bassam al-Hassan, soupçonné de complicité de crimes contre l'humanité et de guerre, est arrivé mercredi 2 décembre en France où il a été immédiatement placé en rétention, a annoncé le parquet national antiterroriste (Pnat). L'ancien officier, visé par un mandat d'arrêt de la justice française, a été arrêté le 18 novembre à Beyrouth. \"En exécution de la demande d'extradition\" du Pnat, il \"a été remis ce jour (...) par les autorités libanaises à la justice française\", a expliqué le parquet.\n\"Sur le fondement du mandat d'arrêt délivré par le juge d'instruction, Bassam al-Hassan a été placé en rétention par l'OCLCH (Office central de lutte contre les crimes contre l'humanité), dès son arrivée sur le territoire national à l'aéroport Roissy-Charles-de-Gaulle\", a précisé le Pnat, qui comprend un pôle crimes contre l'humanité. Le Pnat a expliqué avoir adressé le 5 octobre \"via la voie diplomatique une demande d'extradition aux autorités\" libanaises, après avoir été \"informé par la coopération policière internationale de la probable présence de l'intéressé au Liban\".\nDes investigations en France depuis 2021\nOriginaire de Homs, Bassam al-Hassan, conseiller aux affaires stratégiques de Bachar al-Assad, assurait la liaison entre la présidence syrienne et le Centre d'études et de recherches scientifiques chargé de développer les armes chimiques. Les attaques au gaz sarin, imputées à l'ancien pouvoir, ont fait en août 2013 plus de 1 400 morts dans les environs de Damas, au plus fort de la guerre civile, selon les renseignements américains et des organisations des droits humains.\nDes juges d'instruction français mènent depuis le printemps 2021 des investigations sur ces attaques chimiques, à la suite d'une plainte contre X, avec constitution de partie civile, déposée en mars 2021 par une Franco-Syrienne et le Centre syrien des médias et de la liberté d'expression, pour crimes contre l'humanité et crimes de guerre. Bachar al-Assad, son frère Maher, ex-chef d'une unité d'élite, l'ex-général Ghassan Abbas et l'ancien commandant Talal Makhlouf sont aussi visés dans ce dossier par des mandats d'arrêt délivrés par la justice française.\n- \"La honte me reste dans la gorge\" : à son procès, la \"revenante\" Emilie König confrontée à ses années de radicalisation et son passé de jihadiste en Syrie\n- Procès de la jihadiste Émilie König :\"Il n'y a pas de déterminisme dans l'engagement violent\", explique un universitaire\n- Un quart des enfants du monde vivent dans une zone de conflit, alerte l'ONG Save The Children\n- Lauréat du prix Albert-Londres dans la catégorie livre, Arthur Sarradin souligne que cette récompense \"honore la mémoire des survivants de l’univers concentrationnaire installé en Syrie\"\n- La Jordanie frappe la Syrie après l'attaque contre une église et affirme avoir tué 20 personnnes, Damas recense sept morts\n\nSOURCE 2 (franceinfo) :\nL'ex-général syrien Bassam al-Hassan, soupçonné de complicité de crimes contre l'humanité et de guerre, est arrivé en France et a été placé en rétention\nCet ancien conseiller de l'ex-président syrien Bachar Al-Assad est suspecté d'avoir joué un rôle dans les attaques chimiques contre la population syrienne en 2013.\nL'ex-général syrien Bassam al-Hassan, soupçonné de complicité de crimes contre l'humanité et de guerre, est arrivé mercredi 2 décembre en France où il a été immédiatement placé en rétention, a annoncé le parquet national antiterroriste (Pnat). L'ancien officier, visé par un mandat d'arrêt de la justice française, a été arrêté le 18 novembre à Beyrouth. \"En exécution de la demande d'extradition\" du Pnat, il \"a été remis ce jour (...) par les autorités libanaises à la justice française\", a expliqué le parquet.\n\"Sur le fondement du mandat d'arrêt délivré par le juge d'instruction, Bassam al-Hassan a été placé en rétention par l'OCLCH (Office central de lutte contre les crimes contre l'humanité), dès son arrivée sur le territoire national à l'aéroport Roissy-Charles-de-Gaulle\", a précisé le Pnat, qui comprend un pôle crimes contre l'humanité. Le Pnat a expliqué avoir adressé le 5 octobre \"via la voie diplomatique une demande d'extradition aux autorités\" libanaises, après avoir été \"informé par la coopération policière internationale de la probable présence de l'intéressé au Liban\".\nDes investigations en France depuis 2021\nOriginaire de Homs, Bassam al-Hassan, conseiller aux affaires stratégiques de Bachar al-Assad, assurait la liaison entre la présidence syrienne et le Centre d'études et de recherches scientifiques chargé de développer les armes chimiques. Les attaques au gaz sarin, imputées à l'ancien pouvoir, ont fait en août 2013 plus de 1 400 morts dans les environs de Damas, au plus fort de la guerre civile, selon les renseignements américains et des organisations des droits humains.\nDes juges d'instruction français mènent depuis le printemps 2021 des investigations sur ces attaques chimiques, à la suite d'une plainte contre X, avec constitution de partie civile, déposée en mars 2021 par une Franco-Syrienne et le Centre syrien des médias et de la liberté d'expression, pour crimes contre l'humanité et crimes de guerre. Bachar al-Assad, son frère Maher, ex-chef d'une unité d'élite, l'ex-général Ghassan Abbas et l'ancien commandant Talal Makhlouf sont aussi visés dans ce dossier par des mandats d'arrêt délivrés par la justice française.\n- \"La honte me reste dans la gorge\" : à son procès, la \"revenante\" Emilie König confrontée à ses années de radicalisation et son passé de jihadiste en Syrie\n- Procès de la jihadiste Émilie König :\"Il n'y a pas de déterminisme dans l'engagement violent\", explique un universitaire\n- Un quart des enfants du monde vivent dans une zone de conflit, alerte l'ONG Save The Children\n- Lauréat du prix Albert-Londres dans la catégorie livre, Arthur Sarradin souligne que cette récompense \"honore la mémoire des survivants de l’univers concentrationnaire installé en Syrie\"\n- La Jordanie frappe la Syrie après l'attaque contre une église et affirme avoir tué 20 personnnes, Damas recense sept morts",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

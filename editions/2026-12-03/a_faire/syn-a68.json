@@ -1,0 +1,64 @@
+{
+ "id": "syn-a68",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a68.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : NPR\nRubrique : États-Unis\nDate du flux : 02/12/2026\nAuteur : Nina Totenberg\nTitre d'origine : Supreme Court tackles its latest gun controversy in test of AR-15-style weapons bans\n\nARTICLE :\nSupreme Court tackles its latest gun controversy in test of AR-15-style weapons bans\nThe U.S. Supreme Court hears arguments Wednesday in a major gun case. At issue are laws in some states that ban semi-automatic rifles as too dangerous.\nThe AR-15 is seen as the most popular rifle in America, though estimates of exactly how many are in circulation vary. The weapon is comparatively light, just seven pounds. It has a softer recoil than other similar guns, and it is unusually accurate.\nBut the AR-15, and other rifles like it, can also be incredibly lethal. It can fire 100 bullets a minute and, in the last decade, all 10 of the highest casualty mass shootings have involved assault weapons, plus a large capacity magazine of bullets, according to an analysis by Everytown Research, which promotes gun safety laws.\nIn 1994 Congress banned certain semi-automatic weapons, after a tough fight on the Senate floor. In an exchange between then-Sen. Larry Craig, R-Idaho, and Sen. Dianne Feinstein, D-Calif., the debate grew particularly personal after Craig suggested that Feinstein \"needs to become a little more familiar with firearms.\"\nOn the Senate floor, Feinstein, obviously controlling her temper, replied, \"I am quite familiar with firearms. I became mayor as a product of assassination. … I found my assassinated colleague and put a finger through a bullet [wound].\"\nFeinstein ultimately prevailed back then. Congress passed a national ban on a group semi-automatic weapons, including the Colt AR-15. Ten years later, though, the ban expired after support for it waned in the face of politically potent opposition from gun enthusiasts.\nSome states – especially those with large and dense population centers – then initiated their own bans, which the lower courts have largely upheld. And on Wednesday the Supreme Court hears arguments testing whether those state bans will be allowed to stand.\nMuch has changed, however, since 2004 when the ban on semi-automatic weapons expired. In 2008, Justice Antonin Scalia wrote the court's landmark opinion declaring for the first time that the Second Amendment right to bear arms protects the right to keep a handgun at home for self defense. And he wrote that state bans are proper only if the weapon being regulated is \"dangerous and unusual.\"\nThen in 2022, the court expanded gun rights, declaring that New York's gun regulations unconstitutionally restricted firearms by banning them outside the home.\nWATCH: The Supreme Court case that could change America's gun laws\nCan't see the video? Watch it here.\nImportantly, the decision, written by Justice Clarence Thomas, also said that a state law, in order to survive scrutiny, had to have a \"historical analogue,\" dating back to the founding.\nAt the Supreme Court on Wednesday, lawyer Peter Patterson will argue just how usual weapons like the AR-15 are. Therefore, he argues, the Second Amendment's right to bear arms \"takes certain policy choices off the table for states.\"\n\"What the court has repeatedly held in this context is that this is a national standard,\" Patterson says, adding that \"even if the case could be made that these rifles were not in common use at one time, they unquestionably are today and so they cannot be banned today.\"\nFormer Solicitor General Donald Verrilli Jr. disagrees. He asserts that what Justice Scalia was \"trying to get at is the idea that if a weapon is unusually dangerous, then it is subject to regulation.\"\nIndeed, Verrilli cites several reasons why AR-15-style weapons are particularly lethal compared to the hunting rifles used at the time of the founding. He points out that when the Second Amendment was ratified in 1791, rifles could fire perhaps two or three bullets in rapid succession – nothing like the 100 bullets that semi-automatic weapons can fire now in a single minute.\n\"[The AR-15] is a military weapon that has just been downgraded a little bit,\" Verrilli observes. \"But in all other respects, it's as lethal as the M16 rifle that our … infantry men and women are equipped with.\"\nReferring to what the founders intended, he adds, \"I think the history is very illuminating. … The weapons that people had in their homes for self defense or for hunting were generally not suitable for military service.\"\nFor that reason, Verrilli says, Congress early on ordered able-bodied men to keep in their possession muskets that were in fact suitable for military service.\nAscertaining what the Founders meant turns out to be more difficult than the Supreme Court's self-described \"originalists\" claim. Justice Scalia, in his 2008 opinion, cited the writings of William Blackstone, a highly influential British legal scholar in the 1700s. But Scalia's opinion inaccurately quoted Blackstone as saying that a weapon may be regulated if it is \"dangerous and unusual\" when in fact the Blackstone passage says \"dangerous or unusual.\"\nAlthough scholars note that Blackstone on other occasions used the term \"dangerous or unusual,\" Scalia's misstep raises questions about what history actually says in regard to the Second Amendment. Must weapons subject to regulation be unusual, dangerous, or both?\nSecond Amendment advocate Patterson says that while Scalia's mistake is relevant to determining the historical meaning of the Second Amendment, it's \"ultimately irrelevant to the outcome of the case\" because modern gun usage is so widespread that it allows for weapons like the AR-15.\nPerhaps even more important, though, is what, if any power, do states have to make their own judgments about weapons? Verrilli maintains that if state bans are struck down, it would encourage a kind of arms race in which manufacturers would try to saturate the market before legislators could act.\n\"If a weapons manufacturer can produce and get into circulation lots and lots of super dangerous weapons before governments decide that they need to be regulated, then the government's power to regulate is taken away,\" Verrilli asserts.\nBut Erich Pratt, senior vice president of Gun Owners of America, sees AR-15s as \"fantastic firearms for self-defense.\"\nPointing to the Los Angeles riots in 1992, Pratt recounts how Korean store owners \"used AR-15 styled firearms on top of their stores. They protected themselves and their stores remained standing while everything around them burned to the ground.\"\nSo, what would he say to the parents at Sandy Hook Elementary school in Newtown, Conn.? That's where 20 first graders and six teachers were murdered by a man with an AR-15 style weapon.\n\"I lost a child in drowning. I share that same grief that they do now,\" replies Pratt. \"The one thing I haven't done is gone on a crusade to … ban [swimming] pools because my child died. I recognize there is a good use for pools and people use them safely all the time.\"\nAs for the history of guns at the founding, Pratt maintains that there were guns that could \"fire at a rate of 120 rounds a minute.\"\nBut the gun that he points to as an example, in fact, looks more like something akin to a field weapon in wartime.\nThe larger point, Pratt observes, is that the Second Amendment, much like the First Amendment, guarantees an important right under the Constitution. \"The First Amendment doesn't just protect quill pens and parchment paper,\" he says. \"It protects what we're doing now with cameras and microphones. It protects future evolving technology. So, clearly the Second Amendment would protect weapons that a soldier would use.\"\nThe facts about guns are often difficult to determine. Pratt, for instance, maintains that \"where guns are restricted [that's where] we have the greatest dangers. That's gun-free zones … like [in] California.\"\nBut Janet Carter, litigation director for Everytown for Gun Safety, counters that Pratt is playing fast and loose with the numbers. The question, she says, is the per capita rate of gun violence in California, the most populous state in the country. And when you run the numbers that way, California is among the states that have lowest gun death rates in the country, according to the Pew Research Center.\nCarter notes that this week's case is not just about all types of guns. It is about \"a particularly dangerous weapon,\" and the power of state and local governments \"to keep this decision in the hands of the public. What the gun lobby is asking the Supreme Court to do,\" she contends, \"is to take the decision out of the democratic process.\"\nA decision in the case is expected by summer.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}
