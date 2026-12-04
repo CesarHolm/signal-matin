@@ -1,0 +1,64 @@
+{
+ "id": "syn-a44",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a44.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : franceinfo\nRubrique : France\nDate du flux : 03/12/2026\nAuteur : Franceinfo Avec Afp\nTitre d'origine : Emmanuel Macron annonce trois nouveaux projets de petits réacteurs nucléaires innovants\n\nARTICLE :\nSOURCE 1 (franceinfo) :\nEmmanuel Macron annonce trois nouveaux projets de petits réacteurs nucléaires innovants\nLe chef de l'Etat a parallèlement confirmé qu'il annoncerait mardi huit nouveaux grands réacteurs nucléaires EPR, après les six lancés en 2022.\nEmmanuel Macron a annoncé, jeudi 3 décembre, \"trois nouveaux projets\" de petits réacteurs nucléaires modulaires (SMR) qui s'ajoutent aux deux déjà validés dans le cadre du programme d'investissement public France 2030. En mars, le chef de l'Etat avait annoncé le passage \"en phase 2\" de l'appel à projets de deux initiatives, Calognea et Jimmy. \"Je peux vous dire aujourd'hui qu'il y a trois nouveaux projets qui passent en phase 2, Otrera, Blue Capsule et NUWARD\", a-t-il déclaré lors d'une réception. \"C'est une formidable accélération parce que c'est en effet ce nouveau nucléaire\" qui \"vient compléter aussi ce qu'on a su relancer ces dernières années\", a-t-il estimé.\nIl a parallèlement confirmé qu'il annoncerait mardi huit nouveaux grands réacteurs nucléaires EPR, après les six lancés en 2022. Le grand programme d'investissements voulu par Emmanuel Macron pour refaire de la France \"une grande nation d'innovation\" a été annoncé à l'automne 2021. Au total, le plan était doté de 54 milliards d'euros pour développer la compétitivité industrielle et les technologies d'avenir, ou encore œuvrer à la décarbonation de l'économie.\n- Les députés adoptent à l'unanimité un texte pour mieux indemniser les dégâts causés par la sécheresse sur les maisons\n- \n        \nvidéo \"Les Écologistes veulent instaurer le congé climatique\n- \n        \naudio: Info franceinfo Après France 2030, Emmanuel Macron veut lancer France 2050\n- \n        \n: Reportage \"La coupe rase devrait être l'exception\" : une proposition de loi veut limiter au maximum cette pratique dans les forêts françaises\n- Emmanuel Macron va annoncer \"dans quelques jours\" la construction de huit nouveaux réacteurs nucléaires en France\n\nSOURCE 2 (franceinfo) :\nEmmanuel Macron annonce trois nouveaux projets de petits réacteurs nucléaires innovants\nLe chef de l'Etat a parallèlement confirmé qu'il annoncerait mardi huit nouveaux grands réacteurs nucléaires EPR, après les six lancés en 2022.\nEmmanuel Macron a annoncé, jeudi 3 décembre, \"trois nouveaux projets\" de petits réacteurs nucléaires modulaires (SMR) qui s'ajoutent aux deux déjà validés dans le cadre du programme d'investissement public France 2030. En mars, le chef de l'Etat avait annoncé le passage \"en phase 2\" de l'appel à projets de deux initiatives, Calognea et Jimmy. \"Je peux vous dire aujourd'hui qu'il y a trois nouveaux projets qui passent en phase 2, Otrera, Blue Capsule et NUWARD\", a-t-il déclaré lors d'une réception. \"C'est une formidable accélération parce que c'est en effet ce nouveau nucléaire\" qui \"vient compléter aussi ce qu'on a su relancer ces dernières années\", a-t-il estimé.\nIl a parallèlement confirmé qu'il annoncerait mardi huit nouveaux grands réacteurs nucléaires EPR, après les six lancés en 2022. Le grand programme d'investissements voulu par Emmanuel Macron pour refaire de la France \"une grande nation d'innovation\" a été annoncé à l'automne 2021. Au total, le plan était doté de 54 milliards d'euros pour développer la compétitivité industrielle et les technologies d'avenir, ou encore œuvrer à la décarbonation de l'économie.\n- Les députés adoptent à l'unanimité un texte pour mieux indemniser les dégâts causés par la sécheresse sur les maisons\n- \n        \nvidéo \"Les Écologistes veulent instaurer le congé climatique\n- \n        \naudio: Info franceinfo Après France 2030, Emmanuel Macron veut lancer France 2050\n- \n        \n: Reportage \"La coupe rase devrait être l'exception\" : une proposition de loi veut limiter au maximum cette pratique dans les forêts françaises\n- Emmanuel Macron va annoncer \"dans quelques jours\" la construction de huit nouveaux réacteurs nucléaires en France\n\nSOURCE 3 (CNews) :\nEmmanuel Macron a annoncé, ce jeudi 3 décembre, «trois nouveaux projets» de petits réacteurs nucléaires modulaires (SMR), qui s'ajoutent aux deux déjà validés dans le cadre du programme d'investissement public France 2030, dont il a marqué en pompe à l'Elysée le cinquième anniversaire.\nUne décision majeure pour l'avenir énergétique français. Abandon du nucléaire, retour aux ressources fossiles, investissements dans les options renouvelables... A l'heure de la campagne présidentielle 2027, les débats autour du futur énergétique du pays vont bon train. De son côté, Emmanuel Macron a décidé de lancer «trois nouveaux projets» de petits réacteurs nucléaires modulaires (SMR).\nEn mars, le chef de l'Etat avait annoncé le passage «en phase 2» de l'appel à projets de deux initiatives, Calognea et Jimmy. «Je peux vous dire aujourd'hui qu'il y a trois nouveaux projets qui passent en phase 2, Otrera, Blue Capsule et NUWARD», a-t-il déclaré lors d'une réception du comité France 2050, créé afin d'identifier les technologies stratégiques pour préserver la souveraineté de la France et de préparer la suite de France 2030.\n«C'est une formidable accélération parce que c'est en effet ce nouveau nucléaire» qui «vient compléter aussi ce qu'on a su relancer ces dernières années», a-t-il estimé. Il a parallèlement confirmé qu'il annoncerait mardi huit nouveaux grands réacteurs nucléaires EPR, après les six lancés en 2022.\nLe grand programme d'investissements voulu par Emmanuel Macron pour refaire de la France «une grande nation d'innovation» a été annoncé à l'automne 2021. Au total, le plan était doté de 54 milliards d'euros pour développer la compétitivité industrielle et les technologies d'avenir, ou encore œuvrer à la décarbonation de l'économie.\n\nSOURCE 4 (Europe 1) :\nEmmanuel Macron a annoncé jeudi la sélection de trois nouveaux projets de petits réacteurs nucléaires modulaires (SMR) dans le cadre du plan France 2030. Une annonce faite à l'occasion du cinquième anniversaire de ce programme d'investissement, alors que le chef de l'État doit également présenter mardi huit nouveaux réacteurs EPR.\nEmmanuel Macron a annoncé jeudi « trois nouveaux projets » de petits réacteurs nucléaires modulaires (SMR), qui viennent s'ajouter aux deux déjà retenus dans le cadre du programme d'investissement public France 2030, dont il a célébré en grande pompe à l'Élysée le cinquième anniversaire.\nEn mars, le chef de l'État avait annoncé le passage « en phase 2 » de deux projets, Calogena et Jimmy. « Je peux vous dire aujourd'hui qu'il y a trois nouveaux projets qui passent en phase 2 : Otrera, Blue Capsule et NUWARD », a-t-il déclaré lors d'une réception.\n« Une grande nation d'innovation »\n« C'est une formidable accélération parce que c'est en effet ce nouveau nucléaire » qui « vient compléter aussi ce qu'on a su relancer ces dernières années », a-t-il estimé. Il a parallèlement confirmé qu'il annoncerait mardi huit nouveaux grands réacteurs nucléaires de type EPR, après les six lancés en 2022.\nLe grand programme d'investissements voulu par Emmanuel Macron pour faire de la France « une grande nation d'innovation » a été annoncé à l'automne 2021. Au total, le plan était doté de 54 milliards d'euros pour développer la compétitivité industrielle et les technologies d'avenir, mais aussi œuvrer à la décarbonation de l'économie.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

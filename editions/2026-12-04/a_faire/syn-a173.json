@@ -1,0 +1,64 @@
+{
+ "id": "syn-a173",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a173.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : The Conversation\nRubrique : Idées\nDate du flux : 03/12/2026\nAuteur : Sylvain Bernard; Valentine Megevand\nTitre d'origine : Bennu asteroid samples reveal some of life’s essential chemistry, without life\n\nARTICLE :\nSOURCE 1 (The Conversation) :\nEvery living cell on Earth depends on compounds called phosphoesters – organic molecules that contain carbon–oxygen–phosphorus (C–O–P) bonds. These bonds are found in the molecules that store genetic information; in ATP, the energy transfer molecule and in lipids which make up the core layer of cell membranes.\nIn a study published in Nature this week, Yuta Hirakawa and her colleagues detected two phosphoesters in rubble samples from asteroid Bennu that NASA’s OSIRIS-Rex probe brought back down to Earth on completing its mission in 2023.\nEven though the quantities are tiny: nanograms (billionth of a gram) per gram of rock, it is the first time that molecules such as these have been identified in a natural substance in the absence of life forms!\nWhy is it such a big deal?\nIn various scenarios for how life began on Earth, like the RNA world hypothesis where phosphodiester bonds are the backbone of RNA strands, which came before DNA and proteins, phosphoesters must be abiotically formed before life can exist.\nBut on early Earth, phosphorus, one of the key elements in modern biochemistry was primarily available in phosphate form in a compound that was barely soluble or reactive, making it trickier to form phosphoesters from phosphorus in this form, particularly given that water tends not to favour the geochemical reactions which create the carbon–oxygen–phosphorus bonds that are essential for life (as we know it) to exist.\nAll in all, until now we had only managed to produce lab-based phosphoesters without the help of living organisms, with other sources of phosphorus or under very specific conditions.\nFinding phosphoesters on Bennu thus provides the first evidence we have of abiotic processes (such as phosphorylation)‘s ability to forge these linkages in nature.\nThis discovery was made possible thanks to the exceptionally well-preserved condition of the samples, which have been shielded from the Earth’s atmosphere since they were collected. To ensure molecules had not formed during the analyses, the authors carried out rigorous sample-return control experiments.\nHow did these molecules form? Phosphoesters break down in water, even at low temperatures. But water has been circulating for millions of years on Bennu’s parent body (the larger asteroid from which it originates). The phosphoesters were thus formed at a much later date after the evaporation of phosphate, methanol and ethanol-rich fluids. By removing water, evaporation would have both promoted the reaction and limited the destruction of the molecules formed.\nBased on this scenario, among the grains brought back from Bennu that the authors studied, the grain with the highest phosphoester content was also the one with the highest mineral content resulting from evaporation.\nThe authors also confirmed that laboratory experiments support the dehydration-driven formation process for producing methyl phosphates, i.e. phosphoesters in which a methyl group (-CH3) is bonded to the phosphate by an oxygen atom (C–O–P bond), by heating a concentrated solution of phosphate, methanol, and urea.\nWhere do we go from here?\nThe authors’ investigations show that the mechanism they invoke is plausible. But they neither prove whether it really happened on Bennu, nor if it is the only possible scenario.\nMany questions are yet to be answered. Why were only the simplest phosphoesters detected? Why does their abundance vary from one grain to another? What role do minerals play at micrometre fraction level? But also, what role does nitrogen play in and among?\nThe authors showed that urea, a nitrogenous compound, increases methyl phosphate production, possibly by forming a more reactive compound with phosphate. However, nitrogen’s asteroid chemistry is also rich and diverse: other nitrogen compounds, found in asteroid samples, could therefore be a source of a wealth of interesting leads for better understanding nitrogen’s role in phosphoester bond formation.\nIf the evaporation of saltwater on a small asteroid could forge bonds that are essential for life to exist, comparable chemistry could occur elsewhere. This could have been be the case on early Earth for example in alkaline lakes rich in sodium and carbonates.\nNevertheless, asteroids most definitely remain the best starting point for studying phosphoester bond formation, since it is the only context where they have been observed in nature.\nWe must now continue to map the chemical pathways that may have led to life’s first building blocks. This can be done by continuing to accurately analyse return-samples from asteroids, and by continuing to carry out lab-based experiments to simulate the processes that may have occurred on these small celestial bodies.\nThe Research brief is a short take on interesting academic work.\n\nSOURCE 2 (Digg) :\nResearchers report finding trace phosphoesters in samples from asteroid Bennu, providing evidence that chemical bonds essential to living cells can form without biology. Source Source\nThe discovery, published in Nature, was announced on December 2 by a team led by Yuta Hirakawa of the Japan Agency for Marine-Earth Science and Technology, according to Sky & Telescope. NASA’s OSIRIS-REx mission returned the Bennu material to Earth in 2023. Source Source\nPhosphoesters contain a carbon atom connected to phosphorus through oxygen: C–O–P. These linkages occur in DNA and RNA, the energy-carrying molecule ATP, and lipids that form cell membranes. Finding simple phosphoesters is not the same as finding those complex biological molecules. Source Source\nWater makes this awkward\nOn early Earth, phosphorus was mostly available as phosphate, a relatively insoluble and unreactive source. Water also disfavors the reaction that creates phosphoester bonds and can break the resulting compounds down. Essential to life, awkward for this particular bit of chemistry. Source\nThe researchers propose that the Bennu compounds formed late in the history of water activity inside its parent body, the larger asteroid from which Bennu originated. As water evaporated, it could have concentrated phosphate and simple alcohols, encouraging phosphoester formation while reducing the water available to destroy the products. Source\nThe Conversation reports that the grain richest in phosphoesters was also richest in minerals left by evaporation. The researchers also produced methyl phosphate, a simple phosphoester, by heating a concentrated solution containing phosphate, methanol and urea. Source\nThat experiment makes the proposed route plausible. It does not establish that this was what happened on Bennu’s parent body, or that it was the only route available. A successful lab reaction is not a recording of an asteroid’s past. Source\nA carefully preserved clue\nPreservation helped make the detection possible. The Conversation reports that the samples were kept isolated from Earth’s atmosphere and that the researchers ran controls to check whether the molecules could have formed during analysis. Sky & Telescope describes their delivery in a hermetically sealed canister. Source Source\nResearchers haven’t yet established why phosphoester abundance varies between grains or what role surrounding minerals played. Source",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "id": "syn-a52",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a52.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : Public Sénat\nRubrique : France\nDate du flux : 04/12/2026\nAuteur : François Vignal\nTitre d'origine : Budget : la majorité sénatoriale vote une coupe de 400 millions d’euros dans l’aide médicale d’Etat, devenue « totem politique »\n\nARTICLE :\nLes sénateurs ont adopté l’objectif national de dépenses d’assurance maladie, dans le projet de loi de financement de la Sécurité sociale pour 2027. Il ressort de leurs débats à 277,9 milliards d’euros, un niveau quasiment stable à la copie initiale. La droite dénonce un manque de réformes structurelles dans le projet de loi, et la gauche un sous-financement.\nBudget : la majorité sénatoriale vote une coupe de 400 millions d’euros dans l’aide médicale d’Etat, devenue « totem politique »\nAnnée après année, les débats autour de l’aide médicale d’Etat (AME) se ressemblent au Sénat. Dans le cadre de l’examen du projet de loi de finances (PLF) 2027, la majorité sénatoriale a de nouveau coupé dans les crédits de l’AME, avec le soutien du RN, qui dispose maintenant d’un groupe à la Haute assemblée.\nSelon l’année, le niveau de baisse a varié : 350 millions d’euros dans le budget 2023, 410 millions d’euros dans le budget 2024, 200 millions dans le PLF 2025, puis de nouveau 200 millions pour les crédits de 2026. Pour le cru 2027, la coupe est cette fois de 400 millions d’euros. « L’AME est devenue au Sénat, au fil des années et des budgets, un totem politique », a résumé Lafaele Tukumuli, sénateur RDPI de Wallis-et-Futuna, qui s’est opposé à ces réductions budgétaires.\n« Cette budgétisation est insincère »\nDes crédits de l’AME, qui font partie de la mission santé du PLF. Cette dernière baisse de 6,3 %, passant de 1,89 milliard d’euros à 1,77 milliard d’euros en 2027. « L’aide médicale d’Etat, qui représente 68 % des crédits de la mission, reste profondément sous budgétée », a pointé du doigt le sénateur UDI de l’Essonne, Vincent Delahaye, rapporteur spécial de la mission.\n« Pour la troisième année consécutive, les crédits de l’AME sont reconduits à 1,2 milliard d’euros. Pourtant, les dépenses réelles ont atteint 1,46 milliard d’euros en 2025, soit 21 % de plus que les crédits votés », souligne le sénateur du groupe centriste, et « en 2027, la direction de la Sécurité sociale prévoit 1,56 milliard de dépenses pour la seule AME de droit commun ». Pour Vincent Delahaye, « cette budgétisation est insincère ». Conséquence : « L’Etat s’endette auprès de la Sécu ». Une dette qui était « quasi nulle en 2022, et qui devrait dépasser le milliard d’euros fin 2027 », dénonce le sénateur UDI.\nDéfendant la version gouvernementale du texte, la ministre de la Santé, Stéphanie Rist, a rappelé les « trois raisons d’être de l’AME : l’humanité, une raison économique, […] car tout ce qui ne sera pas soigné avant les urgences coûtera plus cher, et une raison de santé publique, pour limiter les infections contagieuses, comme la tuberculose ».\n« Une politique qui est en dérive complète »\nMais pour la majorité sénatoriale, il faut limiter le dispositif. « Notre groupe LR propose même d’aller plus loin, en remplaçant l’AME par une aide médicale d’urgence, recentrée sur les soins urgents », a défendu Marie-Do Aeschlimann, sénatrice LR des Hauts-de-Seine, qui explique qu’« il ne s’agit pas de remettre en cause l’accès aux soins, […] mais d’encadrer le dispositif » sur le plan financier.\n« Nous demandons à nos concitoyens de faire des efforts. […] Ils doivent être faits par tout le monde », insiste la sénatrice LR, pointant « une politique qui est en dérive complète ».\n« Accord préalable de l’Assurance maladie pour les soins programmés non urgent »\nLe rapporteur a donc fait adopter deux amendements : l’un – déposé également par le candidat des LR à la présidentielle, Bruno Retailleau, avec les sénateurs de son groupe – qui « minore de 400 millions d’euros les crédits de l’AME et qui invite le gouvernement à réformer le panier de soin, selon le modèle allemand », explique Vincent Delahaye. Une mesure couplée à un autre amendement, qui prévoit d’étendre « l’accord préalable de l’Assurance maladie pour les soins programmés non urgent, à tous les bénéficiaires de l’AME, et pas seulement ceux inscrits depuis moins de 9 mois », comme le prévoit la loi actuellement.\nPour le groupe UNT (RN et UDR), le sénateur UDR des Alpes-Maritimes, Laurent Castillo, a lui aussi proposé la suppression de l’AME, remplacée par une aide médicale d’urgence « recentrée sur l’essentiel », en ramenant les crédits à seulement 110 millions d’euros, pour 1,1 milliard d’euros d’économies. Mais Laurent Castillo a finalement modifié son amendement « pour le rendre conforme avec celui de Monsieur Retailleau », mais aussi celui du rapporteur, permettant son adoption.\n« Droite et extrême droite, je crois que vous vous ralliez sur ce point »\n« Droite et extrême droite, je crois que vous vous ralliez sur ce point », a pointé la sénatrice socialiste, Annie Le Houérou, estimant que « les questions de santé ne peuvent pas être une variable budgétaire ».\nUne gauche qui a tenté, en vain, de s’opposer à cette « vieille lubie de la droite sénatoriale », a raillé le président PS de la commission des finances, Thierry Cozic. « Année après année, on a droit aux éternels débats sur l’appel d’air, que ça entretient les flux migratoires, etc », a regretté le sénateur Place Publique, Bernard Jomier, qui a rappelé que « l’AME est un dispositif de santé, qui a vocation à être géré par le monde de la santé ». Le sénateur du groupe écologiste a d’ailleurs plaidé pour son intégration au budget de la Sécu, plutôt qu’au PLF. « Les microbes n’ont pas de papier. Et on ne trie pas les êtres humains face à la souffrance », a renchéri le sénateur LFI, Gabriel Amard.\nExpérimentation de la carte vitale biométrique\nA noter que la Haute assemblée a aussi adopté un amendement porté notamment par les sénateurs d’extrême droite, qui prévoit 20 millions d’euros pour expérimenter la carte vitale biométrique, afin de mieux sécuriser l’identification des assurés et renforcer la lutte contre la fraude.\nLa gauche n’a en revanche pas été suivie pour tenter de revenir sur la baisse, de 215 à 105 millions d’euros, des crédits destinés à aider les régions à financer la formation dans les écoles d’infirmiers.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

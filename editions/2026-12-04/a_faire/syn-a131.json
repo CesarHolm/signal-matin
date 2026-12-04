@@ -1,0 +1,64 @@
+{
+ "id": "syn-a131",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a131.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : Covington Inside Privacy\nRubrique : RGPD et IA\nDate du flux : 03/12/2026\nAuteur : Virginie de France; Anna Sophia Oberschelp de Meneses\nTitre d'origine : EDPB Makes Automated Decision-Making in Recruitment a 2027 Enforcement Priority\n\nARTICLE :\nThe European Data Protection Board (“EDPB”) has selected automated decision-making (“ADM”) in recruitment as the focus of its 2027 Coordinated Enforcement Framework (“CEF”) action. The initiative will in particular examine compliance with Article 22 of the General Data Protection Regulation (“GDPR”), which governs decisions based solely on automated processing, including profiling, that produce legal or similarly significant effects on individuals.\nFor organisations, the practical significance is that a CEF action is not simply an EDPB policy or guidance exercise. It can lead to direct scrutiny by participating national authorities, including formal investigations.\nWhat Is the EDPB’s Coordinated Enforcement Framework?\nThe CEF is an EDPB mechanism designed to facilitate coordinated enforcement by European data protection authorities on a common priority topic.\nEach year, EDPB members select a topic, and participating national authorities carry out coordinated activities using a common methodology. Depending on their national procedures, national authorities may conduct fact-finding exercises, initiate new investigations, or follow up on existing ones. The results of these national actions are then consolidated into an EDPB report setting out common findings and recommendations.\nWhy Automated Recruitment?\nAutomated tools are increasingly capable of influencing different stages of recruitment, from screening applications and shortlisting candidates to scoring or ranking individuals. Depending on how a particular tool is deployed, those processes can raise questions under Article 22 GDPR.\nArticle 22 GDPR addresses decisions that are (i) based solely on automated processing, including profiling, and (ii) produce legal effects concerning an individual or similarly significantly affect that individual. The GDPR expressly identifies e-recruiting practices without human intervention as examples of decisions that may significantly affect individuals.\nA key issue for employers will therefore be determining whether an automated recruitment tool merely assists a recruiter or, in practice, determines the outcome. The existence of a human somewhere in the process does not necessarily resolve the issue, as the EDPB’s guidance on ADM distinguishes genuine human involvement from situations in which a person effectively follows the recommendation generated by the system without meaningful assessment of the underlying decision.\nThe 2027 action is therefore likely to put the design and operation of recruitment workflows, rather than simply the labels attached to particular technologies, under the spotlight.\nWhat GDPR Requirements Are Likely to Be Relevant?\nAlthough Article 22 is expected to be central to the exercise, automated recruitment engages a broader set of GDPR requirements.\n- Identifying whether Article 22 applies\nArticle 22(1) applies where a decision is based solely on automated processing and produces legal or similarly significant effects on an individual. Where these conditions are met, such decision-making is generally prohibited unless one of the exceptions under Article 22(2) applies, namely where the decision is necessary for entering into or performing a contract, authorised by EU or Member State law, or based on the individual’s explicit consent.\nWhere contractual necessity or explicit consent is relied upon, Article 22(3) requires appropriate safeguards, including at least the right to obtain human intervention, express a point of view and contest the decision.\n- Transparency about automated decision-making\nWhere Article 22 applies, Articles 13 and 14 GDPR require individuals to receive information about the existence of ADM falling within Article 22, together with meaningful information about the logic involved and the significance and envisaged consequences of the processing. Similar information may also have to be provided when an individual exercises the right of access under Article 15.\n- Data protection impact assessments\nAutomated recruitment systems may also trigger the requirement to carry out a data protection impact assessment (“DPIA”) under Article 35 GDPR. Article 35 specifically identifies systematic and extensive evaluation of personal aspects based on automated processing, including profiling, where decisions produce legal or similarly significant effects, as processing requiring a DPIA.\n- Fairness and data quality\nAutomated recruitment may also raise wider questions under the GDPR principles in Article 5, including lawfulness, fairness, transparency, data minimisation and accuracy. These issues may be particularly important where tools infer characteristics about applicants, rely on proxy variables, or use data obtained from third-party sources.\nWhat Should Organisations Do Now?\nThe precise scope and methodology of the 2027 exercise have yet to emerge. Under the CEF process, participating authorities typically work on the basis of a common methodology, which may include a questionnaire or audit guide. Individual authorities retain discretion over the organisations and stakeholders they approach.\nEmployers and other organisations using automated recruitment systems may therefore wish to use the lead time to:\n- Map automated recruitment tools and workflows and identify where candidate data are used to generate scores, rankings, recommendations or decisions.\n- Assess the role of human reviewers, including whether their involvement is sufficiently substantive to mean that a decision is not based “solely” on automated processing.\n- Review applicant-facing privacy information against Articles 13, 14 and 15 GDPR, including explanations of relevant ADM.\n* * *\nCovington’s Data Privacy and Cybersecurity team regularly advises companies on their most challenging data protection and compliance issues in the EU, UK and other key markets. If you have any questions about the topics discussed in this article, please do not hesitate to contact us.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

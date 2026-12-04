@@ -1,0 +1,64 @@
+{
+ "id": "syn-a3",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a3.json",
+ "limite_caracteres": 3808,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 3808 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : ActuIA\nRubrique : IA\nDate du flux : 03/12/2026\nAuteur : Stephane Nachez\nTitre d'origine : Les industriels européens sont invités à financer la conception de leurs propres puces d'IA\n\nARTICLE :\nUn constructeur européen qui achète ses puces sur catalogue s'enferme dans l'architecture d'un fournisseur étranger et perd la main sur la feuille de route de ses produits. Le rapport que Jim Hagemann Snabe, envoyé spécial de la Commission européenne pour l'IA industrielle, a rendu public le 30 novembre fait ce constat et propose d'y répondre par une maison européenne de conception de puces, financée d'abord par les industriels, qui mettraient aussi leurs commandes en commun. Le 2 décembre, à l'Élysée, le sommet des Tech Creators l'a reprise à son compte. Les huit groupes qui y ont signé une déclaration commune, dont BMW, Airbus et Siemens, n'ont donné aucun chiffre de financement.\nHuit groupes signent une déclaration sans montant\nEmmanuel Macron et le Premier ministre néerlandais Rob Jetten ont réuni au sommet les patrons d'Airbus, ASML, BMW, Ericsson, Mistral AI, Nokia, SAP et Siemens, en présence d'Ursula von der Leyen. BMW, Siemens, Airbus et ASML créeront de grands centres de conception de puces pour l'automobile, l'aéronautique et la robotique, d'après la répartition donnée par l'Élysée et rapportée par l'AFP. Mistral AI et ASML développeront une capacité de calcul européenne. Airbus et Mistral AI appliqueront l'IA à la conception et à la certification des futurs avions, et BMW, Mistral AI et Siemens développeront des modèles pour la conception et les essais des véhicules.\nL'Élysée estime que ces projets pourraient apporter jusqu'à 150 milliards d'euros de PIB européen supplémentaire par an à l'horizon 2030-2035. La déclaration des huit, selon Reuters, donne peu de détails et aucun chiffre de financement. « Nous avons eu beaucoup de rapports, beaucoup de discours. Il est temps de passer aux actes », a déclaré Christophe Fouquet, directeur général d'ASML.\nLe rapport Snabe demande aux industriels de payer leur maison de conception\nLe sommet a repris à son compte la maison européenne de conception de puces que recommande le rapport Snabe. Elle viserait l'IA physique, celle qui fait rouler, voler ou bouger des machines. « Aucune entreprise ne peut justifier seule le coût de la conception de puces avancées, les volumes sont trop faibles », écrit l'auteur. Mettre en commun les commandes des constructeurs automobiles, de l'aéronautique, de la défense et de la robotique rendrait la maison de conception économiquement viable dès le départ.\nL'industrie mènerait le financement. Des co-investisseurs n'y prendraient que des participations minoritaires, avec d'éventuelles subventions de l'Union ou des États. L'alliance des industriels doit se former d'ici janvier 2027, dans un mois, puis chiffrer ses engagements financiers et ses promesses d'achat au deuxième trimestre 2027. La maison de conception devrait livrer ses premières puces conçues en Europe au deuxième trimestre 2028. Elles viseraient les calculateurs des voitures dont les fonctions dépendent du logiciel, et les robots et systèmes autonomes qui font tourner leurs modèles d'IA à bord. Le rapport ne vaut pas position officielle de la Commission.\nLa préférence européenne viserait aussi les achats privés\nDans sa déclaration, Emmanuel Macron veut « travailler sur les marchés publics et privés reposant sur une claire préférence européenne ». Il réclame aussi la protection des données sensibles et de la continuité des services essentiels, ainsi qu'une « immunité contre les lois extraterritoriales ». Aucune de ces mesures n'est rédigée. Le rapport Snabe recommande que les achats publics d'accélérateurs d'IA, les puces qui font tourner les modèles dans les centres de calcul, imposent une part minimale de puces conçues dans l'Union, sans en fixer le niveau.\nCôté calcul, l'objectif du rapport est de faire passer l'Europe de moins de 5 % à au moins 15 % de la puissance de calcul mondiale consacrée à l'IA d'ici 2030. Le président parle seulement du « plus grand nombre possible de gigawatts avant 2030 ».\nLa mise en commun des achats ferait dépendre BMW, Airbus et Siemens d'un fournisseur commun\nLa déclaration des huit aligne des promesses de débouchés plus que des dépenses. Les 150 milliards d'euros désignent un gain de PIB espéré par l'Élysée. La mise en commun des achats est la partie la plus concrète du projet, et la plus difficile, car elle suppose que BMW, Airbus et Siemens acceptent de dépendre d'un fournisseur qu'ils auront créé ensemble plutôt que de leurs fournisseurs actuels.\nLes membres de la coalition ont commencé à se coordonner en février 2025 et ont publié en mai 2026 une tribune commune pour des règles européennes de l'IA plus simples. Cette fois, ils ont signé des projets. Jim Hagemann Snabe, dont le rapport leur demande de payer la maison de conception, préside le conseil de surveillance de Siemens et a codirigé SAP.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}
