@@ -1,0 +1,64 @@
+{
+ "id": "syn-a54",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a54.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : Public Sénat\nRubrique : France\nDate du flux : 04/12/2026\nAuteur : François Vignal\nTitre d'origine : Handicap : pourquoi le rejet de la prolongation du cumul entre ASS et AAH, voté au Sénat, inquiète les personnes concernées\n\nARTICLE :\nVendredi soir, le Sénat a adopté les crédits du ministère de la Justice, rare ministère à bénéficier de crédits en hausse de 4 % par rapport à l’année dernière. La gauche a néanmoins dénoncé le manque de moyens alloués à l’aide juridictionnelle et à la mise en œuvre de la loi intégrale.\nHandicap : pourquoi le rejet de la prolongation du cumul entre ASS et AAH, voté au Sénat, inquiète les personnes concernées\nAu détour d’un amendement rejeté en quelques minutes, dans le cadre de l’examen du budget 2027 au Sénat, la vie de plusieurs milliers de personnes en situation de handicap a peut-être basculé. Lundi 30 novembre, le Sénat a rejeté un amendement du sénateur PRG de Seine-Saint-Denis, Ahmed Laouedj, qui visait à prolonger la possibilité de cumuler deux aides : l’allocation de solidarité spécifique (ASS) et de l’allocation aux adultes handicapés (AAH). Depuis, l’incompréhension et la colère des bénéficiaires, qui étaient déjà mobilisés, grandissent.\nUne décision qui date de fin 2016\nLa situation « concerne environ 15.000 personnes en situation de handicap, qui cumulent l’ASS et l’AAH. La loi de finances pour 2017 a supprimé ce cumul, tout en le maintenant pour 10 ans, au profit de ceux qui en bénéficiaient déjà. Et cette période s’achève le 31 décembre prochain », a expliqué la présidente du groupe RDSE Maryse Carrère, qui a défendu l’amendement de son collègue (voir au début de la vidéo). Autrement dit, ce cumul concerne les personnes dont les droits étaient déjà ouverts avant le 31 décembre 2016.\n« Cette période (de transition de 10 ans) s’achève le 31 décembre prochain. Au 1er janvier, ces personnes, souvent âgées de plus de 50 ans, perdraient jusqu’à 584 euros par mois, sans aucune compensation. La population concernée diminue chaque année, le coût d’une prolongation est donc limité et dégressif », soutient la sénatrice radicale de gauche des Hautes-Pyrénées, en défendant cet amendement déposé sur la mission travail et emploi du budget, dont les sénateurs termineront l’examen dimanche.\nL’amendement des sénateurs du groupe RDSE entendait créer un programme dédié, doté de 90 millions d’euros, destiné à financer la prolongation de ce cumul au-delà du 31 décembre 2026. Après le rejet du budget à l’Assemblée, c’était la dernière chance pour les personnes concernées. Reste un dernier espoir : que la majorité sénatoriale demande une seconde délibération, comme elle l’a fait sur la fiscalisation des affections de longue durée.\n« Il y a une situation de distorsion entre nouveaux et anciens », fait valoir le ministre Jean-Pierre Farandou\nPour l’heure, l’amendement a reçu un avis défavorable de la rapporteure, la sénatrice LR Marie-Claire Carrère-Gée. « Les bénéficiaires ont été prévenus qu’il pourrait continuer à cumuler l’AAH et l’ASS pendant 10 ans. Et voilà, ça se termine cette année. Par ailleurs, il faudrait changer la loi pour inverser ce choix, ce que le présent amendement ne permet pas », a fait valoir la sénatrice de Paris.\nMême avis défavorable du Ministre du Travail et des Solidarités, Jean-Pierre Farandou. « Il n’y a pas de surprise. C’est quelque chose qui a été décidé il y a 10 ans, en 2017. Ce n’était d’ailleurs pas la même majorité qui était en place (la décision date du quinquennat Hollande, ndlr) et ça a été assumé », fait remarquer le ministre, qui souligne que « depuis, les nouveaux n’ont pas droit au cumul. Il y a déjà une situation de distorsion entre nouveaux et anciens ». « Bien sûr, quand l’échéance arrive, elle arrive. Mais tout ça a été préparé, communiqué », soutient Jean-Pierre Farandou. Il insiste : « Il faut le faire pour égaliser une situation entre anciens et nouveaux, et rester conforme à une décision ancienne, assumée, qui a été débattue au Parlement et qui a été approuvée. Il faut maintenant la mettre en œuvre ».\n« Une bouée de sauvetage, qui nous permet de subvenir à nos besoins vitaux », alerte une pétition\nLe sujet mobilise, à commencer par les personnes concernées. La fin du cumul laissera « environ 15.000 d’entre nous, déjà vulnérables, dans une incertitude financière totale », écrit Jérémy Fernandez, dans une pétition publiée sur Change.org, mais aussi sur le site du Sénat et celui de l’Assemblée nationale. « Je suis une des nombreuses personnes touchées par cette décision. Pour beaucoup d’entre nous, le cumul de l’ASS et de l’AAH représente bien plus qu’une aide : c’est une bouée de sauvetage. Elle nous permet de subvenir à nos besoins vitaux, comme se loger, se soigner, et vivre de manière autonome », écrit-il, appelant « le gouvernement à reconsidérer cette décision et à assurer un maintien du niveau de vie pour les personnes les plus vulnérables de notre société », par « des solutions alternatives ».\n.\nAvec 15,6 milliards d’euros, les crédits de l’AAH en hausse de 5,1% en 2017, et « de près de 50% depuis 2018 »\nDepuis près de 10 ans, les crédits de l’allocation adulte handicapé (AAH) sont en forte hausse, selon le rapport de la commission des finances des sénateurs Arnaud Bazin (LR) et Pierre Barros (PCF), portant sur la mission « solidarité, insertion et égalité des chances », dont les crédits sont examinés en séance ce samedi 5 décembre. En 2027, ils sont globalement en hausse de 2,9% pour atteindre 32,2 milliards d’euros.\nCes crédits financent pour une bonne part les dépenses d’AAH, qui « ont augmenté de près de 50% depuis 2018 », selon le rapport. En 2027, « les crédits d’AAH progressent de 5,1 % », pour atteindre au total « 15,6 milliards d’euros ».\n« Cette progression s’explique surtout par la hausse du nombre de bénéficiaires », qui est de « + 30 % », « notamment de ceux de l’AAH-2, dont le taux d’incapacité est compris entre 50 % et 80 % », précise le rapport. Cette hausse, qui n’est que « partiellement expliquée », « tient en partie à une meilleure reconnaissance du handicap ». Les rapporteurs « jugent en revanche légitime que les MDPH (maisons départementales des personnes handicapées) rencontrent désormais les demandeurs de l’AAH-2, dont près de neuf demandes sur dix sont aujourd’hui évaluées sur dossier, et attendent le bilan de ces entretiens en juin 2027 ».\nL’association APF Handicap alerte également sur les conséquences de la fin du cumul. Le 18 novembre dernier, elle a écrit à Emmanuel Macron. « Il s’agit de demandeurs d’emploi de longue durée, âgés de plus de 50 ans, dont les parcours professionnels ont été durablement fragilisés par le handicap », souligne l’association. « Dès janvier prochain, ces personnes subiront une diminution immédiate et très significative de leurs ressources, sans qu’aucune mesure de compensation financière ne soit prévue », ajoute APF Handicap, qui alerte :\nAAH et ASS répondent à deux logiques différentes\nPour comprendre, il faut avoir en tête que l’AAH, versée par la Caf, a pour objectif de garantir un revenu minimal aux personnes en situation de handicap disposant de faibles ressources. Son attribution dépend notamment du taux d’incapacité et du niveau de revenus. Le montant maximal de l’AAH est de 1.041,59 euros par mois.\nL’ASS (allocation de solidarité spécifique) est quant à elle versée par France Travail. Elle concerne les demandeurs d’emploi bénéficiaires de l’aide au retour à l’emploi (ARE), qui sont en fin de droits. L’ASS peut prendre alors le relais, si la personne n’a pu recharger ses droits.\n« Le chiffre est plutôt d’environ 9.000 personnes », selon la ministre Camille Gaillard-Minier\nJusqu’ici, le gouvernement a maintenu sa ligne. Interrogée par le député communiste Yannick Monnet, lors des questions d’actualité au gouvernement, le 18 novembre, la ministre chargée de l’Autonomie et des Personnes handicapées, Camille Gaillard-Minier, a corrigé le chiffre de 15.000 personnes concernées. « Le chiffre est plutôt d’environ 9.000 personnes », soutient la ministre, qui souligne la volonté du gouvernement « de les accompagner », par « en courrier qui leur a d’ores et déjà été envoyé pour leur rappeler cette échéance ».\n« Seulement 9 000 personnes : raison de plus pour renoncer ! » lui a rétorqué le député PCF, qui souligne que « ces personnes ne sont ni de gauche ni de droite. Ne pas prendre de décision les fera basculer dans la pauvreté dès la rentrée de janvier 2027. C’est absolument inacceptable ».",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

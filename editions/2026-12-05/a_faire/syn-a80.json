@@ -1,0 +1,64 @@
+{
+ "id": "syn-a80",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a80.json",
+ "limite_caracteres": 3752,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 3752 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : Politico Europe\nRubrique : Europe\nDate du flux : 04/12/2026\nAuteur : Gerardo Fortuna\nTitre d'origine : EU to hold call with Witkoff and Kushner on Ukraine peace talks\n\nARTICLE :\nSOURCE 1 (Politico Europe) :\nSenior European officials will speak to U.S. envoys Steve Witkoff and Jared Kushner on Friday afternoon to discuss Ukraine peace negotiations and the country’s post-war reconstruction, according to two EU officials familiar with the plans.\nThe call is intended “to touch base, discuss the recent meetings and next steps,” said one of the officials, who were both granted anonymity to speak freely on the matter.\nThe EU will be represented by Björn Seibert, chief of staff to European Commission President Ursula von der Leyen, alongside von der Leyen’s diplomatic adviser Simon Mordue and European Council President António Costa’s diplomatic adviser Anna Maria Boura.\n\nSOURCE 2 (The Kyiv Independent) :\nA bipartisan group of 38 U.S. lawmakers called on President Donald Trump on Dec. 2 to remove his special envoy, Steve Witkoff, from negotiations to end Russia's war against Ukraine.\nIn a letter seen by the Kyiv Independent, the lawmakers raised concerns over what they described as Witkoff's repeated deference to the Kremlin, unresolved financial conflicts of interest, and the exclusion of career diplomats from the negotiations.\nThe call comes amid growing scrutiny of Witkoff's role in the peace talks. In October, he faced bipartisan criticism after describing Russian President Vladimir Putin as a \"humanitarian,\" despite Russia's continued attacks on Ukrainian cities and civilian infrastructure.\n\"American diplomacy is most effective when it is conducted by accountable officials who negotiate from strength and stand firmly with our partners,\" the letter reads. \"Witkoff's tenure has been defined by the opposite. Flattery, unilateral concessions, and back channel diplomacy conducted by the President's friends have produced no ceasefire and no peace.\"\n\"Mr. Witkoff should be replaced by a confirmed diplomat who can credibly represent the interests of the United States rather than his own.\"\nUkraine is entering its fifth winter since Russia launched its full-scale invasion, while diplomatic efforts have yet to secure a ceasefire.\nread also\nSo far, the main tangible results of negotiations have been prisoner-of-war exchanges, with Russian territorial demands remaining a central obstacle to a broader agreement.\nThe Kremlin has repeatedly rejected a ceasefire and demanded that Kyiv surrender parts of Donetsk and Luhansk oblasts that Russian forces have failed to capture militarily.\n\"The United States must never pressure Ukraine to surrender its territory or sovereignty, and no agreement should reward Russia for its aggression,\" the lawmakers wrote.\nThe letter outlines several demands for the Trump administration. The lawmakers called for Witkoff's replacement with a diplomat confirmed by the Senate and urged the administration to nominate a U.S. ambassador to Ukraine.\nThey also called on Witkoff to complete his divestment from business interests and recuse himself from matters involving his business partners. The administration, they said, should provide Congress with his ethics agreement and any related waivers.\nThe letter raised concerns about World Liberty Financial, a cryptocurrency venture Witkoff co-founded with members of Trump's family. The lawmakers said his financial disclosures indicated that he still held interests in the business despite his commitment to divest upon entering government.\nThe lawmakers further urged the White House to involve career experts from the State Department, the intelligence community, and the National Security Council fully in the talks.\nDemocratic Representatives Jim Costa and Bill Keating led the initiative, addressing the letter to Trump and Secretary of State Marco Rubio. It was signed by 37 Democrats and one Republican, Don Bacon of Nebraska.\nThe letter follows a closed-door Senate Foreign Relations Committee briefing on Dec. 1, during which Witkoff and fellow envoy Jared Kushner faced bipartisan criticism from lawmakers.\nThe nearly two-hour classified briefing was the envoys' first appearance before the committee to discuss efforts to end Russia's war against Ukraine.\nDespite the criticism, U.S. officials previously told the Kyiv Independent that Trump had no plans to replace his envoys. One official said Kushner and Witkoff would \"continue working tirelessly\" to reach a deal between Ukraine and Russia.\n\"Special Envoy Witkoff and Jared Kushner are doing incredible work mediating negotiations between Russia and Ukraine, including by facilitating two historic trilateral meetings,\" White House Deputy Press Secretary Anna Kelly told the Kyiv Independent.\n\"The president has full confidence in his team's ability to further discussions to end this conflict.\"",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

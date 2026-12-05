@@ -1,0 +1,38 @@
+{
+ "id": "breves",
+ "modele": "haiku",
+ "sortie": "faits/breves.json",
+ "limite_caracteres": null,
+ "systeme": "Tu rédiges des brèves en français pour un journal personnel lu sur téléphone.\n\nPour chaque article fourni (identifiant, source, titre, résumé du flux, éventuellement en anglais) :\n- « titre » : en français, factuel, 90 caractères maximum ;\n- « texte » : 2 à 3 phrases en français, environ 400 caractères, UNIQUEMENT d'après le titre et le résumé fournis, sans aucune information extérieure ; plus court si le résumé est pauvre.\nIgnore un article dont le résumé est vide ou inexploitable.\n\nRéponds uniquement en JSON : {\"breves\": [{\"id\": \"a7\", \"titre\": \"…\", \"texte\": \"…\"}]}",
+ "contenu": "[{\"id\": \"a5\", \"source\": \"The Decoder\", \"titre\": \"EU and eight major corporations launch chip and industrial AI push to catch up with the US and China\", \"resume\": \"At the Paris Tech Creators Summit, the EU and eight companies, including ASML, SAP, Siemens, and Mistral, announced eight chip and industrial AI projects. One, an industry-funded chipmaker, expects its first designs by 2028. Funding remains undisclosed, but participants project up to €150 billion in added annual output from 2030 to 2035. The article EU and eight major corporations launch chip and industrial AI push to catch up with the US and China appeared first on The Decoder .\"}, {\"id\": \"a9\", \"source\": \"The Decoder\", \"titre\": \"Confidential Anthropic and OpenAI research prompted the call to move to post-quantum cryptography\", \"resume\": \"Unpublished research from OpenAI and Anthropic triggered the latest encryption warnings from US agencies, according to the Financial Times. AI could threaten existing cryptography standards sooner than expected. Widely used RSA-2048 hasn't been affected so far, the paper says, but the NSA asked both companies to pause their research and limit future work to small teams. The article Confidential Anthropic and OpenAI research prompted the call to move to post-quantum cryptography appeared first on The Decoder .\"}, {\"id\": \"a76\", \"source\": \"Politico Europe\", \"titre\": \"‘Exceptionally unwise’: Dutch PM slams US bill on chip export controls\", \"resume\": \"The MATCH Act could create major problems for the European semiconductor supply chain, including the Netherlands' tech giant ASML.\"}, {\"id\": \"a83\", \"source\": \"South China Morning Post\", \"titre\": \"22 dead, 4 injured after truck catches fire inside tunnel in China’s Fujian province\", \"resume\": \"Twenty-two people were killed after a truck caught fire inside a tunnel in China’s southeastern Fujian province late on Friday, trapping 26 people behind the blaze, state broadcaster CCTV reported on Saturday. The accident occurred at about 11.50pm inside the Jikeng Tunnel on the Shenyang-Haikou Expressway in Fuding city. The truck was travelling from Fuding city towards Xiapu county in Ningde city when it caught fire, according to CCTV. Rescuers found 26 people trapped at the scene, 22 of whom...\"}, {\"id\": \"a75\", \"source\": \"Politico Europe\", \"titre\": \"EU to slash exports on critical minerals, scrap metal in bid to tackle Chinese dependence\", \"resume\": \"The bloc wants to restrict exports of valuable waste materials under its Circular Economy Act to shore up supplies for European industry.\"}, {\"id\": \"a161\", \"source\": \"Sciences et Avenir\", \"titre\": \"El Niño : un épisode historique qui place la planète en territoire inconnu\", \"resume\": \"L’épisode El Niño en cours atteint une intensité sans précédent, au point de dépasser les limites des échelles de suivi météorologique. Qualifié de plus puissant jamais observé par l’ONU, ce phénomène climatique pourrait se prolonger jusqu’en mai 2027.\"}, {\"id\": \"a160\", \"source\": \"Sciences et Avenir\", \"titre\": \"Vieillissement : la mémoire décline de moins en moins vite\", \"resume\": \"Les générations plus tardives atteignent le troisième âge avec une meilleure mémoire, et celle-ci se dégrade plus lentement par la suite, repoussant le risque de démence.\"}]",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "breves": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string"
+      },
+      "titre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "id",
+      "titre",
+      "texte"
+     ]
+    }
+   }
+  },
+  "required": [
+   "breves"
+  ]
+ }
+}

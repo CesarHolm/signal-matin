@@ -1,0 +1,64 @@
+{
+ "id": "syn-a36",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a36.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : franceinfo\nRubrique : France\nDate du flux : 04/12/2026\nAuteur : Article rédigé par franceinfo France Télévisions\nTitre d'origine : Frédéric Chatillon et Axel Loustau, deux anciens proches de Marine Le Pen, ont été mis en examen, soupçonnés de surfacturations dans de récentes campagnes du RN\n\nARTICLE :\nSOURCE 1 (franceinfo) :\nFrédéric Chatillon et Axel Loustau, deux anciens proches de Marine Le Pen, ont été mis en examen, soupçonnés de surfacturations dans de récentes campagnes du RN\nLes deux hommes, âgés respectivement de 58 et 55 ans, ont par ailleurs été placés sous contrôle judiciaire, conformément aux réquisitions du parquet.\nLa campagne présidentielle de Marine Le Pen en sera-t-elle affectée ? Ses anciens proches Frédéric Chatillon et Axel Loustau, ex-membres du Groupe Union Défense (GUD), désormais dissous, ont été mis en examen à Paris vendredi 4 décembre, a appris franceinfo auprès du parquet de Paris.\nIls ont notamment été mis en examen des chefs de \"détournement de fonds publics en bande organisée\", \"escroqueries au préjudice d'une personne publique\" et \"blanchiment en bande organisée\", selon la même source. Les deux hommes, âgés respectivement de 58 et 55 ans, ont par ailleurs été placés sous contrôle judiciaire, conformément aux réquisitions du parquet.\nUne information judiciaire ouverte depuis 2024\nLes deux hommes sont soupçonnés de surfacturations dans de récentes campagnes du Rassemblement national. Une information judiciaire est ouverte depuis juillet 2024 pour des soupçons de financement illicite des campagnes du RN pour la présidentielle de 2022 et pour les législatives de 2024.\nFrédéric Chatillon, ami de jeunesse de Marine Le Pen – avec qui la candidate à la présidentielle dit avoir rompu – prestataire historique en communication du RN, a déjà été définitivement condamné en 2024 pour une affaire de kits de campagne remontant aux élections législatives de 2012. Dans cette affaire dite \"Jeanne\", le RN avait été relaxé en appel en mars 2023 pour escroquerie, mais condamné pour recel d'abus de biens sociaux.\n- \n        \nvidéo Attentat de Trappes : \"Après l'hommage d'aujourd'hui, j'espère que chacun d'entre nous fait son examen de conscience\", réagit Nathalie Loiseau, porte-parole d'Édouard Philippe\n- \"On ne quitte pas le navire sur un coup de tête\" : rester ou partir, le dilemme des préfets en cas d'accession au pouvoir de Marine Le Pen\n- \n        \nvidéo Marine Le Pen souhaite revenir sur la reconnaissance de l’État de Palestine si elle est élue présidente\n- \n        \nvidéo: Édito Emmanuel Macron battrait-il Marine Le Pen une troisième fois ?\n- \n        \nvidéo \"Il n'y a pas de difficultés à choisir entre Mme Le Pen et M. Philippe\", assure le porte-parole du gouvernement\n\nSOURCE 2 (franceinfo) :\nFrédéric Chatillon et Axel Loustau, deux anciens proches de Marine Le Pen, ont été mis en examen, soupçonnés de surfacturations dans de récentes campagnes du RN\nLes deux hommes, âgés respectivement de 58 et 55 ans, ont par ailleurs été placés sous contrôle judiciaire, conformément aux réquisitions du parquet.\nLa campagne présidentielle de Marine Le Pen en sera-t-elle affectée ? Ses anciens proches Frédéric Chatillon et Axel Loustau, ex-membres du Groupe Union Défense (GUD), désormais dissous, ont été mis en examen à Paris vendredi 4 décembre, a appris franceinfo auprès du parquet de Paris.\nIls ont notamment été mis en examen des chefs de \"détournement de fonds publics en bande organisée\", \"escroqueries au préjudice d'une personne publique\" et \"blanchiment en bande organisée\", selon la même source. Les deux hommes, âgés respectivement de 58 et 55 ans, ont par ailleurs été placés sous contrôle judiciaire, conformément aux réquisitions du parquet.\nUne information judiciaire ouverte depuis 2024\nLes deux hommes sont soupçonnés de surfacturations dans de récentes campagnes du Rassemblement national. Une information judiciaire est ouverte depuis juillet 2024 pour des soupçons de financement illicite des campagnes du RN pour la présidentielle de 2022 et pour les législatives de 2024.\nFrédéric Chatillon, ami de jeunesse de Marine Le Pen – avec qui la candidate à la présidentielle dit avoir rompu – prestataire historique en communication du RN, a déjà été définitivement condamné en 2024 pour une affaire de kits de campagne remontant aux élections législatives de 2012. Dans cette affaire dite \"Jeanne\", le RN avait été relaxé en appel en mars 2023 pour escroquerie, mais condamné pour recel d'abus de biens sociaux.\n- \n        \nvidéo Attentat de Trappes : \"Après l'hommage d'aujourd'hui, j'espère que chacun d'entre nous fait son examen de conscience\", réagit Nathalie Loiseau, porte-parole d'Édouard Philippe\n- \"On ne quitte pas le navire sur un coup de tête\" : rester ou partir, le dilemme des préfets en cas d'accession au pouvoir de Marine Le Pen\n- \n        \nvidéo Marine Le Pen souhaite revenir sur la reconnaissance de l’État de Palestine si elle est élue présidente\n- \n        \nvidéo: Édito Emmanuel Macron battrait-il Marine Le Pen une troisième fois ?\n- \n        \nvidéo \"Il n'y a pas de difficultés à choisir entre Mme Le Pen et M. Philippe\", assure le porte-parole du gouvernement\n\nSOURCE 3 (RTL) :\n2 min de lecture\nFrédéric Chatillon a été mis en examen vendredi 4 décembre à Paris dans une enquête portant sur de récentes campagnes du Rassemblement national, selon une source proche du dossier citée par l'AFP. Ami de jeunesse de Marine Le Pen et figure de l'ex-GUD, il est soupçonné de surfacturations. Le parquet de Paris a confirmé les poursuites engagées contre lui.\nIl est notamment poursuivi pour détournement de fonds publics en bande organisée, escroqueries au préjudice d'une personne publique et blanchiment en bande organisée. Sollicité par l'AFP, Frédéric Chatillon n'a pas répondu sur le fond, déclarant : \"Je méprise la presse et je vais passer du temps avec les gens que j'aime et qui m'aiment\".\nFrédéric Chatillon, prestataire historique en communication du RN, a déjà été définitivement condamné en 2024 dans l'affaire des kits de campagne liés aux législatives de 2012. Dans ce dossier dit \"Jeanne\", le RN avait été relaxé en appel en mars 2023 pour escroquerie, mais condamné pour abus de biens sociaux\nAxel Loustau, autre ancien proche de Marine Le Pen et lui aussi issu de l'ex-GUD, a également été mis en examen vendredi. Les deux hommes, âgés de 58 et 55 ans, avaient été interrogés mercredi et jeudi par la Brigade financière anticorruption, dans le cadre d'une information judiciaire ouverte en juillet 2024.\nÀ l'issue de leurs gardes à vue, révélées par Le Monde, ils ont été transférés au tribunal de Paris pour être entendus par les deux juges d'instruction chargés du dossier. Placé sous contrôle judiciaire, Axel Loustau est ressorti libre du tribunal en début d'après-midi, aux côtés de son avocate.\nLors de leurs auditions en garde à vue, les policiers de la BFAC ont aussi cherché à établir la nature des liens entre Marine Le Pen, Frédéric Chatillon et Axel Loustau au moment des faits reprochés.\nL'enquête judiciaire porte sur des soupçons de financement illégal liés à plusieurs campagnes électorales, notamment la présidentielle et les législatives de 2022 ainsi que les européennes de 2024. Les investigations visent, d'un côté, de possibles prêts illégaux de particuliers au bénéfice du parti ou de candidats RN, et, de l'autre, d'éventuelles prestations fictives ou surfacturées.\nDans ce volet précis, les enquêteurs cherchent à savoir si des imprimeurs ont gonflé certaines factures pour atteindre le plafond du remboursement forfaitaire de l'État prévu pour les dépenses de campagne. La justice tente aussi de déterminer si les sommes éventuellement surfacturées ont profité uniquement aux prestataires ou si elles ont pu revenir, au final, au Rassemblement national.\nBienvenue sur RTL\nNe manquez rien de l'actualité en activant les notifications sur votre navigateur\nCliquez sur “Autoriser” pour poursuivre votre navigation en recevant des notifications. Vous recevrez ponctuellement sous forme de notifciation des actualités RTL. Pour vous désabonner, modifier vos préférences, rendez-vous à tout moment dans le centre de notification de votre équipement.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

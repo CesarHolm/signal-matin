@@ -1,0 +1,64 @@
+{
+ "id": "syn-a155",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a155.json",
+ "limite_caracteres": 3585,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 3585 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : Bugün Kıbrıs\nRubrique : LCB-FT\nDate du flux : 04/12/2026\nAuteur : Bugün Kıbrıs Haber Merkezi\nTitre d'origine : EU expands anti-money laundering network: Cross-border information sharing and common standards for fines - Cyprus Today\n\nARTICLE :\nThe European Union continues its efforts to strengthen monitoring and information-sharing mechanisms among member states in the fight against money laundering and terrorist financing.\nThe European Anti-Money Laundering Authority (AMLA) opened two separate draft regulations concerning the functioning of supervisory boards operating in the financial and non-financial sectors for public consultation on November 23. On November 25, the agency proposed a common method for calculating fines for breaches of anti-money laundering obligations.\nThe Cyprus Securities and Exchange Commission (CySEC), in its circulars C812 and C814 dated November 27, informed the entities under its supervision about the developments and invited them to participate in consultations.\nAUDIT OF COMPANIES OPERATING IN MULTIPLE COUNTRIES\nThe technical standards developed under the EU Directive 2024/1640 aim to strengthen cooperation, coordination and information sharing between national authorities responsible for auditing companies and company groups operating in multiple member states.\nRegulation of the financial sector builds upon the principles established by European supervisory authorities in 2019, while standards are also being developed to enable relevant authorities in non-financial sectors to create common supervisory mechanisms.\nAMLA aims to strengthen risk-based audit cooperation, increase legal certainty, and improve coordination among audit agencies through the drafts.\nOpinions on both regulations can be submitted until December 23, 2026. AMLA will hold separate sessions for representatives from the financial and non-financial sectors on December 14.\nCOMPANY TURNOVER AND THE SEVERITY OF THE VIOLATION WILL BE TAKEN INTO ACCOUNT WHEN DETERMINING FINES.\nAnother draft prepared by AMLA proposes a common method for determining the initial amount of fines to be imposed on organizations that violate their obligations to combat money laundering and terrorist financing.\nThe proposed method will take into account the severity of the violation, the field of activity of the obligated entity, its legal structure, and financial indicators such as its annual turnover.\nThe initial amount calculated will not be the final penalty. The supervisory authorities may reassess the amount by evaluating other circumstances that increase or decrease the severity of the violation.\nThe draft regulation concerning fines will remain open to public comment until February 25, 2027. A public discussion on the subject will be held on January 12.\nSHARING CROSS-BORDER FINANCIAL INTELLIGENCE IN SUSPICIOUS TRANSACTIONS\nAMLA announced on November 30 that it had also completed the common criteria for information sharing between member countries' financial intelligence agencies.\nThe standards developed by the organization aim to ensure that reports of suspicious transactions occurring in one member state but also concerning another member state are shared more consistently and effectively with the relevant financial intelligence units.\nAMLA has also submitted final draft technical standards to the European Commission regarding the use of a common format across the EU for reporting suspicious transactions and providing transaction records requested by financial intelligence agencies.\nThese efforts aim to ensure that the information shared with financial intelligence agencies in different countries is based on common standards.\nCOOPERATION BETWEEN REGULATORY AUTHORITIES UNDER SCRUTINY\nAMLA has also published its first report on cooperation among supervisory boards operating in the field of combating money laundering and terrorist financing.\nThe report, covering the period from November 15, 2025, to July 15, 2026, is based on findings from 17 audit committee meetings attended by AMLA. The report addresses the functioning of existing mechanisms, best practices, and areas where information sharing needs improvement.\nA WIDE RANGE OF INVESTMENT COMPANIES IN CYPRUS, FROM CRYPTO ASSET INSTITUTIONS TO ORGANIZATIONS.\nCySEC's announcements cover investment companies, administrative service providers, mutual funds, fund management companies, alternative investment fund managers, crypto asset service providers, and crowdfunding organizations subject to its supervision in the Republic of Cyprus.\nCySEC has asked relevant organizations to review the draft regulations, participate in consultation processes, and evaluate AMLA’s report on cooperation between supervisory authorities.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}
