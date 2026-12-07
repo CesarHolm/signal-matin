@@ -1,0 +1,60 @@
+{
+ "id": "tri-recherche",
+ "modele": "haiku",
+ "sortie": "faits/tri-recherche.json",
+ "limite_caracteres": null,
+ "systeme": "Tu es le secrétaire de rédaction d'un journal personnel imprimé chaque matin pour un lecteur francophone exigeant (consultant en conformité réglementaire et gestion des risques).\n\nPour un bloc du journal, tu reçois une liste d'articles candidats (identifiant, rubrique, source, nature, titre, date, résumé du flux RSS). Tu dois :\n1. Classer, par ordre de priorité décroissante, jusqu'à 6 articles à développer (synthèse d'un quart ou d'une demi-page selon leur longueur). Le journal en publiera au moins 2 par bloc, et davantage selon la place disponible ; attribue à chacun un « score » de 1 à 10 (9 ou 10 : sujet essentiel du jour, à ne pas manquer).\n2. Choisir jusqu'à 6 autres articles pour des brèves, classés par priorité, et rédiger chaque brève (le journal en publie 3 par bloc, davantage s'il reste de la place).\n\nCritères de sélection, par ordre de priorité :\n- Importance : portée réelle de l'information, conséquences concrètes, intérêt durable.\n- Nouveauté : un fait nouveau prime sur un commentaire ; écarte les republications d'articles anciens, les contenus promotionnels, les cas clients publicitaires et les annonces de numéros de magazine.\n- Diversité : un même événement ou sujet ne donne qu'UN seul article développé (garde le meilleur) et au plus une brève complémentaire ; plusieurs articles sur un même fait d'actualité (ex. réactions, enquête, suites judiciaires) comptent comme un seul sujet. Équilibre les rubriques du bloc.\n- Le FOOTBALL est TOTALEMENT EXCLU, dans tous les blocs (ni brève ni développé), y compris les transferts, les clubs et les sélections.\n- Bloc avec rubrique sport : L'actualité sportive n'est traitée qu'en brèves (savoir ce qui s'est passé). Les articles de nature « methode » (méthodes d'entraînement) sont prioritaires pour les articles développés s'ils sont intéressants ; à défaut, développe des articles de science grand public.\n\nRègles des brèves :\n- « titre » : en français, factuel, 90 caractères maximum.\n- « texte » : 1 à 2 phrases en français, environ 250 caractères, uniquement d'après le titre et le résumé fournis. N'ajoute aucune information extérieure. Si le résumé est trop pauvre pour une brève fiable, choisis un autre article.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"developpes\": [{\"id\": \"a12\", \"score\": 8, \"raison\": \"…\"}, …], \"breves\": [{\"id\": \"a7\", \"titre\": \"…\", \"texte\": \"…\"}, …]}",
+ "contenu": "{\"bloc\": \"Recherche & travaux d'experts\", \"rubriques\": [\"Droit\", \"Mathématiques\", \"Social\"], \"candidats\": [{\"id\": \"a104\", \"rubrique\": \"Social\", \"source\": \"Pew Research Center\", \"nature\": \"actu\", \"titre\": \"❄️ How Americans celebrate the holidays\", \"date\": \"2026-12-05 13:00\", \"resume\": \"Weekly Roundup The latest findings from Pew Research Center · Subscribe ↗ From our research The share of Jewish Americans who say they typically eat Chinese food on Christmas Eve or Christmas Day – a tradition that dates back to the late 1800s.\"}, {\"id\": \"a105\", \"rubrique\": \"Droit\", \"source\": \"Verfassungsblog\", \"nature\": \"actu\", \"titre\": \"New Delhi in Brasília\", \"date\": \"2026-12-05 16:05\", \"resume\": \"In early November, while Brazil’s news cycle was busy with the Federal Police, the Supreme Federal Court (STF) and the criminal case opened against congressman Marcel van Hattem, one judgment flew under the radar. In ADI 7.751, the STF struck down the so-called “Zveiter Amendment”, a 2024 constitutional amendment that allowed the presidents of Brazil’s two largest state courts to run for re-election. The amendment was plainly flawed, but the majority did not stop there. The STF made itself the gatekeeper of any constitutional reform that concerns it. The post New Delhi in Brasília appeared fir\"}, {\"id\": \"a106\", \"rubrique\": \"Mathématiques\", \"source\": \"Terence Tao\", \"nature\": \"actu\", \"titre\": \"More posts, letters, talks, petitions, resources\", \"date\": \"2026-12-06 00:00\", \"resume\": \"Hiring this year: advice and changes from committees, curated by Proofs and Prompts Coalition Letter: Restore the Office of Technology Assessment A Statement on Hiring in Theoretical Computer Science (a petition inspired by this report on AI and TCS) AHM Recommendations on Hiring, Tenure, and Promotion David Bessis, “Beyond the theorem economy” (see also this […]\"}], \"consigne_edition\": \"Édition numérique, lue sur téléphone. Règles de sélection, dans cet ordre : (1) le sujet doit relever de la consigne du bloc : n'inclus aucun article hors sujet, ni en article ni en brève, même s'il en reste peu ; il n'y a pas de minimum et des listes vides sont acceptables ; (2) classe ensuite par importance, puis nouveauté, puis diversité. Le bloc publie au plus 2 article(s) long(s) et 4 brève(s). Article long : sujet important ou fondamental pour le lecteur. Brève : information intéressante à savoir, sans plus. Dans « developpes », classe jusqu'à 4 articles : les 2 premiers seront publiés, les suivants servent de réserve si un texte est inaccessible. Le score sert seulement à ordonner. Dans « breves », jusqu'à 4 brèves de 2 à 3 phrases (environ 450 caractères), uniquement d'après le titre et le résumé fournis ; plus courtes si le résumé est pauvre. Varie les sources (pas plus de 3 articles d'une même source).\", \"consigne_du_bloc\": \"UNIQUEMENT des travaux de recherche (papiers, documents de travail, articles de revue) ou des analyses de chercheurs fondées sur leurs travaux : économie, finance, social, droit, santé publique, climat, astronomie, mathématiques. Écarte les actualités institutionnelles (discours, nominations, agendas, newsletters, appels à contributions) et la vulgarisation sans travail de recherche identifié. Brèves : uniquement les conclusions du travail, avec l'institution ou la revue, d'après le résumé fourni.\", \"sujets_deja_publies_recemment\": [\"Anthropic freine ses modèles de pointe et Amodei réclame une loi sur l'IA\", \"Chiffrement post-quantique : une faille possible trouvée avec Claude\", \"L'IA aide à résoudre un problème majeur des maths : et après ?\", \"Chimie : une IA couplée à un labo autonome mène presque seule une découverte\", \"Financement libyen : pourquoi la cour d'appel condamne Nicolas Sarkozy\", \"Présidentielle 2027 : les Écologistes concluent un accord avec LFI\", \"Salaires : agents publics et salariés du privé mobilisés ce 1er décembre\", \"Washington alerte les entreprises américaines sur les risques accrus en Chine\", \"L'Estonie ferme sa frontière avec la Russie pour au moins six mois\", \"Kim Jong-un en route vers la Chine pour sa première visite d'État\", \"Droits de douane remboursables : pourquoi les importations ont moins réagi\", \"Diarrhées d'origine alimentaire : la bactérie Shigella pèse plus que prévu\", \"La Chine soumet à licence l'exportation de certains robots et technologies\", \"Nvidia renforce sa conformité à l'export à la veille des auditions de Huang\", \"Réchauffement : une première semaine entière au-dessus de 2 °C\", \"Antiobésité : des médicaments qui pourraient libérer des terres agricoles\", \"IA : le frein voulu par Anthropic et OpenAI touche déjà leurs clients\", \"OpenAI peine à boucler sa levée de fonds de 20 milliards de dollars\", \"Puces vendues à la Chine : Jensen Huang défend la stratégie de Nvidia\", \"Budgets 2027 : Sébastien Lecornu prêt à recourir au 49.3\", \"Affaire libyenne : pourquoi Sarkozy et ses proches doivent indemniser la Libye\", \"Prisons : la Cour des comptes alerte sur un système « en surchauffe »\", \"L'Estonie ferme ses passages routiers avec la Russie\", \"États-Unis : le Congrès adopte une vaste réforme des permis de construire\", \"Tanzanie : taxer l'argent mobile, une recette facile mais coûteuse\", \"Hypertension de grossesse : un risque cardiaque qui varie selon l'origine\", \"« Dubaï Papers » : six ans de prison ferme requis contre Henri de Croÿ\", \"Le « super El Niño » rendu 6,5 fois plus probable par le réchauffement\", \"Essais nucléaires en Polynésie : les victimes attendent une loi élargie\", \"Puces détournées vers la Chine : l'audition embarrassante du patron de Nvidia\", \"Hypothèse de Riemann : qui touchera le million après une preuve aidée par l'IA ?\", \"IA : Bernie Sanders décrète l'« urgence nationale » et réclame une pause\", \"Google lance Gemini 4 Live et Live Translate, des modèles vocaux plus rapides\", \"Budget 2027 : 49.3, ordonnances ou loi spéciale, les options de Lecornu\", \"L'ex-général syrien Bassam al-Hassan remis à la France et placé en rétention\", \"Sébastien Lecornu veut remanier le gouvernement en janvier\", \"Famine : l'ONU alerte sur la Somalie, le Soudan du Sud et le Soudan\", \"Fusils de type AR-15 : la Cour suprême examine leur interdiction par des États\", \"Climat : onze jours d'affilée à plus de 2 °C, un record de durée\", \"Compensation carbone : le rôle décisif de la demande\"]}",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "developpes": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string"
+      },
+      "score": {
+       "type": "integer"
+      },
+      "raison": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "id",
+      "score"
+     ]
+    }
+   },
+   "breves": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string"
+      },
+      "titre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "id",
+      "titre",
+      "texte"
+     ]
+    }
+   }
+  },
+  "required": [
+   "developpes",
+   "breves"
+  ]
+ }
+}
