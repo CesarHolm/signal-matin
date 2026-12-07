@@ -1,0 +1,2868 @@
+{
+ "edition": {
+  "date": "2026-12-07",
+  "numero": 35,
+  "secours": false,
+  "numerique": true,
+  "meteo": null,
+  "nouveaux_mots": [
+   {
+    "mot": "Parcimonie",
+    "nature": "n. f.",
+    "niveau": "facile",
+    "domaine": "soutenu",
+    "definition": "Grande économie dans l'usage de quelque chose.",
+    "exemple": "Il distribue les compliments avec parcimonie."
+   },
+   {
+    "mot": "Languide",
+    "nature": "adj.",
+    "niveau": "facile",
+    "domaine": "soutenu",
+    "definition": "Qui s'alanguit, qui manque de vigueur ; langoureux, tendre et abattu.",
+    "exemple": "Elle lui adressa un regard languide, à peine souriant."
+   },
+   {
+    "mot": "Abscons",
+    "nature": "adj.",
+    "niveau": "intermediaire",
+    "domaine": "soutenu",
+    "definition": "Difficile à comprendre ; obscur.",
+    "exemple": "Un jargon réglementaire abscons."
+   },
+   {
+    "mot": "Obérer",
+    "nature": "v. tr.",
+    "niveau": "difficile",
+    "domaine": "pro",
+    "definition": "Charger de dettes; grever lourdement les finances d'une personne ou d'une entité.",
+    "exemple": "Ce plan d'investissement risque d'obérer durablement la trésorerie de la société."
+   },
+   {
+    "mot": "Chafouin",
+    "nature": "adj.",
+    "niveau": "difficile",
+    "domaine": "soutenu",
+    "definition": "Qui a une mine sournoise, rusée.",
+    "exemple": "Un air chafouin."
+   }
+  ],
+  "revisions": [
+   {
+    "mot": "Désintermédiation"
+   },
+   {
+    "mot": "Cacochyme"
+   },
+   {
+    "mot": "Captation"
+   },
+   {
+    "mot": "Subsidiarité"
+   },
+   {
+    "mot": "Résilience"
+   }
+  ],
+  "sport": {
+   "resultats": [
+    {
+     "sport": "Rugby",
+     "affiche": "Stade Toulousain – Racing 92",
+     "score": "29-12",
+     "competition": "Top 14 (championnat de France), 11e journée",
+     "source": "ESPN",
+     "url": "https://www.espn.com/rugby/match/_/gameId/604437/league/270559"
+    },
+    {
+     "sport": "Rugby",
+     "affiche": "Pau – Stade Francais Paris",
+     "score": "45-9",
+     "competition": "Top 14 (championnat de France), 11e journée",
+     "source": "ESPN",
+     "url": "https://www.espn.com/rugby/match/_/gameId/604435/league/270559"
+    }
+   ],
+   "a_suivre": [],
+   "periode": [
+    "2026-12-05",
+    "2026-12-06"
+   ]
+  },
+  "reponses_hier": [
+   {
+    "mot": "Faconde",
+    "definition": "Grande facilité de parole, souvent excessive."
+   },
+   {
+    "mot": "Cacochyme",
+    "definition": "D'une santé faible et chancelante ; décrépit (souvent ironique)."
+   },
+   {
+    "mot": "Fastidieux",
+    "definition": "Qui ennuie par sa monotonie ou sa longueur."
+   },
+   {
+    "mot": "Antienne",
+    "definition": "Propos répété sans cesse ; refrain."
+   },
+   {
+    "mot": "Rodomontade",
+    "definition": "Vantardise, fanfaronnade."
+   }
+  ],
+  "blocs": [
+   {
+    "id": "ia",
+    "titre": "IA",
+    "developpes": [
+     {
+      "rubrique": "IA",
+      "source": "The Decoder",
+      "date": "2026-12-05",
+      "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+      "auteur": "Matthias Bastian",
+      "titre": "Gemini 4 de Google devient la cible des copies par distillation venues de Chine",
+      "chapo": "Des développeurs chinois d'IA tentent de copier Gemini 4 Carbon et Gemini 4 Neon par distillation, après le durcissement des protections d'Anthropic et d'OpenAI.",
+      "sections": [
+       {
+        "intertitre": "Ce qui est annoncé",
+        "texte": "Selon The Information, des développeurs chinois d'IA cherchent à reproduire les capacités des modèles Gemini 4 Carbon et Gemini 4 Neon de Google. La méthode employée est la distillation, qui consiste à entraîner un modèle à partir des réponses d'un autre. Ils se tournent vers Google parce qu'Anthropic et OpenAI ont réprimé les tentatives visant Claude et GPT-6 Astra. Des employés d'entreprises chinoises affirment toutefois que ces efforts ont donné peu de résultats."
+       },
+       {
+        "intertitre": "La riposte de Google",
+        "texte": "Deux personnes au fait des discussions internes de Google indiquent que Google DeepMind a récemment repéré des schémas d'accès inhabituels. Le groupe bloque désormais les comptes suspects et prépare des protections supplémentaires. Un porte-parole assure que DeepMind surveille ces tentatives et bloquera même des comptes d'entreprise en cas d'indices. En septembre, son Threat Intelligence Group décrivait des campagnes coordonnées de plus de 100 millions de requêtes chacune, reposant sur des relais, des identifiants compromis et de faux comptes ; en février, une campagne de plus de 100 000 requêtes visait le raisonnement interne de Gemini."
+       },
+       {
+        "intertitre": "Le précédent d'Anthropic et d'OpenAI",
+        "texte": "Anthropic dit avoir réduit de 90 à 99 % l'extraction des jetons de raisonnement interne de Claude et banni des dizaines de milliers de comptes. Les développeurs se sont ensuite reportés sur OpenAI, où l'extraction est devenue plus difficile après le renforcement des protections de GPT-6.2 Astra et GPT-6.2 Sol : dans des tests internes automatisés, les anciennes requêtes extrayaient le raisonnement protégé dans 0,2 % des cas sur GPT-6.2 Astra, contre 54 % sur GPT-6 Astra. OpenAI affirme bannir chaque semaine de milliers à des dizaines de milliers de comptes liés à des campagnes coordonnées."
+       },
+       {
+        "intertitre": "Le contexte américain",
+        "texte": "Selon The Information, les efforts américains pour freiner le rattrapage de la Chine produisent déjà des effets. Outre les mesures contre la distillation, Washington durcit le contrôle des exportations de puces et de l'accès à distance aux centres de données ; de nombreux projets sont retardés. Des chercheurs de DeepSeek estiment en interne que, sans distillation, l'écart avec les modèles américains pourrait atteindre neuf mois, contre trois à six mois estimés aujourd'hui."
+       }
+      ],
+      "synthese": "La distillation se déplace vers Gemini 4 à mesure qu'Anthropic et OpenAI ferment l'accès à leurs modèles. Google bloque des comptes et prépare de nouvelles protections.",
+      "republication": "",
+      "reference": "",
+      "sources_complementaires": [],
+      "format": "long",
+      "id": "a10"
+     },
+     {
+      "rubrique": "IA",
+      "source": "TechCrunch",
+      "date": "2026-12-06",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "auteur": "Jagmeet Singh",
+      "titre": "Anything, start-up de « vibe coding », ferme son créateur d'applications",
+      "chapo": "La start-up de San Francisco Anything, valorisée 100 millions de dollars il y a un an, arrête son générateur d'applications par IA et ses services d'hébergement.",
+      "sections": [
+       {
+        "intertitre": "Ce qui est annoncé",
+        "texte": "Anything, start-up de San Francisco spécialisée dans le « vibe coding » (créer des applications en décrivant ce qu'on veut en langage courant), a prévenu ses utilisateurs par courriel pendant le week-end. Son éditeur d'applications sera désactivé le 11 décembre, et l'hébergement prendra fin le 4 janvier 2027, ce qui mettra hors ligne les applications qui y tournent. Les utilisateurs ont jusqu'au 4 mars pour exporter ou migrer leurs projets, après quoi le code, les bases de données et les autres éléments seront définitivement supprimés. L'entreprise recommande de migrer vers Replit, un concurrent direct, ou d'exporter code, bases de données, ressources et secrets dans un seul fichier ZIP et de transférer ses domaines chez un autre bureau d'enregistrement."
+       },
+       {
+        "intertitre": "Le contexte",
+        "texte": "Fondée par Dhruv Amin et Marcus Lowe, Anything rivalise avec Lovable et Replit sur un marché encombré du vibe coding, où l'on construit des applications en décrivant simplement ses besoins. L'an dernier, elle a levé 11 millions de dollars à une valorisation de 100 millions auprès de Footwork, Uncork Capital, Bessemer Venture Partners et M13, en annonçant 2 millions de dollars de revenus annualisés deux semaines après le lancement de sa plateforme. En décembre dernier, elle avait dépensé 2 millions de dollars pour acquérir le domaine Anything.com, dans le but d'aider les utilisateurs à créer des applications et à gagner de l'argent en ligne. Son site met en avant une communauté de 1,5 million de créateurs. Plus tôt cette année, Apple a retiré deux fois son application de l'App Store ; Anything a critiqué publiquement Apple en avril, après des mois de tentatives infructueuses de règlement, et a exploré d'autres voies pour créer des applications iPhone, notamment via iMessage."
+       },
+       {
+        "intertitre": "Skydive aussi concernée",
+        "texte": "En août, Anything avait élargi son activité au-delà du vibe coding avec Skydive, une plateforme de création et de déploiement d'agents d'IA. Dans une annonce distincte, Skydive a indiqué qu'elle changeait d'orientation et fermerait sa plateforme actuelle le 4 janvier. Les crédits prépayés non utilisés seront remboursés d'ici cette date, les utilisateurs auront jusqu'au 5 mars pour exporter leurs agents, et les données restantes seront définitivement effacées le 4 avril."
+       },
+       {
+        "intertitre": "Les zones d'ombre",
+        "texte": "L'explication publique tient en une phrase, citée par les deux sources : « Nous avons pris la décision difficile de donner à Anything une nouvelle direction. Ce ne sera plus un outil de création d'applications par IA. » Les deux sources divergent sur le délai : TechCrunch parle d'un peu plus d'un an après la levée de fonds, AI Weekly, dans son titre d'origine, de quinze mois. On ignore ce qui a motivé l'arrêt et ce que l'entreprise prévoit ensuite. Contrairement à Rocket, start-up indienne de vibe coding qui a annoncé sa fermeture quelques jours plus tôt après l'échec d'un tour de table, Anything n'a pas dit si des contraintes financières ont joué. Les deux cofondateurs et les investisseurs Footwork et Bessemer n'ont pas répondu à TechCrunch ; AI Weekly écrit pour sa part qu'aucun des quatre investisseurs n'a répondu. Selon TechCrunch, Replit et Emergent se sont de leur côté lancées dans la publicité, en permettant de créer et de lancer des campagnes Google Ads sans quitter leurs plateformes. Cette extension intervient alors que les start-up d'IA cherchent de nouvelles sources de revenus et des moyens de fidéliser leurs utilisateurs."
+       }
+      ],
+      "synthese": "Un an après sa levée à 100 millions de dollars, Anything abandonne son outil de création d'applications et son offre d'agents, sans en expliquer les raisons. Les utilisateurs doivent exporter leurs projets avant le 4 mars, date de leur suppression définitive.",
+      "republication": "",
+      "reference": "",
+      "sources_complementaires": [
+       {
+        "source": "AI Weekly",
+        "url": "https://aiweekly.co/alerts/vibe-coding-startup-anything-shuts-down-ai-app-builder-15-months-after-raising"
+       }
+      ],
+      "format": "long",
+      "id": "a11"
+     },
+     {
+      "rubrique": "IA",
+      "source": "The Decoder",
+      "date": "2026-12-06",
+      "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+      "auteur": "Jonathan Kemper",
+      "titre": "IA : un faux mini-internet à 17,52 dollars pour entraîner un agent de recherche",
+      "chapo": "L'institut Ai2 a entraîné DR Tulu 2, un agent de recherche de 4 milliards de paramètres, dans un environnement de recherche simulé, et il surpasse des agents ouverts bien plus gros.",
+      "sections": [
+       {
+        "intertitre": "Le problème du coût",
+        "texte": "Un entraînement d'agent de recherche génère environ 10 millions de recherches. Pour le DR Tulu d'origine, les seuls frais d'API de recherche commerciale atteignaient environ 5 000 dollars par entraînement. L'Allen Institute for Artificial Intelligence (Ai2) a entraîné le successeur, DR Tulu 2, dans un environnement de recherche simulé sur ses propres ordinateurs. Sa construction a coûté 17,52 dollars, alors que les requêtes d'entraînement, un peu plus de 9 millions au total, auraient coûté environ 4 548 dollars via une API de recherche. Une fois l'environnement en place, l'entraînement ne requiert plus d'API de recherche commerciale."
+       },
+       {
+        "intertitre": "Des tâches écrites par un agent",
+        "texte": "Ils apprennent le plus souvent par renforcement, en répétant des tâches et en recevant des récompenses, ce qui exige des questions d'entraînement, des règles de notation et un moteur de recherche. L'outil DR-Anything d'Ai2 produit les trois à partir d'un ensemble de documents et de quelques termes de départ : un agent déjà entraîné y cherche des faits qu'il peut étayer, puis rédige une question difficile avec une réponse type ou des critères de notation. Pour une tâche partie de mesures physiologiques chez les capybaras, l'agent a mené 35 recherches, lu 17 pages et recueilli 75 faits dans 50 documents, avant d'écrire une question accompagnée de 20 critères. L'outil ajoute aussi des pages qui apparaîtraient dans une vraie recherche, sans quoi la tâche serait trop facile : 11 requêtes ont fourni 73 pages supplémentaires, après quoi tout se passe en local."
+       },
+       {
+        "intertitre": "Les résultats face au web réel",
+        "texte": "Ai2 a mis à l'épreuve l'idée selon laquelle un agent entraîné en simulation fait moins bien sur le web réel. Avec les mêmes questions d'entraînement, les agents formés en simulation ont obtenu en moyenne 38,2 points sur trois benchmarks, contre 35,4 pour ceux formés sur le web réel. L'attente des résultats de recherche était de 0,8 seconde par essai en simulation, contre 186 secondes sur le web réel, ce qui a permis jusqu'à 150 actions de recherche et de lecture par tâche, contre 10 seulement pour certains agents ouverts antérieurs. Sur neuf des dix tests, DR Tulu 2 a devancé tous les autres agents ouverts comparés, dont le Tongyi DeepResearch d'Alibaba (30 milliards de paramètres)."
+       },
+       {
+        "intertitre": "Un environnement plus dur apprend à persévérer",
+        "texte": "Ai2 a comparé BM25, un algorithme de recherche par mots-clés, à un modèle plus récent capable aussi de rapprocher les résultats par le sens. Sur le web réel, l'agent formé avec le meilleur moteur a cherché deux fois moins souvent que celui formé avec BM25 et a renoncé sur 17,4 % des questions, contre 5,4 %. Les chercheurs en concluent qu'un environnement d'entraînement plus difficile apprend aux agents à chercher avec plus de persévérance."
+       },
+       {
+        "intertitre": "Des spécialités avec 100 questions",
+        "texte": "Outre les tâches générales fondées sur Wikipédia, Ai2 a bâti deux environnements spécialisés : la finance, avec les documents obligatoires des entreprises américaines, et la science, avec des articles de recherche. Chacun n'a demandé que 100 questions d'entraînement et a amélioré le modèle hors de sa spécialité : après l'entraînement en finance, son score au benchmark scientifique FrontierScience-Research est passé de 28,8 à 39. Ai2 souhaite que développeurs et chercheurs puissent former ainsi des agents spécialisés avec leurs propres documents."
+       },
+       {
+        "intertitre": "Les réserves",
+        "texte": "La recherche fait presque toute la performance de DR Tulu 2 : sur neuf des dix tests, l'agent obtient en moyenne 48,8 points avec recherche et 7,9 sans, à peine plus que les 6,9 de son modèle de base sans recherche. Un petit modèle peut concentrer des capacités de raisonnement ou de recherche, mais les connaissances générales des grands modèles se compressent bien plus difficilement : GPT-6.1 Sol d'OpenAI obtient 37,3 points sans recherche et 65,7 avec. DR Tulu 2 est publié sur Hugging Face sous licence Apache 2.0."
+       }
+      ],
+      "synthese": "Ai2 montre qu'un web simulé, construit pour moins de 20 dollars, suffit à entraîner un petit agent de recherche qui rivalise avec des modèles bien plus grands. L'essentiel de ses résultats tient toutefois à la recherche, non à ses connaissances propres.",
+      "republication": "",
+      "reference": "",
+      "sources_complementaires": [],
+      "format": "long",
+      "id": "a7"
+     }
+    ],
+    "breves": [
+     {
+      "rubrique": "IA",
+      "source": "The Decoder",
+      "date": "2026-12-06",
+      "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+      "auteur": "Matthias Bastian",
+      "id": "a6",
+      "titre": "Un modèle d'OpenAI pourrait clore un chapitre des mathématiques si sa preuve tient",
+      "texte": "Selon The Decoder, un modèle d'OpenAI aurait réfuté la conjecture de Poincaré généralisée, un des problèmes du prix du Millénaire. Une des approches de la preuve a déjà été vérifiée dans le langage formel Lean, et le chercheur d'Anthropic Levent Alpöge semble être parvenu à des résultats similaires."
+     },
+     {
+      "rubrique": "IA",
+      "source": "TechCrunch",
+      "date": "2026-12-05",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "auteur": "",
+      "id": "a16",
+      "titre": "YouTube retire les pistes « entièrement IA » des versements d'abonnement",
+      "texte": "YouTube cesse de verser les revenus d'abonnement pour les pistes entièrement générées par IA. Le groupe ne va toutefois pas jusqu'à retirer ces musiques ni à les démonétiser totalement."
+     },
+     {
+      "rubrique": "IA",
+      "source": "TechCrunch",
+      "date": "2026-12-06",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "auteur": "",
+      "id": "a14",
+      "titre": "Le PDG de Pangram admet que son détecteur d'IA n'est pas infaillible",
+      "texte": "Max Spero, PDG de Pangram, reconnaît que l'outil de détection d'IA de sa start-up n'est pas parfait. Il estime qu'il est une erreur de le traiter comme « infaillible »."
+     }
+    ]
+   },
+   {
+    "id": "france",
+    "titre": "Actualité France",
+    "developpes": [
+     {
+      "rubrique": "France",
+      "source": "franceinfo",
+      "date": "2026-12-06",
+      "url": "https://www.franceinfo.fr/environnement/crise-climatique/apres-l-ete-caniculaire-le-gouvernement-veut-mobiliser-50-milliards-d-euros-pour-adapter-la-france-au-rechauffement-climatique_8317314.html#xtor=RSS-3-[lestitres]",
+      "auteur": "",
+      "titre": "« Vivre à +4°C » : 50 milliards d'euros sur cinq ans pour adapter la France",
+      "chapo": "Le gouvernement doit dévoiler lundi un plan de 50 milliards d'euros pour préparer la France à un réchauffement de plus de 4°C, après un été de canicules et d'incendies.",
+      "sections": [
+       {
+        "intertitre": "Ce qui est annoncé",
+        "texte": "Le gouvernement doit présenter lundi un plan sur cinq ans baptisé « Vivre à +4°C, la France s'adapte ». La ministre de la Transition écologique, Monique Barbut, en a dévoilé les grandes lignes dimanche 6 décembre dans un entretien au Parisien : « Nous allons investir 50 milliards d'euros sur cinq ans, dont 25 milliards pour l'adaptation et 25 milliards issus de nouveaux prêts du fonds d'épargne. » Les écoles, les hôpitaux, le logement, les transports et les forêts sont concernés. La moitié de l'enveloppe, soit 25 milliards d'euros, est destinée à l'adaptation proprement dite ; l'autre moitié prendra la forme de nouveaux prêts issus du fonds d'épargne. Cette présentation intervient alors que le projet de loi de finances pour 2027 est en discussion au Parlement, ce que la ministre évoque pour répondre à la question du financement."
+       },
+       {
+        "intertitre": "Le contexte",
+        "texte": "Après la succession de canicules et d'incendies qui a frappé la France cet été, le Premier ministre, Sébastien Lecornu, avait chargé Monique Barbut de lui présenter de nouvelles mesures pour « accélérer » la mise en œuvre du troisième plan national d'adaptation au changement climatique (Pnacc-3). Publié en mars 2025, celui-ci vise à adapter la France à un scénario de réchauffement de 4°C à l'horizon 2100. La ministre avertit : en l'absence de mesures d'adaptation, l'impact du changement climatique sur l'économie française pourrait être une baisse, a minima, de 3,6 points de PIB en 2050."
+       },
+       {
+        "intertitre": "Écoles, hôpitaux et logements",
+        "texte": "D'ici l'été prochain, 10 000 établissements scolaires parmi les moins adaptés, de la crèche au lycée, dont 500 lycées, bénéficieront d'aides au financement pour les travaux nécessaires à leur confort d'été. Ils pourront s'équiper de ventilateurs et de protections solaires ; chaque établissement devra disposer d'au moins une pièce rafraîchie, et les examens d'été n'auront lieu que le matin. Pour les hôpitaux et les Ehpad, les 33 000 climatiseurs mobiles commandés en urgence par l'État ne suffisent pas : 100 millions d'euros seront investis avant l'été prochain pour financer des films solaires, des protections extérieures contre le rayonnement, des ventilateurs et de la peinture réfléchissante. Dans le logement, un prêt d'adaptation à taux bonifié sera mis en place en 2027 pour les bailleurs sociaux, afin d'équiper les 4,8 millions de logements sociaux de protections solaires sur les baies vitrées exposées et de brasseurs d'air. En copropriété, la loi Logement devrait faciliter la pose de protections solaires par un vote à la majorité simple."
+       },
+       {
+        "intertitre": "Ce que ça change à court terme",
+        "texte": "Les premières mesures sont fixées avant l'été prochain : les aides aux établissements scolaires comme les 100 millions d'euros pour les hôpitaux et les Ehpad sont annoncés pour être engagés d'ici l'été prochain. Le prêt aux bailleurs sociaux, lui, n'arrivera qu'en 2027. Pour les élèves, la mesure la plus concrète est l'obligation d'avoir au moins une pièce rafraîchie dans chaque établissement et la tenue des examens d'été le matin seulement."
+       },
+       {
+        "intertitre": "Financement et eau",
+        "texte": "Interrogée sur le financement, alors que le gouvernement cherche surtout à faire des économies, Monique Barbut répond que les ministères concernés (Santé, Éducation, Logement, Transition écologique) ne partent « pas de rien » : plus de 5 milliards d'euros figurent dans le projet de loi de finances initial pour 2027, en discussion au Parlement. Elle prévient que, si des parlementaires rejettent ce financement, ils devront expliquer aux Français pourquoi des écoles ferment à la prochaine canicule. Sur l'eau, elle répète que « préserver l'eau est notre priorité » : elle souhaite encourager les collectivités, notamment celles qui ont été en tension en 2026, à mutualiser les services d'eau potable, à résorber les fuites importantes et à identifier des mesures de sobriété."
+       }
+      ],
+      "synthese": "Le plan « Vivre à +4°C » mobilise 50 milliards d'euros sur cinq ans, avec des mesures rapides pour les écoles, les hôpitaux et les logements sociaux. Son financement dépendra en partie du vote du budget 2027 au Parlement.",
+      "republication": "",
+      "reference": "",
+      "sources_complementaires": [
+       {
+        "source": "franceinfo",
+        "url": "https://www.franceinfo.fr/environnement/crise-climatique/apres-l-ete-caniculaire-le-gouvernement-veut-mobiliser-50-milliards-d-euros-pour-adapter-la-france-au-rechauffement-climatique_8317314.html"
+       }
+      ],
+      "format": "long",
+      "id": "a37"
+     },
+     {
+      "rubrique": "France",
+      "source": "Public Sénat",
+      "date": "2026-12-05",
+      "url": "https://www.publicsenat.fr/actualites/politique/contre-productive-et-suicidaire-pour-vatry-la-taxe-sur-les-petits-colis-precipite-le-declin-de-laeroport-jusqua-sa-fermeture",
+      "auteur": "Justine Molierac",
+      "titre": "Vatry : la taxe sur les petits colis précipite la fermeture de l’aéroport",
+      "chapo": "Le président du département de la Marne a annoncé la fin progressive des activités de l’aéroport Paris-Vatry d’ici à 2029, après la chute du fret liée à la taxe sur les petits colis.",
+      "sections": [
+       {
+        "intertitre": "Ce qui est annoncé",
+        "texte": "Jean-Marc Roze (divers droite), président du conseil départemental de la Marne, a annoncé le 4 décembre la fin progressive des activités de l’aéroport Paris-Vatry d’ici à 2029. Sa piste de 3,8 kilomètres est la quatrième plus longue d’Europe. L’activité économique de la plateforme a chuté de 63 % depuis l’entrée en vigueur de la taxe en mars. Les 79 salariés encore présents devraient retrouver rapidement un emploi, le président du Département s’étant engagé à leur proposer un reclassement dans les services départementaux. Jean-Marc Roze rappelle que la vocation première du Département est de financer le RSA, le handicap, les personnes âgées et l’enfance malheureuse."
+       },
+       {
+        "intertitre": "Une taxe contournée",
+        "texte": "La taxe, de 2 euros par catégorie d’article pour les achats de moins de 150 euros sur les grandes plateformes, visait des géants chinois comme Shein, Temu ou AliExpress. En 2025, Bercy indiquait que, sur 700 contrôles, 70 % des petits colis étaient non conformes et 45 % dangereux pour la santé ou l’environnement. Mais elle ne s’appliquait qu’à la France : les opérateurs ont dérouté leurs flux vers la Belgique, les Pays-Bas et le Luxembourg. Selon le directeur général des douanes, Florian Colas, 90 % des volumes ont été déportés, de 500 000 à environ 50 000 déclarations par jour. La taxe n’a rapporté que 2,3 millions d’euros par mois, contre 400 millions d’euros par an espérés. Selon la sénatrice, la taxe ne s’appliquait pas aux produits destinés à la France entrés dans l’Union européenne par un autre État membre, d’où quelque 4 000 camions supplémentaires par semaine. La TVA collectée sur ces produits a en outre baissé de 48 % entre juin et août."
+       },
+       {
+        "intertitre": "L’effondrement du fret à Vatry",
+        "texte": "L’aéroport tirait 80 % de ses recettes du commerce en ligne. Il traitait 1 000 tonnes de colis par semaine en février, contre 200 au début de mars, et cinq des sept vols hebdomadaires de fret ont été perdus. Son directeur général, Fabrice Pauquet, visait 20 000 tonnes annuelles en 2026. Deux mois plus tard, faute d’activité suffisante, l’aéroport a annoncé la suppression de 17 postes. Depuis, le droit de douane forfaitaire européen de 3 euros par catégorie d’articles n’a pas ramené les opérateurs : la semaine dernière, seules deux tonnes de fret ont transité, pour une capacité de 3 000. Serge Papin avait étendu les pouvoirs des douanes pour contrôler les marchandises non conformes arrivant d’autres pays européens. Le ministère de l’Économie relève par ailleurs une chute de 30 à 40 % des importations européennes entre l’entrée en vigueur de la taxe européenne en juillet et le 27 août. L’opérateur FTL Airlines avait prévenu le 27 février que son donneur d’ordre en Chine voulait dérouter ses vols vers la Belgique."
+       },
+       {
+        "intertitre": "Les reproches des élus",
+        "texte": "La sénatrice centriste Anne-Sophie Romagny avait alerté le Gouvernement le 25 mars et réclamé, comme l’Italie, une suspension temporaire de la taxe. Serge Papin avait répondu que le contournement n’était qu’une parade éphémère. Elle a aussi envoyé une lettre au Premier ministre, Sébastien Lecornu, restée sans réponse. Le 4 mai, après une visite du président de la République sur le site, elle lui avait signalé l’urgence de la situation, et il avait assuré qu’il s’en occuperait. Elle estime que « le coût fatal, ça a été la taxe petit colis » et que la France se prive d’un aéroport, avec une perte de souveraineté logistique et industrielle. Selon elle, une meilleure répartition des petits colis entre aéroports aurait pu désengorger les aéroports parisiens, avec un accompagnement de l’État pour accroître la capacité de Vatry. Jean-Marc Roze reconnaît des erreurs stratégiques du Département, mais déplore n’avoir reçu aucun mot d’Emmanuel Macron depuis sept ou huit mois."
+       }
+      ],
+      "synthese": "Prévue pour limiter l’afflux de petits colis, la taxe a surtout déplacé le fret vers les aéroports voisins. Vatry, déjà fragile, doit fermer progressivement d’ici à 2029.",
+      "republication": "",
+      "reference": "",
+      "sources_complementaires": [],
+      "format": "long",
+      "id": "a46"
+     },
+     {
+      "rubrique": "France",
+      "source": "Public Sénat",
+      "date": "2026-12-06",
+      "url": "https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne",
+      "auteur": "Romain David",
+      "titre": "Glucksmann réussit son premier grand meeting de campagne",
+      "chapo": "Devant environ 12 000 personnes, Raphaël Glucksmann a lancé sa campagne présidentielle, mais ses intentions de vote restent loin de celles de Jean-Luc Mélenchon.",
+      "sections": [
+       {
+        "intertitre": "Un meeting très offensif",
+        "texte": "Dimanche, au Paris Event Center, environ 12 000 personnes ont accueilli Raphaël Glucksmann, fondateur de Place publique, un peu avant 16 heures. Les organisateurs avaient déployé neuf caméras et une grue, et la salle était couverte de drapeaux bleu-blanc-rose, les couleurs de sa campagne. Le candidat, au ton plus libre et plus offensif que lors de ses dernières interventions, a lancé : « Jupiter c’est fini, place au collectif ! », citant en référence « la dream team de Lionel Jospin ». Selon un proche, il avait travaillé cinq à sept versions de son discours. Lamia El Aaraje, première adjointe au maire de Paris, a demandé à la salle une « déferlante » : amis, voisins et collègues doivent voter pour lui en avril prochain. Des drapeaux tricolores et européens se mêlaient aux couleurs de la campagne, avec quelques fanions Place publique."
+       },
+       {
+        "intertitre": "Ce que promet le candidat",
+        "texte": "Après avoir longuement évoqué son parcours familial, il a esquissé pendant une heure les grandes lignes du programme qu’il présentera en début d’année. S’il est élu, il promet de supprimer le 49.3, d’établir la proportionnelle aux législatives, puis de dissoudre l’Assemblée nationale. Il fait de « la justice sociale et fiscale » sa priorité, avec une hausse des salaires de 85 à 150 euros pour les salariés touchant moins de 4 000 euros nets par mois, une loi pluriannuelle des finances locales et un état d’urgence industriel. Il assure que chaque mesure sera financée. Sa phrase sur ceux qui vendraient « l’Ukraine et l’Europe pour des circonscriptions » vise les écologistes, qui viennent de négocier un accord de coalition avec La France insoumise. Il a aussi promis une trajectoire budgétaire sérieuse pour chaque mesure présentée. Un socialiste a estimé qu’il avait rassuré beaucoup de monde et qu’il n’est pas nécessaire de « faire du Mélenchon » pour mener une campagne présidentielle."
+       },
+       {
+        "intertitre": "L’unité retrouvée à gauche",
+        "texte": "Aux premiers rangs, on pouvait voir Jean-Marc Ayrault, Bertrand Delanoë, Anne Hidalgo et Martine Aubry. Plusieurs concurrents de la primaire sont montés sur scène : Olivier Faure, Emmanuel Maurel (Gauche républicaine et socialiste) et Karim Bouamrane, maire de Saint-Ouen, qui a ciblé La France insoumise. Yannick Jadot, l’un de ses principaux soutiens, s’est réjoui, et un socialiste a reconnu : « Je ne le pensais pas capable de ça. » Un proche d’Olivier Faure espérait seulement 5 000 personnes, et s’est dit soulagé de voir la salle deux à trois fois plus remplie. Martine Aubry, longtemps tenante de l’aile gauche du parti, s’est contentée de mimer une clef fermant sa bouche quand on lui a demandé un conseil. Anne Hidalgo, candidate malheureuse en 2022, a recommandé de mener sa campagne comme il l’entend. Du côté de la société civile figuraient Anne Sinclair, Michel Hazanavicius, Romain Goupil et Jean Jouzel."
+       },
+       {
+        "intertitre": "Une dynamique encore fragile",
+        "texte": "À trois semaines de la trêve hivernale, Jean-Luc Mélenchon continue de capitaliser : il est crédité de 17 à 22 % dans les derniers sondages et annoncé au second tour face à Marine Le Pen. Après la primaire du 11 octobre, Glucksmann avait atteint jusqu’à 16,5 %, mais il peine désormais, dans certains scénarios, à maintenir la barre des 10 %. Pierre Jouvet juge que « rien n’est figé » et attend février pour une cristallisation. Un ancien cadre de Place publique doute que le candidat puisse créer une dynamique après l’événement. Les adhérents écologistes voteront du 10 au 13 décembre 2026 sur l’accord avec Mélenchon, ce qui compliquerait l’élargissement des alliances. Le sénateur écologiste Ronan Dantec attribue le retard de la campagne au mouvement lycéen de septembre, qui « a tout écrasé ». Il juge que Mélenchon a atteint un plafond, et Rémi Cardon note qu’il est plus difficile de durer que de créer une dynamique. Boris Vallaud, chef de file des députés socialistes, estime que l’écologie politique reste bien représentée par Yannick Jadot, candidat des Verts en 2017 et 2022."
+       }
+      ],
+      "synthese": "Le meeting a rassemblé la gauche socialiste autour de Raphaël Glucksmann et lui a donné de l’élan. Reste à transformer cet événement en dynamique dans les sondages, face à Jean-Luc Mélenchon.",
+      "republication": "",
+      "reference": "",
+      "sources_complementaires": [],
+      "format": "long",
+      "id": "a42"
+     }
+    ],
+    "breves": [
+     {
+      "rubrique": "France",
+      "source": "Le Monde",
+      "date": "2026-12-06",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/06/enquete-electorale-presidentielle-2027-david-lisnard-confirme-sa-percee-le-socle-de-marine-le-pen-s-effrite_6818842_823448.html",
+      "auteur": "Julie Carriat",
+      "id": "a18",
+      "titre": "Présidentielle 2027 : David Lisnard confirme sa percée, le socle de Le Pen s'effrite",
+      "texte": "La deuxième enquête électorale du Monde confirme la domination de Marine Le Pen et de Jean-Luc Mélenchon, à moins de cinq mois du premier tour. La bataille est intense à droite et au centre pour tenter de briser ce duel, alors que les sondés restent préoccupés par leur pouvoir d'achat."
+     },
+     {
+      "rubrique": "France",
+      "source": "Le Monde",
+      "date": "2026-12-06",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/06/pourquoi-vincent-bollore-est-renvoye-devant-le-tribunal-pour-corruption-d-agent-public-etranger-au-togo_6818834_3224.html",
+      "auteur": "Laura Motet",
+      "id": "a22",
+      "titre": "Bolloré renvoyé devant le tribunal pour corruption d'agent public étranger au Togo",
+      "texte": "La justice soupçonne le groupe Bolloré d'avoir conseillé à moindre coût les campagnes de Faure Gnassingbé (Togo) et d'Alpha Condé (Guinée), en échange de la gestion de leurs principaux ports. Ces deux candidats ont été élus à la présidence de leur pays en 2010."
+     },
+     {
+      "rubrique": "France",
+      "source": "Public Sénat",
+      "date": "2026-12-05",
+      "url": "https://www.publicsenat.fr/actualites/parlementaire/le-senat-reduit-le-budget-du-rsa-de-220-millions-pour-sadapter-a-une-reforme-finalement-rejetee",
+      "auteur": "",
+      "id": "a44",
+      "titre": "Le Sénat réduit de 220 millions le budget du RSA pour une réforme finalement rejetée",
+      "texte": "Lors de l'examen des crédits de la mission Solidarité, la majorité sénatoriale a voté une baisse de 220 millions d'euros du budget du RSA, en anticipation d'une réforme rendant l'allocation dégressive. Mais le groupe centriste a finalement voté contre cette réforme, ce qui crée une incohérence. Elle pourrait être corrigée par une seconde délibération ou abandonnée par le gouvernement, opposé à la réforme."
+     }
+    ]
+   },
+   {
+    "id": "monde",
+    "titre": "Actualité Monde",
+    "developpes": [
+     {
+      "rubrique": "États-Unis",
+      "source": "NPR",
+      "date": "2026-12-06",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+      "auteur": "Itay Stern",
+      "titre": "Israël : Gadi Eisenkot devrait succéder à Benjamin Netanyahu",
+      "chapo": "Après l’élection d’octobre, des partis d’opposition se sont unis pour remplacer Benjamin Netanyahu, ce qui ouvre la voie à Gadi Eisenkot comme prochain Premier ministre.",
+      "sections": [
+       {
+        "intertitre": "Ce qui est annoncé",
+        "texte": "Quelques heures avant une échéance fixée à minuit, Gadi Eisenkot a appelé le président Isaac Herzog pour dire qu’il avait réuni assez de soutiens pour former une coalition, en écrivant sur X : « Je l’ai fait » Dans une vidéo, il a décrit un moment d’urgence et affirmé que Benjamin Netanyahu poussait à une action militaire contre l’Iran pour rester au pouvoir. Il veut d’abord former un gouvernement d’urgence, puis élargir les négociations. Eisenkot sera le 15e Premier ministre d’Israël. Cette élection d’octobre était considérée par le pays comme l’un des scrutins les plus importants de son histoire, avec des effets possibles sur la politique intérieure comme extérieure."
+       },
+       {
+        "intertitre": "Une coalition arithmétique",
+        "texte": "Son parti, Yashar, n’a remporté que 21 des 120 sièges de la Knesset en octobre. Il a pourtant constitué un bloc empêchant le camp de Netanyahu de gouverner, puis un gouvernement avec trois autres partis, deux de centre droit et un de gauche. Les partis arabes Ra’am et la Liste unifiée, qui totalisent 19 sièges, soutiendront l’exécutif de l’extérieur afin d’empêcher Netanyahu de rester en poste. Leurs élus ne seront pas ministres, mais Mansour Abbas présidera une commission sur la criminalité dans les communautés arabes et Yousef Jabareen une commission sur l’égalité socio-économique. Ra’am, qui a huit sièges, pourrait rejoindre le gouvernement plus tard. Il avait accusé Netanyahu de prolonger la guerre à Gaza comme « outil de survie politique ». Il s’agit de la première candidature d’Eisenkot au poste de Premier ministre. Il a aussi demandé de ne pas construire dans la zone dite E1, où une nouvelle colonie pourrait fragmenter le territoire d’un futur État palestinien."
+       },
+       {
+        "intertitre": "Un ancien chef d’état-major",
+        "texte": "Eisenkot, 66 ans, ancien chef de l’armée israélienne, a été élu à la Knesset en 2022. Il a rejoint le cabinet de guerre après l’attaque du 7 octobre 2023, puis a démissionné en juin 2024, estimant que des considérations politiques s’y étaient glissées. Il a perdu son fils Gal et deux neveux à Gaza. En novembre, il a qualifié de « terrorisme juif » une vague d’incendies criminels de colons en Cisjordanie. Pendant la campagne, il s’est dit opposé à une solution à deux États pour le moment, et il soutient le plan en 20 points de Donald Trump pour Gaza. Les deux hommes se sont parlé au téléphone lundi : ils s’accordent sur le fait que l’Iran ne doit jamais acquérir l’arme nucléaire. Selon son parti, il a remercié Donald Trump pour le soutien constant des États-Unis à Israël, et ils ont évoqué le désarmement du Hamas et l’élargissement des accords d’Abraham. Contrairement à Netanyahu, Eisenkot n’avait jusque-là que peu de contacts avec Trump."
+       },
+       {
+        "intertitre": "Les ministres et l’opposition",
+        "texte": "Avigdor Lieberman, partisan de la ligne dure, sera ministre de la Défense ; il a promis de démanteler le Hamas, puis de confier Gaza à une autorité extérieure. Yair Lapid prendra les Affaires étrangères et tentera de réparer l’image d’Israël à l’étranger. Yair Golan, des Démocrates, aura la Sécurité nationale à la place d’Itamar Ben-Gvir et cherchera à améliorer la sécurité des citoyens palestiniens d’Israël, dont les communautés connaissent une hausse de la criminalité. Netanyahu, Premier ministre le plus longtemps en poste, deviendra chef de l’opposition, rôle qu’il avait déjà pris en 2021, quand Naftali Bennett est devenu Premier ministre. Son dernier gouvernement, stable mais d’extrême droite, a tenu quatre ans, la durée maximale en Israël, malgré l’attaque du 7 octobre, deux séquences de guerre avec l’Iran et le Hezbollah et la crise des otages. Il tentera de faire tomber le nouveau gouvernement, comme il l’avait fait avec celui de Bennett, qui n’a duré qu’un an et demi. Il presse déjà les élus d’Eisenkot de partir, car la coalition dépend de députés arabes. Reste à savoir s’ils tiendront."
+       }
+      ],
+      "synthese": "Eisenkot dirigera une coalition très large, adossée à un soutien extérieur des partis arabes. Sa survie dépendra de sa capacité à résister à la pression de Netanyahu.",
+      "republication": "",
+      "reference": "",
+      "sources_complementaires": [],
+      "format": "long",
+      "id": "a49"
+     },
+     {
+      "rubrique": "Europe",
+      "source": "Politico Europe",
+      "date": "2026-12-06",
+      "url": "https://www.politico.eu/article/europe-ukraine-peace-talks-russia-sanctions-framework/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "auteur": "Hans von der Burchard; Tim Ross",
+      "titre": "Ukraine : les Européens fixent un cadre de négociation, sanctions comprises",
+      "chapo": "Les alliés européens de l'Ukraine se sont accordés sur un cadre de négociation avec Vladimir Poutine, qui prévoit une voie vers un allègement des sanctions en cas d'accord de paix.",
+      "sections": [
+       {
+        "intertitre": "Ce qui est annoncé",
+        "texte": "Selon Politico, qui cite quatre responsables européens sous couvert d'anonymat, les conseillers européens à la sécurité nationale ont finalisé la structure des pourparlers au fil de plusieurs réunions avec les émissaires américains Steve Witkoff et Jared Kushner, la dernière ayant eu lieu à Washington la semaine passée. Le cadre comprend une voie possible vers un assouplissement des sanctions si Vladimir Poutine signe un accord mettant fin à la guerre. Ukrinform, qui reprend l'information de Politico, parle d'un cadre approuvé par l'Union européenne."
+       },
+       {
+        "intertitre": "Les sanctions, point le plus délicat",
+        "texte": "Ukrinform précise que la levée graduelle des sanctions en échange du respect d'un accord par Moscou compte parmi les sujets les plus difficiles. Bruxelles élabore donc un nouveau régime qui permettrait de rétablir immédiatement les sanctions en cas de violation par la Russie. Le chancelier allemand Friedrich Merz avait évoqué un allègement progressif lors d'une réunion de la Coalition des volontaires à Berlin, le 19 novembre. Selon un responsable, l'UE exigera des conditions préalables : la conclusion d'un accord de paix, ainsi que des accords sur les questions territoriales et la sécurité de l'Ukraine. Sur ce point, les Européens n'ont pas encore de plan coordonné avec les États-Unis : la position de Bruxelles est de maintenir une pression maximale sur Poutine et les sanctions jusqu'à la fin de la guerre."
+       },
+       {
+        "intertitre": "Les limites",
+        "texte": "Politico fait état d'une frustration croissante dans les capitales européennes face au refus de Poutine de s'engager dans le processus. « Beaucoup de travail préparatoire a été fait, mais nous ne sommes pas plus avancés sur les négociations proprement dites », confie l'un des responsables. Ukrinform rappelle par ailleurs que le président Volodymyr Zelensky a déclaré que l'Ukraine ne s'était pas encore vu offrir officiellement de garanties de sécurité de type article 5, et que, si ses partenaires lui proposaient de se retirer du Donbass en échange de vraies garanties, dont l'adhésion à l'OTAN et à l'UE, il soumettrait la question à la population ukrainienne."
+       }
+      ],
+      "synthese": "Les Européens disposent d'un cadre de négociation et d'un projet de mécanisme de rétablissement rapide des sanctions. Faute d'engagement de Poutine, les pourparlers eux-mêmes n'ont pas progressé.",
+      "republication": "",
+      "reference": "",
+      "sources_complementaires": [
+       {
+        "source": "Ukrinform",
+        "url": "https://www.ukrinform.net/amp/rubric-polytics/4192364-eu-developing-mechanism-to-swiftly-reimpose-sanctions-if-russia-violates-peace-deal.html"
+       }
+      ],
+      "format": "long",
+      "id": "a68"
+     },
+     {
+      "rubrique": "États-Unis",
+      "source": "NPR",
+      "date": "2026-12-06",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+      "auteur": "Anas Baba",
+      "titre": "Gaza : une frappe israélienne tue le chef militaire du Hamas, Nafiz Subaih",
+      "chapo": "Une frappe israélienne à Gaza a tué dimanche Nafiz Subaih, chef de la branche armée du Hamas, au moment où le Conseil de paix tente de faire avancer le plan de désarmement.",
+      "sections": [
+       {
+        "intertitre": "Ce qui s'est passé",
+        "texte": "Avant l'aube dimanche, une frappe israélienne a touché un appartement dans un immeuble résidentiel de Gaza. Israël a identifié parmi les morts Nafiz Subaih, 52 ans, présenté comme le chef de la branche militaire du Hamas à Gaza (l'AP orthographie son nom Sobaih). Le Hamas a confirmé sa mort et celle de trois autres commandants, dont Malek Shubair, qui dirigeait l'autorité de contrôle des brigades al-Qassam ; l'AP cite aussi Mustafa Ammar et Mahmoud Motei Badawi al-Husari. Le Premier ministre Benjamin Netanyahu et le ministre de la Défense Israel Katz ont annoncé avoir ordonné la frappe, en affirmant que Subaih avait participé à des attaques contre des civils et des soldats israéliens pendant la guerre."
+       },
+       {
+        "intertitre": "Le bilan humain",
+        "texte": "Selon le ministère de la Santé de Gaza, cité par NPR, la frappe a tué six Palestiniens, dont deux enfants, et en a blessé 12. L'AP, qui s'appuie sur des responsables de l'hôpital Chifa, fait état de six morts et de huit blessés. Des milliers de personnes ont assisté dimanche aux obsèques de Subaih, drapeaux du Hamas à la main, en scandant qu'un autre chef lui succéderait."
+       },
+       {
+        "intertitre": "Une série d'éliminations",
+        "texte": "Subaih avait pris la tête de la branche armée il y a environ six mois. Selon NPR, il est le dernier d'une série de dirigeants militaires du Hamas tués par Israël depuis octobre 2023 : Mohammed Deif en juillet 2024, après presque trente ans de traque, puis Yahya Sinwar trois mois plus tard, considéré comme le cerveau de l'attaque du 7 octobre 2023 (environ 1 200 morts, et 251 otages selon l'AP). Son frère Mohammed Sinwar lui a succédé avant d'être tué en mai 2025. Cette année, Izz al-Din al-Haddad et Mohammed Odeh, tués en l'espace de deux semaines en mai selon l'AP, ont été frappés dans leurs appartements, en présence de proches, selon NPR. Pour l'AP, Subaih est le troisième chef de la branche armée tué depuis Sinwar ; l'AP observe que cette série d'éliminations a affaibli le groupe alors même que le conflit continue de couver. Après des mois d'enlisement, les deux camps s'accusant mutuellement de violer la trêve, l'AP voit toutefois poindre des progrès."
+       },
+       {
+        "intertitre": "Désarmement et cessez-le-feu",
+        "texte": "L'armée israélienne accuse le Hamas d'avoir reconstitué ses capacités militaires sous le commandement de Subaih, ce qui entraverait le désarmement. Cet argument illustre, selon NPR, une tension centrale de l'accord de cessez-le-feu conclu en octobre 2025 sous l'égide des États-Unis, qui prévoit un désarmement par étapes en parallèle d'un retrait israélien. Netanyahu juge que le Hamas doit d'abord désarmer complètement ; le Hamas se dit prêt à le faire mais reproche à Israël de ne pas respecter ses propres engagements. Depuis la trêve, qui a mis fin aux combats les plus lourds, Israël poursuit, selon l'AP, des frappes quasi quotidiennes contre ce qu'il présente comme des cibles cherchant à rebâtir le Hamas."
+       },
+       {
+        "intertitre": "Le plan du Conseil de paix",
+        "texte": "Le Conseil de paix, supervisé à Gaza par l'émissaire Nickolay Mladenov, travaille à un plan : remise des armes du Hamas, arrivée d'une force internationale de stabilisation et prise en charge de la gouvernance quotidienne par un comité de technocrates palestiniens. Mladenov a déclaré la semaine dernière que les frappes israéliennes freinaient la mise en oeuvre de l'accord et demandé à Israël de cesser celles qui ne répondent pas à une menace immédiate. Il a aussi indiqué à l'AP que la force de stabilisation devrait entrer à Gaza d'ici un ou deux mois et qu'une police palestinienne sélectionnée commencerait bientôt sa formation en Égypte. Cette dernière étape ouvrirait la voie à l'entrée progressive du comité de technocrates. Selon les autorités sanitaires de Gaza, plus de 1 700 Palestiniens ont été tués depuis le début du cessez-le-feu, sur plus de 74 800 morts depuis le début de la guerre."
+       }
+      ],
+      "synthese": "La mort de Subaih prolonge la série de frappes visant les chefs militaires du Hamas, alors que le cessez-le-feu avance lentement. Elle accentue le désaccord sur l'ordre du désarmement et du retrait, au moment où le Conseil de paix prépare le déploiement de la force de stabilisation.",
+      "republication": "",
+      "reference": "",
+      "sources_complementaires": [
+       {
+        "source": "PBS",
+        "url": "https://www.pbs.org/newshour/amp/world/israeli-airstrike-kills-hamas-military-chief-and-3-senior-commanders-in-gaza"
+       }
+      ],
+      "format": "long",
+      "id": "a51"
+     }
+    ],
+    "breves": [
+     {
+      "rubrique": "Europe",
+      "source": "Politico Europe",
+      "date": "2026-12-07",
+      "url": "https://www.politico.eu/article/inside-german-far-right-plan-to-take-power-humiliate-merz/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "auteur": "James Angelos",
+      "id": "a63",
+      "titre": "L'extrême droite allemande veut prendre le pouvoir réel et humilier Merz",
+      "texte": "Si Ulrich Siegmund obtient mardi la majorité en Saxe-Anhalt, ce sera la première fois depuis la Seconde Guerre mondiale que l'extrême droite contrôle un gouvernement régional. Politico Europe détaille le plan de ce mouvement pour s'emparer du pouvoir réel."
+     },
+     {
+      "rubrique": "Monde",
+      "source": "Al Jazeera",
+      "date": "2026-12-07",
+      "url": "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india?traffic_source=rss",
+      "auteur": "",
+      "id": "a85",
+      "titre": "Le Pakistan accuse l'Inde après un attentat à la voiture piégée contre une mine",
+      "texte": "Selon le ministre pakistanais de l'Intérieur, une voiture piégée de forte puissance a été utilisée lors de cette attaque meurtrière contre une mine. Il accuse les services de renseignement indiens d'en avoir orchestré l'attaque."
+     },
+     {
+      "rubrique": "Monde",
+      "source": "Al Jazeera",
+      "date": "2026-12-07",
+      "url": "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran?traffic_source=rss",
+      "auteur": "",
+      "id": "a93",
+      "titre": "Washington juge probable qu'un F-16 a été abattu par un ciblage erroné près de l'Iran",
+      "texte": "Une évaluation préliminaire américaine indique qu'un autre avion américain a visé par erreur le F-16 près de l'Iran. Elle conforte la version avancée par Téhéran."
+     }
+    ]
+   },
+   {
+    "id": "recherche",
+    "titre": "Recherche & travaux d'experts",
+    "developpes": [
+     {
+      "rubrique": "Droit",
+      "source": "Verfassungsblog",
+      "date": "2026-12-05",
+      "url": "https://verfassungsblog.de/new-delhi-in-brasilia/",
+      "auteur": "David Sobreira; Bruno Santos Cunha; Matheus Casimiro",
+      "titre": "Brésil : le STF s'arroge un droit de veto sur les réformes constitutionnelles",
+      "chapo": "Dans l'ADI 7.751, la Cour suprême brésilienne a annulé un amendement sur la réélection de présidents de tribunaux et s'est faite gardienne des réformes la concernant, ce que critiquent trois auteurs.",
+      "sections": [
+       {
+        "intertitre": "La question",
+        "texte": "Début novembre, alors que l'actualité brésilienne se concentrait sur la Police fédérale, le Tribunal suprême fédéral (STF) et la procédure pénale visant le député Marcel van Hattem, un jugement est passé presque inaperçu. Dans l'ADI 7.751, le STF a annulé l'« amendement Zveiter », un amendement constitutionnel de 2024 permettant aux présidents des deux plus grands tribunaux d'État de se représenter. Les auteurs jugent l'amendement manifestement vicié, mais reprochent à la majorité d'être allée plus loin : selon la Constitution, seul le STF peut proposer la loi qui régit la magistrature, et la majorité a étendu cette règle aux amendements constitutionnels. Le Congrès aurait donc usurpé l'initiative de la Cour. Les auteurs y voient une forme illégitime d'auto-préférence judiciaire, qui risque d'affaiblir des contre-pouvoirs déjà fragiles."
+       },
+       {
+        "intertitre": "Les conclusions",
+        "texte": "Pour les auteurs, le STF s'est érigé en verrou de toute réforme constitutionnelle qui le concerne, et ce raisonnement se heurte à la propre jurisprudence de la Cour. En 2013, dans l'ADI 5.017, le président Joaquim Barbosa, statuant seul pendant les vacances judiciaires, avait suspendu l'amendement 73/2013, qui créait quatre cours d'appel fédérales ; cette mesure, décrite comme « entièrement réversible », n'a jamais été confirmée. En 2020, dans l'ADI 5.296, le plénier avait pourtant validé l'amendement 74/2013, proposé par des parlementaires, en jugeant que l'initiative réservée ne vaut que pour le pouvoir législatif ordinaire et complémentaire. La rapporteure Rosa Weber avait même compté 37 amendements d'origine parlementaire menacés par la thèse inverse. Appliqué avec constance, le critère de l'ADI 7.751 condamnerait aussi la réforme de 2004 (amendement 45), l'amendement 24/1999 sur les juges non professionnels et l'amendement 125/2022 sur le filtre de pertinence. Les auteurs y voient une auto-préférence judiciaire sans justification : l'amendement a disparu, mais la thèse demeure."
+       },
+       {
+        "intertitre": "La méthode",
+        "texte": "Il s'agit d'une analyse juridique argumentée. Les auteurs décrivent d'abord le STF, onze juges cumulant les rôles de cour constitutionnelle, de cour suprême et de juridiction pénale des responsables fédéraux, puis le parallèle indien : la doctrine de la structure de base, posée en 1973 dans l'arrêt Kesavananda Bharati, puis la réécriture par la Cour indienne de la procédure de nomination de ses membres dans les années 1990. Ils comparent ensuite les votes dans l'ADI 7.751, celui de la rapporteure Cármen Lúcia, fondé sur l'égalité, l'impersonnalité et l'alternance, et celui d'Alexandre de Moraes, rejoint par Edson Fachin, Flávio Dino, Gilmar Mendes, Dias Toffoli et Cristiano Zanin, avec les précédents. Ils mobilisent enfin la littérature sur l'auto-préférence (Adrian Vermeule, Po Jen Yap et Rehan Abeyratne) et l'étude de Nicola Tommasini sur la Colombie, l'Inde et la Malaisie."
+       },
+       {
+        "intertitre": "Ce que ça implique",
+        "texte": "Selon les auteurs, l'amendement Zveiter, adopté en 2024 sur mesure pour permettre au juge Luiz Zveiter de se représenter à la tête de la Cour de justice de Rio de Janeiro, était un véhicule idéal : impopulaire et sans défenseur au Congrès, il a été battu à plate couture par Ricardo Couto. Ils y voient une stratégie de sélection de cas décrite par Tommasini, où la Cour choisit une affaire mineure pour ne pas provoquer de réaction politique. Selon eux, l'amendement n'a rien changé à l'indépendance des juges, et la thèse de l'auto-protection s'appuie sur l'affaire de corruption de la banque privée en faillite Banco Master, où trois des onze juges seraient étroitement mêlés d'après des informations publiques fondées sur la Police fédérale. Ils rappellent que la Cour a aussi compliqué la mise en accusation de ses membres et bloqué une commission d'enquête parlementaire. Pour eux, « Brasília n'a jamais été aussi proche de New Delhi »."
+       }
+      ],
+      "synthese": "Selon les auteurs, l'annulation de l'amendement Zveiter importe moins que la thèse qu'elle installe : le STF se rend nécessaire à la validité de toute réforme constitutionnelle qui le concerne. Ils y voient un pas de plus vers une Cour sans contre-pouvoirs, à l'image de la Cour suprême indienne.",
+      "republication": "paru initialement en décembre 2026 (JOTA, en portugais)",
+      "reference": "David Sobreira, Bruno Santos Cunha et Matheus Casimiro, « New Delhi in Brasília », Verfassungsblog, décembre 2026 ; billet d'analyse et d'opinion, version traduite, adaptée et augmentée de « Nova Délhi em Brasília » (JOTA, 4 décembre 2026), non présenté comme relu par des pairs.",
+      "sources_complementaires": [],
+      "format": "long",
+      "id": "a105"
+     }
+    ],
+    "breves": []
+   },
+   {
+    "id": "veille",
+    "titre": "Veille réglementaire",
+    "developpes": [
+     {
+      "rubrique": "Sanctions et export",
+      "source": "Latin Times",
+      "date": "2026-12-06",
+      "url": "https://www.latintimes.com/france-uk-eu-russia-sanctions-shadow-fleet-602304",
+      "auteur": "Mateo Moreno",
+      "titre": "Flotte fantôme russe : Paris et Londres veulent plus d'arraisonnements",
+      "chapo": "Réunis à Paris, une quarantaine de pays ont discuté du contrôle des pétroliers russes, tandis que Paris et Londres poussent l'UE à adopter son 22e paquet de sanctions avant la fin de l'année.",
+      "sections": [
+       {
+        "intertitre": "Ce qui est annoncé",
+        "texte": "Vendredi, des ministres et responsables d'une quarantaine de pays se sont réunis à Paris, à l'invitation de la France et du Royaume-Uni, pour examiner le cas des pétroliers vieillissants qui transportent environ 80 % des exportations de pétrole russe malgré les restrictions occidentales. Le ministre ukrainien Andrii Sybiha et la cheffe de la diplomatie de l'UE, Kaja Kallas, y participaient. Dans une déclaration commune, 17 pays, l'Ukraine et l'UE s'engagent à multiplier les opérations d'« arraisonnement, de contrôle et d'inspection » contre cette flotte, dans le respect du droit international. Jean-Noël Barrot, ministre français des Affaires étrangères, a précisé que les participants voulaient dépasser l'inscription de navires isolés sur des listes, en étendant les sanctions aux capitaines, aux prestataires de services maritimes et au réseau qui soutient la flotte."
+       },
+       {
+        "intertitre": "Le 22e paquet de sanctions",
+        "texte": "M. Barrot attend que ces mesures soient intégrées au 22e paquet de sanctions de l'Union et espère son adoption avant la fin de 2026. La présidente de la Commission, Ursula von der Leyen, en a présenté la proposition le 22 novembre : interdiction des pétroliers assurés en Russie, interdiction pour les entreprises européennes de servir les raffineries russes, plus de 70 navires supplémentaires sur la liste de la flotte fantôme et interdiction des transactions avec une soixantaine de banques russes. Il exige l'accord des 27 États membres. Barrot souhaite aussi viser les navires qui livrent des produits pétroliers raffinés à la Russie, ainsi que leurs opérateurs et prestataires, jugeant la Russie responsable de ses pénuries d'essence. Le porte-parole du Kremlin, Dmitri Peskov, a dénoncé du « banditisme ». L'annonce de novembre ne mentionnait pas de limites aux importations de carburant, et des diplomates avertissent que de telles restrictions pourraient toucher des fournisseurs tiers comme la Turquie ou la Corée du Sud : leur présence dans le texte final reste incertaine."
+       },
+       {
+        "intertitre": "Quel bilan chiffré",
+        "texte": "Barrot a donné peu de chiffres sur l'effet des interceptions : la France a arrêté six navires et ses alliés, dont Royaume-Uni, Suède, Belgique et Espagne, en ont immobilisé 18 au total. Selon son estimation, non détaillée, les sanctions adoptées depuis l'invasion de février 2022 ont coûté environ 500 milliards d'euros à Moscou, soit près de trois ans de dépenses de guerre russes. La flotte reste difficile à cerner : le Royaume-Uni a sanctionné 655 navires, l'UE 677, et des centaines d'autres naviguent encore selon les experts. Environ la moitié des navires des listes européennes ont déjà changé de pavillon, ce qui complique les inspections en haute mer, mouvement accéléré par un décret de Vladimir Poutine."
+       },
+       {
+        "intertitre": "L'affaire de l'appel présumé",
+        "texte": "Parallèlement, Paris et Londres ont rejeté comme un faux un échange téléphonique présumé entre Emmanuel Macron et le Premier ministre britannique Andy Burnham, diffusé cette semaine par des médias russes. Le texte évoquerait une guerre prolongée jusqu'en 2029 au moins, l'appui du MI6 et l'isolement de Kaliningrad et de la Crimée. Apparu le 1er décembre sur un blog Medium récent, en japonais et en anglais, il a été retiré vendredi. Barrot y voit une diversion face aux revers russes. Ed Miliband, ministre britannique des Affaires étrangères, parle d'« absurdités ridicules », et le porte-parole de l'UE Christian Wigand d'un texte tiré du « manuel de la propagande russe ». Moscou a convoqué jeudi les ambassadeurs Nigel Casey et Nicolas de Rivière, et menacé vendredi de « mesures de rétorsion ». Sans preuve, Peskov se dit certain de l'authenticité du texte ; la cheffe du MI6, Blaise Metreweli, l'a qualifié samedi de « fausse information », avant que Sergueï Lavrov ne le défende à Doha."
+       },
+       {
+        "intertitre": "La suite",
+        "texte": "L'épreuve se jouera à Bruxelles, où le 22e paquet doit encore obtenir l'unanimité. Selon Ed Miliband, Londres veut sanctionner davantage de navires, empêcher les navires de naviguer sous pavillon d'emprunt, combler les failles et fermer ses refuges. Pour Barrot, Moscou ne négociera qu'une fois la pression assez forte."
+       }
+      ],
+      "synthese": "Paris et Londres cherchent à étendre les sanctions aux capitaines et aux prestataires de la flotte fantôme russe et à faire adopter le 22e paquet avant la fin de l'année. L'unanimité des 27 reste à obtenir.",
+      "republication": "",
+      "reference": "",
+      "sources_complementaires": [],
+      "format": "long",
+      "id": "a116"
+     },
+     {
+      "rubrique": "Sanctions et export",
+      "source": "Ukranews",
+      "date": "2026-12-06",
+      "url": "https://ukranews.com/en/amp/news/1192402-russia-bypassed-sanctions-to-purchase-nvidia-microchips-worth-over-100-million-euros-according-to-a",
+      "auteur": "",
+      "titre": "Nvidia en Russie : plus de 100 millions d'euros de puces malgré les sanctions",
+      "chapo": "Selon une enquête de la chaîne publique finlandaise Yle, des entreprises russes se sont procuré des puces Nvidia via un réseau d'intermédiaires, malgré les sanctions occidentales.",
+      "sections": [
+       {
+        "intertitre": "Ce que révèle l'enquête",
+        "texte": "Depuis le début de l'invasion à grande échelle de l'Ukraine, en février 2022, des entreprises russes ont acquis des produits du groupe américain Nvidia pour plus de 100 millions d'euros, d'après l'enquête de Yle publiée le 5 décembre. UNITED24 Media, qui la relaie, avance un montant de plus de 108 millions de dollars. Les journalistes s'appuient sur des statistiques et des relevés douaniers, que les sources reprenant l'enquête citent comme base de leurs chiffres. Ceux-ci montrent que la plupart des produits livrés en Russie étaient déjà visés par des sanctions de l'Union européenne ou des États-Unis au moment de leur exportation."
+       },
+       {
+        "intertitre": "Un réseau d'intermédiaires",
+        "texte": "Selon l'enquête, Nvidia ne livre pas directement la Russie, mais les produits de la marque arrivent par d'autres voies. Les acheteurs russes passent par un réseau international d'intermédiaires qui leur permet d'obtenir une technologie américaine soumise à restrictions malgré les contrôles à l'exportation. L'enquête recense plus de 300 entreprises de plusieurs pays qui ont participé à ces livraisons, notamment aux Émirats arabes unis, en Thaïlande, en Serbie et en Chine. La plupart n'ont effectué qu'une seule expédition de ce type. Selon 1News.az, près de 80 d'entre elles ont ensuite été frappées par des sanctions américaines ou européennes."
+       },
+       {
+        "intertitre": "Le maillon finlandais",
+        "texte": "Une partie des cargaisons visées par les sanctions est aussi passée par des pays de l'Union européenne, dont la Finlande. Luminor, société basée à Vantaa, a fourni au moins une fois des puces Nvidia à Mayak, une entreprise de Saint-Pétersbourg sous sanctions européennes. Son dirigeant, Gabriel Temin, est accusé de violation des sanctions, ce qu'il conteste. Une autre expédition vers Mayak a impliqué Finnlife, établie à Pyhtää, inscrite comme agent chargé de préparer les documents douaniers et d'organiser le transport de la cargaison. UNITED24 Media la présente comme un agent d'approvisionnement, rôle qui recouvre en général ces mêmes tâches. Selon les douanes, le matériel informatique de marque Nvidia est parti de Turquie. Finnlife travaillait beaucoup avec Luminor dans le commerce avec la Russie et comptait déjà Mayak parmi ses clients."
+       },
+       {
+        "intertitre": "Les usages militaires évoqués",
+        "texte": "Selon 1News.az, qui cite Yle, ces technologies peuvent servir à fabriquer des drones et des missiles, à la reconnaissance par satellite et au développement d'une intelligence artificielle militaire. Le président ukrainien Volodymyr Zelensky, dans un entretien à Newsmax, a déclaré que Nvidia porte la responsabilité de la présence de ses composants dans des missiles et des drones russes. « Si vous pouvez contrôler cela, alors cela signifie que vous portez la responsabilité », a-t-il dit, en appelant la direction du groupe à empêcher la livraison de ses produits au marché russe."
+       },
+       {
+        "intertitre": "Les réponses des intéressés",
+        "texte": "Du côté de Luminor, Gabriel Temin rejette les accusations de violation des sanctions portées contre lui. Le propriétaire de Finnlife nie toute violation des sanctions. Il a écrit à Yle que toutes les cargaisons transportées ont été dédouanées par les autorités douanières d'États membres de l'Union européenne, conformément à la loi, et que les marchandises en cause ne figurent sur aucune liste de sanctions. Selon The New Voice of Ukraine, il affirme que les biens concernés n'étaient pas soumis aux sanctions. Ces déclarations s'opposent donc à la lecture des relevés douaniers, qui désignent des produits déjà sanctionnés au moment de l'export pour la plupart des livraisons en Russie, sans que les sources précisent le statut de cette cargaison précise."
+       }
+      ],
+      "synthese": "L'enquête de Yle décrit un réseau de plus de 300 sociétés dans plusieurs pays qui a permis à la Russie d'obtenir des puces Nvidia déjà sous sanctions. Les entreprises finlandaises citées contestent toute infraction, ce que les sources rapportent sans trancher, tandis que Volodymyr Zelensky renvoie la responsabilité à Nvidia.",
+      "republication": "",
+      "reference": "",
+      "sources_complementaires": [
+       {
+        "source": "1News.az",
+        "url": "https://1news.az/en/news/20261206171009709-Yle-Russia-purchased-Nvidia-chips-worth-more-than-100-million-euros-in-circumvention-of-sanctions"
+       },
+       {
+        "source": "The New Voice of Ukraine",
+        "url": "https://english.nv.ua/amp/russia-acquires-over-100-million-in-nvidia-chips-by-circumventing-western-sanctions-yle-50665498.html"
+       },
+       {
+        "source": "UNITED24 Media",
+        "url": "https://united24media.com/defense-tech/russian-companies-obtain-108-million-in-nvidia-products-despite-western-sanctions-investigation-finds-24983"
+       }
+      ],
+      "format": "long",
+      "id": "a120"
+     }
+    ],
+    "breves": [
+     {
+      "rubrique": "Sanctions et export",
+      "source": "Kurdistan24",
+      "date": "2026-12-06",
+      "url": "https://www.kurdistan24.net/en/story/958032",
+      "auteur": "",
+      "id": "a124",
+      "titre": "Trente des 73 banques irakiennes privées d'opérations en dollars",
+      "texte": "Selon Kurdistan24, 30 des 73 banques irakiennes sont interdites d'opérations en dollars. Le résumé ne précise ni la date ni les motifs de cette mesure."
+     },
+     {
+      "rubrique": "Sanctions et export",
+      "source": "IndexBox",
+      "date": "2026-12-05",
+      "url": "https://www.indexbox.io/blog/serbias-nis-seeks-new-us-sanctions-waiver-to-keep-pancevo-refinery-running-past-december-11/",
+      "auteur": "",
+      "id": "a126",
+      "titre": "NIS demande une prolongation de dérogation américaine aux sanctions",
+      "texte": "La compagnie pétrolière serbe NIS a demandé la prolongation de sa dérogation aux sanctions américaines. L'échéance est fixée au 11 décembre."
+     }
+    ]
+   },
+   {
+    "id": "curiosites",
+    "titre": "Curiosités",
+    "developpes": [
+     {
+      "rubrique": "Climat",
+      "source": "Inside Climate News",
+      "date": "2026-12-06",
+      "url": "https://insideclimatenews.org/news/06122026/plastic-waste-burning-pollution/",
+      "auteur": "Liza Gross; Michael Kodas; Derek Harrison",
+      "titre": "Brûler du plastique : une exposition toxique encore peu mesurée au Guatemala",
+      "chapo": "Une étude menée auprès de femmes xinca au Guatemala cherche à mesurer l'exposition aux fumées du plastique brûlé, un problème mondial largement ignoré des inventaires d'émissions.",
+      "sections": [
+       {
+        "intertitre": "Le déclencheur",
+        "texte": "Il y a une dizaine d'années, Lisa Thompson, infirmière et chercheuse, professeure au département de soins infirmiers de santé familiale de l'Université de Californie à San Francisco, étudiait les dangers de la cuisine au feu de bois dans les hautes terres du Guatemala. Elle y a vu des Crocs se consumer dans un feu où une femme préparait de la nourriture pour ses porcs : « un déclencheur », dit-elle. Elle a ensuite remarqué des femmes jetant sacs, récipients et autres objets en plastique dans leurs foyers, et a fait de la recherche d'autres moyens de traiter le plastique sa mission."
+       },
+       {
+        "intertitre": "Un risque sanitaire mal connu",
+        "texte": "Plus de 2 milliards de personnes cuisinent avec des combustibles solides dans des lieux mal ventilés, et à peu près autant vivent sans collecte des déchets. Les travaux de Kirk Smith y voient l'une des principales causes de mort et de maladie dans les pays en développement. Brûler du plastique ajoute des dioxines, des furanes, des particules fines, des bisphénols et des phtalates, perturbateurs hormonaux qui peuvent altérer les systèmes nerveux, endocrinien et reproducteur. La toxicologue Ilona Jaspers (Université de Caroline du Nord) parle de produits chimiques auxquels l'humain n'était pas exposé il y a cinquante ans. Personne n'avait mesuré cette exposition chez les femmes en âge de procréer, pourtant les plus touchées."
+       },
+       {
+        "intertitre": "La méthode d'Ecolectivos",
+        "texte": "Financés en 2021 par les National Institutes of Health, Thompson et Eri Saikawa (Université Emory) ont lancé Ecolectivos, une étude participative auprès de centaines de femmes xinca autochtones de 16 villages de Santa María Xalapán. Une enquête sur 1 500 foyers a montré que presque tous brûlent leurs déchets plastiques et que deux tiers en brûlent dans leur foyer de cuisine. Les participantes brûlaient au moins une fois par semaine du plastique. Après des prélèvements d'urine et d'air, elles ont été réparties entre un groupe témoin et un groupe d'intervention, qui a suivi douze semaines d'ateliers pour limiter le brûlage pendant neuf mois : nettoyage collectif, recyclage. Des capteurs portés dans les tabliers et, pour 100 femmes, des bracelets en silicone mesuraient l'exposition."
+       },
+       {
+        "intertitre": "Les premiers résultats",
+        "texte": "Les participantes déclarent moins brûler de plastique et une amélioration de leurs symptômes : moins de maux de tête, moins d'irritations de la gorge et des yeux. L'équipe espère que ces baisses se retrouveront dans les prélèvements, dont l'analyse n'en est qu'à ses débuts. Selon Oscar de León, de l'Universidad del Valle de Guatemala, les bisphénols et phtalates ne s'accumulent pas dans le corps, mais l'exposition est constante. Thompson n'a pas encore démontré d'effet direct sur la santé de l'inhalation de plastique, mais estime les preuves suffisantes : « Il faut simplement arrêter. »"
+       },
+       {
+        "intertitre": "Une pollution à l'échelle mondiale",
+        "texte": "Selon une étude parue dans Nature en 2024, dirigée par Costas Velis (Imperial College London), 56 millions de tonnes de déchets plastiques sont entrées dans l'environnement en 2020, l'équivalent de 153 Empire State Buildings, pour l'essentiel brûlées à l'air libre. Au Guatemala, la pollution aux particules fines cause chaque année plus de 4 100 décès et 1,4 milliard de dollars de dégâts sanitaires selon la Banque mondiale, hors brûlage de déchets. Les inventaires d'émissions ignorent ce brûlage, rapporte Saikawa."
+       },
+       {
+        "intertitre": "Des solutions possibles",
+        "texte": "San Pedro La Laguna a interdit en 2016 les plastiques à usage unique. Julian Marshall (Université de Washington) juge le brûlage du plastique bien plus facile à résoudre que la cuisine au bois ou à la bouse, car on cuisine plusieurs fois par jour avec des combustibles gratuits ou très bon marché. Thompson l'a constaté : à la fin de l'essai HAPIN, quand les femmes ont cessé de recevoir du gaz gratuit, presque toutes sont revenues au bois. Marshall estime que le coût d'une gestion très basique des déchets pourrait être bien inférieur à celui d'une sortie des combustibles solides pour des milliards de personnes."
+       }
+      ],
+      "synthese": "Brûler du plastique ajoute des composés toxiques à une pollution domestique déjà meurtrière, sans que son effet direct sur la santé soit démontré. Les chercheurs jugent la gestion des déchets plus accessible que le remplacement des combustibles solides.",
+      "republication": "",
+      "reference": "",
+      "sources_complementaires": [],
+      "format": "long",
+      "id": "a154"
+     },
+     {
+      "rubrique": "Idées",
+      "source": "The Conversation",
+      "date": "2026-12-05",
+      "url": "https://theconversation.com/spacex-prevoit-de-lancer-un-million-de-nouveaux-satellites-mais-leur-impact-environnemental-na-quasiment-pas-ete-evalue-298144",
+      "auteur": "Eloise Marais",
+      "titre": "Un million de satellites SpaceX : un impact environnemental à peine évalué",
+      "chapo": "Le régulateur américain a autorisé SpaceX à placer un million de satellites en orbite pour des data centers d'IA, sans exiger d'évaluation environnementale supplémentaire.",
+      "sections": [
+       {
+        "intertitre": "Ce qui est autorisé",
+        "texte": "La Commission fédérale des communications des États-Unis (FCC) a autorisé SpaceX, l'entreprise spatiale d'Elon Musk, à mettre en orbite un million de satellites destinés à accueillir des data centers dédiés à l'intelligence artificielle. C'est plusieurs ordres de grandeur de plus que les quelque 12 000 satellites en activité fin 2025, dans une orbite terrestre basse déjà encombrée. Pour les acheminer, il faudrait passer d'un peu moins d'un lancement de fusée par jour à 10 à 20 par jour. Les fusées brûlent de grandes quantités de carburant, qui produit des substances chimiques rejetées dans toutes les couches de l'atmosphère. Selon Eloise Marais, autrice de cette analyse publiée par The Conversation, la demande initiale de SpaceX contient très peu d'informations permettant d'évaluer l'impact environnemental de façon complète."
+       },
+       {
+        "intertitre": "Une haute atmosphère transformée",
+        "texte": "Les satellites sont retirés du service en fin de vie, au bout de trois à cinq ans, pour ne pas devenir des débris spatiaux. La haute atmosphère les brûle et les réduit à leurs composés chimiques élémentaires : c'est aujourd'hui le principal moyen de s'en défaire sans risque. À l'échelle prévue, la matière libérée pourrait dépasser de loin les apports naturels des météorites, selon une étude que l'autrice et son collègue Connor Barker ont soumise à la revue ACS Earth and Space Chemistry (prépublication). La chimie d'une des dernières régions du système Terre restées naturelles basculerait vers un état influencé surtout par l'être humain."
+       },
+       {
+        "intertitre": "Ozone, climat et métaux",
+        "texte": "Les polluants des fusées et des satellites qui se consument sont invisibles à l'œil nu mais peuvent être très nocifs. Beaucoup peuvent détruire l'ozone, dont la couche se reconstitue lentement depuis le protocole de Montréal de 1987, qui n'encadre pas la pollution des lancements. Ils peuvent aussi agir sur le climat, en réduisant la lumière solaire reçue au sol ou en piégeant la chaleur, ce qui pourrait à son tour accélérer la destruction de l'ozone et modifier la circulation atmosphérique à grande échelle. En deux ou trois ans, ces polluants redescendent vers l'Arctique et l'Antarctique. Beaucoup de métaux sont toxiques, comme l'arsenic, le plomb, le cadmium et le chrome, mais leur quantité est impossible à estimer, la demande de SpaceX ne précisant pas les matériaux des satellites."
+       },
+       {
+        "intertitre": "Des coûts aussi au sol",
+        "texte": "Il est très préoccupant, juge l'autrice, que des data centers orbitaux de cette ampleur soient approuvés par des régulateurs nationaux, laissant aux générations futures le soin d'en gérer les conséquences. Des lancements plus fréquents aggraveront la pollution de l'air près des bases, au détriment des riverains. Si SpaceX installe une base en Louisiane, les inégalités d'exposition à la pollution de l'air, déjà très marquées dans cet État, pourraient s'accentuer. Les fusées Starship, qui enverront vraisemblablement les data centers dans l'espace, fonctionnent au méthane liquide. Selon SpaceX, une partie fuit lors du remplissage des moteurs et au retour des étages réutilisables avec du carburant non brûlé. À la cadence requise, ces fuites pourraient rivaliser avec celles des grands bassins pétroliers et gaziers américains, ce qui alourdirait l'impact climatique."
+       },
+       {
+        "intertitre": "Une évaluation écartée",
+        "texte": "SpaceX avait affirmé prendre ces préoccupations « très au sérieux » et que les impacts pourraient être étudiés au fil du déploiement. En septembre 2026, la FCC a adopté des règles exemptant les activités spatiales d'évaluation environnementale. En approuvant le projet, elle a indiqué qu'elle n'en exigerait pas d'autre, jugeant les inquiétudes sur l'atmosphère « spéculatives »."
+       }
+      ],
+      "synthese": "L'autorisation d'un million de satellites repose sur une évaluation environnementale quasi absente, alors que lancements et rentrées atmosphériques pourraient peser sur l'ozone, le climat et l'air près des bases. L'autrice appelle à un contrôle international renforcé, afin d'évaluer ces impacts avant le déploiement et non après les dégâts.",
+      "republication": "",
+      "reference": "",
+      "sources_complementaires": [],
+      "format": "long",
+      "id": "a144"
+     }
+    ],
+    "breves": [
+     {
+      "rubrique": "Science",
+      "source": "Sciences et Avenir",
+      "date": "2026-12-06",
+      "url": "https://www.sciencesetavenir.fr/espace/bientot-des-astronautes-europeens-sans-dependre-de-la-nasa_196277?xtor=RSS-9",
+      "auteur": "",
+      "id": "a137",
+      "titre": "L'Europe à la conquête de son indépendance spatiale",
+      "texte": "Longtemps dépendante des États-Unis pour ses missions spatiales, l'Union européenne veut désormais voler de ses propres ailes. Les récentes décisions de la NASA accélèrent cette quête d'autonomie, avec pour horizon les premiers vols habités européens."
+     },
+     {
+      "rubrique": "Idées",
+      "source": "The Conversation",
+      "date": "2026-12-05",
+      "url": "https://theconversation.com/avant-internet-les-lecteurs-faisaient-deja-pression-sur-les-auteurs-pour-sauver-leurs-heros-preferes-297598",
+      "auteur": "",
+      "id": "a151",
+      "titre": "Dès le XIXe siècle, des lecteurs ont fait pression pour sauver leurs héros de fiction",
+      "texte": "En 1893, plus de 20 000 lecteurs ont résilié leur abonnement au magazine britannique Strand après la mort de Sherlock Holmes. Bien avant les fanfictions en ligne, le goût de prolonger ou réécrire une fiction traverse les siècles, selon l'article."
+     },
+     {
+      "rubrique": "Climat",
+      "source": "Inside Climate News",
+      "date": "2026-12-05",
+      "url": "https://insideclimatenews.org/news/05122026/osprey-population-challenges/",
+      "auteur": "",
+      "id": "a156",
+      "titre": "Le balbuzard, sauvé du DDT, fait face à de nouveaux défis",
+      "texte": "Des humains se sont mobilisés pour sauver les balbuzards du DDT, insecticide dont l'interdiction est un exemple de progrès environnemental. Dans un entretien avec l'auteur David Gessner, publié par Living on Earth, de nouveaux défis sont évoqués."
+     },
+     {
+      "rubrique": "Science",
+      "source": "Sciences et Avenir",
+      "date": "2026-12-06",
+      "url": "https://www.sciencesetavenir.fr/nutrition/patate-douce-ses-atouts-nutritionnels-qui-la-distinguent-de-la-pomme-de-terre_196285?xtor=RSS-28",
+      "auteur": "",
+      "id": "a136",
+      "titre": "La patate douce, un tubercule aux atouts nutritionnels variables",
+      "texte": "Souvent confondue à tort avec la pomme de terre, la patate douce présente de nombreux atouts nutritionnels. Ces atouts varient selon la teinte de sa chair et le mode de préparation."
+     }
+    ]
+   }
+  ],
+  "titres_blocs": {
+   "ia": "IA",
+   "france": "Actualité France",
+   "monde": "Actualité Monde",
+   "recherche": "Recherche & travaux d'experts",
+   "veille": "Veille réglementaire",
+   "curiosites": "Curiosités"
+  },
+  "pages": 0,
+  "sequence": [
+   {
+    "type": "article",
+    "bloc": "ia",
+    "taille": 2,
+    "article": {
+     "rubrique": "IA",
+     "source": "The Decoder",
+     "date": "2026-12-05",
+     "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+     "auteur": "Matthias Bastian",
+     "titre": "Gemini 4 de Google devient la cible des copies par distillation venues de Chine",
+     "chapo": "Des développeurs chinois d'IA tentent de copier Gemini 4 Carbon et Gemini 4 Neon par distillation, après le durcissement des protections d'Anthropic et d'OpenAI.",
+     "sections": [
+      {
+       "intertitre": "Ce qui est annoncé",
+       "texte": "Selon The Information, des développeurs chinois d'IA cherchent à reproduire les capacités des modèles Gemini 4 Carbon et Gemini 4 Neon de Google. La méthode employée est la distillation, qui consiste à entraîner un modèle à partir des réponses d'un autre. Ils se tournent vers Google parce qu'Anthropic et OpenAI ont réprimé les tentatives visant Claude et GPT-6 Astra. Des employés d'entreprises chinoises affirment toutefois que ces efforts ont donné peu de résultats."
+      },
+      {
+       "intertitre": "La riposte de Google",
+       "texte": "Deux personnes au fait des discussions internes de Google indiquent que Google DeepMind a récemment repéré des schémas d'accès inhabituels. Le groupe bloque désormais les comptes suspects et prépare des protections supplémentaires. Un porte-parole assure que DeepMind surveille ces tentatives et bloquera même des comptes d'entreprise en cas d'indices. En septembre, son Threat Intelligence Group décrivait des campagnes coordonnées de plus de 100 millions de requêtes chacune, reposant sur des relais, des identifiants compromis et de faux comptes ; en février, une campagne de plus de 100 000 requêtes visait le raisonnement interne de Gemini."
+      },
+      {
+       "intertitre": "Le précédent d'Anthropic et d'OpenAI",
+       "texte": "Anthropic dit avoir réduit de 90 à 99 % l'extraction des jetons de raisonnement interne de Claude et banni des dizaines de milliers de comptes. Les développeurs se sont ensuite reportés sur OpenAI, où l'extraction est devenue plus difficile après le renforcement des protections de GPT-6.2 Astra et GPT-6.2 Sol : dans des tests internes automatisés, les anciennes requêtes extrayaient le raisonnement protégé dans 0,2 % des cas sur GPT-6.2 Astra, contre 54 % sur GPT-6 Astra. OpenAI affirme bannir chaque semaine de milliers à des dizaines de milliers de comptes liés à des campagnes coordonnées."
+      },
+      {
+       "intertitre": "Le contexte américain",
+       "texte": "Selon The Information, les efforts américains pour freiner le rattrapage de la Chine produisent déjà des effets. Outre les mesures contre la distillation, Washington durcit le contrôle des exportations de puces et de l'accès à distance aux centres de données ; de nombreux projets sont retardés. Des chercheurs de DeepSeek estiment en interne que, sans distillation, l'écart avec les modèles américains pourrait atteindre neuf mois, contre trois à six mois estimés aujourd'hui."
+      }
+     ],
+     "synthese": "La distillation se déplace vers Gemini 4 à mesure qu'Anthropic et OpenAI ferment l'accès à leurs modèles. Google bloque des comptes et prépare de nouvelles protections.",
+     "republication": "",
+     "reference": "",
+     "sources_complementaires": [],
+     "format": "long",
+     "id": "a10"
+    }
+   },
+   {
+    "type": "article",
+    "bloc": "ia",
+    "taille": 2,
+    "article": {
+     "rubrique": "IA",
+     "source": "TechCrunch",
+     "date": "2026-12-06",
+     "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+     "auteur": "Jagmeet Singh",
+     "titre": "Anything, start-up de « vibe coding », ferme son créateur d'applications",
+     "chapo": "La start-up de San Francisco Anything, valorisée 100 millions de dollars il y a un an, arrête son générateur d'applications par IA et ses services d'hébergement.",
+     "sections": [
+      {
+       "intertitre": "Ce qui est annoncé",
+       "texte": "Anything, start-up de San Francisco spécialisée dans le « vibe coding » (créer des applications en décrivant ce qu'on veut en langage courant), a prévenu ses utilisateurs par courriel pendant le week-end. Son éditeur d'applications sera désactivé le 11 décembre, et l'hébergement prendra fin le 4 janvier 2027, ce qui mettra hors ligne les applications qui y tournent. Les utilisateurs ont jusqu'au 4 mars pour exporter ou migrer leurs projets, après quoi le code, les bases de données et les autres éléments seront définitivement supprimés. L'entreprise recommande de migrer vers Replit, un concurrent direct, ou d'exporter code, bases de données, ressources et secrets dans un seul fichier ZIP et de transférer ses domaines chez un autre bureau d'enregistrement."
+      },
+      {
+       "intertitre": "Le contexte",
+       "texte": "Fondée par Dhruv Amin et Marcus Lowe, Anything rivalise avec Lovable et Replit sur un marché encombré du vibe coding, où l'on construit des applications en décrivant simplement ses besoins. L'an dernier, elle a levé 11 millions de dollars à une valorisation de 100 millions auprès de Footwork, Uncork Capital, Bessemer Venture Partners et M13, en annonçant 2 millions de dollars de revenus annualisés deux semaines après le lancement de sa plateforme. En décembre dernier, elle avait dépensé 2 millions de dollars pour acquérir le domaine Anything.com, dans le but d'aider les utilisateurs à créer des applications et à gagner de l'argent en ligne. Son site met en avant une communauté de 1,5 million de créateurs. Plus tôt cette année, Apple a retiré deux fois son application de l'App Store ; Anything a critiqué publiquement Apple en avril, après des mois de tentatives infructueuses de règlement, et a exploré d'autres voies pour créer des applications iPhone, notamment via iMessage."
+      },
+      {
+       "intertitre": "Skydive aussi concernée",
+       "texte": "En août, Anything avait élargi son activité au-delà du vibe coding avec Skydive, une plateforme de création et de déploiement d'agents d'IA. Dans une annonce distincte, Skydive a indiqué qu'elle changeait d'orientation et fermerait sa plateforme actuelle le 4 janvier. Les crédits prépayés non utilisés seront remboursés d'ici cette date, les utilisateurs auront jusqu'au 5 mars pour exporter leurs agents, et les données restantes seront définitivement effacées le 4 avril."
+      },
+      {
+       "intertitre": "Les zones d'ombre",
+       "texte": "L'explication publique tient en une phrase, citée par les deux sources : « Nous avons pris la décision difficile de donner à Anything une nouvelle direction. Ce ne sera plus un outil de création d'applications par IA. » Les deux sources divergent sur le délai : TechCrunch parle d'un peu plus d'un an après la levée de fonds, AI Weekly, dans son titre d'origine, de quinze mois. On ignore ce qui a motivé l'arrêt et ce que l'entreprise prévoit ensuite. Contrairement à Rocket, start-up indienne de vibe coding qui a annoncé sa fermeture quelques jours plus tôt après l'échec d'un tour de table, Anything n'a pas dit si des contraintes financières ont joué. Les deux cofondateurs et les investisseurs Footwork et Bessemer n'ont pas répondu à TechCrunch ; AI Weekly écrit pour sa part qu'aucun des quatre investisseurs n'a répondu. Selon TechCrunch, Replit et Emergent se sont de leur côté lancées dans la publicité, en permettant de créer et de lancer des campagnes Google Ads sans quitter leurs plateformes. Cette extension intervient alors que les start-up d'IA cherchent de nouvelles sources de revenus et des moyens de fidéliser leurs utilisateurs."
+      }
+     ],
+     "synthese": "Un an après sa levée à 100 millions de dollars, Anything abandonne son outil de création d'applications et son offre d'agents, sans en expliquer les raisons. Les utilisateurs doivent exporter leurs projets avant le 4 mars, date de leur suppression définitive.",
+     "republication": "",
+     "reference": "",
+     "sources_complementaires": [
+      {
+       "source": "AI Weekly",
+       "url": "https://aiweekly.co/alerts/vibe-coding-startup-anything-shuts-down-ai-app-builder-15-months-after-raising"
+      }
+     ],
+     "format": "long",
+     "id": "a11"
+    }
+   },
+   {
+    "type": "article",
+    "bloc": "ia",
+    "taille": 2,
+    "article": {
+     "rubrique": "IA",
+     "source": "The Decoder",
+     "date": "2026-12-06",
+     "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+     "auteur": "Jonathan Kemper",
+     "titre": "IA : un faux mini-internet à 17,52 dollars pour entraîner un agent de recherche",
+     "chapo": "L'institut Ai2 a entraîné DR Tulu 2, un agent de recherche de 4 milliards de paramètres, dans un environnement de recherche simulé, et il surpasse des agents ouverts bien plus gros.",
+     "sections": [
+      {
+       "intertitre": "Le problème du coût",
+       "texte": "Un entraînement d'agent de recherche génère environ 10 millions de recherches. Pour le DR Tulu d'origine, les seuls frais d'API de recherche commerciale atteignaient environ 5 000 dollars par entraînement. L'Allen Institute for Artificial Intelligence (Ai2) a entraîné le successeur, DR Tulu 2, dans un environnement de recherche simulé sur ses propres ordinateurs. Sa construction a coûté 17,52 dollars, alors que les requêtes d'entraînement, un peu plus de 9 millions au total, auraient coûté environ 4 548 dollars via une API de recherche. Une fois l'environnement en place, l'entraînement ne requiert plus d'API de recherche commerciale."
+      },
+      {
+       "intertitre": "Des tâches écrites par un agent",
+       "texte": "Ils apprennent le plus souvent par renforcement, en répétant des tâches et en recevant des récompenses, ce qui exige des questions d'entraînement, des règles de notation et un moteur de recherche. L'outil DR-Anything d'Ai2 produit les trois à partir d'un ensemble de documents et de quelques termes de départ : un agent déjà entraîné y cherche des faits qu'il peut étayer, puis rédige une question difficile avec une réponse type ou des critères de notation. Pour une tâche partie de mesures physiologiques chez les capybaras, l'agent a mené 35 recherches, lu 17 pages et recueilli 75 faits dans 50 documents, avant d'écrire une question accompagnée de 20 critères. L'outil ajoute aussi des pages qui apparaîtraient dans une vraie recherche, sans quoi la tâche serait trop facile : 11 requêtes ont fourni 73 pages supplémentaires, après quoi tout se passe en local."
+      },
+      {
+       "intertitre": "Les résultats face au web réel",
+       "texte": "Ai2 a mis à l'épreuve l'idée selon laquelle un agent entraîné en simulation fait moins bien sur le web réel. Avec les mêmes questions d'entraînement, les agents formés en simulation ont obtenu en moyenne 38,2 points sur trois benchmarks, contre 35,4 pour ceux formés sur le web réel. L'attente des résultats de recherche était de 0,8 seconde par essai en simulation, contre 186 secondes sur le web réel, ce qui a permis jusqu'à 150 actions de recherche et de lecture par tâche, contre 10 seulement pour certains agents ouverts antérieurs. Sur neuf des dix tests, DR Tulu 2 a devancé tous les autres agents ouverts comparés, dont le Tongyi DeepResearch d'Alibaba (30 milliards de paramètres)."
+      },
+      {
+       "intertitre": "Un environnement plus dur apprend à persévérer",
+       "texte": "Ai2 a comparé BM25, un algorithme de recherche par mots-clés, à un modèle plus récent capable aussi de rapprocher les résultats par le sens. Sur le web réel, l'agent formé avec le meilleur moteur a cherché deux fois moins souvent que celui formé avec BM25 et a renoncé sur 17,4 % des questions, contre 5,4 %. Les chercheurs en concluent qu'un environnement d'entraînement plus difficile apprend aux agents à chercher avec plus de persévérance."
+      },
+      {
+       "intertitre": "Des spécialités avec 100 questions",
+       "texte": "Outre les tâches générales fondées sur Wikipédia, Ai2 a bâti deux environnements spécialisés : la finance, avec les documents obligatoires des entreprises américaines, et la science, avec des articles de recherche. Chacun n'a demandé que 100 questions d'entraînement et a amélioré le modèle hors de sa spécialité : après l'entraînement en finance, son score au benchmark scientifique FrontierScience-Research est passé de 28,8 à 39. Ai2 souhaite que développeurs et chercheurs puissent former ainsi des agents spécialisés avec leurs propres documents."
+      },
+      {
+       "intertitre": "Les réserves",
+       "texte": "La recherche fait presque toute la performance de DR Tulu 2 : sur neuf des dix tests, l'agent obtient en moyenne 48,8 points avec recherche et 7,9 sans, à peine plus que les 6,9 de son modèle de base sans recherche. Un petit modèle peut concentrer des capacités de raisonnement ou de recherche, mais les connaissances générales des grands modèles se compressent bien plus difficilement : GPT-6.1 Sol d'OpenAI obtient 37,3 points sans recherche et 65,7 avec. DR Tulu 2 est publié sur Hugging Face sous licence Apache 2.0."
+      }
+     ],
+     "synthese": "Ai2 montre qu'un web simulé, construit pour moins de 20 dollars, suffit à entraîner un petit agent de recherche qui rivalise avec des modèles bien plus grands. L'essentiel de ses résultats tient toutefois à la recherche, non à ses connaissances propres.",
+     "republication": "",
+     "reference": "",
+     "sources_complementaires": [],
+     "format": "long",
+     "id": "a7"
+    }
+   },
+   {
+    "type": "breves",
+    "bloc": "ia",
+    "taille": 1,
+    "breves": [
+     {
+      "rubrique": "IA",
+      "source": "The Decoder",
+      "date": "2026-12-06",
+      "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+      "auteur": "Matthias Bastian",
+      "id": "a6",
+      "titre": "Un modèle d'OpenAI pourrait clore un chapitre des mathématiques si sa preuve tient",
+      "texte": "Selon The Decoder, un modèle d'OpenAI aurait réfuté la conjecture de Poincaré généralisée, un des problèmes du prix du Millénaire. Une des approches de la preuve a déjà été vérifiée dans le langage formel Lean, et le chercheur d'Anthropic Levent Alpöge semble être parvenu à des résultats similaires."
+     },
+     {
+      "rubrique": "IA",
+      "source": "TechCrunch",
+      "date": "2026-12-05",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "auteur": "",
+      "id": "a16",
+      "titre": "YouTube retire les pistes « entièrement IA » des versements d'abonnement",
+      "texte": "YouTube cesse de verser les revenus d'abonnement pour les pistes entièrement générées par IA. Le groupe ne va toutefois pas jusqu'à retirer ces musiques ni à les démonétiser totalement."
+     },
+     {
+      "rubrique": "IA",
+      "source": "TechCrunch",
+      "date": "2026-12-06",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "auteur": "",
+      "id": "a14",
+      "titre": "Le PDG de Pangram admet que son détecteur d'IA n'est pas infaillible",
+      "texte": "Max Spero, PDG de Pangram, reconnaît que l'outil de détection d'IA de sa start-up n'est pas parfait. Il estime qu'il est une erreur de le traiter comme « infaillible »."
+     }
+    ]
+   },
+   {
+    "type": "article",
+    "bloc": "france",
+    "taille": 2,
+    "article": {
+     "rubrique": "France",
+     "source": "franceinfo",
+     "date": "2026-12-06",
+     "url": "https://www.franceinfo.fr/environnement/crise-climatique/apres-l-ete-caniculaire-le-gouvernement-veut-mobiliser-50-milliards-d-euros-pour-adapter-la-france-au-rechauffement-climatique_8317314.html#xtor=RSS-3-[lestitres]",
+     "auteur": "",
+     "titre": "« Vivre à +4°C » : 50 milliards d'euros sur cinq ans pour adapter la France",
+     "chapo": "Le gouvernement doit dévoiler lundi un plan de 50 milliards d'euros pour préparer la France à un réchauffement de plus de 4°C, après un été de canicules et d'incendies.",
+     "sections": [
+      {
+       "intertitre": "Ce qui est annoncé",
+       "texte": "Le gouvernement doit présenter lundi un plan sur cinq ans baptisé « Vivre à +4°C, la France s'adapte ». La ministre de la Transition écologique, Monique Barbut, en a dévoilé les grandes lignes dimanche 6 décembre dans un entretien au Parisien : « Nous allons investir 50 milliards d'euros sur cinq ans, dont 25 milliards pour l'adaptation et 25 milliards issus de nouveaux prêts du fonds d'épargne. » Les écoles, les hôpitaux, le logement, les transports et les forêts sont concernés. La moitié de l'enveloppe, soit 25 milliards d'euros, est destinée à l'adaptation proprement dite ; l'autre moitié prendra la forme de nouveaux prêts issus du fonds d'épargne. Cette présentation intervient alors que le projet de loi de finances pour 2027 est en discussion au Parlement, ce que la ministre évoque pour répondre à la question du financement."
+      },
+      {
+       "intertitre": "Le contexte",
+       "texte": "Après la succession de canicules et d'incendies qui a frappé la France cet été, le Premier ministre, Sébastien Lecornu, avait chargé Monique Barbut de lui présenter de nouvelles mesures pour « accélérer » la mise en œuvre du troisième plan national d'adaptation au changement climatique (Pnacc-3). Publié en mars 2025, celui-ci vise à adapter la France à un scénario de réchauffement de 4°C à l'horizon 2100. La ministre avertit : en l'absence de mesures d'adaptation, l'impact du changement climatique sur l'économie française pourrait être une baisse, a minima, de 3,6 points de PIB en 2050."
+      },
+      {
+       "intertitre": "Écoles, hôpitaux et logements",
+       "texte": "D'ici l'été prochain, 10 000 établissements scolaires parmi les moins adaptés, de la crèche au lycée, dont 500 lycées, bénéficieront d'aides au financement pour les travaux nécessaires à leur confort d'été. Ils pourront s'équiper de ventilateurs et de protections solaires ; chaque établissement devra disposer d'au moins une pièce rafraîchie, et les examens d'été n'auront lieu que le matin. Pour les hôpitaux et les Ehpad, les 33 000 climatiseurs mobiles commandés en urgence par l'État ne suffisent pas : 100 millions d'euros seront investis avant l'été prochain pour financer des films solaires, des protections extérieures contre le rayonnement, des ventilateurs et de la peinture réfléchissante. Dans le logement, un prêt d'adaptation à taux bonifié sera mis en place en 2027 pour les bailleurs sociaux, afin d'équiper les 4,8 millions de logements sociaux de protections solaires sur les baies vitrées exposées et de brasseurs d'air. En copropriété, la loi Logement devrait faciliter la pose de protections solaires par un vote à la majorité simple."
+      },
+      {
+       "intertitre": "Ce que ça change à court terme",
+       "texte": "Les premières mesures sont fixées avant l'été prochain : les aides aux établissements scolaires comme les 100 millions d'euros pour les hôpitaux et les Ehpad sont annoncés pour être engagés d'ici l'été prochain. Le prêt aux bailleurs sociaux, lui, n'arrivera qu'en 2027. Pour les élèves, la mesure la plus concrète est l'obligation d'avoir au moins une pièce rafraîchie dans chaque établissement et la tenue des examens d'été le matin seulement."
+      },
+      {
+       "intertitre": "Financement et eau",
+       "texte": "Interrogée sur le financement, alors que le gouvernement cherche surtout à faire des économies, Monique Barbut répond que les ministères concernés (Santé, Éducation, Logement, Transition écologique) ne partent « pas de rien » : plus de 5 milliards d'euros figurent dans le projet de loi de finances initial pour 2027, en discussion au Parlement. Elle prévient que, si des parlementaires rejettent ce financement, ils devront expliquer aux Français pourquoi des écoles ferment à la prochaine canicule. Sur l'eau, elle répète que « préserver l'eau est notre priorité » : elle souhaite encourager les collectivités, notamment celles qui ont été en tension en 2026, à mutualiser les services d'eau potable, à résorber les fuites importantes et à identifier des mesures de sobriété."
+      }
+     ],
+     "synthese": "Le plan « Vivre à +4°C » mobilise 50 milliards d'euros sur cinq ans, avec des mesures rapides pour les écoles, les hôpitaux et les logements sociaux. Son financement dépendra en partie du vote du budget 2027 au Parlement.",
+     "republication": "",
+     "reference": "",
+     "sources_complementaires": [
+      {
+       "source": "franceinfo",
+       "url": "https://www.franceinfo.fr/environnement/crise-climatique/apres-l-ete-caniculaire-le-gouvernement-veut-mobiliser-50-milliards-d-euros-pour-adapter-la-france-au-rechauffement-climatique_8317314.html"
+      }
+     ],
+     "format": "long",
+     "id": "a37"
+    }
+   },
+   {
+    "type": "article",
+    "bloc": "france",
+    "taille": 2,
+    "article": {
+     "rubrique": "France",
+     "source": "Public Sénat",
+     "date": "2026-12-05",
+     "url": "https://www.publicsenat.fr/actualites/politique/contre-productive-et-suicidaire-pour-vatry-la-taxe-sur-les-petits-colis-precipite-le-declin-de-laeroport-jusqua-sa-fermeture",
+     "auteur": "Justine Molierac",
+     "titre": "Vatry : la taxe sur les petits colis précipite la fermeture de l’aéroport",
+     "chapo": "Le président du département de la Marne a annoncé la fin progressive des activités de l’aéroport Paris-Vatry d’ici à 2029, après la chute du fret liée à la taxe sur les petits colis.",
+     "sections": [
+      {
+       "intertitre": "Ce qui est annoncé",
+       "texte": "Jean-Marc Roze (divers droite), président du conseil départemental de la Marne, a annoncé le 4 décembre la fin progressive des activités de l’aéroport Paris-Vatry d’ici à 2029. Sa piste de 3,8 kilomètres est la quatrième plus longue d’Europe. L’activité économique de la plateforme a chuté de 63 % depuis l’entrée en vigueur de la taxe en mars. Les 79 salariés encore présents devraient retrouver rapidement un emploi, le président du Département s’étant engagé à leur proposer un reclassement dans les services départementaux. Jean-Marc Roze rappelle que la vocation première du Département est de financer le RSA, le handicap, les personnes âgées et l’enfance malheureuse."
+      },
+      {
+       "intertitre": "Une taxe contournée",
+       "texte": "La taxe, de 2 euros par catégorie d’article pour les achats de moins de 150 euros sur les grandes plateformes, visait des géants chinois comme Shein, Temu ou AliExpress. En 2025, Bercy indiquait que, sur 700 contrôles, 70 % des petits colis étaient non conformes et 45 % dangereux pour la santé ou l’environnement. Mais elle ne s’appliquait qu’à la France : les opérateurs ont dérouté leurs flux vers la Belgique, les Pays-Bas et le Luxembourg. Selon le directeur général des douanes, Florian Colas, 90 % des volumes ont été déportés, de 500 000 à environ 50 000 déclarations par jour. La taxe n’a rapporté que 2,3 millions d’euros par mois, contre 400 millions d’euros par an espérés. Selon la sénatrice, la taxe ne s’appliquait pas aux produits destinés à la France entrés dans l’Union européenne par un autre État membre, d’où quelque 4 000 camions supplémentaires par semaine. La TVA collectée sur ces produits a en outre baissé de 48 % entre juin et août."
+      },
+      {
+       "intertitre": "L’effondrement du fret à Vatry",
+       "texte": "L’aéroport tirait 80 % de ses recettes du commerce en ligne. Il traitait 1 000 tonnes de colis par semaine en février, contre 200 au début de mars, et cinq des sept vols hebdomadaires de fret ont été perdus. Son directeur général, Fabrice Pauquet, visait 20 000 tonnes annuelles en 2026. Deux mois plus tard, faute d’activité suffisante, l’aéroport a annoncé la suppression de 17 postes. Depuis, le droit de douane forfaitaire européen de 3 euros par catégorie d’articles n’a pas ramené les opérateurs : la semaine dernière, seules deux tonnes de fret ont transité, pour une capacité de 3 000. Serge Papin avait étendu les pouvoirs des douanes pour contrôler les marchandises non conformes arrivant d’autres pays européens. Le ministère de l’Économie relève par ailleurs une chute de 30 à 40 % des importations européennes entre l’entrée en vigueur de la taxe européenne en juillet et le 27 août. L’opérateur FTL Airlines avait prévenu le 27 février que son donneur d’ordre en Chine voulait dérouter ses vols vers la Belgique."
+      },
+      {
+       "intertitre": "Les reproches des élus",
+       "texte": "La sénatrice centriste Anne-Sophie Romagny avait alerté le Gouvernement le 25 mars et réclamé, comme l’Italie, une suspension temporaire de la taxe. Serge Papin avait répondu que le contournement n’était qu’une parade éphémère. Elle a aussi envoyé une lettre au Premier ministre, Sébastien Lecornu, restée sans réponse. Le 4 mai, après une visite du président de la République sur le site, elle lui avait signalé l’urgence de la situation, et il avait assuré qu’il s’en occuperait. Elle estime que « le coût fatal, ça a été la taxe petit colis » et que la France se prive d’un aéroport, avec une perte de souveraineté logistique et industrielle. Selon elle, une meilleure répartition des petits colis entre aéroports aurait pu désengorger les aéroports parisiens, avec un accompagnement de l’État pour accroître la capacité de Vatry. Jean-Marc Roze reconnaît des erreurs stratégiques du Département, mais déplore n’avoir reçu aucun mot d’Emmanuel Macron depuis sept ou huit mois."
+      }
+     ],
+     "synthese": "Prévue pour limiter l’afflux de petits colis, la taxe a surtout déplacé le fret vers les aéroports voisins. Vatry, déjà fragile, doit fermer progressivement d’ici à 2029.",
+     "republication": "",
+     "reference": "",
+     "sources_complementaires": [],
+     "format": "long",
+     "id": "a46"
+    }
+   },
+   {
+    "type": "article",
+    "bloc": "france",
+    "taille": 2,
+    "article": {
+     "rubrique": "France",
+     "source": "Public Sénat",
+     "date": "2026-12-06",
+     "url": "https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne",
+     "auteur": "Romain David",
+     "titre": "Glucksmann réussit son premier grand meeting de campagne",
+     "chapo": "Devant environ 12 000 personnes, Raphaël Glucksmann a lancé sa campagne présidentielle, mais ses intentions de vote restent loin de celles de Jean-Luc Mélenchon.",
+     "sections": [
+      {
+       "intertitre": "Un meeting très offensif",
+       "texte": "Dimanche, au Paris Event Center, environ 12 000 personnes ont accueilli Raphaël Glucksmann, fondateur de Place publique, un peu avant 16 heures. Les organisateurs avaient déployé neuf caméras et une grue, et la salle était couverte de drapeaux bleu-blanc-rose, les couleurs de sa campagne. Le candidat, au ton plus libre et plus offensif que lors de ses dernières interventions, a lancé : « Jupiter c’est fini, place au collectif ! », citant en référence « la dream team de Lionel Jospin ». Selon un proche, il avait travaillé cinq à sept versions de son discours. Lamia El Aaraje, première adjointe au maire de Paris, a demandé à la salle une « déferlante » : amis, voisins et collègues doivent voter pour lui en avril prochain. Des drapeaux tricolores et européens se mêlaient aux couleurs de la campagne, avec quelques fanions Place publique."
+      },
+      {
+       "intertitre": "Ce que promet le candidat",
+       "texte": "Après avoir longuement évoqué son parcours familial, il a esquissé pendant une heure les grandes lignes du programme qu’il présentera en début d’année. S’il est élu, il promet de supprimer le 49.3, d’établir la proportionnelle aux législatives, puis de dissoudre l’Assemblée nationale. Il fait de « la justice sociale et fiscale » sa priorité, avec une hausse des salaires de 85 à 150 euros pour les salariés touchant moins de 4 000 euros nets par mois, une loi pluriannuelle des finances locales et un état d’urgence industriel. Il assure que chaque mesure sera financée. Sa phrase sur ceux qui vendraient « l’Ukraine et l’Europe pour des circonscriptions » vise les écologistes, qui viennent de négocier un accord de coalition avec La France insoumise. Il a aussi promis une trajectoire budgétaire sérieuse pour chaque mesure présentée. Un socialiste a estimé qu’il avait rassuré beaucoup de monde et qu’il n’est pas nécessaire de « faire du Mélenchon » pour mener une campagne présidentielle."
+      },
+      {
+       "intertitre": "L’unité retrouvée à gauche",
+       "texte": "Aux premiers rangs, on pouvait voir Jean-Marc Ayrault, Bertrand Delanoë, Anne Hidalgo et Martine Aubry. Plusieurs concurrents de la primaire sont montés sur scène : Olivier Faure, Emmanuel Maurel (Gauche républicaine et socialiste) et Karim Bouamrane, maire de Saint-Ouen, qui a ciblé La France insoumise. Yannick Jadot, l’un de ses principaux soutiens, s’est réjoui, et un socialiste a reconnu : « Je ne le pensais pas capable de ça. » Un proche d’Olivier Faure espérait seulement 5 000 personnes, et s’est dit soulagé de voir la salle deux à trois fois plus remplie. Martine Aubry, longtemps tenante de l’aile gauche du parti, s’est contentée de mimer une clef fermant sa bouche quand on lui a demandé un conseil. Anne Hidalgo, candidate malheureuse en 2022, a recommandé de mener sa campagne comme il l’entend. Du côté de la société civile figuraient Anne Sinclair, Michel Hazanavicius, Romain Goupil et Jean Jouzel."
+      },
+      {
+       "intertitre": "Une dynamique encore fragile",
+       "texte": "À trois semaines de la trêve hivernale, Jean-Luc Mélenchon continue de capitaliser : il est crédité de 17 à 22 % dans les derniers sondages et annoncé au second tour face à Marine Le Pen. Après la primaire du 11 octobre, Glucksmann avait atteint jusqu’à 16,5 %, mais il peine désormais, dans certains scénarios, à maintenir la barre des 10 %. Pierre Jouvet juge que « rien n’est figé » et attend février pour une cristallisation. Un ancien cadre de Place publique doute que le candidat puisse créer une dynamique après l’événement. Les adhérents écologistes voteront du 10 au 13 décembre 2026 sur l’accord avec Mélenchon, ce qui compliquerait l’élargissement des alliances. Le sénateur écologiste Ronan Dantec attribue le retard de la campagne au mouvement lycéen de septembre, qui « a tout écrasé ». Il juge que Mélenchon a atteint un plafond, et Rémi Cardon note qu’il est plus difficile de durer que de créer une dynamique. Boris Vallaud, chef de file des députés socialistes, estime que l’écologie politique reste bien représentée par Yannick Jadot, candidat des Verts en 2017 et 2022."
+      }
+     ],
+     "synthese": "Le meeting a rassemblé la gauche socialiste autour de Raphaël Glucksmann et lui a donné de l’élan. Reste à transformer cet événement en dynamique dans les sondages, face à Jean-Luc Mélenchon.",
+     "republication": "",
+     "reference": "",
+     "sources_complementaires": [],
+     "format": "long",
+     "id": "a42"
+    }
+   },
+   {
+    "type": "breves",
+    "bloc": "france",
+    "taille": 1,
+    "breves": [
+     {
+      "rubrique": "France",
+      "source": "Le Monde",
+      "date": "2026-12-06",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/06/enquete-electorale-presidentielle-2027-david-lisnard-confirme-sa-percee-le-socle-de-marine-le-pen-s-effrite_6818842_823448.html",
+      "auteur": "Julie Carriat",
+      "id": "a18",
+      "titre": "Présidentielle 2027 : David Lisnard confirme sa percée, le socle de Le Pen s'effrite",
+      "texte": "La deuxième enquête électorale du Monde confirme la domination de Marine Le Pen et de Jean-Luc Mélenchon, à moins de cinq mois du premier tour. La bataille est intense à droite et au centre pour tenter de briser ce duel, alors que les sondés restent préoccupés par leur pouvoir d'achat."
+     },
+     {
+      "rubrique": "France",
+      "source": "Le Monde",
+      "date": "2026-12-06",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/06/pourquoi-vincent-bollore-est-renvoye-devant-le-tribunal-pour-corruption-d-agent-public-etranger-au-togo_6818834_3224.html",
+      "auteur": "Laura Motet",
+      "id": "a22",
+      "titre": "Bolloré renvoyé devant le tribunal pour corruption d'agent public étranger au Togo",
+      "texte": "La justice soupçonne le groupe Bolloré d'avoir conseillé à moindre coût les campagnes de Faure Gnassingbé (Togo) et d'Alpha Condé (Guinée), en échange de la gestion de leurs principaux ports. Ces deux candidats ont été élus à la présidence de leur pays en 2010."
+     },
+     {
+      "rubrique": "France",
+      "source": "Public Sénat",
+      "date": "2026-12-05",
+      "url": "https://www.publicsenat.fr/actualites/parlementaire/le-senat-reduit-le-budget-du-rsa-de-220-millions-pour-sadapter-a-une-reforme-finalement-rejetee",
+      "auteur": "",
+      "id": "a44",
+      "titre": "Le Sénat réduit de 220 millions le budget du RSA pour une réforme finalement rejetée",
+      "texte": "Lors de l'examen des crédits de la mission Solidarité, la majorité sénatoriale a voté une baisse de 220 millions d'euros du budget du RSA, en anticipation d'une réforme rendant l'allocation dégressive. Mais le groupe centriste a finalement voté contre cette réforme, ce qui crée une incohérence. Elle pourrait être corrigée par une seconde délibération ou abandonnée par le gouvernement, opposé à la réforme."
+     }
+    ]
+   },
+   {
+    "type": "article",
+    "bloc": "monde",
+    "taille": 2,
+    "article": {
+     "rubrique": "États-Unis",
+     "source": "NPR",
+     "date": "2026-12-06",
+     "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+     "auteur": "Itay Stern",
+     "titre": "Israël : Gadi Eisenkot devrait succéder à Benjamin Netanyahu",
+     "chapo": "Après l’élection d’octobre, des partis d’opposition se sont unis pour remplacer Benjamin Netanyahu, ce qui ouvre la voie à Gadi Eisenkot comme prochain Premier ministre.",
+     "sections": [
+      {
+       "intertitre": "Ce qui est annoncé",
+       "texte": "Quelques heures avant une échéance fixée à minuit, Gadi Eisenkot a appelé le président Isaac Herzog pour dire qu’il avait réuni assez de soutiens pour former une coalition, en écrivant sur X : « Je l’ai fait » Dans une vidéo, il a décrit un moment d’urgence et affirmé que Benjamin Netanyahu poussait à une action militaire contre l’Iran pour rester au pouvoir. Il veut d’abord former un gouvernement d’urgence, puis élargir les négociations. Eisenkot sera le 15e Premier ministre d’Israël. Cette élection d’octobre était considérée par le pays comme l’un des scrutins les plus importants de son histoire, avec des effets possibles sur la politique intérieure comme extérieure."
+      },
+      {
+       "intertitre": "Une coalition arithmétique",
+       "texte": "Son parti, Yashar, n’a remporté que 21 des 120 sièges de la Knesset en octobre. Il a pourtant constitué un bloc empêchant le camp de Netanyahu de gouverner, puis un gouvernement avec trois autres partis, deux de centre droit et un de gauche. Les partis arabes Ra’am et la Liste unifiée, qui totalisent 19 sièges, soutiendront l’exécutif de l’extérieur afin d’empêcher Netanyahu de rester en poste. Leurs élus ne seront pas ministres, mais Mansour Abbas présidera une commission sur la criminalité dans les communautés arabes et Yousef Jabareen une commission sur l’égalité socio-économique. Ra’am, qui a huit sièges, pourrait rejoindre le gouvernement plus tard. Il avait accusé Netanyahu de prolonger la guerre à Gaza comme « outil de survie politique ». Il s’agit de la première candidature d’Eisenkot au poste de Premier ministre. Il a aussi demandé de ne pas construire dans la zone dite E1, où une nouvelle colonie pourrait fragmenter le territoire d’un futur État palestinien."
+      },
+      {
+       "intertitre": "Un ancien chef d’état-major",
+       "texte": "Eisenkot, 66 ans, ancien chef de l’armée israélienne, a été élu à la Knesset en 2022. Il a rejoint le cabinet de guerre après l’attaque du 7 octobre 2023, puis a démissionné en juin 2024, estimant que des considérations politiques s’y étaient glissées. Il a perdu son fils Gal et deux neveux à Gaza. En novembre, il a qualifié de « terrorisme juif » une vague d’incendies criminels de colons en Cisjordanie. Pendant la campagne, il s’est dit opposé à une solution à deux États pour le moment, et il soutient le plan en 20 points de Donald Trump pour Gaza. Les deux hommes se sont parlé au téléphone lundi : ils s’accordent sur le fait que l’Iran ne doit jamais acquérir l’arme nucléaire. Selon son parti, il a remercié Donald Trump pour le soutien constant des États-Unis à Israël, et ils ont évoqué le désarmement du Hamas et l’élargissement des accords d’Abraham. Contrairement à Netanyahu, Eisenkot n’avait jusque-là que peu de contacts avec Trump."
+      },
+      {
+       "intertitre": "Les ministres et l’opposition",
+       "texte": "Avigdor Lieberman, partisan de la ligne dure, sera ministre de la Défense ; il a promis de démanteler le Hamas, puis de confier Gaza à une autorité extérieure. Yair Lapid prendra les Affaires étrangères et tentera de réparer l’image d’Israël à l’étranger. Yair Golan, des Démocrates, aura la Sécurité nationale à la place d’Itamar Ben-Gvir et cherchera à améliorer la sécurité des citoyens palestiniens d’Israël, dont les communautés connaissent une hausse de la criminalité. Netanyahu, Premier ministre le plus longtemps en poste, deviendra chef de l’opposition, rôle qu’il avait déjà pris en 2021, quand Naftali Bennett est devenu Premier ministre. Son dernier gouvernement, stable mais d’extrême droite, a tenu quatre ans, la durée maximale en Israël, malgré l’attaque du 7 octobre, deux séquences de guerre avec l’Iran et le Hezbollah et la crise des otages. Il tentera de faire tomber le nouveau gouvernement, comme il l’avait fait avec celui de Bennett, qui n’a duré qu’un an et demi. Il presse déjà les élus d’Eisenkot de partir, car la coalition dépend de députés arabes. Reste à savoir s’ils tiendront."
+      }
+     ],
+     "synthese": "Eisenkot dirigera une coalition très large, adossée à un soutien extérieur des partis arabes. Sa survie dépendra de sa capacité à résister à la pression de Netanyahu.",
+     "republication": "",
+     "reference": "",
+     "sources_complementaires": [],
+     "format": "long",
+     "id": "a49"
+    }
+   },
+   {
+    "type": "article",
+    "bloc": "monde",
+    "taille": 2,
+    "article": {
+     "rubrique": "Europe",
+     "source": "Politico Europe",
+     "date": "2026-12-06",
+     "url": "https://www.politico.eu/article/europe-ukraine-peace-talks-russia-sanctions-framework/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+     "auteur": "Hans von der Burchard; Tim Ross",
+     "titre": "Ukraine : les Européens fixent un cadre de négociation, sanctions comprises",
+     "chapo": "Les alliés européens de l'Ukraine se sont accordés sur un cadre de négociation avec Vladimir Poutine, qui prévoit une voie vers un allègement des sanctions en cas d'accord de paix.",
+     "sections": [
+      {
+       "intertitre": "Ce qui est annoncé",
+       "texte": "Selon Politico, qui cite quatre responsables européens sous couvert d'anonymat, les conseillers européens à la sécurité nationale ont finalisé la structure des pourparlers au fil de plusieurs réunions avec les émissaires américains Steve Witkoff et Jared Kushner, la dernière ayant eu lieu à Washington la semaine passée. Le cadre comprend une voie possible vers un assouplissement des sanctions si Vladimir Poutine signe un accord mettant fin à la guerre. Ukrinform, qui reprend l'information de Politico, parle d'un cadre approuvé par l'Union européenne."
+      },
+      {
+       "intertitre": "Les sanctions, point le plus délicat",
+       "texte": "Ukrinform précise que la levée graduelle des sanctions en échange du respect d'un accord par Moscou compte parmi les sujets les plus difficiles. Bruxelles élabore donc un nouveau régime qui permettrait de rétablir immédiatement les sanctions en cas de violation par la Russie. Le chancelier allemand Friedrich Merz avait évoqué un allègement progressif lors d'une réunion de la Coalition des volontaires à Berlin, le 19 novembre. Selon un responsable, l'UE exigera des conditions préalables : la conclusion d'un accord de paix, ainsi que des accords sur les questions territoriales et la sécurité de l'Ukraine. Sur ce point, les Européens n'ont pas encore de plan coordonné avec les États-Unis : la position de Bruxelles est de maintenir une pression maximale sur Poutine et les sanctions jusqu'à la fin de la guerre."
+      },
+      {
+       "intertitre": "Les limites",
+       "texte": "Politico fait état d'une frustration croissante dans les capitales européennes face au refus de Poutine de s'engager dans le processus. « Beaucoup de travail préparatoire a été fait, mais nous ne sommes pas plus avancés sur les négociations proprement dites », confie l'un des responsables. Ukrinform rappelle par ailleurs que le président Volodymyr Zelensky a déclaré que l'Ukraine ne s'était pas encore vu offrir officiellement de garanties de sécurité de type article 5, et que, si ses partenaires lui proposaient de se retirer du Donbass en échange de vraies garanties, dont l'adhésion à l'OTAN et à l'UE, il soumettrait la question à la population ukrainienne."
+      }
+     ],
+     "synthese": "Les Européens disposent d'un cadre de négociation et d'un projet de mécanisme de rétablissement rapide des sanctions. Faute d'engagement de Poutine, les pourparlers eux-mêmes n'ont pas progressé.",
+     "republication": "",
+     "reference": "",
+     "sources_complementaires": [
+      {
+       "source": "Ukrinform",
+       "url": "https://www.ukrinform.net/amp/rubric-polytics/4192364-eu-developing-mechanism-to-swiftly-reimpose-sanctions-if-russia-violates-peace-deal.html"
+      }
+     ],
+     "format": "long",
+     "id": "a68"
+    }
+   },
+   {
+    "type": "article",
+    "bloc": "monde",
+    "taille": 2,
+    "article": {
+     "rubrique": "États-Unis",
+     "source": "NPR",
+     "date": "2026-12-06",
+     "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+     "auteur": "Anas Baba",
+     "titre": "Gaza : une frappe israélienne tue le chef militaire du Hamas, Nafiz Subaih",
+     "chapo": "Une frappe israélienne à Gaza a tué dimanche Nafiz Subaih, chef de la branche armée du Hamas, au moment où le Conseil de paix tente de faire avancer le plan de désarmement.",
+     "sections": [
+      {
+       "intertitre": "Ce qui s'est passé",
+       "texte": "Avant l'aube dimanche, une frappe israélienne a touché un appartement dans un immeuble résidentiel de Gaza. Israël a identifié parmi les morts Nafiz Subaih, 52 ans, présenté comme le chef de la branche militaire du Hamas à Gaza (l'AP orthographie son nom Sobaih). Le Hamas a confirmé sa mort et celle de trois autres commandants, dont Malek Shubair, qui dirigeait l'autorité de contrôle des brigades al-Qassam ; l'AP cite aussi Mustafa Ammar et Mahmoud Motei Badawi al-Husari. Le Premier ministre Benjamin Netanyahu et le ministre de la Défense Israel Katz ont annoncé avoir ordonné la frappe, en affirmant que Subaih avait participé à des attaques contre des civils et des soldats israéliens pendant la guerre."
+      },
+      {
+       "intertitre": "Le bilan humain",
+       "texte": "Selon le ministère de la Santé de Gaza, cité par NPR, la frappe a tué six Palestiniens, dont deux enfants, et en a blessé 12. L'AP, qui s'appuie sur des responsables de l'hôpital Chifa, fait état de six morts et de huit blessés. Des milliers de personnes ont assisté dimanche aux obsèques de Subaih, drapeaux du Hamas à la main, en scandant qu'un autre chef lui succéderait."
+      },
+      {
+       "intertitre": "Une série d'éliminations",
+       "texte": "Subaih avait pris la tête de la branche armée il y a environ six mois. Selon NPR, il est le dernier d'une série de dirigeants militaires du Hamas tués par Israël depuis octobre 2023 : Mohammed Deif en juillet 2024, après presque trente ans de traque, puis Yahya Sinwar trois mois plus tard, considéré comme le cerveau de l'attaque du 7 octobre 2023 (environ 1 200 morts, et 251 otages selon l'AP). Son frère Mohammed Sinwar lui a succédé avant d'être tué en mai 2025. Cette année, Izz al-Din al-Haddad et Mohammed Odeh, tués en l'espace de deux semaines en mai selon l'AP, ont été frappés dans leurs appartements, en présence de proches, selon NPR. Pour l'AP, Subaih est le troisième chef de la branche armée tué depuis Sinwar ; l'AP observe que cette série d'éliminations a affaibli le groupe alors même que le conflit continue de couver. Après des mois d'enlisement, les deux camps s'accusant mutuellement de violer la trêve, l'AP voit toutefois poindre des progrès."
+      },
+      {
+       "intertitre": "Désarmement et cessez-le-feu",
+       "texte": "L'armée israélienne accuse le Hamas d'avoir reconstitué ses capacités militaires sous le commandement de Subaih, ce qui entraverait le désarmement. Cet argument illustre, selon NPR, une tension centrale de l'accord de cessez-le-feu conclu en octobre 2025 sous l'égide des États-Unis, qui prévoit un désarmement par étapes en parallèle d'un retrait israélien. Netanyahu juge que le Hamas doit d'abord désarmer complètement ; le Hamas se dit prêt à le faire mais reproche à Israël de ne pas respecter ses propres engagements. Depuis la trêve, qui a mis fin aux combats les plus lourds, Israël poursuit, selon l'AP, des frappes quasi quotidiennes contre ce qu'il présente comme des cibles cherchant à rebâtir le Hamas."
+      },
+      {
+       "intertitre": "Le plan du Conseil de paix",
+       "texte": "Le Conseil de paix, supervisé à Gaza par l'émissaire Nickolay Mladenov, travaille à un plan : remise des armes du Hamas, arrivée d'une force internationale de stabilisation et prise en charge de la gouvernance quotidienne par un comité de technocrates palestiniens. Mladenov a déclaré la semaine dernière que les frappes israéliennes freinaient la mise en oeuvre de l'accord et demandé à Israël de cesser celles qui ne répondent pas à une menace immédiate. Il a aussi indiqué à l'AP que la force de stabilisation devrait entrer à Gaza d'ici un ou deux mois et qu'une police palestinienne sélectionnée commencerait bientôt sa formation en Égypte. Cette dernière étape ouvrirait la voie à l'entrée progressive du comité de technocrates. Selon les autorités sanitaires de Gaza, plus de 1 700 Palestiniens ont été tués depuis le début du cessez-le-feu, sur plus de 74 800 morts depuis le début de la guerre."
+      }
+     ],
+     "synthese": "La mort de Subaih prolonge la série de frappes visant les chefs militaires du Hamas, alors que le cessez-le-feu avance lentement. Elle accentue le désaccord sur l'ordre du désarmement et du retrait, au moment où le Conseil de paix prépare le déploiement de la force de stabilisation.",
+     "republication": "",
+     "reference": "",
+     "sources_complementaires": [
+      {
+       "source": "PBS",
+       "url": "https://www.pbs.org/newshour/amp/world/israeli-airstrike-kills-hamas-military-chief-and-3-senior-commanders-in-gaza"
+      }
+     ],
+     "format": "long",
+     "id": "a51"
+    }
+   },
+   {
+    "type": "breves",
+    "bloc": "monde",
+    "taille": 1,
+    "breves": [
+     {
+      "rubrique": "Europe",
+      "source": "Politico Europe",
+      "date": "2026-12-07",
+      "url": "https://www.politico.eu/article/inside-german-far-right-plan-to-take-power-humiliate-merz/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "auteur": "James Angelos",
+      "id": "a63",
+      "titre": "L'extrême droite allemande veut prendre le pouvoir réel et humilier Merz",
+      "texte": "Si Ulrich Siegmund obtient mardi la majorité en Saxe-Anhalt, ce sera la première fois depuis la Seconde Guerre mondiale que l'extrême droite contrôle un gouvernement régional. Politico Europe détaille le plan de ce mouvement pour s'emparer du pouvoir réel."
+     },
+     {
+      "rubrique": "Monde",
+      "source": "Al Jazeera",
+      "date": "2026-12-07",
+      "url": "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india?traffic_source=rss",
+      "auteur": "",
+      "id": "a85",
+      "titre": "Le Pakistan accuse l'Inde après un attentat à la voiture piégée contre une mine",
+      "texte": "Selon le ministre pakistanais de l'Intérieur, une voiture piégée de forte puissance a été utilisée lors de cette attaque meurtrière contre une mine. Il accuse les services de renseignement indiens d'en avoir orchestré l'attaque."
+     },
+     {
+      "rubrique": "Monde",
+      "source": "Al Jazeera",
+      "date": "2026-12-07",
+      "url": "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran?traffic_source=rss",
+      "auteur": "",
+      "id": "a93",
+      "titre": "Washington juge probable qu'un F-16 a été abattu par un ciblage erroné près de l'Iran",
+      "texte": "Une évaluation préliminaire américaine indique qu'un autre avion américain a visé par erreur le F-16 près de l'Iran. Elle conforte la version avancée par Téhéran."
+     }
+    ]
+   },
+   {
+    "type": "article",
+    "bloc": "recherche",
+    "taille": 2,
+    "article": {
+     "rubrique": "Droit",
+     "source": "Verfassungsblog",
+     "date": "2026-12-05",
+     "url": "https://verfassungsblog.de/new-delhi-in-brasilia/",
+     "auteur": "David Sobreira; Bruno Santos Cunha; Matheus Casimiro",
+     "titre": "Brésil : le STF s'arroge un droit de veto sur les réformes constitutionnelles",
+     "chapo": "Dans l'ADI 7.751, la Cour suprême brésilienne a annulé un amendement sur la réélection de présidents de tribunaux et s'est faite gardienne des réformes la concernant, ce que critiquent trois auteurs.",
+     "sections": [
+      {
+       "intertitre": "La question",
+       "texte": "Début novembre, alors que l'actualité brésilienne se concentrait sur la Police fédérale, le Tribunal suprême fédéral (STF) et la procédure pénale visant le député Marcel van Hattem, un jugement est passé presque inaperçu. Dans l'ADI 7.751, le STF a annulé l'« amendement Zveiter », un amendement constitutionnel de 2024 permettant aux présidents des deux plus grands tribunaux d'État de se représenter. Les auteurs jugent l'amendement manifestement vicié, mais reprochent à la majorité d'être allée plus loin : selon la Constitution, seul le STF peut proposer la loi qui régit la magistrature, et la majorité a étendu cette règle aux amendements constitutionnels. Le Congrès aurait donc usurpé l'initiative de la Cour. Les auteurs y voient une forme illégitime d'auto-préférence judiciaire, qui risque d'affaiblir des contre-pouvoirs déjà fragiles."
+      },
+      {
+       "intertitre": "Les conclusions",
+       "texte": "Pour les auteurs, le STF s'est érigé en verrou de toute réforme constitutionnelle qui le concerne, et ce raisonnement se heurte à la propre jurisprudence de la Cour. En 2013, dans l'ADI 5.017, le président Joaquim Barbosa, statuant seul pendant les vacances judiciaires, avait suspendu l'amendement 73/2013, qui créait quatre cours d'appel fédérales ; cette mesure, décrite comme « entièrement réversible », n'a jamais été confirmée. En 2020, dans l'ADI 5.296, le plénier avait pourtant validé l'amendement 74/2013, proposé par des parlementaires, en jugeant que l'initiative réservée ne vaut que pour le pouvoir législatif ordinaire et complémentaire. La rapporteure Rosa Weber avait même compté 37 amendements d'origine parlementaire menacés par la thèse inverse. Appliqué avec constance, le critère de l'ADI 7.751 condamnerait aussi la réforme de 2004 (amendement 45), l'amendement 24/1999 sur les juges non professionnels et l'amendement 125/2022 sur le filtre de pertinence. Les auteurs y voient une auto-préférence judiciaire sans justification : l'amendement a disparu, mais la thèse demeure."
+      },
+      {
+       "intertitre": "La méthode",
+       "texte": "Il s'agit d'une analyse juridique argumentée. Les auteurs décrivent d'abord le STF, onze juges cumulant les rôles de cour constitutionnelle, de cour suprême et de juridiction pénale des responsables fédéraux, puis le parallèle indien : la doctrine de la structure de base, posée en 1973 dans l'arrêt Kesavananda Bharati, puis la réécriture par la Cour indienne de la procédure de nomination de ses membres dans les années 1990. Ils comparent ensuite les votes dans l'ADI 7.751, celui de la rapporteure Cármen Lúcia, fondé sur l'égalité, l'impersonnalité et l'alternance, et celui d'Alexandre de Moraes, rejoint par Edson Fachin, Flávio Dino, Gilmar Mendes, Dias Toffoli et Cristiano Zanin, avec les précédents. Ils mobilisent enfin la littérature sur l'auto-préférence (Adrian Vermeule, Po Jen Yap et Rehan Abeyratne) et l'étude de Nicola Tommasini sur la Colombie, l'Inde et la Malaisie."
+      },
+      {
+       "intertitre": "Ce que ça implique",
+       "texte": "Selon les auteurs, l'amendement Zveiter, adopté en 2024 sur mesure pour permettre au juge Luiz Zveiter de se représenter à la tête de la Cour de justice de Rio de Janeiro, était un véhicule idéal : impopulaire et sans défenseur au Congrès, il a été battu à plate couture par Ricardo Couto. Ils y voient une stratégie de sélection de cas décrite par Tommasini, où la Cour choisit une affaire mineure pour ne pas provoquer de réaction politique. Selon eux, l'amendement n'a rien changé à l'indépendance des juges, et la thèse de l'auto-protection s'appuie sur l'affaire de corruption de la banque privée en faillite Banco Master, où trois des onze juges seraient étroitement mêlés d'après des informations publiques fondées sur la Police fédérale. Ils rappellent que la Cour a aussi compliqué la mise en accusation de ses membres et bloqué une commission d'enquête parlementaire. Pour eux, « Brasília n'a jamais été aussi proche de New Delhi »."
+      }
+     ],
+     "synthese": "Selon les auteurs, l'annulation de l'amendement Zveiter importe moins que la thèse qu'elle installe : le STF se rend nécessaire à la validité de toute réforme constitutionnelle qui le concerne. Ils y voient un pas de plus vers une Cour sans contre-pouvoirs, à l'image de la Cour suprême indienne.",
+     "republication": "paru initialement en décembre 2026 (JOTA, en portugais)",
+     "reference": "David Sobreira, Bruno Santos Cunha et Matheus Casimiro, « New Delhi in Brasília », Verfassungsblog, décembre 2026 ; billet d'analyse et d'opinion, version traduite, adaptée et augmentée de « Nova Délhi em Brasília » (JOTA, 4 décembre 2026), non présenté comme relu par des pairs.",
+     "sources_complementaires": [],
+     "format": "long",
+     "id": "a105"
+    }
+   },
+   {
+    "type": "article",
+    "bloc": "veille",
+    "taille": 2,
+    "article": {
+     "rubrique": "Sanctions et export",
+     "source": "Latin Times",
+     "date": "2026-12-06",
+     "url": "https://www.latintimes.com/france-uk-eu-russia-sanctions-shadow-fleet-602304",
+     "auteur": "Mateo Moreno",
+     "titre": "Flotte fantôme russe : Paris et Londres veulent plus d'arraisonnements",
+     "chapo": "Réunis à Paris, une quarantaine de pays ont discuté du contrôle des pétroliers russes, tandis que Paris et Londres poussent l'UE à adopter son 22e paquet de sanctions avant la fin de l'année.",
+     "sections": [
+      {
+       "intertitre": "Ce qui est annoncé",
+       "texte": "Vendredi, des ministres et responsables d'une quarantaine de pays se sont réunis à Paris, à l'invitation de la France et du Royaume-Uni, pour examiner le cas des pétroliers vieillissants qui transportent environ 80 % des exportations de pétrole russe malgré les restrictions occidentales. Le ministre ukrainien Andrii Sybiha et la cheffe de la diplomatie de l'UE, Kaja Kallas, y participaient. Dans une déclaration commune, 17 pays, l'Ukraine et l'UE s'engagent à multiplier les opérations d'« arraisonnement, de contrôle et d'inspection » contre cette flotte, dans le respect du droit international. Jean-Noël Barrot, ministre français des Affaires étrangères, a précisé que les participants voulaient dépasser l'inscription de navires isolés sur des listes, en étendant les sanctions aux capitaines, aux prestataires de services maritimes et au réseau qui soutient la flotte."
+      },
+      {
+       "intertitre": "Le 22e paquet de sanctions",
+       "texte": "M. Barrot attend que ces mesures soient intégrées au 22e paquet de sanctions de l'Union et espère son adoption avant la fin de 2026. La présidente de la Commission, Ursula von der Leyen, en a présenté la proposition le 22 novembre : interdiction des pétroliers assurés en Russie, interdiction pour les entreprises européennes de servir les raffineries russes, plus de 70 navires supplémentaires sur la liste de la flotte fantôme et interdiction des transactions avec une soixantaine de banques russes. Il exige l'accord des 27 États membres. Barrot souhaite aussi viser les navires qui livrent des produits pétroliers raffinés à la Russie, ainsi que leurs opérateurs et prestataires, jugeant la Russie responsable de ses pénuries d'essence. Le porte-parole du Kremlin, Dmitri Peskov, a dénoncé du « banditisme ». L'annonce de novembre ne mentionnait pas de limites aux importations de carburant, et des diplomates avertissent que de telles restrictions pourraient toucher des fournisseurs tiers comme la Turquie ou la Corée du Sud : leur présence dans le texte final reste incertaine."
+      },
+      {
+       "intertitre": "Quel bilan chiffré",
+       "texte": "Barrot a donné peu de chiffres sur l'effet des interceptions : la France a arrêté six navires et ses alliés, dont Royaume-Uni, Suède, Belgique et Espagne, en ont immobilisé 18 au total. Selon son estimation, non détaillée, les sanctions adoptées depuis l'invasion de février 2022 ont coûté environ 500 milliards d'euros à Moscou, soit près de trois ans de dépenses de guerre russes. La flotte reste difficile à cerner : le Royaume-Uni a sanctionné 655 navires, l'UE 677, et des centaines d'autres naviguent encore selon les experts. Environ la moitié des navires des listes européennes ont déjà changé de pavillon, ce qui complique les inspections en haute mer, mouvement accéléré par un décret de Vladimir Poutine."
+      },
+      {
+       "intertitre": "L'affaire de l'appel présumé",
+       "texte": "Parallèlement, Paris et Londres ont rejeté comme un faux un échange téléphonique présumé entre Emmanuel Macron et le Premier ministre britannique Andy Burnham, diffusé cette semaine par des médias russes. Le texte évoquerait une guerre prolongée jusqu'en 2029 au moins, l'appui du MI6 et l'isolement de Kaliningrad et de la Crimée. Apparu le 1er décembre sur un blog Medium récent, en japonais et en anglais, il a été retiré vendredi. Barrot y voit une diversion face aux revers russes. Ed Miliband, ministre britannique des Affaires étrangères, parle d'« absurdités ridicules », et le porte-parole de l'UE Christian Wigand d'un texte tiré du « manuel de la propagande russe ». Moscou a convoqué jeudi les ambassadeurs Nigel Casey et Nicolas de Rivière, et menacé vendredi de « mesures de rétorsion ». Sans preuve, Peskov se dit certain de l'authenticité du texte ; la cheffe du MI6, Blaise Metreweli, l'a qualifié samedi de « fausse information », avant que Sergueï Lavrov ne le défende à Doha."
+      },
+      {
+       "intertitre": "La suite",
+       "texte": "L'épreuve se jouera à Bruxelles, où le 22e paquet doit encore obtenir l'unanimité. Selon Ed Miliband, Londres veut sanctionner davantage de navires, empêcher les navires de naviguer sous pavillon d'emprunt, combler les failles et fermer ses refuges. Pour Barrot, Moscou ne négociera qu'une fois la pression assez forte."
+      }
+     ],
+     "synthese": "Paris et Londres cherchent à étendre les sanctions aux capitaines et aux prestataires de la flotte fantôme russe et à faire adopter le 22e paquet avant la fin de l'année. L'unanimité des 27 reste à obtenir.",
+     "republication": "",
+     "reference": "",
+     "sources_complementaires": [],
+     "format": "long",
+     "id": "a116"
+    }
+   },
+   {
+    "type": "article",
+    "bloc": "veille",
+    "taille": 2,
+    "article": {
+     "rubrique": "Sanctions et export",
+     "source": "Ukranews",
+     "date": "2026-12-06",
+     "url": "https://ukranews.com/en/amp/news/1192402-russia-bypassed-sanctions-to-purchase-nvidia-microchips-worth-over-100-million-euros-according-to-a",
+     "auteur": "",
+     "titre": "Nvidia en Russie : plus de 100 millions d'euros de puces malgré les sanctions",
+     "chapo": "Selon une enquête de la chaîne publique finlandaise Yle, des entreprises russes se sont procuré des puces Nvidia via un réseau d'intermédiaires, malgré les sanctions occidentales.",
+     "sections": [
+      {
+       "intertitre": "Ce que révèle l'enquête",
+       "texte": "Depuis le début de l'invasion à grande échelle de l'Ukraine, en février 2022, des entreprises russes ont acquis des produits du groupe américain Nvidia pour plus de 100 millions d'euros, d'après l'enquête de Yle publiée le 5 décembre. UNITED24 Media, qui la relaie, avance un montant de plus de 108 millions de dollars. Les journalistes s'appuient sur des statistiques et des relevés douaniers, que les sources reprenant l'enquête citent comme base de leurs chiffres. Ceux-ci montrent que la plupart des produits livrés en Russie étaient déjà visés par des sanctions de l'Union européenne ou des États-Unis au moment de leur exportation."
+      },
+      {
+       "intertitre": "Un réseau d'intermédiaires",
+       "texte": "Selon l'enquête, Nvidia ne livre pas directement la Russie, mais les produits de la marque arrivent par d'autres voies. Les acheteurs russes passent par un réseau international d'intermédiaires qui leur permet d'obtenir une technologie américaine soumise à restrictions malgré les contrôles à l'exportation. L'enquête recense plus de 300 entreprises de plusieurs pays qui ont participé à ces livraisons, notamment aux Émirats arabes unis, en Thaïlande, en Serbie et en Chine. La plupart n'ont effectué qu'une seule expédition de ce type. Selon 1News.az, près de 80 d'entre elles ont ensuite été frappées par des sanctions américaines ou européennes."
+      },
+      {
+       "intertitre": "Le maillon finlandais",
+       "texte": "Une partie des cargaisons visées par les sanctions est aussi passée par des pays de l'Union européenne, dont la Finlande. Luminor, société basée à Vantaa, a fourni au moins une fois des puces Nvidia à Mayak, une entreprise de Saint-Pétersbourg sous sanctions européennes. Son dirigeant, Gabriel Temin, est accusé de violation des sanctions, ce qu'il conteste. Une autre expédition vers Mayak a impliqué Finnlife, établie à Pyhtää, inscrite comme agent chargé de préparer les documents douaniers et d'organiser le transport de la cargaison. UNITED24 Media la présente comme un agent d'approvisionnement, rôle qui recouvre en général ces mêmes tâches. Selon les douanes, le matériel informatique de marque Nvidia est parti de Turquie. Finnlife travaillait beaucoup avec Luminor dans le commerce avec la Russie et comptait déjà Mayak parmi ses clients."
+      },
+      {
+       "intertitre": "Les usages militaires évoqués",
+       "texte": "Selon 1News.az, qui cite Yle, ces technologies peuvent servir à fabriquer des drones et des missiles, à la reconnaissance par satellite et au développement d'une intelligence artificielle militaire. Le président ukrainien Volodymyr Zelensky, dans un entretien à Newsmax, a déclaré que Nvidia porte la responsabilité de la présence de ses composants dans des missiles et des drones russes. « Si vous pouvez contrôler cela, alors cela signifie que vous portez la responsabilité », a-t-il dit, en appelant la direction du groupe à empêcher la livraison de ses produits au marché russe."
+      },
+      {
+       "intertitre": "Les réponses des intéressés",
+       "texte": "Du côté de Luminor, Gabriel Temin rejette les accusations de violation des sanctions portées contre lui. Le propriétaire de Finnlife nie toute violation des sanctions. Il a écrit à Yle que toutes les cargaisons transportées ont été dédouanées par les autorités douanières d'États membres de l'Union européenne, conformément à la loi, et que les marchandises en cause ne figurent sur aucune liste de sanctions. Selon The New Voice of Ukraine, il affirme que les biens concernés n'étaient pas soumis aux sanctions. Ces déclarations s'opposent donc à la lecture des relevés douaniers, qui désignent des produits déjà sanctionnés au moment de l'export pour la plupart des livraisons en Russie, sans que les sources précisent le statut de cette cargaison précise."
+      }
+     ],
+     "synthese": "L'enquête de Yle décrit un réseau de plus de 300 sociétés dans plusieurs pays qui a permis à la Russie d'obtenir des puces Nvidia déjà sous sanctions. Les entreprises finlandaises citées contestent toute infraction, ce que les sources rapportent sans trancher, tandis que Volodymyr Zelensky renvoie la responsabilité à Nvidia.",
+     "republication": "",
+     "reference": "",
+     "sources_complementaires": [
+      {
+       "source": "1News.az",
+       "url": "https://1news.az/en/news/20261206171009709-Yle-Russia-purchased-Nvidia-chips-worth-more-than-100-million-euros-in-circumvention-of-sanctions"
+      },
+      {
+       "source": "The New Voice of Ukraine",
+       "url": "https://english.nv.ua/amp/russia-acquires-over-100-million-in-nvidia-chips-by-circumventing-western-sanctions-yle-50665498.html"
+      },
+      {
+       "source": "UNITED24 Media",
+       "url": "https://united24media.com/defense-tech/russian-companies-obtain-108-million-in-nvidia-products-despite-western-sanctions-investigation-finds-24983"
+      }
+     ],
+     "format": "long",
+     "id": "a120"
+    }
+   },
+   {
+    "type": "breves",
+    "bloc": "veille",
+    "taille": 1,
+    "breves": [
+     {
+      "rubrique": "Sanctions et export",
+      "source": "Kurdistan24",
+      "date": "2026-12-06",
+      "url": "https://www.kurdistan24.net/en/story/958032",
+      "auteur": "",
+      "id": "a124",
+      "titre": "Trente des 73 banques irakiennes privées d'opérations en dollars",
+      "texte": "Selon Kurdistan24, 30 des 73 banques irakiennes sont interdites d'opérations en dollars. Le résumé ne précise ni la date ni les motifs de cette mesure."
+     },
+     {
+      "rubrique": "Sanctions et export",
+      "source": "IndexBox",
+      "date": "2026-12-05",
+      "url": "https://www.indexbox.io/blog/serbias-nis-seeks-new-us-sanctions-waiver-to-keep-pancevo-refinery-running-past-december-11/",
+      "auteur": "",
+      "id": "a126",
+      "titre": "NIS demande une prolongation de dérogation américaine aux sanctions",
+      "texte": "La compagnie pétrolière serbe NIS a demandé la prolongation de sa dérogation aux sanctions américaines. L'échéance est fixée au 11 décembre."
+     }
+    ]
+   },
+   {
+    "type": "article",
+    "bloc": "curiosites",
+    "taille": 2,
+    "article": {
+     "rubrique": "Climat",
+     "source": "Inside Climate News",
+     "date": "2026-12-06",
+     "url": "https://insideclimatenews.org/news/06122026/plastic-waste-burning-pollution/",
+     "auteur": "Liza Gross; Michael Kodas; Derek Harrison",
+     "titre": "Brûler du plastique : une exposition toxique encore peu mesurée au Guatemala",
+     "chapo": "Une étude menée auprès de femmes xinca au Guatemala cherche à mesurer l'exposition aux fumées du plastique brûlé, un problème mondial largement ignoré des inventaires d'émissions.",
+     "sections": [
+      {
+       "intertitre": "Le déclencheur",
+       "texte": "Il y a une dizaine d'années, Lisa Thompson, infirmière et chercheuse, professeure au département de soins infirmiers de santé familiale de l'Université de Californie à San Francisco, étudiait les dangers de la cuisine au feu de bois dans les hautes terres du Guatemala. Elle y a vu des Crocs se consumer dans un feu où une femme préparait de la nourriture pour ses porcs : « un déclencheur », dit-elle. Elle a ensuite remarqué des femmes jetant sacs, récipients et autres objets en plastique dans leurs foyers, et a fait de la recherche d'autres moyens de traiter le plastique sa mission."
+      },
+      {
+       "intertitre": "Un risque sanitaire mal connu",
+       "texte": "Plus de 2 milliards de personnes cuisinent avec des combustibles solides dans des lieux mal ventilés, et à peu près autant vivent sans collecte des déchets. Les travaux de Kirk Smith y voient l'une des principales causes de mort et de maladie dans les pays en développement. Brûler du plastique ajoute des dioxines, des furanes, des particules fines, des bisphénols et des phtalates, perturbateurs hormonaux qui peuvent altérer les systèmes nerveux, endocrinien et reproducteur. La toxicologue Ilona Jaspers (Université de Caroline du Nord) parle de produits chimiques auxquels l'humain n'était pas exposé il y a cinquante ans. Personne n'avait mesuré cette exposition chez les femmes en âge de procréer, pourtant les plus touchées."
+      },
+      {
+       "intertitre": "La méthode d'Ecolectivos",
+       "texte": "Financés en 2021 par les National Institutes of Health, Thompson et Eri Saikawa (Université Emory) ont lancé Ecolectivos, une étude participative auprès de centaines de femmes xinca autochtones de 16 villages de Santa María Xalapán. Une enquête sur 1 500 foyers a montré que presque tous brûlent leurs déchets plastiques et que deux tiers en brûlent dans leur foyer de cuisine. Les participantes brûlaient au moins une fois par semaine du plastique. Après des prélèvements d'urine et d'air, elles ont été réparties entre un groupe témoin et un groupe d'intervention, qui a suivi douze semaines d'ateliers pour limiter le brûlage pendant neuf mois : nettoyage collectif, recyclage. Des capteurs portés dans les tabliers et, pour 100 femmes, des bracelets en silicone mesuraient l'exposition."
+      },
+      {
+       "intertitre": "Les premiers résultats",
+       "texte": "Les participantes déclarent moins brûler de plastique et une amélioration de leurs symptômes : moins de maux de tête, moins d'irritations de la gorge et des yeux. L'équipe espère que ces baisses se retrouveront dans les prélèvements, dont l'analyse n'en est qu'à ses débuts. Selon Oscar de León, de l'Universidad del Valle de Guatemala, les bisphénols et phtalates ne s'accumulent pas dans le corps, mais l'exposition est constante. Thompson n'a pas encore démontré d'effet direct sur la santé de l'inhalation de plastique, mais estime les preuves suffisantes : « Il faut simplement arrêter. »"
+      },
+      {
+       "intertitre": "Une pollution à l'échelle mondiale",
+       "texte": "Selon une étude parue dans Nature en 2024, dirigée par Costas Velis (Imperial College London), 56 millions de tonnes de déchets plastiques sont entrées dans l'environnement en 2020, l'équivalent de 153 Empire State Buildings, pour l'essentiel brûlées à l'air libre. Au Guatemala, la pollution aux particules fines cause chaque année plus de 4 100 décès et 1,4 milliard de dollars de dégâts sanitaires selon la Banque mondiale, hors brûlage de déchets. Les inventaires d'émissions ignorent ce brûlage, rapporte Saikawa."
+      },
+      {
+       "intertitre": "Des solutions possibles",
+       "texte": "San Pedro La Laguna a interdit en 2016 les plastiques à usage unique. Julian Marshall (Université de Washington) juge le brûlage du plastique bien plus facile à résoudre que la cuisine au bois ou à la bouse, car on cuisine plusieurs fois par jour avec des combustibles gratuits ou très bon marché. Thompson l'a constaté : à la fin de l'essai HAPIN, quand les femmes ont cessé de recevoir du gaz gratuit, presque toutes sont revenues au bois. Marshall estime que le coût d'une gestion très basique des déchets pourrait être bien inférieur à celui d'une sortie des combustibles solides pour des milliards de personnes."
+      }
+     ],
+     "synthese": "Brûler du plastique ajoute des composés toxiques à une pollution domestique déjà meurtrière, sans que son effet direct sur la santé soit démontré. Les chercheurs jugent la gestion des déchets plus accessible que le remplacement des combustibles solides.",
+     "republication": "",
+     "reference": "",
+     "sources_complementaires": [],
+     "format": "long",
+     "id": "a154"
+    }
+   },
+   {
+    "type": "article",
+    "bloc": "curiosites",
+    "taille": 2,
+    "article": {
+     "rubrique": "Idées",
+     "source": "The Conversation",
+     "date": "2026-12-05",
+     "url": "https://theconversation.com/spacex-prevoit-de-lancer-un-million-de-nouveaux-satellites-mais-leur-impact-environnemental-na-quasiment-pas-ete-evalue-298144",
+     "auteur": "Eloise Marais",
+     "titre": "Un million de satellites SpaceX : un impact environnemental à peine évalué",
+     "chapo": "Le régulateur américain a autorisé SpaceX à placer un million de satellites en orbite pour des data centers d'IA, sans exiger d'évaluation environnementale supplémentaire.",
+     "sections": [
+      {
+       "intertitre": "Ce qui est autorisé",
+       "texte": "La Commission fédérale des communications des États-Unis (FCC) a autorisé SpaceX, l'entreprise spatiale d'Elon Musk, à mettre en orbite un million de satellites destinés à accueillir des data centers dédiés à l'intelligence artificielle. C'est plusieurs ordres de grandeur de plus que les quelque 12 000 satellites en activité fin 2025, dans une orbite terrestre basse déjà encombrée. Pour les acheminer, il faudrait passer d'un peu moins d'un lancement de fusée par jour à 10 à 20 par jour. Les fusées brûlent de grandes quantités de carburant, qui produit des substances chimiques rejetées dans toutes les couches de l'atmosphère. Selon Eloise Marais, autrice de cette analyse publiée par The Conversation, la demande initiale de SpaceX contient très peu d'informations permettant d'évaluer l'impact environnemental de façon complète."
+      },
+      {
+       "intertitre": "Une haute atmosphère transformée",
+       "texte": "Les satellites sont retirés du service en fin de vie, au bout de trois à cinq ans, pour ne pas devenir des débris spatiaux. La haute atmosphère les brûle et les réduit à leurs composés chimiques élémentaires : c'est aujourd'hui le principal moyen de s'en défaire sans risque. À l'échelle prévue, la matière libérée pourrait dépasser de loin les apports naturels des météorites, selon une étude que l'autrice et son collègue Connor Barker ont soumise à la revue ACS Earth and Space Chemistry (prépublication). La chimie d'une des dernières régions du système Terre restées naturelles basculerait vers un état influencé surtout par l'être humain."
+      },
+      {
+       "intertitre": "Ozone, climat et métaux",
+       "texte": "Les polluants des fusées et des satellites qui se consument sont invisibles à l'œil nu mais peuvent être très nocifs. Beaucoup peuvent détruire l'ozone, dont la couche se reconstitue lentement depuis le protocole de Montréal de 1987, qui n'encadre pas la pollution des lancements. Ils peuvent aussi agir sur le climat, en réduisant la lumière solaire reçue au sol ou en piégeant la chaleur, ce qui pourrait à son tour accélérer la destruction de l'ozone et modifier la circulation atmosphérique à grande échelle. En deux ou trois ans, ces polluants redescendent vers l'Arctique et l'Antarctique. Beaucoup de métaux sont toxiques, comme l'arsenic, le plomb, le cadmium et le chrome, mais leur quantité est impossible à estimer, la demande de SpaceX ne précisant pas les matériaux des satellites."
+      },
+      {
+       "intertitre": "Des coûts aussi au sol",
+       "texte": "Il est très préoccupant, juge l'autrice, que des data centers orbitaux de cette ampleur soient approuvés par des régulateurs nationaux, laissant aux générations futures le soin d'en gérer les conséquences. Des lancements plus fréquents aggraveront la pollution de l'air près des bases, au détriment des riverains. Si SpaceX installe une base en Louisiane, les inégalités d'exposition à la pollution de l'air, déjà très marquées dans cet État, pourraient s'accentuer. Les fusées Starship, qui enverront vraisemblablement les data centers dans l'espace, fonctionnent au méthane liquide. Selon SpaceX, une partie fuit lors du remplissage des moteurs et au retour des étages réutilisables avec du carburant non brûlé. À la cadence requise, ces fuites pourraient rivaliser avec celles des grands bassins pétroliers et gaziers américains, ce qui alourdirait l'impact climatique."
+      },
+      {
+       "intertitre": "Une évaluation écartée",
+       "texte": "SpaceX avait affirmé prendre ces préoccupations « très au sérieux » et que les impacts pourraient être étudiés au fil du déploiement. En septembre 2026, la FCC a adopté des règles exemptant les activités spatiales d'évaluation environnementale. En approuvant le projet, elle a indiqué qu'elle n'en exigerait pas d'autre, jugeant les inquiétudes sur l'atmosphère « spéculatives »."
+      }
+     ],
+     "synthese": "L'autorisation d'un million de satellites repose sur une évaluation environnementale quasi absente, alors que lancements et rentrées atmosphériques pourraient peser sur l'ozone, le climat et l'air près des bases. L'autrice appelle à un contrôle international renforcé, afin d'évaluer ces impacts avant le déploiement et non après les dégâts.",
+     "republication": "",
+     "reference": "",
+     "sources_complementaires": [],
+     "format": "long",
+     "id": "a144"
+    }
+   },
+   {
+    "type": "breves",
+    "bloc": "curiosites",
+    "taille": 1,
+    "breves": [
+     {
+      "rubrique": "Science",
+      "source": "Sciences et Avenir",
+      "date": "2026-12-06",
+      "url": "https://www.sciencesetavenir.fr/espace/bientot-des-astronautes-europeens-sans-dependre-de-la-nasa_196277?xtor=RSS-9",
+      "auteur": "",
+      "id": "a137",
+      "titre": "L'Europe à la conquête de son indépendance spatiale",
+      "texte": "Longtemps dépendante des États-Unis pour ses missions spatiales, l'Union européenne veut désormais voler de ses propres ailes. Les récentes décisions de la NASA accélèrent cette quête d'autonomie, avec pour horizon les premiers vols habités européens."
+     },
+     {
+      "rubrique": "Idées",
+      "source": "The Conversation",
+      "date": "2026-12-05",
+      "url": "https://theconversation.com/avant-internet-les-lecteurs-faisaient-deja-pression-sur-les-auteurs-pour-sauver-leurs-heros-preferes-297598",
+      "auteur": "",
+      "id": "a151",
+      "titre": "Dès le XIXe siècle, des lecteurs ont fait pression pour sauver leurs héros de fiction",
+      "texte": "En 1893, plus de 20 000 lecteurs ont résilié leur abonnement au magazine britannique Strand après la mort de Sherlock Holmes. Bien avant les fanfictions en ligne, le goût de prolonger ou réécrire une fiction traverse les siècles, selon l'article."
+     },
+     {
+      "rubrique": "Climat",
+      "source": "Inside Climate News",
+      "date": "2026-12-05",
+      "url": "https://insideclimatenews.org/news/05122026/osprey-population-challenges/",
+      "auteur": "",
+      "id": "a156",
+      "titre": "Le balbuzard, sauvé du DDT, fait face à de nouveaux défis",
+      "texte": "Des humains se sont mobilisés pour sauver les balbuzards du DDT, insecticide dont l'interdiction est un exemple de progrès environnemental. Dans un entretien avec l'auteur David Gessner, publié par Living on Earth, de nouveaux défis sont évoqués."
+     }
+    ]
+   },
+   {
+    "type": "breves",
+    "bloc": "curiosites",
+    "taille": 1,
+    "breves": [
+     {
+      "rubrique": "Science",
+      "source": "Sciences et Avenir",
+      "date": "2026-12-06",
+      "url": "https://www.sciencesetavenir.fr/nutrition/patate-douce-ses-atouts-nutritionnels-qui-la-distinguent-de-la-pomme-de-terre_196285?xtor=RSS-28",
+      "auteur": "",
+      "id": "a136",
+      "titre": "La patate douce, un tubercule aux atouts nutritionnels variables",
+      "texte": "Souvent confondue à tort avec la pomme de terre, la patate douce présente de nombreux atouts nutritionnels. Ces atouts varient selon la teinte de sa chair et le mode de préparation."
+     }
+    ]
+   },
+   {
+    "type": "solutions",
+    "bloc": "",
+    "taille": 1
+   }
+  ],
+  "jeux": {
+   "sudoku": {
+    "grille": [
+     0,
+     7,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     6,
+     0,
+     3,
+     1,
+     6,
+     0,
+     9,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     9,
+     0,
+     0,
+     1,
+     6,
+     4,
+     5,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     9,
+     3,
+     0,
+     0,
+     2,
+     0,
+     5,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     8,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     4,
+     5,
+     0,
+     0,
+     0,
+     7,
+     2,
+     0,
+     0,
+     8,
+     0,
+     0,
+     4,
+     0
+    ],
+    "solution": [
+     5,
+     7,
+     8,
+     6,
+     2,
+     1,
+     4,
+     9,
+     3,
+     9,
+     4,
+     2,
+     3,
+     5,
+     8,
+     1,
+     6,
+     7,
+     3,
+     1,
+     6,
+     7,
+     9,
+     4,
+     2,
+     8,
+     5,
+     2,
+     5,
+     7,
+     8,
+     1,
+     6,
+     9,
+     3,
+     4,
+     1,
+     6,
+     4,
+     5,
+     3,
+     9,
+     7,
+     2,
+     8,
+     8,
+     9,
+     3,
+     4,
+     7,
+     2,
+     6,
+     5,
+     1,
+     4,
+     3,
+     5,
+     2,
+     6,
+     7,
+     8,
+     1,
+     9,
+     6,
+     8,
+     9,
+     1,
+     4,
+     5,
+     3,
+     7,
+     2,
+     7,
+     2,
+     1,
+     9,
+     8,
+     3,
+     5,
+     4,
+     6
+    ]
+   },
+   "shikaku": {
+    "largeur": 10,
+    "hauteur": 10,
+    "indices": [
+     [
+      1,
+      0,
+      12
+     ],
+     [
+      0,
+      4,
+      10
+     ],
+     [
+      3,
+      6,
+      12
+     ],
+     [
+      5,
+      9,
+      9
+     ],
+     [
+      5,
+      0,
+      9
+     ],
+     [
+      6,
+      3,
+      6
+     ],
+     [
+      6,
+      6,
+      6
+     ],
+     [
+      4,
+      8,
+      5
+     ],
+     [
+      5,
+      4,
+      8
+     ],
+     [
+      8,
+      0,
+      8
+     ],
+     [
+      7,
+      2,
+      4
+     ],
+     [
+      7,
+      6,
+      3
+     ],
+     [
+      7,
+      7,
+      3
+     ],
+     [
+      9,
+      3,
+      3
+     ],
+     [
+      9,
+      9,
+      2
+     ]
+    ],
+    "rectangles": [
+     [
+      0,
+      0,
+      3,
+      4
+     ],
+     [
+      0,
+      4,
+      5,
+      2
+     ],
+     [
+      0,
+      6,
+      4,
+      3
+     ],
+     [
+      0,
+      9,
+      9,
+      1
+     ],
+     [
+      3,
+      0,
+      3,
+      3
+     ],
+     [
+      3,
+      3,
+      6,
+      1
+     ],
+     [
+      4,
+      6,
+      3,
+      2
+     ],
+     [
+      4,
+      8,
+      5,
+      1
+     ],
+     [
+      5,
+      4,
+      4,
+      2
+     ],
+     [
+      6,
+      0,
+      4,
+      2
+     ],
+     [
+      6,
+      2,
+      4,
+      1
+     ],
+     [
+      7,
+      6,
+      3,
+      1
+     ],
+     [
+      7,
+      7,
+      3,
+      1
+     ],
+     [
+      9,
+      3,
+      1,
+      3
+     ],
+     [
+      9,
+      8,
+      1,
+      2
+     ]
+    ]
+   },
+   "futoshiki": {
+    "n": 6,
+    "donnes": [
+     [
+      5,
+      5,
+      3
+     ],
+     [
+      1,
+      1,
+      4
+     ],
+     [
+      4,
+      0,
+      2
+     ],
+     [
+      0,
+      3,
+      2
+     ],
+     [
+      0,
+      4,
+      5
+     ],
+     [
+      3,
+      5,
+      6
+     ],
+     [
+      3,
+      1,
+      3
+     ]
+    ],
+    "signes": [
+     [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      [
+       1,
+       5
+      ],
+      [
+       1,
+       4
+      ]
+     ],
+     [
+      [
+       3,
+       4
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     [
+      [
+       5,
+       4
+      ],
+      [
+       5,
+       5
+      ]
+     ],
+     [
+      [
+       5,
+       2
+      ],
+      [
+       5,
+       3
+      ]
+     ],
+     [
+      [
+       3,
+       2
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     [
+      [
+       4,
+       2
+      ],
+      [
+       5,
+       2
+      ]
+     ],
+     [
+      [
+       2,
+       5
+      ],
+      [
+       2,
+       4
+      ]
+     ],
+     [
+      [
+       3,
+       2
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      [
+       1,
+       3
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      [
+       3,
+       2
+      ],
+      [
+       2,
+       2
+      ]
+     ]
+    ],
+    "solution": [
+     [
+      3,
+      1,
+      6,
+      2,
+      5,
+      4
+     ],
+     [
+      6,
+      4,
+      5,
+      1,
+      3,
+      2
+     ],
+     [
+      5,
+      2,
+      3,
+      4,
+      6,
+      1
+     ],
+     [
+      4,
+      3,
+      2,
+      5,
+      1,
+      6
+     ],
+     [
+      2,
+      6,
+      1,
+      3,
+      4,
+      5
+     ],
+     [
+      1,
+      5,
+      4,
+      6,
+      2,
+      3
+     ]
+    ]
+   },
+   "compte": {
+    "plaques": [
+     5,
+     1,
+     8,
+     5,
+     50,
+     25
+    ],
+    "cible": 415,
+    "solution": [
+     "50 + 25 = 75",
+     "75 + 8 = 83",
+     "83 × 1 = 83",
+     "83 × 5 = 415"
+    ]
+   }
+  },
+  "quiz": [],
+  "solutions_hier": {
+   "sudoku": [
+    3,
+    4,
+    5,
+    9,
+    7,
+    6,
+    8,
+    1,
+    2,
+    8,
+    2,
+    1,
+    3,
+    4,
+    5,
+    7,
+    6,
+    9,
+    9,
+    6,
+    7,
+    1,
+    8,
+    2,
+    3,
+    5,
+    4,
+    2,
+    5,
+    4,
+    7,
+    6,
+    3,
+    9,
+    8,
+    1,
+    1,
+    7,
+    8,
+    4,
+    2,
+    9,
+    5,
+    3,
+    6,
+    6,
+    9,
+    3,
+    5,
+    1,
+    8,
+    4,
+    2,
+    7,
+    4,
+    3,
+    2,
+    8,
+    9,
+    1,
+    6,
+    7,
+    5,
+    7,
+    8,
+    6,
+    2,
+    5,
+    4,
+    1,
+    9,
+    3,
+    5,
+    1,
+    9,
+    6,
+    3,
+    7,
+    2,
+    4,
+    8
+   ],
+   "shikaku": {
+    "largeur": 10,
+    "hauteur": 10,
+    "rectangles": [
+     [
+      0,
+      0,
+      3,
+      4
+     ],
+     [
+      0,
+      4,
+      8,
+      1
+     ],
+     [
+      0,
+      5,
+      6,
+      2
+     ],
+     [
+      0,
+      7,
+      3,
+      3
+     ],
+     [
+      3,
+      0,
+      3,
+      3
+     ],
+     [
+      3,
+      3,
+      7,
+      1
+     ],
+     [
+      3,
+      7,
+      5,
+      2
+     ],
+     [
+      3,
+      9,
+      6,
+      1
+     ],
+     [
+      6,
+      0,
+      2,
+      1
+     ],
+     [
+      6,
+      1,
+      3,
+      2
+     ],
+     [
+      6,
+      5,
+      3,
+      2
+     ],
+     [
+      8,
+      0,
+      2,
+      1
+     ],
+     [
+      8,
+      4,
+      2,
+      1
+     ],
+     [
+      8,
+      7,
+      2,
+      2
+     ],
+     [
+      9,
+      1,
+      1,
+      2
+     ],
+     [
+      9,
+      5,
+      1,
+      2
+     ],
+     [
+      9,
+      9,
+      1,
+      1
+     ]
+    ]
+   },
+   "futoshiki": [
+    [
+     5,
+     2,
+     1,
+     6,
+     3,
+     4
+    ],
+    [
+     4,
+     1,
+     6,
+     2,
+     5,
+     3
+    ],
+    [
+     1,
+     4,
+     3,
+     5,
+     2,
+     6
+    ],
+    [
+     2,
+     5,
+     4,
+     3,
+     6,
+     1
+    ],
+    [
+     6,
+     3,
+     5,
+     4,
+     1,
+     2
+    ],
+    [
+     3,
+     6,
+     2,
+     1,
+     4,
+     5
+    ]
+   ],
+   "compte": [
+    "2 × 6 = 12",
+    "12 × 8 = 96",
+    "96 − 2 = 94",
+    "94 − 7 = 87",
+    "87 + 50 = 137"
+   ],
+   "quiz": []
+  },
+  "avertissements": [
+   "Flux indisponibles : ESA"
+  ],
+  "indisponibles": [],
+  "non_rediges": {}
+ },
+ "memoire": {
+  "date": "2026-12-07",
+  "nouveaux_mots": [
+   {
+    "mot": "Parcimonie",
+    "nature": "n. f.",
+    "niveau": "facile",
+    "domaine": "soutenu",
+    "definition": "Grande économie dans l'usage de quelque chose.",
+    "exemple": "Il distribue les compliments avec parcimonie."
+   },
+   {
+    "mot": "Languide",
+    "nature": "adj.",
+    "niveau": "facile",
+    "domaine": "soutenu",
+    "definition": "Qui s'alanguit, qui manque de vigueur ; langoureux, tendre et abattu.",
+    "exemple": "Elle lui adressa un regard languide, à peine souriant."
+   },
+   {
+    "mot": "Abscons",
+    "nature": "adj.",
+    "niveau": "intermediaire",
+    "domaine": "soutenu",
+    "definition": "Difficile à comprendre ; obscur.",
+    "exemple": "Un jargon réglementaire abscons."
+   },
+   {
+    "mot": "Obérer",
+    "nature": "v. tr.",
+    "niveau": "difficile",
+    "domaine": "pro",
+    "definition": "Charger de dettes; grever lourdement les finances d'une personne ou d'une entité.",
+    "exemple": "Ce plan d'investissement risque d'obérer durablement la trésorerie de la société."
+   },
+   {
+    "mot": "Chafouin",
+    "nature": "adj.",
+    "niveau": "difficile",
+    "domaine": "soutenu",
+    "definition": "Qui a une mine sournoise, rusée.",
+    "exemple": "Un air chafouin."
+   }
+  ],
+  "revisions": [
+   {
+    "mot": "Désintermédiation",
+    "definition": "Recul du rôle des intermédiaires (banques, distributeurs) au profit de relations directes."
+   },
+   {
+    "mot": "Cacochyme",
+    "definition": "D'une santé faible et chancelante ; décrépit (souvent ironique)."
+   },
+   {
+    "mot": "Captation",
+    "definition": "Fait de s'approprier quelque chose, souvent de façon détournée."
+   },
+   {
+    "mot": "Subsidiarité",
+    "definition": "Principe confiant une décision au niveau le plus proche des personnes concernées."
+   },
+   {
+    "mot": "Résilience",
+    "definition": "Capacité à résister à un choc et à s'en remettre."
+   }
+  ],
+  "articles": [
+   "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+   "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+   "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+   "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+   "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+   "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+   "https://www.franceinfo.fr/environnement/crise-climatique/apres-l-ete-caniculaire-le-gouvernement-veut-mobiliser-50-milliards-d-euros-pour-adapter-la-france-au-rechauffement-climatique_8317314.html#xtor=RSS-3-[lestitres]",
+   "https://www.publicsenat.fr/actualites/politique/contre-productive-et-suicidaire-pour-vatry-la-taxe-sur-les-petits-colis-precipite-le-declin-de-laeroport-jusqua-sa-fermeture",
+   "https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne",
+   "https://www.lemonde.fr/politique/article/2026/12/06/enquete-electorale-presidentielle-2027-david-lisnard-confirme-sa-percee-le-socle-de-marine-le-pen-s-effrite_6818842_823448.html",
+   "https://www.lemonde.fr/societe/article/2026/12/06/pourquoi-vincent-bollore-est-renvoye-devant-le-tribunal-pour-corruption-d-agent-public-etranger-au-togo_6818834_3224.html",
+   "https://www.publicsenat.fr/actualites/parlementaire/le-senat-reduit-le-budget-du-rsa-de-220-millions-pour-sadapter-a-une-reforme-finalement-rejetee",
+   "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+   "https://www.politico.eu/article/europe-ukraine-peace-talks-russia-sanctions-framework/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+   "https://www.politico.eu/article/inside-german-far-right-plan-to-take-power-humiliate-merz/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran?traffic_source=rss",
+   "https://verfassungsblog.de/new-delhi-in-brasilia/",
+   "https://www.latintimes.com/france-uk-eu-russia-sanctions-shadow-fleet-602304",
+   "https://ukranews.com/en/amp/news/1192402-russia-bypassed-sanctions-to-purchase-nvidia-microchips-worth-over-100-million-euros-according-to-a",
+   "https://www.kurdistan24.net/en/story/958032",
+   "https://www.indexbox.io/blog/serbias-nis-seeks-new-us-sanctions-waiver-to-keep-pancevo-refinery-running-past-december-11/",
+   "https://insideclimatenews.org/news/06122026/plastic-waste-burning-pollution/",
+   "https://theconversation.com/spacex-prevoit-de-lancer-un-million-de-nouveaux-satellites-mais-leur-impact-environnemental-na-quasiment-pas-ete-evalue-298144",
+   "https://www.sciencesetavenir.fr/espace/bientot-des-astronautes-europeens-sans-dependre-de-la-nasa_196277?xtor=RSS-9",
+   "https://theconversation.com/avant-internet-les-lecteurs-faisaient-deja-pression-sur-les-auteurs-pour-sauver-leurs-heros-preferes-297598",
+   "https://insideclimatenews.org/news/05122026/osprey-population-challenges/",
+   "https://www.sciencesetavenir.fr/nutrition/patate-douce-ses-atouts-nutritionnels-qui-la-distinguent-de-la-pomme-de-terre_196285?xtor=RSS-28"
+  ],
+  "titres": [
+   "Gemini 4 de Google devient la cible des copies par distillation venues de Chine",
+   "Anything, start-up de « vibe coding », ferme son créateur d'applications",
+   "IA : un faux mini-internet à 17,52 dollars pour entraîner un agent de recherche",
+   "« Vivre à +4°C » : 50 milliards d'euros sur cinq ans pour adapter la France",
+   "Vatry : la taxe sur les petits colis précipite la fermeture de l’aéroport",
+   "Glucksmann réussit son premier grand meeting de campagne",
+   "Israël : Gadi Eisenkot devrait succéder à Benjamin Netanyahu",
+   "Ukraine : les Européens fixent un cadre de négociation, sanctions comprises",
+   "Gaza : une frappe israélienne tue le chef militaire du Hamas, Nafiz Subaih",
+   "Brésil : le STF s'arroge un droit de veto sur les réformes constitutionnelles",
+   "Flotte fantôme russe : Paris et Londres veulent plus d'arraisonnements",
+   "Nvidia en Russie : plus de 100 millions d'euros de puces malgré les sanctions",
+   "Brûler du plastique : une exposition toxique encore peu mesurée au Guatemala",
+   "Un million de satellites SpaceX : un impact environnemental à peine évalué"
+  ],
+  "solutions": {
+   "sudoku": [
+    5,
+    7,
+    8,
+    6,
+    2,
+    1,
+    4,
+    9,
+    3,
+    9,
+    4,
+    2,
+    3,
+    5,
+    8,
+    1,
+    6,
+    7,
+    3,
+    1,
+    6,
+    7,
+    9,
+    4,
+    2,
+    8,
+    5,
+    2,
+    5,
+    7,
+    8,
+    1,
+    6,
+    9,
+    3,
+    4,
+    1,
+    6,
+    4,
+    5,
+    3,
+    9,
+    7,
+    2,
+    8,
+    8,
+    9,
+    3,
+    4,
+    7,
+    2,
+    6,
+    5,
+    1,
+    4,
+    3,
+    5,
+    2,
+    6,
+    7,
+    8,
+    1,
+    9,
+    6,
+    8,
+    9,
+    1,
+    4,
+    5,
+    3,
+    7,
+    2,
+    7,
+    2,
+    1,
+    9,
+    8,
+    3,
+    5,
+    4,
+    6
+   ],
+   "shikaku": {
+    "largeur": 10,
+    "hauteur": 10,
+    "rectangles": [
+     [
+      0,
+      0,
+      3,
+      4
+     ],
+     [
+      0,
+      4,
+      5,
+      2
+     ],
+     [
+      0,
+      6,
+      4,
+      3
+     ],
+     [
+      0,
+      9,
+      9,
+      1
+     ],
+     [
+      3,
+      0,
+      3,
+      3
+     ],
+     [
+      3,
+      3,
+      6,
+      1
+     ],
+     [
+      4,
+      6,
+      3,
+      2
+     ],
+     [
+      4,
+      8,
+      5,
+      1
+     ],
+     [
+      5,
+      4,
+      4,
+      2
+     ],
+     [
+      6,
+      0,
+      4,
+      2
+     ],
+     [
+      6,
+      2,
+      4,
+      1
+     ],
+     [
+      7,
+      6,
+      3,
+      1
+     ],
+     [
+      7,
+      7,
+      3,
+      1
+     ],
+     [
+      9,
+      3,
+      1,
+      3
+     ],
+     [
+      9,
+      8,
+      1,
+      2
+     ]
+    ]
+   },
+   "futoshiki": [
+    [
+     3,
+     1,
+     6,
+     2,
+     5,
+     4
+    ],
+    [
+     6,
+     4,
+     5,
+     1,
+     3,
+     2
+    ],
+    [
+     5,
+     2,
+     3,
+     4,
+     6,
+     1
+    ],
+    [
+     4,
+     3,
+     2,
+     5,
+     1,
+     6
+    ],
+    [
+     2,
+     6,
+     1,
+     3,
+     4,
+     5
+    ],
+    [
+     1,
+     5,
+     4,
+     6,
+     2,
+     3
+    ]
+   ],
+   "compte": [
+    "50 + 25 = 75",
+    "75 + 8 = 83",
+    "83 × 1 = 83",
+    "83 × 5 = 415"
+   ]
+  },
+  "reponses_quiz": []
+ },
+ "essai": false
+}
