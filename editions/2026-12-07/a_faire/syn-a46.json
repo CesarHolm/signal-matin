@@ -1,0 +1,64 @@
+{
+ "id": "syn-a46",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a46.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : Public Sénat\nRubrique : France\nDate du flux : 05/12/2026\nAuteur : Justine Molierac\nTitre d'origine : « Contre-productive et suicidaire pour Vatry » : la taxe sur les petits colis précipite le déclin de l’aéroport jusqu’à sa fermeture\n\nARTICLE :\nActeur, comédien, et même champion de France de jiu-jitsu brésilien, il est actuellement au Théâtre Antoine dans Le Sens de l’humour. Une pièce dans laquelle il campe un personnage obligé de subir l’humour et les humiliations du patron de sa femme, dans l’espoir qu’elle obtienne un contrat pérenne. Peut-on tout entendre ? Peut-on rire de tout ? Jusqu’où supporter les moqueries des autres ? Cette semaine, Arié Elmaleh est au micro de Rébecca Fitoussi pour parler des limites de l’humour, du pouvoir et de l’évolution de la société.\n« Contre-productive et suicidaire pour Vatry » : la taxe sur les petits colis précipite le déclin de l’aéroport jusqu’à sa fermeture\nLes 3,8 kilomètres de piste de l’aéroport Paris-Vatry, quatrième plus longue d’Europe, seront bientôt désertés. Sans grande surprise, le président du conseil départemental de la Marne, Jean-Marc Roze (divers droite), a annoncé, le 4 décembre, la fin progressive des activités de l’aéroport d’ici à 2029. Cette plateforme aéroportuaire commerciale a été particulièrement touchée par l’entrée en vigueur, en mars dernier, de cette taxe. Depuis cette date, son activité économique a chuté de 63 %.\nUne activité brutalement affectée dès mars 2026\nDestinée à limiter l’afflux de petits colis et à encourager les plateformes de commerce en ligne à installer des entrepôts en Europe, la taxe instaurée par le gouvernement s’élève à 2 euros par catégorie d’article pour les achats de moins de 150 euros effectués sur les grandes plateformes de commerce en ligne. Dans le viseur : les géants chinois tels que Shein, Temu ou encore AliExpress, dont les produits ont régulièrement été pointés du doigt pour leur non-conformité. En 2025, Bercy indiquait que, sur 700 contrôles réalisés, 70 % des petits colis étaient déclarés non conformes et 45 % présentaient un danger pour la santé ou l’environnement.\nInitialement limitée à la France, l’instauration de cette taxe a provoqué une première baisse du trafic de l’aéroport Paris-Vatry en raison des stratégies de contournement mises en place par les opérateurs logistiques. « Le 27 février, l’un de nos opérateurs de fret, FTL Airlines, nous a prévenus que son donneur d’ordre en Chine lui demandait de dérouter ses vols vers la Belgique », expliquait Fabrice Pauquet, directeur général de l’aéroport, au journal Le Monde en mai.\nAvec 80 % de ses recettes issues du commerce en ligne, l’aéroport ressent immédiatement les conséquences de cette mesure. En février, il traitait encore 1 000 tonnes de colis par semaine, contre seulement 200 tonnes au début du mois de mars. En quelques semaines, 800 tonnes hebdomadaires de colis se sont ainsi évaporées, déplorait Fabrice Pauquet, qui comptait atteindre son objectif de 20 000 tonnes annuelles en 2026. Dans la foulée, cinq des sept vols hebdomadaires de fret ont été perdus. Deux mois plus tard, faute d’activité suffisante, l’aéroport annonce la suppression de 17 postes.\nLe 25 mars, Anne-Sophie Romagny, sénatrice centriste (UCI) de la Marne, avait déjà alerté le Gouvernement sur les conséquences néfastes de la taxe sur les petits colis. Si elle avait reconnu « la volonté louable du Gouvernement de protéger nos industries face à la concurrence accrue du e-commerce asiatique », celle-ci déplorait l’absence d’application de cette taxe aux produits destinés à la France entrant dans l’Union européenne via un autre État membre. « Résultat : les compagnies aériennes redirigent désormais leurs flux vers des plateformes situées chez nos voisins, avant un acheminement massif par la route, quelque 4 000 camions supplémentaires circulant par semaine », avait-elle signalé à Serge Papin lors des questions au Gouvernement. « Moins d’activité, moins d’emplois, aucune recette fiscale supplémentaire pour notre pays : nous perdons de l’argent et nous fermons le site », avait-elle ajouté. Au total, en raison de ces stratégies de contournement, la taxe sur les petits colis n’a généré que 2,3 millions d’euros de recettes mensuelles pour l’État, un montant très inférieur aux 400 millions d’euros de recettes annuelles initialement escomptées.\nL’aéroport marnais n’est pas le seul à avoir été touché par cette mesure. À l’échelle nationale, le directeur général des douanes, Florian Colas, estimait à la mi-mai que 90 % des volumes avaient été déportés vers d’autres pays européens, notamment la Belgique, les Pays-Bas et le Luxembourg. « Nous sommes passés d’environ 500 000 déclarations par jour à environ 50 000 aujourd’hui », déclarait-il devant l’Assemblée nationale le 13 mai. « Les opérateurs sont partis sur les aéroports de nos voisins européens », confirme Fabrice Pauquet, directeur général de Paris-Vatry, au micro de Radio France ce vendredi.\nSelon la sénatrice Anne-Sophie Romagny, la France aurait dû, sur le modèle de l’Italie, suspendre temporairement cette taxe sur les petits colis, dans l’attente de la mise en place du dispositif harmonisé à l’échelle européenne « afin de ne pas pénaliser davantage nos plateformes logistiques et nos territoires ». Le « contournement n’est qu’une parade éphémère », avait répondu Serge Papin, ministre des Petites et Moyennes Entreprises, qui indiquait avoir étendu les pouvoirs des douanes pour contrôler les marchandises non conformes aux normes françaises lorsqu’elles arrivaient de pays européens.\nLe 25 mars, la question au Gouvernement est complétée par une lettre adressée au Premier ministre, Sébastien Lecornu, rappelant les enjeux économiques et sociaux du retrait de cette taxe. La lettre reste sans réponse, indique Anne-Sophie Romagny à notre rédaction.\nLa taxe française remplacée par un dispositif européen, sans retour des opérateurs\nMalgré l’entrée en vigueur d’un droit de douane forfaitaire européen de 3 euros par catégorie d’articles pour les petits colis d’une valeur inférieure ou égale à 150 euros, les opérateurs ne sont pas revenus et l’activité de l’aéroport Paris-Vatry n’a pas repris. La semaine dernière, seules deux tonnes de fret ont transité par la plateforme, alors même que ses capacités de traitement en atteignent 3 000. À l’échelle nationale, les effets de la taxation se sont également poursuivis avec une baisse de 48 % de la TVA collectée sur ce type de produits entre juin et août. S’ajoute à cela une chute de 30 à 40 % des importations européennes entre l’entrée en vigueur de la taxe européenne en juillet et le 27 août, selon le ministère de l’Économie.\n« Les difficultés structurelles existent depuis de nombreuses années sur l’aéroport de Vatry, mais on avait un regain d’activité », indique Anne-Sophie Romagny. « Le coût fatal, ça a été la taxe petit colis », ajoute-t-elle. Jean-Marc Roze, qui reconnaît lui aussi certaines erreurs stratégiques du Département, rappelle que sa vocation première est de financer « le RSA, le handicap, les personnes âgées et l’enfance malheureuse », explique-t-il à nos confrères de Radio France ce vendredi.\nIl déplore toutefois l’inaction du président de la République, Emmanuel Macron, qui lui aurait promis de prendre ce sujet à bras-le-corps. « Depuis sept ou huit mois, je n’ai eu aucun mot », confie-t-il. Même son de cloche pour Anne-Sophie Romagny qui, le 4 mai, avait signalé à Emmanuel Macron l’urgence de la situation après une visite sur le site du Président de la République. Il avait à cette occasion assuré « dans les yeux qu’il allait s’en occuper ». Pour la sénatrice, cette fermeture signifie une perte stratégique pour notre pays. « La France se prive d’un aéroport, avec des conséquences stratégiques, économiques et sociales importantes », entraînant « une perte de souveraineté logistique et industrielle ». L’élue de la Marne aurait souhaité une meilleure répartition des petits colis entre aéroports afin de « désengorger les aéroports parisiens » ainsi qu’un accompagnement de l’État pour accroître la capacité de l’aéroport Paris-Vatry à accueillir du fret aérien.\nLes 79 salariés encore présents sur la plateforme devraient toutefois pouvoir retrouver rapidement un emploi, le président du Département s’étant engagé à leur proposer un reclassement au sein des services départementaux.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

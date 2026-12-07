@@ -1,0 +1,64 @@
+{
+ "id": "syn-a7",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a7.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : The Decoder\nRubrique : IA\nDate du flux : 06/12/2026\nAuteur : Jonathan Kemper\nTitre d'origine : A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web\n\nARTICLE :\nA fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web\nKey Points\n- Research institute Ai2 released DR Tulu 2, a 4-billion-parameter research agent that outperformed much larger open rivals on most tests.\n- Ai2 used a tool called DR-Anything to generate practice tasks automatically and build a simulated search environment for less than $20. Once the environment was in place, training no longer required a commercial search API.\n- Agents trained in the simulation outperformed agents trained on the live web when Ai2 tested both groups on the real web. Faster search results let the agents take far more research steps per training task.\nAi2 had AI agents write practice tasks and built a search environment for training. A 4-billion-parameter agent trained this way outperformed much larger open research agents.\nA single training run for a research agent generates about 10 million searches. For the original DR Tulu, commercial search API fees alone came to about $5,000 per run.\nThe Allen Institute for Artificial Intelligence (Ai2) trained the successor, DR Tulu 2, in a simulated search environment on its own computers. The environment cost $17.52 to build, while running the same training queries, just over 9 million in all, through a search API would've cost about $4,548.\nAt 4 billion parameters, DR Tulu 2 is unusually small for a research agent. Yet on nine of 10 research tests, it beat every other open research agent Ai2 compared it with, including Alibaba's 30-billion-parameter Tongyi DeepResearch. Qwen3.5-397B has nearly 100 times as many parameters as DR Tulu 2 but scored just 0.9 points higher on average.\nAn AI agent writes the practice tasks\nResearch agents search dozens of web pages on their own and use what they find to write answers or entire reports. Most learn through reinforcement learning, trying tasks repeatedly and earning rewards for good results. That takes plenty of practice questions, rules for scoring the answers, and a search engine to practice with.\nAi2's new tool, DR-Anything, generates all three from a collection of documents and a handful of seed terms. An already-trained research agent searches the documents for facts it can support, then uses those facts to write a difficult question along with either a model answer or criteria for scoring one.\nOne task began with a search for physiological measurements in capybaras. The agent ran 35 searches across a collection of scientific papers, read 17 pages, and collected 75 facts from 50 documents. It wrote a question asking whether the higher body weight of capybaras in human-altered landscapes in Brazil could count as a nutritional advantage, along with 20 criteria for scoring the answer.\nDR-Anything also adds pages that would turn up in a real search, since a collection containing only relevant documents would make the task too easy. The tool generates likely queries, runs each on the web, and downloads the top 10 results for each query just once. For the capybara task, 11 queries yielded 73 additional pages. After that, training runs entirely on local machines.\nAgents trained in simulation beat live-trained agents on the real web\nAi2 tested the prevailing assumption that agents trained in simulation performed worse on the real web than agents trained there. The team gave both groups the same training questions, then tested both on the real web. Across three benchmarks, the agents trained in simulation averaged 38.2 points, compared with 35.4 for the live-trained agents.\nAgents spent an average of 0.8 seconds per practice run waiting for search results in the simulation, compared with 186 seconds on the live web. The shorter wait let Ai2 allow up to 150 search and reading actions per task, compared with as few as 10 for some earlier open agents.\nAi2 chose BM25, a simple keyword search algorithm, and compared it with a newer search model that could also match results by meaning. On the real web, the agent trained with the better search engine searched only half as often as the BM25 agent and gave up on 17.4 percent of questions, compared with 5.4 percent for the BM25 agent. The researchers concluded that a harder practice environment taught agents to search more persistently.\nAi2 needed just 100 practice questions per specialty\nAi2 built two specialized environments alongside its general web tasks based on Wikipedia. The finance environment used mandatory filings from US companies, while the science environment used research papers. Each needed just 100 practice questions, and each improved the model's performance outside its specialty.\nAfter finance training, for example, the model's score on the FrontierScience-Research science benchmark rose from 28.8 to 39. Ai2 wants developers and researchers to be able to train specialized research agents this way using their own documents.\nDR Tulu 2 ran 24 searches and read 26 pages to answer a research question about the ALS protein TDP-43. Its answer came in at just under 3,200 words and received a perfect score.\nSearch accounted for almost all of DR Tulu 2's performance. Across nine of the 10 tests, the agent averaged 48.8 points with search and just 7.9 without it, barely ahead of its base model's 6.9 points without search. A small model can pack reasoning or retrieval skills into relatively few parameters, but the broad knowledge larger models bring is much harder to compress. OpenAI's GPT-6.1 Sol averaged 37.3 points even without search and 65.7 with it.\nAi2 released DR Tulu 2 on Hugging Face under the Apache 2.0 license as part of its “Beyond the Model” week of open research projects. The model card recommends a GPU with 24 GB of video memory for research tasks. Ai2 also published the code, training environments, and technical report.\nGoogle recently built Mirror Dimension, a simulated web for agents in Chrome, where AI agents create the pages themselves. In 2025, Alibaba's Tongyi Lab trained search assistants with ZeroSearch without using live web search at all. One study found that leading AI search agents often search the web only to confirm what they learned during training. Ai2's other projects include SERA, which trains coding agents inexpensively on custom codebases, and MolmoBot, which trains robots entirely in simulation.\nTHE DECODER+\nAI News Without the Hype – Curated by Humans\n- Every Plus article and the full archive\n- No ad banners\n- Frontier Radar: 6 deep dives a year\nWhat is included\nAlready a subscriber? Sign in",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

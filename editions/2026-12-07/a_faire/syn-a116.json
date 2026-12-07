@@ -1,0 +1,64 @@
+{
+ "id": "syn-a116",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a116.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : Latin Times\nRubrique : Sanctions et export\nDate du flux : 06/12/2026\nAuteur : Mateo Moreno\nTitre d'origine : France, UK and Allies Pledge Tougher Tanker Boardings and New EU Sanctions on Russia's Shadow Fleet\n\nARTICLE :\nThe Briefing\n- Officials from about 40 countries met in Paris on Friday, with 17 nations, Ukraine and the EU pledging to step up tanker boardings and inspections as France and the UK push to pass the EU's 22nd Russia sanctions package by year-end.\n- Paris wants the measures to reach ship captains, maritime service providers and vessels supplying Russia with fuel—an idea the Kremlin condemned as \"banditry\".\n- London, Paris and the EU dismissed a purported Macron-Burnham phone call circulated by Russian media as a fabrication, while Moscow summoned both ambassadors and warned of \"retaliatory actions\".\nPARIS — France and the United Kingdom lobbied the European Union on Friday to finalize another set of Russia sanctions before 2026 closes, according to Interfax-Ukraine. On the same day, both capitals brushed aside an alleged recording of their leaders talking as a Kremlin concoction.\nParis Meeting Targets the Shadow Fleet's Support Network\nMinisters and officials from about 40 countries gathered in Paris to examine the aging tankers that carry roughly 80% of Russia's oil exports in spite of Western curbs. France and Britain co-hosted the session, and Andrii Sybiha, Ukraine's foreign minister, took part alongside EU foreign policy chief Kaja Kallas. In a joint statement, 17 nations, Ukraine and the EU committed to increasing \"boarding, control and inspection operations\" against the fleet within international law.\nJean-Noël Barrot, France's foreign minister, said participants also agreed to move past listing individual vessels, extending penalties to the captains who sail them, the firms that provide maritime services and the wider network supporting the fleet.\nWhat Paris Wants Inside the 22nd Package\nBarrot said he expects those steps to be written into the bloc's 22nd sanctions package, and he hopes member states adopt it before 2026 is over. Ursula von der Leyen, who heads the European Commission, unveiled the proposal on Nov. 22.\nHer announcement covers a ban on tankers with Russian insurance, a bar on European companies servicing Russian refineries, more than 70 additional ships for the shadow fleet list, and a transaction ban on about 60 Russian banks. As with all EU sanctions, each of the 27 member states must agree before the measures can apply.\nBarrot also wants the package to squeeze Russia's fuel supply by targeting ships that bring refined petroleum into the country, along with their operators and service firms, arguing that Russia is suffering from petrol shortages of its own making. Kremlin spokesman Dmitry Peskov denounced the proposal as \"banditry\" and vowed Moscow would protect its commercial imports. Because the Commission's November announcement did not mention fuel-import curbs—and diplomats warn such restrictions could affect third-country suppliers like Turkey or South Korea—whether they reach the final text remains an open question.\nHow Much Has the Pressure Cost Russia?\nBarrot gave few hard numbers on what tanker interceptions have achieved, saying France has stopped six ships while allies as a group—including Britain, Sweden, Belgium and Spain, whose navy boarded a suspected shadow-fleet tanker in the Arabian Sea earlier this week—have detained 18 vessels altogether.\nBy Barrot's estimate, the sanctions adopted since the February 2022 all-out invasion have cost Moscow roughly €500 billion, an amount he likened to about three years of Russian war spending. He did not explain how he reached that figure. France also supports naming a dedicated official to prepare these penalties and measure their effect, an idea floated by Kaja Kallas, who leads EU foreign policy.\nThe fleet remains hard to pin down. According to the same report, the UK has sanctioned 655 vessels and the EU 677, while experts believe hundreds more are still at sea. Shipping companies have also been switching to Russian flags—a shift accelerated by a recent decree from President Vladimir Putin fast-tracking Russian ship registration—and about half the ships on European lists have already reflagged, complicating high-seas inspections under maritime law.\nParis and London Dismiss the Alleged Call as a Fake\nThe gathering coincided with an effort by the allies to swat away a purported leaked call between Emmanuel Macron, the French president, and Andy Burnham, the British prime minister. The text, circulated this week by Russian state and Kremlin-friendly outlets, purports to show the two leaders discussing extending the war in Ukraine until at least 2029, enlisting MI6 support and cutting Russia off from Kaliningrad and Crimea. It first appeared Dec. 1 on a newly created Medium blog in both Japanese and English, and by Friday the page had been taken down.\nBarrot called the document fake, said it was meant to divert attention from Russian setbacks on the battlefield and announced Paris would lodge a protest with Russia's chargé d'affaires.\nEd Miliband, Britain's foreign secretary, told reporters in Paris that the claim was \"ridiculous nonsense\" and part of \"the failing tactics of a losing side,\" while EU spokesperson Christian Wigand said Moscow's claims were lifted straight from the \"Russian propaganda playbook.\" In a joint statement, Macron and Burnham denied any such call occurred and called the Kremlin's conduct a new low.\nRussia's Foreign Ministry summoned both ambassadors—Britain's Nigel Casey and France's Nicolas de Rivière—on Thursday and warned London and Paris on Friday of \"retaliatory actions\" if they continued what it termed \"escalatory\" policies. Although Moscow has offered no evidence, Peskov insisted he had no doubt the transcript was genuine. On Saturday, MI6 Chief Blaise Metreweli publicly condemned the text as \"completely fake news\" during a speech warning of escalating Russian disinformation, before Russian Foreign Minister Sergey Lavrov spoke at the Doha Forum and doubled down on the transcript as an accurate reflection of European policy aimed at prolonging the war.\nWhat Comes Next\nThe next test is Brussels, where the 22nd package still needs unanimous backing. Miliband said London wants to sanction more vessels, stop ships from sailing under borrowed flags, close loopholes and shut down safe havens for the fleet. Barrot added that Moscow will only bargain sincerely once the pressure is tough enough.\n© {{Year}} Latin Times. All rights reserved. Do not reproduce without permission.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

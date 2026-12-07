@@ -1,0 +1,64 @@
+{
+ "id": "syn-a120",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a120.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : Ukranews\nRubrique : Sanctions et export\nDate du flux : 06/12/2026\nTitre d'origine : Russia bypassed sanctions to purchase Nvidia microchips worth over EUR 100 million - Yle Investigation\n\nARTICLE :\nSOURCE 1 (Ukranews) :\nRussia bypassed sanctions to purchase Nvidia microchips worth over EUR 100 million - Yle Investigation Ukranews\n\nSOURCE 2 (1News.az) :\nWorld\nYle: Russia purchased Nvidia chips worth more than 100 million euros in circumvention of sanctions\nSince February 2022, Russian companies have acquired products of the American firm Nvidia worth more than 100 million euros, circumventing Western sanctions.\nAs 1news.az reports, this was announced by the broadcaster Yle, citing customs statistics.\nAccording to the information, most of the products delivered to Russia were already under European Union or U.S. sanctions at the time of export. Nvidia itself does not make direct deliveries to Russia; the goods arrive through a network of international intermediaries.\nAccording to the results of the investigation, more than 300 companies from various countries took part in the deliveries, including China, the UAE, Thailand, and Serbia. Nearly 80 of them subsequently came under U.S. or EU sanctions. Some shipments also passed through EU countries, including Finland.\nIn particular, the Finnish companies Luminor and Finnlife are listed among the suppliers of Nvidia microchips to the St. Petersburg company \"Mayak,\" which is under EU sanctions.\nThese technologies can be used for the production of drones and missiles, satellite reconnaissance, and the development of military artificial intelligence.\nUkrainian President Volodymyr Zelenskyy, in an interview with Newsmax, stated that NVIDIA bears responsibility for its components ending up in Russian missiles and drones.\n\"If you can control this (the supply channels - ed.), then it means that you bear responsibility,\" he said, calling on the company's management to prevent deliveries of its products to the Russian market.\n\nSOURCE 3 (The New Voice of Ukraine) :\nCustoms records show that most Nvidia products shipped to Russia were already subject to European Union or U.S. sanctions at the time of export.\nNvidia does not supply its products directly to Russia. Instead, Russian companies purchase them through intermediaries operating within an international network that circumvents Western restrictions.\nMore than 300 companies across several countries, including the United Arab Emirates, Thailand, Serbia and China, were involved in supplying Nvidia products to Russia. Most made only one such shipment.\nSome shipments of sanctioned products also reached Russia through EU countries, including Finland.\nLuminor, a Finnish company based in Vantaa, supplied Nvidia microchips on at least one occasion to Mayak, a St. Petersburg-based company under EU sanctions. Luminor head Gabriel Temin has been accused of violating sanctions but denies the allegations.\nAnother shipment of equipment to Mayak involved Finnlife, a Finnish company based in Pyhtää. The company was listed as a freight forwarding agent responsible for preparing customs documentation and arranging cargo transportation. The Nvidia products themselves were shipped to Russia from Türkiye.\nCustoms records indicate that the shipment contained computer equipment made by Nvidia. Finnlife worked extensively with Luminor in trade with Russia and already counted Mayak among its clients.\nFinnlife’s owner denied violating sanctions, maintaining that all the company’s shipments underwent customs clearance in accordance with EU law. He said the goods in question were not subject to sanctions.\n\nSOURCE 4 (UNITED24 Media) :\nRussian companies have acquired more than $108 million worth of products from US technology giant Nvidia since Russia launched its full-scale invasion of Ukraine, circumventing Western sanctions through an extensive network of international intermediaries, Finnish public broadcaster Yle reported in an investigation published on December 5.\nCustoms records examined by investigative journalists indicate that most of the products were already subject to European Union or US sanctions at the time of their export to Russia.\nWhile Nvidia does not supply its products directly to Russia, Russian companies have established an extensive international procurement network that enables them to obtain restricted American technology despite Western export controls.\nMore than 300 companies have been involved in supplying Nvidia products to Russia, including businesses based in the United Arab Emirates, Thailand, Serbia, and China. Most of these companies carried out only a single such shipment.\nThe investigation also found that some shipments of sanctioned technology reached Russia through EU member states, including Finland.\nFinnish company Luminor, based in Vantaa, supplied Nvidia microchips on at least one occasion to Mayak, a St. Petersburg-based company subject to EU sanctions. Luminor’s head, Gabriel Temin, has been accused of violating sanctions but denies the allegations.\nAnother Finnish company, Finnlife, based in Pyhtää, was identified as an intermediary in one of the shipments destined for Mayak. The company was listed as a procurement agent, a role typically involving customs documentation and transportation arrangements.\nThe shipment itself originated in Turkey and contained Nvidia computer hardware, according to customs records.\nFinnlife had previously worked extensively with Luminor on trade with Russia, while Mayak was already among its customers. Finnlife’s owner has previously denied that the company violated Western sanctions.\n“All cargo we transport has been cleared by the customs authorities of European Union member states in accordance with the law. These are goods that are not included on sanctions lists,” he wrote, according to Yle.\nPreviously, Ukraine’s Defense Intelligence Directorate released information on 69 companies affiliated with RT-Business Development, an investment holding company belonging to Russia’s state-owned defense conglomerate Rostec.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

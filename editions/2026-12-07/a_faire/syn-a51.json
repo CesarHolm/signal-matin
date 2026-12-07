@@ -1,0 +1,64 @@
+{
+ "id": "syn-a51",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a51.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : NPR\nRubrique : États-Unis\nDate du flux : 06/12/2026\nAuteur : Anas Baba\nTitre d'origine : Israeli strike kills Hamas military chief in Gaza\n\nARTICLE :\nSOURCE 1 (NPR) :\nIsraeli strike kills Hamas military chief in Gaza\nGAZA CITY — An Israeli airstrike in Gaza has killed the head of Hamas's military wing, becoming the latest in a succession of senior commanders targeted by Israel since the war began in 2023.\nBefore dawn on Sunday, an Israeli strike hit an apartment in a residential building in Gaza City. Among the dead was 52-year-old Nafiz Subaih, whom Israel identified as the head of Hamas's military wing in Gaza. Another Hamas official killed was Malek Shubair, who headed the Oversight Authority of the al-Qassam Brigades.\nIn a statement, Hamas officially confirmed the death of Subaih and three other commanders in the attack. In total, the strike killed six Palestinians, including two children, and wounded 12 others, according to Gaza's Health Ministry.\nThe strike comes as the Trump administration's Board of Peace is trying to advance a plan for Hamas to disarm and for Israeli forces to withdraw from the territory.\nSubaih was the latest in a succession of Hamas military leaders killed by Israel since the war began in October 2023. In July 2024, the IDF killed Mohammed Deif, the longtime commander of the military wing, whom Israel had pursued for almost 30 years.\nThree months later, Israel forces killed Yahya Sinwar, who was widely considered to have been the mastermind behind the Hamas Oct. 7 attack in 2023, which killed about 1,200 people. His brother, Mohammed Sinwar, subsequently took command of the armed wing in Gaza, but was himself killed by the IDF in May 2025.\nEarlier this year, in a period of supposed ceasefire, Israel killed Mohammed Sinwar's successors, Izz al-Din al-Haddad and Mohammed Odeh. Both men were killed in their apartments, with family members present. Subaih took over as Hamas leader about six months ago.\nIsraeli Prime Minister Benjamin Netanyahu and Defense Minister Israel Katz said they had ordered the strike, saying Subaih had been involved in attacks on Israeli civilians and soldiers during the war.\nIsrael's military accused Hamas of rebuilding its military capabilities under Subaih's command, saying its recent activities are obstructing disarmament.\nThat justification highlights a central tension in the Gaza ceasefire plan. The U.S.-backed agreement calls for Hamas's disarmament to take place in stages, alongside an Israeli withdrawal from Gaza. But Netanyahu has said Hamas must completely disarm before progress can be made on the plan's other elements.\nHamas says it is prepared to disarm as part of the agreement, while accusing Israel of failing to meet its own commitments.\nThe Board of Peace, overseen in Gaza by international envoy Nickolay Mladenov, is working on a plan that would see Hamas give up its weapons, an international stabilization force enter Gaza and a Palestinian technocratic committee take over day-to-day governance of the territory.\nMladenov said last week that continued Israeli strikes were setting back efforts to implement the agreement. He has urged Israel to stop attacks that do not respond to an immediate threat, saying unnecessary uses of force undermine the process.\nMore than 1,700 Palestinians have been killed since the ceasefire took effect in October 2025, according to Gaza health officials.\nThousands of Palestinians attended Subaih's funeral in Gaza on Sunday, carrying Hamas flags and chanting slogans declaring that another leader would follow him.\n\nSOURCE 2 (PBS) :\nDEIR AL-BALAH, Gaza Strip (AP) — An Israeli airstrike killed Hamas' military chief early Sunday in the Gaza Strip, Israel said. Three senior commanders were also killed in the same strike, Hamas said.\nNafiz Sobaih was the third leader of Hamas' military wing killed by Israel since the militant group's longtime leader, Yahya Sinwar, was struck in October 2024. Sinwar was the mastermind of the Oct. 7, 2023, attacks in southern Israel, when Hamas-led militants killed around 1,200 people, mostly civilians, and took 251 hostage.\nSunday's airstrike hit an apartment building in Gaza City before dawn. Shifa Hospital officials said six people were killed and eight wounded.\nHamas said in a statement that those killed also included three commanders — Malek Shubair, Mustafa Ammar and Mahmoud Motei Badawi al-Husari. Israel's military didn't immediately provide more details on those killed beyond Sobaih.\nIsraeli Prime Minister Benjamin Netanyahu and Defense Minister Israel Katz announced the strike in a joint statement early in the day.\nSobaih had been in his position for about six months, since Israel killed the leader of Hamas' military wing and his replacement — Sobaih's predecessor — over just two weeks in May. Those two leaders, Mohammed Odeh and Izz al-Din al-Haddad, were among the architects of the Oct. 7 attacks.\nIn a Sunday morning statement, Israel's military said Sobaih had become \"a central figure\" in Hamas' leadership after their deaths. Israel's string of targeted killings has weakened the militant group even as the conflict continues to simmer.\nIsrael and Hamas agreed to a U.S.-brokered ceasefire in October 2025. While the truce has halted the heaviest fighting, Israel has continued to carry out near-daily strikes on what it says are militant targets who try to rebuild Hamas' capabilities and plan attacks.\nThe war in Gaza has killed more than 74,800 people, more than 1,700 of them since the ceasefire, according to the Gaza Health Ministry, which is part of the Hamas-run government but whose figures are generally considered reliable by the international community. It does not distinguish between civilians and militants in its toll but says women and children make up around half the dead.\nAfter months of stalling, during which Israel and Hamas have traded accusations of breaking the ceasefire terms — particularly over Hamas' phased disarmament linked to Israel's withdrawal from the territory — some progress appears to be underway.\nNickolay Mladenov, the head of the U.S.-created Board of Peace overseeing the ceasefire, said an international stabilization force should enter Gaza in the next month or two.\nIn an interview with The Associated Press on Friday, he added that a vetted Palestinian police force is expected to begin training in Egypt \"very soon.\"\nBoth steps would pave the way for the phased entry of a committee of Palestinian technocrats to take over Gaza's day-to-day governance from Hamas.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

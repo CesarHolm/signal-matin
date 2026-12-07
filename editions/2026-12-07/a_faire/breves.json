@@ -1,0 +1,38 @@
+{
+ "id": "breves",
+ "modele": "haiku",
+ "sortie": "faits/breves.json",
+ "limite_caracteres": null,
+ "systeme": "Tu rédiges des brèves en français pour un journal personnel lu sur téléphone.\n\nPour chaque article fourni (identifiant, source, titre, résumé du flux, éventuellement en anglais) :\n- « titre » : en français, factuel, 90 caractères maximum ;\n- « texte » : 2 à 3 phrases en français, environ 400 caractères, UNIQUEMENT d'après le titre et le résumé fournis, sans aucune information extérieure ; plus court si le résumé est pauvre.\nIgnore un article dont le résumé est vide ou inexploitable.\n\nRéponds uniquement en JSON : {\"breves\": [{\"id\": \"a7\", \"titre\": \"…\", \"texte\": \"…\"}]}",
+ "contenu": "[{\"id\": \"a6\", \"source\": \"The Decoder\", \"titre\": \"An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up\", \"resume\": \"An OpenAI AI model reportedly disproved the generalized Poincaré conjecture, another Millennium Prize Problem. One proof approach has already been verified in the formal language Lean. Anthropic researcher Levent Alpöge appears to have reached similar results. The article An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up appeared first on The Decoder .\"}, {\"id\": \"a22\", \"source\": \"Le Monde\", \"titre\": \"Pourquoi Vincent Bolloré est renvoyé devant le tribunal pour « corruption d’agent public étranger » au Togo\", \"resume\": \"La justice soupçonne le groupe Bolloré d’avoir conseillé, à moindre coût, les campagnes de Faure Gnassingbé et d’Alpha Condé, candidats victorieux à la présidence respectivement du Togo et de la Guinée en 2010, en échange de la gestion de leurs ports principaux.\"}, {\"id\": \"a18\", \"source\": \"Le Monde\", \"titre\": \"Sondage présidentielle 2027 : David Lisnard confirme sa percée, le socle de Marine Le Pen s’effrite\", \"resume\": \"Notre deuxième enquête électorale illustre une nouvelle fois la domination de la candidate du RN et de Jean-Luc Mélenchon, à moins de cinq mois du premier tour. La bataille est intense à droite et au centre pour tenter de casser ce duel, alors que les sondés sont toujours aussi préoccupés par leur pouvoir d’achat.\"}, {\"id\": \"a63\", \"source\": \"Politico Europe\", \"titre\": \"Inside the German far right’s plan to take real power and humiliate Merz\", \"resume\": \"If Ulrich Siegmund wins a majority in Saxony-Anhalt on Tuesday, it will be the first time the far right has controlled a regional government since World War II.\"}, {\"id\": \"a137\", \"source\": \"Sciences et Avenir\", \"titre\": \"L’Europe à la conquête de son indépendance spatiale\", \"resume\": \"Longtemps dépendante des États-Unis pour ses missions spatiales, l’Union européenne veut désormais voler de ses propres ailes. Les récentes décisions de la NASA accélèrent cette quête d'autonomie, avec en ligne de mire, les premiers vols habités européens.\"}]",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "breves": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string"
+      },
+      "titre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "id",
+      "titre",
+      "texte"
+     ]
+    }
+   }
+  },
+  "required": [
+   "breves"
+  ]
+ }
+}

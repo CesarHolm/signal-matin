@@ -1,0 +1,64 @@
+{
+ "id": "syn-a144",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a144.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : The Conversation\nRubrique : Idées\nDate du flux : 05/12/2026\nAuteur : Eloise Marais\nTitre d'origine : SpaceX prévoit de lancer un million de nouveaux satellites, mais leur impact environnemental n’a quasiment pas été évalué\n\nARTICLE :\nL’ESSENTIEL\n- Aux États-Unis, le régulateur des télécommunications a autorisé SpaceX à mettre en orbite un million de satellites pour des data centers.\n- Pour mettre en orbite ce million de satellites, il faudrait passer d’un peu moins d’un lancement de fusée par jour à 10 à 20.\n- L’impact environnemental de ce projet a à peine été évalué, et le régulateur états-unien n’exigera pas d’évaluation supplémentaire.\nSpaceX, l’entreprise spatiale d’Elon Musk, a été autorisée par le régulateur états-unien des télécommunications à mettre en orbite 1 million de satellites pour y installer des data centers dédiés à l’intelligence artificielle (IA), malgré des conséquences environnementales potentiellement graves. L’ampleur de la constellation envisagée exigera une forte hausse du nombre de lancements de fusées, et les satellites eux-mêmes finiront par se consumer dans l’atmosphère une fois devenus inutiles.\nDe fait, la pollution due aux satellites qui se désintègrent pourrait bientôt dépasser de loin l’apport des météorites et devenir la principale source de matière pénétrant dans la haute atmosphère terrestre. Cela modifiera en profondeur la chimie de l’une des dernières régions de la planète restées en grande partie naturelles. Or la demande initiale déposée par SpaceX contient très peu d’informations permettant d’en évaluer l’impact environnemental de manière complète.\nLe million de satellites que SpaceX prévoit d’envoyer en orbite terrestre basse, déjà encombrée, représente plusieurs ordres de grandeur de plus que les quelque 12 000 satellites en activité fin 2025. Pour les acheminer dans l’espace, il faudrait faire passer le nombre de lancements de fusées d’un peu moins d’un par jour actuellement à 10 à 20 par jour.\nLes fusées brûlent de grandes quantités de carburant, produisant des substances chimiques qui sont rejetées dans toutes les couches de l’atmosphère. Beaucoup de ces satellites devront en outre être mis au rebut à la fin de leur durée de vie opérationnelle, de trois à cinq ans.\nLes satellites sont retirés du service en fin de vie pour ne pas devenir des débris spatiaux. La haute atmosphère fait office d’incinérateur : elle brûle les satellites et les réduit aux composés chimiques élémentaires dont ils sont faits. C’est aujourd’hui le principal moyen de se débarrasser des satellites en toute sécurité, en évitant que des débris n’atteignent le sol ou ne s’accumulent en orbite.\nLes polluants ainsi produits sont trop petits pour être visibles à l’œil nu, mais ils peuvent être très nocifs pour l’atmosphère, surtout à l’échelle prévue par SpaceX. Une préoccupation majeure concerne la couche d’ozone, qui nous protège du rayonnement ultraviolet dangereux du Soleil. Celle-ci se reconstitue lentement depuis le protocole de Montréal, un traité international de 1987 qui a progressivement éliminé les substances appauvrissant la couche d’ozone.\nMais bon nombre des polluants rejetés dans l’air par les fusées et par les satellites qui se consument peuvent eux aussi détruire l’ozone, et risquent ainsi de compromettre ces progrès. La pollution due aux lancements de fusées n’est pas encadrée par le protocole de Montréal.\nLes polluants issus des fusées et des rentrées atmosphériques de satellites peuvent aussi agir sur le climat, soit en réduisant la quantité de lumière solaire qui atteint la surface de la Terre, un peu comme les projets de géo-ingénierie qui proposent d’injecter des particules réfléchissantes dans la haute atmosphère, soit en piégeant la chaleur dans l’atmosphère, comme les gaz à effet de serre. Le changement climatique pourrait à son tour accélérer les réactions chimiques qui détruisent l’ozone et modifier la circulation atmosphérique à grande échelle, perturbant encore davantage la couche d’ozone.\nUn bouleversement de la haute atmosphère\nIl n’est pas encore possible de mener une évaluation complète de l’impact environnemental de ce projet d’un million de satellites, mais mon collègue Connor Barker et moi avons évalué ce que nous pouvions à partir des rares informations disponibles. Selon une étude que nous avons soumise à l’évaluation par les pairs de la revue ACS Earth and Space Chemistry (prépublication), la matière libérée par les satellites lors de leur rentrée dans l’atmosphère pourrait dépasser de loin les apports naturels des météorites. La chimie de l’une des dernières régions du système Terre restées chimiquement naturelles basculerait alors en profondeur vers un état principalement influencé par l’être humain.\nLes polluants rejetés dans la haute atmosphère n’y restent pas éternellement. En deux ou trois ans environ, ils redescendent vers la Terre, car les courants atmosphériques les déposent dans l’Arctique et l’Antarctique pendant leurs hivers respectifs. Beaucoup de ces métaux sont toxiques, comme l’arsenic, le plomb, le cadmium et le chrome. Mais il est impossible d’estimer la quantité de ces métaux, et d’autres, qui pourrait finir par atteindre la surface de la Terre, car la demande de SpaceX ne contient aucune information sur les matériaux susceptibles d’entrer dans la fabrication des satellites.\nDes coûts environnementaux sur Terre aussi\nDes lancements plus fréquents augmenteront aussi la pollution de l’air près des bases de lancement, au détriment des riverains. Si SpaceX parvient à installer une base de lancement en Louisiane, État du sud des États-Unis, les inégalités d’exposition à la pollution de l’air, déjà très marquées dans cet État, pourraient s’aggraver.\nLes fusées Starship, qui enverront vraisemblablement les data centers dans l’espace, fonctionnent au méthane liquide. Selon SpaceX, une partie de ce méthane fuit dans l’atmosphère lors du remplissage des moteurs et lorsque les étages réutilisables reviennent à leur base avec du carburant non brûlé. Aux cadences de lancement nécessaires pour un million de satellites, ces fuites pourraient rivaliser avec celles des grands bassins d’extraction de pétrole et de gaz des États-Unis. Le méthane étant un puissant gaz à effet de serre, cela alourdirait nettement l’impact climatique du projet.\nSpaceX avait auparavant affirmé qu’elle prenait ces préoccupations « très au sérieux » et que les impacts environnementaux pourraient être étudiés au fur et à mesure du déploiement des satellites. Mais en septembre 2026, la Commission fédérale des communications des États-Unis (FCC) a adopté de nouvelles règles exemptant les activités spatiales d’évaluation environnementale. Et en approuvant le projet de SpaceX d’un million de satellites, la FCC a indiqué qu’elle n’exigerait pas d’évaluation environnementale supplémentaire, estimant que les inquiétudes concernant les effets sur l’atmosphère « restent spéculatives ».\nIl est très préoccupant que des data centers orbitaux de cette ampleur soient approuvés par des régulateurs nationaux, laissant aux générations futures le soin de gérer les conséquences environnementales. Un contrôle international renforcé est nécessaire de toute urgence pour que ces impacts potentiels soient correctement évalués avant le déploiement d’un tel projet, et non après que les dégâts ont peut-être déjà été causés.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

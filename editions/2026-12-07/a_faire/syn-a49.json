@@ -1,0 +1,64 @@
+{
+ "id": "syn-a49",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a49.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : NPR\nRubrique : États-Unis\nDate du flux : 06/12/2026\nAuteur : Itay Stern\nTitre d'origine : Gadi Eisenkot set to become Israel's next prime minister: Here's what to know\n\nARTICLE :\nGadi Eisenkot set to become Israel's next prime minister: Here's what to know\nTEL AVIV, Israel — Israel is set for a change of leadership after opposition parties joined forces to replace longtime Prime Minister Benjamin Netanyahu and his hard-right government, paving the way for Gadi Eisenkot to take office.\nWith just hours remaining before a midnight deadline, Eisenkot called Israel's President Isaac Herzog to say he had secured enough support to form a governing coalition. In a short post on X he simply stated \"I did it.\"\nThe post was shortly followed by a video statement in which Eisenkot described the moment as one of emergency, suggesting Netanyahu was pushing for military action against Iran to help keep himself in power.\n\"We have no choice but to form a new government first — an emergency government — and then continue negotiations to broaden it from a position of stability and strength,\" he said.\nIt's a pivotal moment in Israeli politics, following an election in October that the country viewed as one of the most important votes in its history, with potential impacts for domestic and foreign policy.\nBut who is Gadi Eisenkot? And what does his broad coalition look like?\nHere are the keys to understanding Israel's new administration.\nWho is Israel's incoming prime minister?\nGadi Eisenkot is a center-right rival of Benjamin Netanyahu and a former Israeli military chief. Eisenkot's administration will bring together Israeli centrist and right-wing parties alongside one party on the left. Arab-led parties will support the administration from outside the coalition.\nWill Israel's new administration include Arab parties?\nEisenkot will serve as Israel's 15th prime minister after running for the office for the first time. His party, Yashar, won just 21 of the 120 seats in Israel's parliament, the Knesset, in the October election.\nDespite that limited showing, Eisenkot assembled a bloc that could keep Netanyahu's camp from forming a government.\nHe then put together an administration with lawmakers from three other parties, two on the center-right and one on the left. He was able to do so because Arab parties, which remained outside the coalition, said they would back it to prevent Netanyahu from staying in office.\nWho is Gadi Eisenkot and where does he stand?\nEisenkot, 66, is a relative newcomer to Israeli politics. He was first elected to the Knesset in 2022 and served in the opposition to Netanyahu's government.\nAfter the Hamas-led attack on Oct. 7, 2023, he joined the war cabinet led by Netanyahu. Eisenkot resigned in June 2024, saying that \"extraneous and political considerations had crept into the cabinet.\"\nHe has since become a critic of Netanyahu, accusing him of prolonging the war in Gaza as a \"tool for political survival.\"\nDuring the war, Eisenkot lost his son Gal and two nephews, all of whom were killed fighting in Gaza.\nIn November, Eisenkot condemned a wave of Israeli settler arson attacks on Palestinians in the occupied West Bank, calling them \"Jewish terrorism\" and urging Israeli authorities to crack down on those responsible. He also said Israel should avoid building in an area known as E1, where construction of a new settlement could break up the territory of a future Palestinian state.\nNevertheless, during his election campaign, Eisenkot repeatedly said he opposed a two-state solution at this time. He has also backed President Trump's 20-point plan for rebuilding Gaza.\nWhat is Eisenkot's relationship with President Trump?\nUnlike Netanyahu who has longstanding ties with President Trump, Eisenkot and Trump have had little contact until now. The two spoke by phone on Monday, Trump told reporters at the White House. Trump called Eisenkot \"the general,\" described the conversation as a good one and said the two shared the view that Iran must never be allowed to acquire a nuclear weapon. According to a statement from Eisenkot's party, he thanked Trump for the United States' steadfast support for Israel. The two also discussed plans to disarm Hamas and expand the Abraham Accords, which would bring more countries in the region into agreements establishing ties with Israel.\nWhat will Eisenkot's new government look like?\nThe Eisenkot administration will span a wide political spectrum. Avigdor Lieberman, a right-wing hawk, will become defense minister. He has vowed to dismantle Hamas, including its military and civilian wings. According to Lieberman, control will then be handed over to an outside authority that will be responsible for governing the Gaza Strip.\nYair Lapid, a veteran centrist politician, will become foreign minister and will try to repair Israel's standing abroad after years of war and increasing diplomatic isolation under Netanyahu.\nYair Golan, of the left-wing Zionist party The Democrats, will become national security minister, replacing the far-right Itamar Ben-Gvir. Golan will seek to improve public safety for Palestinian citizens of Israel, whose communities have seen crime and killings surge.\nWill Israel's Arab-led parties join Eisenkot's government?\nFor now, it appears that Israel's two Arab-led lists, Ra'am and the Joint List, which together hold 19 seats in parliament, will support the Eisenkot administration from outside the coalition, helping it withstand opposition pressure.\nTheir lawmakers would not serve as ministers, but both parties are set to lead newly approved parliamentary committees. Ra'am leader Mansour Abbas will chair a committee on crime and violence in Arab communities, and Joint List leader Yousef Jabareen will chair a committee on socioeconomic equality. Ra'am, which holds eight seats, might join the government later.\nWhat happens to Benjamin Netanyahu?\nNetanyahu, Israel's longest-serving prime minister, will leave office and become opposition leader. He last moved into that role in 2021, when Naftali Bennett became prime minister. In opposition, Netanyahu worked hard to bring down Bennett's government and succeeded. It lasted just a year and a half before Israel went to elections, after which Netanyahu formed a stable but far-right administration. It survived a full four years, the maximum term in Israel, through the Oct. 7 Hamas attack, two rounds of war with Iran and its ally Hezbollah in Lebanon, and the crisis over Israeli hostages held by Hamas in Gaza.\nNetanyahu will now try to bring down Eisenkot's government, too. He is already putting heavy pressure on members of Eisenkot's party to walk away from the new government because it relies on Arab lawmakers, whom Netanyahu calls \"supporters of terrorism.\" Lawmakers in Eisenkot's coalition will face intense pressure from the right, as members of Bennett's coalition did before it collapsed under that pressure. It remains to be seen whether they can withstand it.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}
