@@ -1,0 +1,64 @@
+{
+ "id": "syn-a47",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a47.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : Public Sénat\nRubrique : France\nDate du flux : 07/12/2026\nAuteur : Simon Barbarit\nTitre d'origine : Débat entre les candidats de la droite et du centre : vers un ticket Lisnard/ Retailleau ?\n\nARTICLE :\nLe nouvel homme fort de la droite, en dynamique dans les sondages, rassemble mardi soir les parlementaires qui l’ont rejoint. Une réunion en deux temps : d’abord les sénateurs qui seraient tentés par l’aventure, alors que certains LR sont en réflexion, avant de réunir son « cercle parlementaire », avec ses soutiens assumés, issus de l’Assemblée et du Sénat. Une tribune de sénateurs est dans les cartons.\nDébat entre les candidats de la droite et du centre : vers un ticket Lisnard/ Retailleau ?\n« On ne peut pas aller à une élection sans débattre. » Fabienne Keller, eurodéputée Renaissance, veut croire que David Lisnard finira par se plier à l’exercice démocratique proposé par 187 parlementaires de la droite et du centre dans les colonnes de La Tribune Dimanche.\nDans les colonnes de l’hebdomadaire, députés, sénateurs, eurodéputés LR, Renaissance, Horizons, MoDem et LIOT appellent les quatre candidats à la présidentielle de la droite et du centre à débattre ensemble en janvier « pour rendre audibles » leurs projets. Seraient ici concernés David Lisnard (Nouvelle Énergie), Édouard Philippe (Horizons), Bruno Retailleau (LR) et Gabriel Attal (Renaissance).\n« Depuis plusieurs semaines, les enquêtes d’opinion dessinent un même scénario : un second tour opposant Marine Le Pen à Jean-Luc Mélenchon. Un sondage n’est pas un vote. Rien n’est joué. Mais si cette hypothèse se confirmait, des millions de Français se retrouveraient face à une alternative qu’ils ne souhaitent pas », s’inquiètent-ils. C’est pourquoi les signataires invitent les quatre candidats « à venir présenter et défendre leurs projets » devant eux. « Le temps d’une soirée, des parlementaires de chacun de nos groupes poseront leurs questions aux candidats, selon des règles identiques pour tous, sur les grands sujets qui engagent l’avenir du pays. Chacun pourra y dire ce qu’il propose, comment il compte le financer et comment il entend le mettre en œuvre. Il ne s’agira pas d’opposer des personnes, mais de rendre audibles des projets ».\n« Ça fait très système comme truc »\nAprès l’échec d’un dîner organisé lundi dernier avec les quatre candidats par le président LR du Sénat, Gérard Larcher, les parlementaires sont à la recherche d’un processus pour départager leurs champions. Jusqu’à présent, les échanges butent sur le refus d’Édouard Philippe de participer à une primaire, ce qui a entraîné celui de David Lisnard de participer à des débats sans cette sélection.\nParmi les signataires, près de la moitié sont issus des rangs de LR, dont le président du groupe au Sénat Mathieu Darnaud et les députés Antoine Vermorel-Marques et Julien Dive. Arrive ensuite Renaissance avec une soixantaine de signataires, dont les députés Olga Givernet, Prisca Thévenot et Jean-René Cazeneuve, ainsi que l’eurodéputée Nathalie Loiseau, qui soutient Édouard Philippe. Chez Horizons, ils sont une quarantaine, dont le président du groupe à l’Assemblée nationale Laurent Marcangeli et le sénateur Claude Malhuret. Quatre élus du groupe indépendant LIOT et trois élus MoDem complètent la liste.\nLes principaux intéressés, Édouard Philippe, Gabriel Attal et Bruno Retailleau, ont déclaré ou fait savoir qu’ils étaient favorables à cette initiative. La pression est désormais sur David Lisnard, qui bénéficie d’une belle remontée dans les sondages. Selon les configurations, le maire de Cannes fait même jeu égal avec Marine Le Pen au second tour.\n« Je pense, à titre personnel, que c’est devant les Français que les candidats doivent expliquer leurs projets. Ce n’est pas nous qui devons être convaincus, ça fait très système comme truc. Je n’y vois pas un grand intérêt », balaye le sénateur non inscrit Pierre-Jean Rochette, soutien de David Lisnard.\n« Les parlementaires sont eux-mêmes élus par les Français, ils représentent la population. Et les médias organisent déjà beaucoup de débats face aux citoyens », objecte Fabienne Keller.\nSuivant l’adage « on ne sort de l’ambiguïté qu’à son détriment », David Lisnard maintient le flou sur ses propositions et s’est même offert le luxe de sécher un débat sur l’IA vendredi dernier et le grand oral consacré au rapport à la presse, organisé par l’Association de la presse présidentielle (APP), en partenariat avec LCP-Public Sénat.\n« Le temps du programme viendra »\nLe candidat Nouvelle Énergie va néanmoins devoir dévoiler quelques pistes de son projet cette semaine, invité jeudi dans l’émission « L’Heure de vérité » sur France 2 avant son meeting de Lyon, dimanche. « Sa stratégie est la bonne. La présidentielle, c’est d’abord la rencontre des Français avec un homme ou une femme. Il était encore inconnu il y a quelques mois. Il y a toute une meute qui attend qu’il sorte son programme pour trouver des angles d’attaque et le démonter. Le temps du programme viendra, mais ce sera le temps du courage. Pour une fois, on va en avoir un qui ne viendra pas nous vendre du rêve, mais qui nous proposera de changer ce modèle qui ne fonctionne plus », estime Pierre-Jean Rochette.\nDu côté de ses soutiens, on milite avant tout pour un rapprochement avec Bruno Retailleau. « Ils ont une ligne politique qui est très proche. Reste la dynamique qui est du côté de David Lisnard pour l’instant. Je considère que dans un premier temps, il faut s’attacher à avoir un seul candidat de droite républicaine, non macroniste, pour porter les couleurs de la droite et du centre », plaide le sénateur centriste Franck Menonville.\nChez les pro-Lisnard du groupe LR du Sénat, cette analyse est plus difficile à affirmer publiquement. « Au groupe, les choses sont tendues », confie un des leurs. « Vous avez les retaillistes, canal historique, qui arrivent au bout de leur mandat et qui nous prennent pour des traîtres. Moi, je veux un ticket Lisnard/Retailleau et j’ai tendance à croire que la dynamique est du côté de David Lisnard. » Pour notre source, un débat ou une primaire avec les deux anciens Premiers ministres d’Emmanuel Macron ne pourrait être que préjudiciable à David Lisnard. « David Lisnard ne peut pas apparaître comme la bouée des macronistes. C’est pourquoi il avait proposé une primaire avec Zemmour. Ce n’était pas par rapprochement idéologique mais pour montrer qu’il ne faisait pas partie de la même famille politique qu’Édouard Philippe et Gabriel Attal. »\n« Si c’est David Lisnard qui l’emporte, je n’aurai pas d’état d’âme »\nSignataire de la tribune et soutien de Bruno Retailleau, le sénateur LR Max Brisson milite pour un système de départage après le débat. « Mais il y a d’abord une nécessité de confronter les convictions, car tout le monde est dans son couloir. David Lisnard a émergé dans les médias grâce à certaines formules qui ont fait tilt dans les médias. Néanmoins, une confrontation d’idées ne serait pas forcément défavorable à Bruno Retailleau. Je soutiens le président de LR, car son projet est le meilleur, mais si à l’issue d’un système de départage, c’est David Lisnard qui l’emporte, je n’aurai pas d’état d’âme. Mais ce rassemblement doit se faire après une clarification devant nos électeurs. Et je ne suis pas certain que nous arriverons à rassembler sur un programme uniquement libéral ».\nLa sénatrice Agnès Canayer, soutien d’Édouard Philippe, estime que si David Lisnard refuse le débat, « ce sera à son détriment ». L’élue défend la position du maire du Havre de refuser la primaire. « Une candidature à la présidentielle impose la défense d’un projet pour la France. C’est l’intérêt d’un débat, alors qu’une primaire clive. Et une primaire n’a de sens qu’au sein d’un même parti politique, et la droite et le centre n’ont pas la culture qui consiste à faire des accords électoralistes même si on a des visions différentes. » Édouard Philippe a déjà indiqué qu’il prendrait ses responsabilités au mois de février pour faire gagner son camp.\nEt sans primaire, le seul système de départage sera celui des sondages. « Sauf que maintenant on nous dit que les sondages ne veulent rien dire », s’amuse un soutien de David Lisnard.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "id": "syn-a97",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a97.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : Al Jazeera\nRubrique : Monde\nDate du flux : 08/12/2026\nAuteur : Mahmoud Sayed; Enes Abuomer\nTitre d'origine : Iran war live: Trump says US ‘doesn’t need to deal with’ Tehran anymore\n\nARTICLE :\nSOURCE 1 (Al Jazeera) :\nComments come as Iran urges a deal that ensures 'real peace' and warns the country is prepared to fight back hard.\n\nSOURCE 2 (Breaking News, Latest News and Videos) :\nTrump says 'we're blowing up the whole country' if no Iran deal is reached in 48 hours\nTrump also said \"very little\" will be off limits if no deal is made.\nPresident Donald Trump said Sunday that if no peace deal is reached with Iran in the next 48 hours, \"we're blowing up the entire country.\"\nThe president made the threat Sunday to ABC News' senior political correspondent Rachel Scott in response to a question regarding whether his previously stated timeline of two to three weeks for a deal was still accurate.\nConcerns have been raised about targeting civilian infrastructure in Iran and the consequences that could bring.\n\"It should be days, not weeks,\" Trump said, adding that Iran \"has been decimated, decimated. And every day is going to get worse.\"\n\"Every day they're gonna have to build more bridges, and they're gonna have to build more power plants and more everything else,\" the president said. \"There's been no country that's ever taken a pounding like that.\"\nWatch special coverage on Nightline, \"War with Iran,\" each night on ABC and streaming on Disney+ and Hulu.\nTrump said Iran had 48 hours to agree to a deal to open the Strait of Hormuz or make peace.\n\"If it happens, it happens. And if it doesn't, we're blowing up the whole country. We're blowing up, as I said, it's going to be bridge day and it's going to be power plant day in the country of Iran.\"\nThe president was apparently referring to an ultimatum he posted Sunday on his social media platform for Iran to open the Strait of Hormuz.\nHaving already extended his deadline to open the strait twice, Trump warned the Iranian government that if it doesn't fully open the critical maritime passageway for oil and trade by Tuesday, \"you'll be living in Hell.\"\n\"Tuesday will be Power Plant Day, and Bridge Day, all wrapped up in one, in Iran. There will be nothing like it!!!\" Trump wrote in the profanity-laced post. He warned Tehran that if it fails to open the strait, \"you’ll be living in Hell - JUST WATCH!\"\nOn March 26, Trump extended an ultimatum a second time in the same week for Iran to completely open the Strait of Hormuz to international shipping traffic, saying peace talks \"are going very well.\" In the post, Trump said that upon a request from the Iranian government, he was \"pausing the period of Energy Plant destruction by 10 days.\"\nTrump extended the deadline for Iran to comply to Tuesday at 8 p.m. ET.\nFox News reported Sunday that Trump said in a telephone interview that he thinks a deal with Iran will come by Monday, and that if Iran fails to make a deal, he is \"considering blowing everything up and taking over the oil.\"\nBut in his phone interview later Sunday with ABC News' Rachel Scott, Trump pushed back on that characterization, saying \"there could be a deal, and there could also not be a deal. I don't know. I have no idea what these people, they're getting the s--- beat out of them, and that's, that's all I can tell you. There's been no country that's ever taken a pounding like that.\"\nThe president also said \"very little\" will be off limits if no deal is made.\nMohammad-Bagher Ghalibaf, the speaker of the Iranian parliament, responded to Trump’s threats in a post on X.\n“Your reckless moves are dragging the United States into a living HELL for every single family, and our whole region is going to burn because you insist on following Netanyahu’s commands,” Ghalibaf wrote.\n“Make no mistake: You won’t gain anything through war crimes. The only real solution is respecting the rights of the Iranian people and ending this dangerous game,\" the post further said.\nThe U.S. has sent Iran a 15-point proposal for ending the conflict. The negotiations are being mediated by the Pakistani government.\nOn March 25, Iran's English-language state media, Press TV, quoted an Iranian official saying Iran has rejected the proposal after regime officials denied negotiations were happening. In a separate interview on the same day, Iranian Foreign Minister Abbas Araghchi said on state TV that \"Iran's power is the Hormuz Strait.\"\n\"I also want to say here that, from our point of view, the Hormuz Strait is not completely closed; it is closed only to our natural enemies,\" Araghchi said after Iran's Ministry of Foreign Affairs claimed in a March 22 letter to the U.N.'s International Maritime Organization that the Strait of Hormuz is open to \"non-hostile\" vessels.\nIn the letter, the Iranians define \"non-hostile\" ships as those from countries that \"neither participate nor support acts of aggression against Iran\" posed by the United States and Israel.\n\"We are in a wartime situation; the region is a war zone,\" Araghchi said. \"There is no reason to allow the ships of our enemies and their allies to pass, but it is free for the rest.\"\nIn a social media post on Saturday, Araghchi said, \"We are deeply grateful to Pakistan for its efforts and have never refused to go to Islamabad. What we care about are the terms of a conclusive and lasting END to the illegal war that is imposed on us.\"\nDuring a March 26 cabinet meeting, Trump claimed that Iran is \"begging to make a deal\" to end the conflict.\nTrump said at the cabinet meeting that Iran had made good on a promise to allow 10 oil tankers operating under the flag of Pakistan to pass through the strait as a \"present.\" He said the gesture communicated to him \"that we're dealing with the right people\" in the peace negotiations.\nWhile Iran has allowed other ships from countries it says are friendly to Iran to pass through the strait, it has attacked ships from countries it considers hostile.\nThe Islamic Revolutionary Guard Corps, Iran's military wing, said on Saturday that it hit an Israeli-linked container ship, the MSC Ishyka, with a drone near the Strait of Hormuz. Neither Israel nor the U.S. has yet publicly confirmed the attack.\nIn an address to the nation on Wednesday night, Trump declared that Iran is no longer a threat to the U.S. and the war in Iran is \"nearing completion.\" In the speech, the president promised to hit Iran \"extremely hard\" over the next two to three weeks.\n\"We're going to bring them back to the stone ages where they belong,\" Trump said.\nIn response, Araghchi issued a social media post on Thursday, saying, \"There's one striking difference between the present and the Stone Age: there was no oil or gas being pumped in the Middle East back then.\"\nAraghchi added, \"Are POTUS and Americans who put him in office sure that they want to turn back the clock?\"",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

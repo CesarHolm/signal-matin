@@ -1,0 +1,64 @@
+{
+ "id": "syn-a63",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a63.json",
+ "limite_caracteres": 3390,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 3390 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : NPR\nRubrique : États-Unis\nDate du flux : 07/12/2026\nAuteur : Esme Nicholson\nTitre d'origine : As Germany's far-right AfD prepares to govern its first state, resistance is growing\n\nARTICLE :\nAs Germany's far-right AfD prepares to govern its first state, resistance is growing\nHALLE, Germany — On a medieval market square in the small city of Halle, a crowd is gathering. The throng has three things in common. They are all local business owners, they are all immigrants — some first-generation, others second or third — and they have all shut up shop for the day.\nThey are here to show how reliant the eastern state of Saxony-Anhalt is on immigrant workers to offset its aging population. But in state elections earlier this fall, the far-right Alternative for Germany (AfD) won a landslide victory on a campaign promising mass deportations.\nAs Ulrich Siegmund, the party's leader in Saxony-Anhalt, hopes to become Germany's first AfD state premier this week, those who didn't vote for the AfD are mobilizing.\nAmong them is 42-year-old Wassem al-Eed. He came straight to the market square instead of opening his business, a vocational training center for adults. He fled Syria 11 years ago — at a time when Germans applauded refugees as they arrived. Under former Chancellor Angela Merkel, Germany welcomed more than a million asylum seekers, many from Syria. Another million Ukrainian refugees have come to Germany since the start of Russia's full-scale invasion in 2022.\nEed is now a German citizen. He says everyday racism is now much more brazen than when he arrived and describes how his nine-year-old daughter keeps getting told by other kids at school that \"all Arabs have to go home now.\"\nEed adds that he's alarmed by Siegmund's recent remarks on how the AfD plans to fulfill its central election pledge.\nSiegmund suggested to reporters that the weapons industry would be among the \"necessary tools for future 'remigration' efforts and large-scale deportations.\"\nAcross town, where the Gothic church spires give way to monolithic Soviet-style tower blocks, 34-year-old Hanna Henke expresses the same concerns as Eed.\nHenke is a pastor, serving a church not far from where Martin Luther was born.\n\"The first days after the election, it was really like a horrible change in the tone within society,\" she says.\nThe neighborhood has the highest number of AfD voters in the city — a reaction, Henke believes, to the many families who came here as refugees from the Middle East a decade ago.\nSince the state election, she says many of them are wary of leaving their apartments. But Henke says that volunteers in and out of her church are pulling together to assuage those fears.\nHer own congregation draws on previous experience when it comes to brave resistance. Forty-odd years ago, many of them sought refuge in the church from the repressive Communist East German state.\nThey were part of the peaceful revolution that started in the pews of churches across East Germany and led to the fall of the Berlin Wall in 1989. They called for nonviolent dissent and for democratic reforms.\nHenke says these former dissidents were the first to back the new Muslim community's plans to build a mosque here because they remember what it was like to be a minority under Communism.\n\"It was a horrible time for some Christians here,\" Henke explains. \"They were openly punished in the school. The teachers would pick them out in front of the whole class and make fun of them.\"\nLorenz Blumenthaler, from the pro-democracy Amadeu Antonio Foundation in Berlin, says that while the AfD sees Saxony-Anhalt as a testing ground for new German authoritarianism, it may be underestimating people's determination to not look the other way when minorities are targeted.\n\"Saxony-Anhalt has one of the best organized civil societies in Germany,\" Blumenthaler says. \"There's pro-democracy initiatives, there's a very active church.\"\nBack in the center of town, Anastasia Onufiv — a teacher who fled Ukraine in 2022 — is also protesting. She says she's not surprised by the Russia-friendly AfD's pledge to send Ukrainian refugees back.\n\"This is exactly what Russia wants,\" Onufiv says. \"They want to divide us. That we stand in smaller and smaller bubbles and that it's easier to break us.\"\nBut Onufiv says she won't be broken, and points to the crowd and their display of what Germans call Zivilcourage — the courage to defend democracy and its values.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

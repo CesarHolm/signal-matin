@@ -1,0 +1,64 @@
+{
+ "id": "syn-a159",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a159.json",
+ "limite_caracteres": 2500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 2500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : Kapitalis\nRubrique : CSRD et CSDDD\nDate du flux : 07/12/2026\nAuteur : Webmaster Kapitalis\nTitre d'origine : Pollution à Gabès | Trois ONG mettent en demeure le groupe français Roullier\n\nARTICLE :\nTrois associations ont mis en demeure Timab indusries (Phosphea), filiale de la Compagnie financière et de participations Roullier (CFPR), spécialisée dans la production et la distribution de phosphates alimentaires pour la nutrition animale, et son fournisseur, le Groupe chimique tunisien (GCT), dont elles dénoncent les «manquements face aux graves atteintes environnementales et sanitaires» liés à leurs activités industrielles à Gabès, en Tunisie, et ce, sur le fondement de la loi n° 2017-399 du 27 mars 2017 relative au devoir de vigilance des sociétés mères et des entreprises donneuses d’ordre.\n«Aucun plan de vigilance publiquement accessible n’ayant été identifié, les trois associations demandent au groupe de publier, sous trois mois, un plan qui évalue les risques et prévoit des mesures concrètes de prévention, d’alerte et de suivi. L’enjeu est concret. Si le groupe ne se met pas en conformité, les associations pourront saisir le tribunal judiciaire de Paris».\nC’est ce qu’on lit dans le communiqué conjoint publié par Le CRLDHT, le FTDES et Nomad08. «Timab indusries (Phosphea) exploite depuis le début des années 2000 deux usines au cœur du complexe chimique de Gabès, en Tunisie, approvisionnées en acide phosphorique par le GCT dont les activités sont à l’origine d’une pollution massive documentée de longue date».\nDepuis plusieurs décennies, la région de Gabès-Ghannouch subit les conséquences des activités du complexe industriel phosphatier, notamment celles des installations du GCT : déversements massifs de phosphogypse en mer, rejets atmosphériques de substances polluantes, dégradation des écosystèmes marins, pressions sur les ressources en eau et atteintes aux terres agricoles (qui) ont profondément affecté ce territoire, historiquement caractérisé par la rencontre exceptionnelle de l’oasis et de la mer, explique-t-on. Et d’ajouter : «Ces pollutions compromettent également les activités économiques locales, notamment la pêche, l’agriculture et le tourisme, et fragilisent les moyens de subsistance des populations».\nCes risques sanitaires sont d’autant plus préoccupants que des études scientifiques et cliniques ont documenté les niveaux de pollution atmosphérique et leurs associations avec des atteintes respiratoires, causées par les épisodes répétés d’émissions gazeuses et les cas d’asphyxie signalés en 2025 et 2026.\nLes associations estiment que l’absence de plan de vigilance publiquement accessible constitue un manquement majeur aux obligations légales de la CFPR. Elles soulignent également que l’ancienneté, l’abondance et la convergence des informations disponibles ne permettent pas à la société mère d’ignorer raisonnablement les risques graves affectant la région de Gabès.\nI. B.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

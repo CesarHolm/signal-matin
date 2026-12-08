@@ -1,0 +1,64 @@
+{
+ "id": "syn-a130",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a130.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : Ouest-France\nRubrique : Anti-corruption\nDate du flux : 07/12/2026\nTitre d'origine : Le milliardaire Vincent Bolloré giflé dans l’enceinte du tribunal de Paris juste avant son procès pour corruption\n\nARTICLE :\nSOURCE 1 (Ouest-France) :\nLe milliardaire Vincent Bolloré giflé dans l’enceinte du tribunal de Paris juste avant son procès pour corruption Ouest-France\n\nSOURCE 2 (BFM) :\nLe milliardaire conservateur Vincent Bolloré a été giflé ce lundi 7 décembre dans l'enceinte du tribunal de Paris, juste avant le début de son procès pour corruption présumée du président du Togo.\nAlors qu'il se dirigeait vers la salle d'audience où il doit être jugé, Vincent Bolloré, 74 ans, a été giflé par un homme aux cheveux blancs, vêtu d'un costume-cravate. Sur les images captées par plusieurs médias, on voit l'homme d'affaires, en compagnie de ses avocats Pierre Cornut-Gentille et Céline Astofle, être interpellé par cet homme et s'avancer vers lui, main tendue, comme pour le saluer. Mais cet homme répond d'une gifle, avant de lâcher, doigt vindicatif pointé: \"Vous êtes un voleur, vous avez volé Michel Rocard\".\nL'homme avait travaillé avec Michel Rocard sur un projet de ligne ferroviaire en Afrique de l'Ouest\nL'homme auteur de la gifle s'appelle Michel Bosio. Il est âgé de 85 ans. Dans les années 1990, ce fondateur des sociétés Geftarail et Africarail avait monté un projet de création d'une boucle ferroviaire de 2.000 à 3.000 kilomètres reliant notamment les villes de Cotonou (Bénin) à Niamey (Niger) et Ouagadougou (Burkina Faso). Cet ingénieur de formation avait proposé son projet à Michel Rocard, dans les années 1990, lorsque celui-ci était président d'une commission au Parlement européen.\nMais, d'après son récit, Vincent Bolloré s'est emparé du projet pour s'en occuper lui-même. Le litige a fait l'objet de multiples recours devant les tribunaux spécialisés. Michel Rocard estimait lui-même que l'homme d'affaires avait tenté de \"voler\" le projet initial, comme il l'avait raconté dans une interview au Monde en 2015, un an avant son décès.\nMichel Bosio a été immédiatement emmené par deux policiers et placé en garde à vue, tandis que l'industriel de 74 ans entrait dans la salle d'audience pour son procès, qui s'est ouvert peu avant 14h. Une enquête en flagrance a été ouverte des chefs de \"violence avec préméditation\" par le parquet de Paris.\n\"La violence n'a sa place nulle part dans notre société. Rien ne peut la justifier\", a réagi sur X le ministre de la Justice, Gérald Darmanin. \"Encore moins dans un lieu de justice où la sérénité doit prévaloir\".\nDes soupçons de corruption du président du Togo en échange de contrats portuaires\nVincent Bolloré comparaît ce lundi sous sa casquette d'industriel et non sous son actuelle de puissant magnat des médias. La justice reproche au milliardaire, alors très implanté dans le secteur de la logistique en Afrique, d'avoir fourni des prestations de communication sous-évaluées pour la campagne du chef d'État togolais Faure Gnassingbé, arrivé au pouvoir à la mort de son père en 2005, à l'élection présidentielle de 2010 en échange de l'obtention de contrats pour le port de la capitale Lomé.\nD'un montant total de 400.000 euros HT, ces prestations de son entreprise Euro RSCG (stratégie de campagne, affiches, relations avec la presse internationale...) n'ont été facturées que 100.000 euros à Faure Gnassingbé - protégé par son immunité présidentielle - tandis que les 300.000 restants ont été réglés par SDV Afrique, autre filiale du groupe Bolloré, dédiée au transport et à la logistique.\nL'homme d'affaires breton, à la fortune familiale estimée par Forbes à 6,93 milliards d'euros encourt 10 ans de prison.\n\"On voit mal, en effet, quels autres objectifs le groupe Bolloré et ses dirigeants auraient pu poursuivre en finançant la campagne électorale de Faure Gnassingbé, que ceux de se ménager les bonnes grâces et l'appui du président\" dans les activités portuaires, estiment les juges d'instruction dans leur ordonnance de renvoi dont l'AFP a eu connaissance.\nCar en parallèle des prestations de campagne, relève l'accusation, le groupe Bolloré a obtenu pour deux filiales \"des prolongements de durée de concessions, des avantages fiscaux conséquents et la construction d'un troisième quai sur le port de Lomé\", infrastructure stratégique au sujet de laquelle Vincent Bolloré avait signalé au président togolais sa volonté de jouer un \"rôle moteur\".\nLe septuagénaire doit aussi s'expliquer sur l'embauche présumée de complaisance en 2011 du demi-frère du chef de l'État, Patrick Bolouvi, et son maintien en poste avec un haut niveau de salaire malgré des critiques en interne sur ses capacités professionnelles. Un recrutement dans lequel les juges voient \"la poursuite de l'exécution du pacte de corruption\" commencé en 2009.\nL'enquête a révélé un \"schéma quasi-identique\" en Guinée, avec le président Alpha Condé, mais les faits ont été considérés comme prescrits.\n\"Une étape importante dans la lutte contre l'impunité économique\"\nOutre Vincent Bolloré comparaissent le directeur général de son groupe industriel, Gilles Alix, et un cadre dirigeant d'Euro RSCG (devenue Havas Worldwide), Jean-Philippe Dorent. Ce dernier est jugé uniquement pour complicité d'abus de confiance, passible de trois ans de prison à l'époque des faits.\n\"L'ouverture de cette audience constitue une étape importante dans la lutte contre l'impunité économique\", ont estimé dans un communiqué les associations Sherpa et Anticor, parties civiles, y voyant \"l'occasion de mettre en lumière les mécanismes d'ingérence économique mis en oeuvre par certaines multinationales dans des contextes politiques fragiles\".\nEn 2021, l'entreprise Bolloré SA a accepté une convention judiciaire d'intérêt public (CJIP) et payé 12 millions d'euros d'amende pour mettre fin aux poursuites dans ce dossier. En revanche, les comparutions préalables sur reconnaissance de culpabilité (CRPC) - sorte de \"plaider coupable\" - présentées au même moment pour les trois hommes ont été refusées par la juge, qui a estimé les peines négociées avec le parquet \"inadaptées\" et \"nécessaire\" que les faits soient jugés dans un procès public.\nLe dossier était alors retourné chez le juge d'instruction avant d'aboutir en mars 2026 à un renvoi devant le tribunal correctionnel pour les trois prévenus. Ceux-ci ont multiplié les recours tout au long de la procédure et jusqu'à ces dernières semaines encore.\nLe milliardaire conservateur s'est depuis séparé des affaires africaines qui avaient grandement contribué à sa fortune et a depuis largement recentré son empire sur le secteur de la communication. Ses détracteurs lui prêtent la volonté de vouloir influer sur la vie politique française par l'intermédiaire de médias dans son giron qui épousent les thèses de la droite et de l'extrême droite, notamment sur l'immigration.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}
