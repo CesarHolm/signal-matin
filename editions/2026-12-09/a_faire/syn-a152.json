@@ -1,0 +1,64 @@
+{
+ "id": "syn-a152",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a152.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : Sciences et Avenir\nRubrique : Science\nDate du flux : 08/12/2026\nTitre d'origine : La Nasa dévoile les premières images de son télescope spatial Roman\n\nARTICLE :\nSOURCE 1 (Sciences et Avenir) :\nConçu pour réaliser de vastes observations à grande échelle, le télescope spatial Roman lancé fin aout par la Nasa, vient de dévoiler ses premières images.\n\nSOURCE 2 (Le Monde.fr) :\nQuatre-vingt-dix-neuf jours après son lancement, le 30 août, de Cap Canaveral (Floride), le télescope spatial Roman a révélé ses premières images, lundi 7 décembre, démontrant le potentiel extraordinaire de ce nouvel instrument de classe mondiale. Roman entamera le 1er janvier 2027 une mission de cinq ans minimum pendant laquelle il devrait compléter quatre grands relevés du ciel et tenter de visualiser directement plusieurs dizaines d’exoplanètes.\nLors de la 107e réunion annuelle de l’Union américaine de géophysique – qui, comme son nom ne l’indique pas, porte entre autres sur les sciences de l’Univers –, la NASA a tenu une conférence de presse pour dévoiler les sept premières images prises par le télescope spatial, alors que ce dernier n’est pas encore arrivé tout à fait à sa position définitive, le point de Lagrange L2, à 1,5 million de kilomètres de la Terre.\nSon instrument principal, une caméra numérique dotée d’un grand champ de vue (appelée le Wide Field Instrument), est capable, grâce à un miroir primaire de 2,4 mètres de diamètre, de prendre des images de 300 millions de pixels couvrant une surface du ciel un tiers plus grande que celle occupée par une pleine lune. C’est environ 100 fois plus que le télescope spatial Hubble. La caméra de Roman observe dans le proche infrarouge, ce qui lui permettra d’observer des galaxies lointaines.\nIl vous reste 77.24% de cet article à lire. La suite est réservée aux abonnés.\n\nSOURCE 3 (Europe 1) :\nAvec un champ de vision plus de 100 fois supérieur à celui de Hubble, le télescope Roman promet de révolutionner l'observation du cosmos. La Nasa a dévoilé lundi ses premières images, offrant un aperçu des capacités de cet instrument de plus de 4 milliards de dollars, qui doit notamment aider à percer les mystères de la matière noire et de l'énergie noire.\nL'univers en images, version XXL. La Nasa a dévoilé lundi les premières images prises par son nouveau télescope spatial Roman, destiné à accomplir une cartographie du cosmos et à faire entrer l'astronomie dans une nouvelle ère.\nLancé fin août dernier dans l'espace, le télescope dernier cri de l'agence spatiale américaine ambitionne de lever le voile sur certains des plus grands mystères physiques.\nDéveloppé pendant plus d'une décennie pour un coût dépassant les 4 milliards de dollars, il est baptisé en l'honneur d'une des plus grandes astronomes américaines, Nancy Grace Roman, surnommée la \"mère de Hubble\", du nom d'un autre télescope phare de la Nasa.\nDes images spectaculaires\nSur les premières images dévoilées lundi, apparaissent les \"falaises cosmiques\" de la nébuleuse de la Carène, déjà rapportées par le télescope James Webb il y a quatre ans, mais le maxi champ de vision de Roman les montre parmi des nuages de poussières colorés et des amas d'étoiles environnants.\nOn voit également le Grand nuage de Magellan, une galaxie satellite de notre Voie lactée située à plus de 160 années-lumière, avec entre 10 et 15 millions d'étoiles capturées au long de près de trente heures d'observation.\nSeven images. Hundreds of thousands of light-years in view. Take it all in. This is our first look at @NASARoman's view of the cosmos. Dive in further: https://t.co/i3R23NIXEv https://t.co/eQh0qneSlW\n— NASA (@NASA) December 7, 2026\nUn autre cliché du coeur de la Voie lactée, composé de plus de 10 milliards de pixels, expose \"une mer de 300 millions d'étoiles scintillantes\".\n\"C'est tout simplement captivant. (...) Rien de moins que magique\", s'est enthousiasmé auprès des journalistes le patron de la Nasa Jared Isaacman, qui avait évoqué \"un nouvel Atlas de l'univers\" au printemps.\n\"Des vastes observations à grande échelle\" par rapport à d'autres télescopes\n\"Nous allons observer comment les galaxies voisines de la nôtre fonctionnent et suivre l'évolution des corps qu'elles renferment. Nous pourrons ainsi voir nos voisins galactiques nous faire signe\", a expliqué la responsable scientifique de la Nasa, Nicky Fox.\nAvec son champ de vision plus de 100 fois supérieur à celui de Hubble et bien plus large que celui de James Webb, il ratisse de vastes zones du ciel depuis un point de vue privilégié, à 1,5 million de kilomètres de la Terre, qu'il a rejoint après environ 100 jours de voyage.\nPensé pour travailler en tandem avec d'autres appareils comme James Webb, il ambitionne de découvrir des milliers d'exoplanètes et des dizaines de milliers de supernovas, c'est-à-dire des étoiles massives en fin de vie.\n\"Le superpouvoir de Roman, c'est de faire de vastes observations à grande échelle\" par rapport, par exemple, au télescope James Webb qui \"peut aller beaucoup plus en profondeur\", a comparé Julie McEnery, responsable scientifique du projet.\nMatière noire, énergie noire : percer les mystères de l'univers\nLes observations de Roman doivent aussi permettre de mieux appréhender l'invisible, c'est-à-dire la matière et l'énergie noires, dont on ne connaît pas l'origine mais que l'on pense représenter 95% de notre univers.\nLe premier phénomène est perçu comme une sorte de ciment gravitationnel, quand le second est compris comme une force répulsive impliquée dans la fameuse expansion de notre univers.\nLe télescope dispose également d'un outil lui permettant de neutraliser l'intense lumière des étoiles pour étudier les planètes qui gravitent autour d'elles, une technologie susceptible d'ouvrir la voie à de futures missions visant à rechercher des signes de vie. Un test effectué avec une étoile particulièrement brillante est montré dans une courte vidéo.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

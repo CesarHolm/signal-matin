@@ -1,0 +1,64 @@
+{
+ "id": "syn-a63",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a63.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : Public Sénat\nRubrique : France\nDate du flux : 08/12/2026\nAuteur : Rédaction Public Sénat\nTitre d'origine : Budget de la Sécurité sociale : Sébastien Lecornu active le 49.3 une première fois\n\nARTICLE :\nSOURCE 1 (Public Sénat) :\nAu lendemain des dernières annonces du Premier ministre qui font suite à la colère des lycéens et des étudiants de ces dernières semaines, le Sénat a adopté les crédits de la mission « Recherche et enseignement supérieur » du budget 2027. Les élus ont toutefois fait part de leur regret de voir ces dernières annonces non traduites par voie d’amendements. Ceux-ci arriveront plus tard dans la navette parlementaire.\nBudget de la Sécurité sociale : Sébastien Lecornu active le 49.3 une première fois\n« Il apparaît, après les différentes consultations que j’ai pu mener avec les différents ministres […] qu’un compromis semble difficile à trouver pour arriver à un vote comme l’année dernière », a annoncé au micro de l’Assemblée nationale, ce 8 décembre, Sébastien Lecornu. Après une intervention d’un petit quart d’heure, le Premier ministre a annoncé qu’il engageait sa responsabilité sur la première partie du projet de loi projet de loi de financement de la Sécurité sociale (PLFSS) pour 2027, en application de l’article 49.3 de la Constitution.\nLe texte est considéré comme adopté, sauf en cas de dépôt d’une motion censure avant demain 16h45. Les socialistes, ainsi que les Insoumis alliés aux communistes et écologistes, ont annoncé leur intention de répliquer par cet instrument. Les motions seront examinées vendredi.\nUn déficit revu à 14 milliards d’euros\nAu cours de son intervention, le chef du gouvernement a souligné qu’il était « important que le déficit de la Sécurité sociale soit considérablement réduit entre 2026 et 2027 ». Le gouvernement revoit toutefois ses ambitions à la baisse. Début octobre, il prévoyait de ramener le déficit à 12,7 milliards d’euros, soit une division par deux par rapport à 2026. Sébastien Lecornu a annoncé une nouvelle cible, à 14 milliards d’euros. Le gouvernement soutient un relèvement plus élevé de l’objectif national de dépenses d’assurance maladie (Ondam). Ce dernier sera porté à 2,2 %, au lieu des 2 % prévus initialement.\nLe chef du gouvernement a par ailleurs mis en garde contre des mesures qui ne pourraient pas être mises en œuvre, en l’absence de budget de la Sécurité sociale, y compris en matière d’augmentations salariales. « Nous ne devons pas mettre en péril ce que les partenaires sociaux sont en train de faire ! »\nMême si les taux d’emprunt de la France ont connu une petite accalmie ces derniers jours, Sébastien Lecornu a également averti de conséquences financières en cas de rejet du texte. « C’est le moment de vérité entre celles et ceux qui ont couvert le chaos dans la rue, et qui sont désormais prêts à couvrir le chaos sur les marchés financiers, pour le pouvoir d’achat des Françaises et des Français, pour le fonctionnement des services publics ». Il a aussi rappelé que le texte était « par définition réversible », avec le renvoi de plusieurs dispositions par décret.\n\nSOURCE 2 (Le HuffPost) :\nLe terrain devient glissant. Sébastien Lecornu a déclenché le premier d’une longue série d’article 49.3 ce mardi 8 décembre, au retour du budget de la Sécurité sociale à l’Assemblée. Le but du Premier ministre ? Faire adopter ses textes budgétaires avant la période de Noël, quitte à se passer du vote du Parlement, alors qu’un « compromis semble difficile à trouver », a-t-il expliqué. Une séquence à hauts risques, dans un climat politique déjà très tendu à l’approche de l’élection présidentielle.\nPour rappel, cet outil constitutionnel permet de faire passer chaque partie des budgets de la Sécu et de l’État sans vote, en engageant la responsabilité du gouvernement. Or, les élus de La France insoumise et du Parti socialiste ont d’ores et déjà indiqué déposer des motions censure, qui pourraient être débattues dès vendredi 11 décembre, avec la possibilité pour le gouvernement d’être renversé. Les écologistes pourraient faire de même.\nCe risque est-il réel à ce jour ? Contrairement à l’année dernière, lorsque les socialistes avaient accepté d’adopter un budget de la Sécu contenant la suspension de la réforme des retraites, et de laisser passer le budget de l’État, le Premier ministre n’a pas travaillé à un accord de « non-censure » en bonne et due forme. Cette fois-ci, il se place dans la main du Rassemblement national, sans l’avouer.\nLe RN va-t-il sauver Lecornu ?\nC’est pourtant ce qu’induit la position du PS (enclin à soutenir la chute du gouvernement, malgré ses récentes annonces à destination de la jeunesse). Et c’est un risque en soi. Tous au sein de l’exécutif gardent effectivement à l’esprit le précédent de Michel Barnier, renversé en décembre 2024 par une motion de censure votée notamment par le Rassemblement national, qui avait renié ses promesses initiales de mansuétude.\nContrairement à cet éphémère prédécesseur, Sébastien Lecornu a de bonnes raisons d’espérer. Lundi, Marine Le Pen a de nouveau laissé entendre que son parti ne franchirait pas le Rubicon. Dans la lignée des avertissements du locataire de Matignon, elle a expliqué préférer « un mauvais budget » qu’elle pourrait changer si elle accédait à l’Élysée en mai prochain, plutôt que « pas de budget du tout ». Ce que Jordan Bardella a confirmé à demi-mot quelques heures plus tard, depuis le Journal télévisé de France 2.\nIl faut dire aussi que le parti d’extrême droite a obtenu gain de cause sur ses deux principales lignes rouges : des mesures en faveur du monde agricole et l’abandon de la désindexation des deux tiers des pensions de retraite, qui suivent normalement l’inflation. Un dernier point confirmé par le ministre du Travail Jean-Pierre Farandou et le chef du gouvernement lui-même quelques secondes avant d’engager l’article 49.3. Comme un gage ultime.\nReste, malgré tout, un dernier enjeu crucial pour le RN et, donc, la survie de Sébastien Lecornu. Marine Le Pen a effectivement affirmé qu’elle comptait « plaider jusqu’au dernier moment » pour que le gouvernement « renonce » à la suppression de l’abattement fiscal dont bénéficient les retraités, cette fois dans le budget de l’État. Or, l’exécutif a pour l’instant décidé de maintenir une mesure consistant à réduire drastiquement la portée de ce mécanisme. Jusqu’à quand ? Il ne reste à Sébastien Lecornu plus guère de soupapes, lui qui vient déjà d’affaiblir son objectif pour le déficit de la Sécu. Il est désormais fixé à 14 milliards d’euros, au lieu de 12,7 dans la copie initiale. Le prix de la stabilité.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

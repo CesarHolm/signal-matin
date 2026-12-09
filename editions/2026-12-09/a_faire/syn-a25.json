@@ -1,0 +1,64 @@
+{
+ "id": "syn-a25",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a25.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : Ars Technica\nRubrique : IA\nDate du flux : 08/12/2026\nAuteur : Ashley Belanger\nTitre d'origine : New York Times sues SpaceX to stop Grok from stealing news in real time\n\nARTICLE :\nSOURCE 1 (Ars Technica) :\nAround midnight on Monday, The New York Times sued SpaceX, alleging that its chatbot, Grok, was designed to steal breaking news in real time and reconstruct articles to keep users glued to X at NYT’s expense.\nIt’s all part of Elon Musk’s blatant bid to replace traditional news sources with his social media products, the NYT alleged. Since 2023, Musk has shown “open contempt for copyright law,” while making it clear that he expects that all AI is trained on copyrighted data, NYT alleged. He has even laughed off litigation defending rights holders by suggesting that “by the time lawsuits relating to copyright infringement are decided, ‘we’ll have Digital God,’” NYT noted. And he has more recently defended this stance. Earlier this year, Musk called out Anthropic on X for “stealing training data at a massive scale.” At that time, Musk admitted that his company does the same but is “not super smug, sanctimonious, and hypocritical about it,” NYT noted.\nGrok is marketed as a news substitute, NYT alleged. It “does not function like a search product,” and “Musk has made no secret that his plan is to ‘use AI to combine breaking news and social commentary around bit stories, present the compilation live, and allow you to go deeper via chat.”\nAllegedly, the chatbot provides instructions to users to help them bypass paywalls and access millions of NYT articles. On top of breaking news stories, swiped content includes “in-depth investigations, opinion pieces, reviews, how-to guides, and more,” NYT alleged. To keep Grok up to date, the chatbot also allegedly makes copies of Times articles “in real time to ground user responses,” which NYT alleged Grok model makers at SpaceX Super Intelligence (SpaceXSI) know directly violates its terms of service.\nAllegedly, NYT put SpaceXSI on notice, but nothing changed. When NYT conducted testing, it allegedly showed that Grok won’t hesitate to generate an “output that recites Times content verbatim, closely summarizes it, and mimics its expressive style.”\n\nSOURCE 2 (The Guardian) :\nThe New York Times has sued Elon Musk’s artificial intelligence company, claiming it misused millions of the news organisation’s articles without permission to train its Grok chatbot.\nThe lawsuit filed in San Francisco’s federal court on Monday requests billions of dollars in damages, claiming SpaceX Super Intelligence (SpaceXSI) infringes the Times’s copyrights and diverts its web traffic to Grok.\nThe newspaper said in the complaint that SpaceXSI specifically promoted the use of Grok as a news source and that the chatbot “recites Times content verbatim, closely ‌summarizes it, and mimics its ‌expressive style”.\nGraham James, a spokesperson for the Times, said: “SpaceXSI has stolen millions of our copyrighted works without permission or compensation to operate commercial AI products and services that substitute for the Times’s journalism. As we’ve made clear, this is illegal and not fair use, but SpaceXSI continues its misconduct.\n“While we believe in the ethical and responsible use of AI, we object to SpaceXSI’s unlicensed and unlawful use of Times content.”\nThe complaint said: “If AI companies can simply copy this work for free, depriving ‌the original publishers of much-needed revenues, news organizations will be incapable of making the enormous investment required to create and publish new, expressive, original news articles.”\n“Defendant’s systematic infringement threatens the Times and the entire news publishing industry,” it added.\nSpaceXSI has been approached for comment on the complaint.\nThe case is the latest in a wave of lawsuits brought by news outlets, authors, music publishers and others against big tech companies over the use of their copyrighted material to train large language models to respond to human prompts.\nAnthropic was the first company to settle one of the lawsuits last year, resolving a class-action lawsuit from a separate group of authors for $1.5bn (£1.2bn) but without admitting wrongdoing.\nThe Times’s complaint appears to be the first from a US news outlet against SpaceXSI over its AI training.\nThe Times, other outlets and a group of prominent authors brought a similar lawsuit against OpenAI over its use of their work to ‌train ChatGPT. OpenAI has denied the plaintiffs’ allegations in the ongoing case.\nThe Trump administration has supported OpenAI in its lawsuit against the Times, arguing in favour of the use of copyrighted writing to train AI.\nThe Times accused OpenAI and its largest financial backer, Microsoft, of using millions of newspaper articles without permission to train OpenAI’s popular chatbot. Other newspapers have joined in the suit, first filed in 2023.\nIn a brief filed in Manhattan federal court in September, the US government weighed in for the first time on lawsuits over the tense battle around AI and copyright. A brief has advisory rather than legal weight but could bolster tech companies as they fight the claims.\n“The United States has a strong interest in continuing to develop a robust and competitive artificial intelligence industry that sets the standard for the practice and procedure of AI use globally … As such, it is critical for the United States to ‘retain global leadership in artificial intelligence’,” the brief said.\nThe latest lawsuit comes as Musk’s Tesla and SpaceX abruptly ended talks about a potential merger that would have created one of the world’s biggest companies.\nIn a filing to the New York stock exchange on Monday, Tesla said both companies had been “unable to reach agreement” on the terms of a combination, including the valuation. Musk, who is the largest shareholder in both companies, had raised the idea of merging the electric carmaker with his rocket and AI group in October.\nSpaceX is valued at about $1.75tn, while Tesla has a market value of $1.45tn, suggesting a combined company could have been worth $3.2tn.\nReuters contributed to this report",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

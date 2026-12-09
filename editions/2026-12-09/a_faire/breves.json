@@ -1,0 +1,38 @@
+{
+ "id": "breves",
+ "modele": "haiku",
+ "sortie": "faits/breves.json",
+ "limite_caracteres": null,
+ "systeme": "Tu rédiges des brèves en français pour un journal personnel lu sur téléphone.\n\nPour chaque article fourni (identifiant, source, titre, résumé du flux, éventuellement en anglais) :\n- « titre » : en français, factuel, 90 caractères maximum ;\n- « texte » : 2 à 3 phrases en français, environ 400 caractères, UNIQUEMENT d'après le titre et le résumé fournis, sans aucune information extérieure ; plus court si le résumé est pauvre.\nIgnore un article dont le résumé est vide ou inexploitable.\n\nRéponds uniquement en JSON : {\"breves\": [{\"id\": \"a7\", \"titre\": \"…\", \"texte\": \"…\"}]}",
+ "contenu": "[{\"id\": \"a6\", \"source\": \"The Decoder\", \"titre\": \"AI systems raise more money and collect more signatures than seasoned pros\", \"resume\": \"The UK's AI Security Institute reviewed two years of research on AI influence involving more than 80,000 participants. Language models outperformed world champion debaters and professional fundraisers, and a 10-minute AI conversation doubled the share of people who signed a petition. In some cases, the models' edge came down to speed. The article AI systems raise more money and collect more signatures than seasoned pros appeared first on The Decoder .\"}, {\"id\": \"a84\", \"source\": \"Politico Europe\", \"titre\": \"EU floats funding Ukraine from €395B crisis fund\", \"resume\": \"European governments are discussing a new workaround to lock in financial support to Kyiv from 2028 to 2034.\"}, {\"id\": \"a148\", \"source\": \"Sciences et Avenir\", \"titre\": \"L'IA met en danger nos ressources en eau, alerte l'ONU\", \"resume\": \"Lors de la conférence de l'ONU sur l'eau qui s'est tenue à Abou Dhabi, son secrétaire général a alerté sur les différents risques pesant sur l'accès à l'eau. Dernier en date: la demande croissante des centres de données dédiés à l'intelligence artificielle.\"}]",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "breves": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string"
+      },
+      "titre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "id",
+      "titre",
+      "texte"
+     ]
+    }
+   }
+  },
+  "required": [
+   "breves"
+  ]
+ }
+}

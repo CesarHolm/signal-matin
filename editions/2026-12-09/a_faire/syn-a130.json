@@ -1,0 +1,64 @@
+{
+ "id": "syn-a130",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a130.json",
+ "limite_caracteres": 2500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 2500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : Reuters\nRubrique : Sanctions et export\nDate du flux : 08/12/2026\nTitre d'origine : Key measures in European Commission's proposed 22nd Russia sanctions package\n\nARTICLE :\nSOURCE 1 (Reuters) :\nKey measures in European Commission's proposed 22nd Russia sanctions package Reuters\n\nSOURCE 2 (Internazionale) :\nBRUSSELS, Dec 8 (Reuters) - The European Commission has proposed a 22nd package of sanctions against Russia over its full-scale invasion of Ukraine, including expanding action against energy imports, further measures against banks and measures against sportspeople.\nHere are the key sectoral measures of the package proposed in November, according to the Commission proposal seen by Reuters. EU envoys are still debating the final text. Sanctions require unanimity to become law.\nSPORT\n• Bars professional athletes competing on behalf of Russia from participating in sporting events on EU territory\n• Russian nationals could still compete under neutral status\n• Prohibits the display of Russian flags and other official symbols at sporting events in the EU and bars Russian government officials from attending in an official capacity\n• Bars Russian nationals from holding governing posts or exercising voting rights in international, EU or national sports federations based in the bloc\n• Restricts EU sporting and cultural organisations from accepting Russian state financing or support\nVISAS\n• Requires EU countries to refuse short-stay visas to Russians who have fought in Russia’s armed forces or associated units in Ukraine since February 2022, subject to limited exceptions\n• The requirement builds on the previous package that introduced the possibility of such a visa ban\nSHADOW FLEET AND ENERGY\n• More than 70 vessels linked to Russia’s shadow fleet\n• Adds two Russian ports and two oil refineries to existing restrictions\n• Expands restrictions on refined products with an import ban on fuel oil or vacuum gas oil that originates in Russia and arrives indirectly from a third country\nBANKING AND PAYMENTS\n• Adds more than 60 Russian banks and financial institutions to the EU transaction-ban list\n• Targets 17 crypto firms, payment providers and financial intermediaries accused of “significantly frustrating” EU restrictions as well as more entities that support their payment ecosystem and maintenance\n• Enables the Commission to publish lists of crypto-wallet addresses linked to sanctioned persons or entities\nTRADE RESTRICTIONS\n• Adds close to 20 companies in Russia, Turkey, Serbia, the United Arab Emirates, India and Thailand to the EU’s list of entities subject to tighter export controls\n• Expands export restrictions to cover additional electronics, sensors, chemicals and industrial materials\n• Expands transaction bans targeting companies that benefited from the forced takeover of EU-owned assets in Russia\n(Reporting by Julia Payne;Editing by Alison Williams)",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "id": "syn-a50",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a50.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : franceinfo\nRubrique : France\nDate du flux : 08/12/2026\nAuteur : Thibaud Le Meneec\nTitre d'origine : Mort de Quentin Deranque : on vous explique la polémique visant le député LFI Raphaël Arnault, après la révélation de messages qui relancent les appels à sa démission\n\nARTICLE :\nMort de Quentin Deranque : on vous explique la polémique visant le député LFI Raphaël Arnault, après la révélation de messages qui relancent les appels à sa démission\nL'élu insoumis du Vaucluse estime qu'il n'est \"responsable de rien\" dans la mort du militant d'extrême droite à Lyon, en février 2026. Du centre à l'extrême droite, les appels à la démission se multiplient après plusieurs révélations sur ses échanges avec des militants antifascistes le soir de l'agression.\nRaphaël Arnault sous pression maximale. Les appels à la démission du député La France insoumise du Vaucluse se multiplient depuis de nouvelles révélations publiées par plusieurs médias au sujet de la mort de Quentin Deranque, militant nationaliste, à Lyon, en février dernier, et la potentielle implication de l'élu dans cette affaire. \"C'est hyper choquant, il devrait lui-même démissionner de son mandat parce qu'il n'est pas capable de représenter dignement les Français\", a estimé lundi 7 décembre sur RTL Yaël Braun-Pivet, présidente de l'Assemblée nationale, qui avait déjà souhaité, en février, que le député ne siège plus au Palais Bourbon.\nDavid Lisnard (Nouvelle Energie) et Bruno Retailleau (Les Républicains), candidats à la présidentielle, ont eux aussi demandé le départ du parlementaire de 31 ans. Dimanche, le porte-parole du gouvernement, Mathieu Lefèvre, avait appelé sur Europe 1 et CNews Raphaël Arnault à remettre son mandat en jeu et LFI à l'exclure de son groupe parlementaire. \"Bien sûr qu'il devrait démissionner, mais surtout, La France insoumise devrait l'exclure de son groupe\", a également déclaré lundi Marine Le Pen (Rassemblement national) devant l'Association de la presse présidentielle (APP), avant que son dauphin, Jordan Bardella, ne l'accuse encore plus ouvertement sur France 2 d'être impliqué dans la mort de Quentin Deranque.\n\"Raphaël Arnault (...) est le chef d'une milice qui organise des assassinats politiques.\"\nJordan Bardella, président du Rassemblement national\nsur France 2\nA l'image de Jordan Bardella, plusieurs responsables politiques ont également critiqué la présence de Raphaël Arnault à des entraînements au combat, notamment après la dissolution de La Jeune Garde, le mouvement antifasciste qu'il a cofondé et qui a été dissous en juin 2025, des informations révélées par Le Figaro et relayées par Mediapart.\nDes messages échangés le soir de l'agression de Quentin Deranque\nDe son côté, le député LFI continue de clamer qu'il n'est \"responsable de rien dans ce drame\". Au diapason, les insoumis ont décidé de faire bloc derrière lui : \"Raphaël Arnault ne démissionnera pas. Ce n'est pas à Yaël Braun-Pivet ou au gouvernement de s'immiscer dans une affaire en cours en piétinant ainsi la séparation des pouvoirs\", a déclaré mardi la cheffe des députés du mouvement, Mathilde Panot, en conférence de presse. Le candidat LFI à la présidentielle, Jean-Luc Mélenchon, et le coordinateur du mouvement, Manuel Bompard, ont aussi vertement répondu à la présidente de l'Assemblée en s'opposant à toute démission.\nPour comprendre pourquoi le député LFI est dans la tourmente, il faut revenir à la publication, vendredi, d'un article du Figaro sur \"les messages de Raphaël Arnault après le lynchage de Quentin Deranque\". Le quotidien y affirme que l'élu d'extrême gauche a échangé des messages avec les militants antifascistes mis en cause dans la mort de Quentin Deranque, quelques heures après les violences contre le militant d'extrême droite à Lyon, le 12 février, en marge d'une conférence de l'eurodéputée LFI Rima Hassan. Quentin Deranque est mort deux jours plus tard, le 14 février.\nD'après le quotidien, le député était membre de deux boucles sur la messagerie Signal sur lesquelles échangeaient les antifascistes proches de La Jeune Garde. Le Figaro rapporte que, sur l'une d'elles, Raphaël Arnault s'est exprimé trois heures après le lynchage du militant à l'issue d'une rixe très violente entre deux groupes : \"C'est sympa l'Assemblée hein mais bordel c'est quand même plus concret la rue\", avant d'ajouter \"Force en vrai\". Le lendemain, alors que l'état critique de Quentin Deranque était rendu public, il aurait évoqué la nécessité de \"voir avec Manu\", désignant selon Le Figaro le coordinateur de LFI, Manuel Bompard, et demandé à un interlocuteur de supprimer la conversation. Franceinfo n'est pas en mesure de confirmer le contenu de ces messages, authentifiés par l'AFP et Mediapart.\n\"Il ne ment pas\"\nOr, Raphaël Arnault, dont deux anciens collaborateurs ont été mis en examen dans l'enquête ouverte pour meurtre et complicité, avait affirmé en mars ne pas avoir été informé des violences commises à Lyon le 12 février. Il avait affirmé le 1er avril au média Blast qu'il n'était \"pas au courant, évidemment, de ce qui allait se produire, de ce qui s'était produit\" ce jour-là. Une version répétée mardi après-midi, sur X : \"Je n'étais pas présent sur les lieux, je n'ai assisté à rien, a-t-il écrit.\n\"J'ignorais qu’un militant néonazi avait été grièvement blessé.\"\nLe député LFI Raphaël Arnault\nsur X\nL'avocate du député, Chirinne Ardakani, a assuré qu'il ignorait le soir de l'agression la gravité de l'état de la victime. \"Il ne ment pas\", a également défendu lundi sur LCI Manuel Bompard, disant ignorer si les messages étaient authentiques. \"A l'heure du message, personne ne savait qu'un homme était entre la vie et la mort\", a-t-il fait valoir. \"Tout ça, c'est la énième campagne contre nous\", s'est indigné Jean-Luc Mélenchon, également devant l'Association de la presse présidentielle, estimant que le député n'était \"coupable de rien, inculpé de rien\".\nL'Assemblée nationale peut-elle forcer le départ de Raphaël Arnault ?\nReste la question d'un éventuel départ forcé de Raphaël Arnault de l'Assemblée nationale. Opposée à son maintien en fonction, Yaël Braun-Pivet a toutefois rappelé sur RTL que ni elle ni le bureau de l'Assemblée n'avaient le pouvoir de démettre un député, dénonçant les \"coups de menton\" de Bruno Retailleau et David Lisnard. Le constitutionnaliste Benjamin Morel estime sur X que le bureau de l'Assemblée nationale \"peut certes saisir le Conseil constitutionnel\", mais que les Sages ne peuvent \"que constater une déchéance liée à une inéligibilité, donc à une condamnation pénale définitive\".\nPour l'heure, Raphaël Arnault n'est pas poursuivi dans le cadre de cette enquête. Juridiquement, \"aucune procédure de destitution n'existe... Ce qui est assez heureux car cela ouvrirait la possibilité pour la majorité de purger la minorité, ce contre quoi l'on a construit le droit constitutionnel depuis 1795\", prolonge le spécialiste de droit public.\n- \n        \nvidéo Mort du Quentin Deranque : les échanges du député Raphaël Arnault avec des membres de la Jeune Garde en marge du décès du militant d'extrême droite\n- \n        \nvidéo Mort de Quentin Deranque : \"L'Assemblée nationale, ce n'est pas un squat pour les nostalgiques de la bagarre\", affirme l'eurodéputée LR Céline Imart à propos de Raphaël Arnault\n- Après son agression à Clichy-la-Garenne, l'élue Julie Martinez a pu sortir de l'hôpital mais reste arrêtée jusqu'au terme de sa grossesse\n- Mort de Quentin Deranque : \"Raphaël Arnault n'a rien à se reprocher, il ne démissionnera pas\", soutient la cheffe des députés insoumis Mathilde Panot\n- \n        \naudio Présidentielle, mort de Quentin Deranque, liberté de la presse... Le \"8h30 franceinfo\" de Mathilde Panot",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

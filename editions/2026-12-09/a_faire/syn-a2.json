@@ -1,0 +1,64 @@
+{
+ "id": "syn-a2",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a2.json",
+ "limite_caracteres": 4354,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4354 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : The Decoder\nRubrique : IA\nDate du flux : 08/12/2026\nAuteur : Matthias Bastian\nTitre d'origine : Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory\n\nARTICLE :\nAnthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory\nKey Points\n- Anthropic has tightened its usage policy to bar people from using Claude for cryptanalysis, whether to break widely used encryption or to solve the mathematical problems its security depends on.\n- The New York Times reported that models from Anthropic and OpenAI found a weakness in elliptic curve cryptography, which secures Bitcoin, bank transactions, and communications platforms, among other things.\n- Just days after his verified AI-assisted proof of the Riemann hypothesis, Anthropic mathematician Levent Alpöge announced that he had used Claude to solve several other major problems in number theory.\nAnthropic has banned the use of Claude for cryptanalysis after reports that AI models found a weakness in widely used internet encryption. The company warns that its filters could also block work in number theory. Around the same time, Anthropic mathematician Levent Alpöge announced plans to publish a series of new AI-assisted proofs.\nAnthropic's usage policy now prohibits using Claude to develop methods for breaking widely used encryption or to solve the mathematical problems that keep it secure. The company cites rapid gains in the mathematical abilities of modern language models.\nAccording to Anthropic's changelog, the expanded filters are already active for Claude Opus 5.5, Fable 5.2, and Mythos 5.2. The company expects them to affect fewer than 0.006 percent of Opus sessions. They apply to all customers, including participants in the Cyber Verification Program. Flagged requests will appear under the category \"cryptanalysis.\"\nThe policy still allows developers to add encryption to apps, work on noncryptographic quantum algorithms, and fix bugs in existing cryptographic code. Anthropic acknowledges that the filters could block permitted work, including the development of new cryptographic methods and research in number theory and complexity theory. Users can report false positives in Claude Code with /feedback.\nNSA fears AI could undermine internet encryption\nThe restrictions follow recent advances in models trained on complex math. The New York Times reported that models from Anthropic and OpenAI found a weakness in elliptic curve cryptography, which secures cryptocurrencies such as Bitcoin, bank transactions, and some communications platforms.\nIn a joint statement over the weekend, OpenAI and Anthropic described \"weaknesses in parts of the cryptography that protects the internet.\" Neither company specified what kind of weakness the models might have found.\nThe Times, citing people familiar with the matter, reported that Anthropic first found the weakness in October and that OpenAI largely replicated the finding in November. The discoveries alarmed the Trump administration, the paper reported. US security agencies fear AI could one day break a form of encryption long considered virtually unbreakable and used to protect state secrets and other sensitive data.\nAlpöge announces new results but hasn't released the proofs\nAs Anthropic restricts the use of Claude for cryptanalysis, Levent Alpöge claims that he and an \"anonymous-for-now colleague\" used Claude to solve several major problems in number theory. Alpöge is the Anthropic mathematician behind the Riemann result.\nThe post lists eight topics, including a new proof of an extended version of the Riemann hypothesis, other conjectures and questions in number theory, a proposed new concept, and implications that extend beyond those problems. In Alpöge's account, number theorists had long suspected that something like this was at work behind the scenes, but the breakthrough came when he and his colleague \"eventually\" found \"the right definition.\"\nAlpöge describes the experience as \"finally being able to meet the integers for the first time\" and the result as \"quite sci-fi to actually have in hand.\" He acknowledges that other researchers probably got to some of the ideas first.\nAlpöge has offered little evidence for his new claims. So far, he's released only an archive of 41 Lean files (direct download), with \"some garbage still in there,\" as he puts it. He says the proofs will follow soon. An analysis at the University of Waterloo found that each file states a proposition and ends with sorry, Lean's placeholder for a missing proof.\nAlpöge's earlier Riemann proof passed verification but remains controversial\nAlpöge's announcement has drawn more than 7 million views on X so far, in large part because of his earlier work. On Nov. 20, 2026, he presented an AI-assisted proof of the Riemann hypothesis. That time, he released a complete formal proof in Lean, with about 17 million lines across 175,187 files.\nThe Lean and Mathlib community officially confirmed that the proof was correct, and checks at the University of Waterloo verified both the original and a shorter version using several independent kernels.\nThe proof remains controversial. Alpöge later acknowledged embarrassing mistakes in how he communicated his findings. The Clay Mathematics Institute is reviewing whether an AI-assisted proof can qualify for the $1 million prize and has stressed that people must also understand the proof.\nTHE DECODER+\nAI News Without the Hype – Curated by Humans\n- Every Plus article and the full archive\n- No ad banners\n- Frontier Radar: 6 deep dives a year\nWhat is included\nAlready a subscriber? Sign in",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}
