@@ -1,0 +1,64 @@
+{
+ "id": "syn-a28",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a28.json",
+ "limite_caracteres": 2732,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 2732 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : Le Monde\nRubrique : France\nDate du flux : 09/12/2026\nAuteur : Bastien Scordia\nTitre d'origine : Présidentielle 2027 : sous pression, Emmanuel Macron ouvre la porte à un changement des dates controversées du scrutin\n\nARTICLE :\nSOURCE 1 (Le Monde) :\nLes dates de l’élection présidentielle 2027 doivent-elles être modifiées ? Le casse-tête était constitutionnel, il devient aujourd’hui éminemment politique. Déterminé jusqu’ici à maintenir son calendrier électoral, l’Elysée laisse désormais entrevoir une possible inflexion sur le maintien du premier tour le 18 avril et, surtout, du second le 2 mai. Emmanuel Macron a demandé, mercredi 9 décembre, au ministre de l’intérieur, Laurent Nuñez, de « procéder à de nouvelles consultations » sur les dates du scrutin annoncées avant l’été.\n« Il est important de dégager un consensus, a expliqué le porte-parole du gouvernement par intérim, Mathieu Lefèvre, à l’issue du conseil des ministres. Le gouvernement n’est pas sourd aux débats, aux arguments mobilisés par les uns et les autres. » Au cœur des critiques, le choix de l’exécutif de programmer le second tour au lendemain du 1er-Mai, une date hautement symbolique et traditionnellement marquée par les défilés syndicaux et les revendications sociales.\nEn tête des protestataires, le président du parti Les Républicains (LR) et candidat à la présidentielle, Bruno Retailleau, qui avait déjà fait part en juillet de sa « colère » et dénoncé des dates favorables, à ses yeux, à la gauche. Depuis, la polémique n’a cessé de prendre de l’ampleur, notamment après les nombreux débordements survenus en marge des manifestations du 17 octobre. Le 28 octobre sur CNews et Europe 1, le même Bruno Retailleau avait ainsi alerté sur le risque d’un regain de violences à la veille du second tour : « Avec une France pillée, saccagée, incendiée, et le lendemain on devrait aller aux urnes calmement ? Ce n’est pas possible », avait-il lancé, voyant dans le 2 mai une « date de bordélisation ».\nIl vous reste 72.62% de cet article à lire. La suite est réservée aux abonnés.\n\nSOURCE 2 (L'Indépendant) :\nPrésidentielle 2027 : plusieurs responsables politiques font pression, Emmanuel Macron a demandé de \"nouvelles consultations\" sur les dates des élections\nEmmanuel Macron a chargé le ministre de l'Intérieur, Laurent Nuñez, de consulter les partis pour trouver un consensus sur les dates de l'élection présidentielle de 2027, contestées pour leur proximité avec le 1er mai.\nEmmanuel Macron a demandé au ministre de l'Intérieur Laurent Nuñez de mener de \"nouvelles consultations\" avec les candidats et les partis pour \"dégager un consensus\" sur les dates contestées de l'élection présidentielle de 2027, a annoncé mercredi le porte-parole du gouvernement, Mathieu Lefèvre.\nQuestionné sur la possibilité que ces dates soient modifiées, Mathieu Lefèvre a refusé de \"préjuger\" du résultat de ces consultations.\nLe premier tour est prévu le 18 avril et le second tour le 2 mai, donc au lendemain des défilés très politiques du 1er-Mai, un choix qui a été clairement critiqué par plusieurs candidats et responsables.\nLe candidat LR à l'Élysée et ancien ministre de l'Intérieur Bruno Retailleau a été le premier à monter au créneau pour contester les dates du 18 avril et du 2 mai retenues par le gouvernement pour la présidentielle, et demander de les avancer d'une semaine et éviter ainsi l'embouteillage avec le 1er-Mai.\nLe président du Sénat, Gérard Larcher (LR), a indiqué lui aussi avoir demandé \"très clairement\" au Premier ministre d’avancer les dates du scrutin, afin d’éviter que le second tour ne tombe au lendemain des traditionnels défilés du 1er-Mai.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

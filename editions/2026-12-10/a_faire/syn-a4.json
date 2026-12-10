@@ -1,0 +1,64 @@
+{
+ "id": "syn-a4",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a4.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : ActuIA\nRubrique : IA\nDate du flux : 09/12/2026\nAuteur : Stephane Nachez\nTitre d'origine : L'agent de Meta arrive sur les sites marchands français sans toujours se signaler\n\nARTICLE :\n4,6. Le 7 décembre, sur les sites que protège DataDome, le trafic de Muse venu de navigateurs configurés en français a été multiplié par ce coefficient en France. Le pic est tombé à 20 heures. Ce jour-là, Meta ouvrait en France Muse, son agent d'IA personnel, désormais accessible à tous les majeurs de l'Union européenne, et citait parmi ses partenaires français Carrefour, Accor, SeLoger, Cdiscount, Chronopost, Fnac, Darty, Boulanger, leboncoin et Vestiaire Collective. L'agent ouvre un navigateur dans l'ordinateur virtuel que Meta attribue à chaque utilisateur dans le cloud, cherche le produit et remplit les formulaires. Il demande l'accord de son utilisateur avant de payer par Link, le portefeuille de Stripe, ou par PayPal. Un marchand qui n'a rien signé avec Meta peut aussi le recevoir.\nL'agence We Are Social a publié le 9 décembre un sondage réalisé par Kantar auprès de 1 000 Français âgés de 18 ans et plus, du 17 au 25 septembre. Un quart d'entre eux seulement se disent prêts à confier à une IA tout ou partie de leurs décisions d'achat. Chez les 18-24 ans, la proportion monte à 47 %. La question porte sur la décision. Muse la laisse à son utilisateur. Le sondage dit ce que les Français veulent déléguer, pas combien de fois un agent visitera un site en leur nom. Un client qui refuse de laisser une IA choisir à sa place peut envoyer l'agent chercher un produit, remplir le panier et l'adresse de livraison, puis valider lui-même le paiement.\nLes utilisateurs francophones de Muse sont devenus majoritaires en France en quelques heures\nDataDome vend la détection des robots. La société mesure le trafic des sites européens qui lui confient leur protection. Avant le lancement, d'après son communiqué du 8 décembre, les utilisateurs de Muse en France étaient surtout des pionniers qui naviguaient en anglais américain. Le jour de l'annonce, ceux qui naviguent en français sont devenus majoritaires en quelques heures, et une grande partie de leur trafic s'est concentrée sur quelques grands sites grand public. À l'échelle européenne, sur le même réseau, les requêtes de Muse signées par Meta et issues de navigateurs configurés dans une langue européenne ont doublé dès l'après-midi.\nLe coefficient de 4,6 compare le trafic du jour à un niveau antérieur que DataDome ne chiffre pas, chez ses seuls clients. Il ne dit rien des achats. Avant le 7 décembre, l'activité mesurée des agents sur les sites marchands français restait marginale. Fin octobre, Fasterize avait compté plus de deux cents ajouts au panier par des agents d'IA en six jours sur une centaine de sites, moins d'un sur dix mille, et ne voyait que les agents qui se déclarent. Le sondage est déclaratif. Son terrain s'est achevé plus de dix semaines avant l'arrivée de Muse en Europe.\nMuse passe commande par les pages du site\nForter, spécialiste de la prévention de la fraude, distingue deux familles d'agents d'achat dans son bilan de la Cyber Week, publié le 1er décembre. Les agents à protocole, comme le paiement intégré à ChatGPT, n'achètent que dans les boutiques qui ont adopté leur protocole. Muse, Grok et Instinct parcourent la fiche produit et le formulaire de paiement. Le site tel qu'il est leur suffit. Sur le réseau de Forter, Muse a passé 41 % des commandes d'agents pendant la Cyber Week, devant ChatGPT avec 26 %, sans que Forter précise dans quels pays.\nUne commande passée de cette façon emprunte le chemin d'une commande de client. Walmart l'avait écrit en octobre : un agent qui achète sur son site se connecte avec les identifiants du client, et ses commandes se mélangent à celles de la personne. Le distributeur américain annonçait un profil distinct par agent. Meta assure de son côté que Muse n'a accès ni aux mots de passe ni aux moyens de paiement de ses utilisateurs, et que le portefeuille Link lui permet de payer sans divulguer le numéro de carte.\nLa signature d'une requête prouve seulement qu'elle vient de Meta\nLe protocole Web Bot Auth, en cours de normalisation à l'IETF, permet à l'opérateur d'un agent de signer chacune de ses requêtes avec une clé privée. Le site vérifie la signature avec la clé publique que l'opérateur publie. Il sait alors quelle plateforme a envoyé la requête. DataDome reconnaît que la signature n'établit ni à qui appartient l'agent ni ce qu'il a le droit de faire. Meta a commencé à signer une partie des requêtes de Muse vers le 12 octobre, sans l'annoncer, a relevé Jérôme Segura, vice-président de DataDome chargé de la recherche sur les menaces, dans un message cité par PPC Land. Fin octobre, il ne voyait encore qu'un nombre « relativement faible » de requêtes signées par Meta.\nLes requêtes non signées doivent être reconnues autrement. Le rapport trimestriel de DataDome, publié le 15 octobre, décrivait un agent qui ne se déclare pas et arrive presque entièrement depuis des infrastructures cloud. Dans son communiqué du 8 décembre, la société en conclut que l'analyse comportementale reste essentielle, ce qui est aussi le service qu'elle vend. Le même rapport donne un ordre de grandeur des gestes sensibles. Fin septembre, quand Muse n'était ouvert qu'en Amérique du Nord, 8,9 % des requêtes d'un échantillon de son trafic atteignaient des formulaires ou des pages de connexion, de paiement, de création de compte ou de panier. Jérôme Segura en a lui-même posé la limite auprès de Let's Data Science : « à elle seule, une requête vers un point d'accès sensible montre qu'un agent l'a atteint, pas ce qu'il y a fait ». DataDome et Forter n'ont pas publié la part des visites de Muse qui se termine par un achat sur un site français.\nAmazon a fermé sa boutique à Muse en septembre\nAux États-Unis, Amazon a bloqué Muse le 20 septembre, douze jours après son lancement. Les utilisateurs qui l'envoyaient sur Amazon.com lisaient désormais qu'un « agent d'IA non autorisé » enfreignait les conditions d'utilisation acceptées par les clients. Amazon reprochait à Meta de ne pas l'avoir prévenu, et à l'agent de ne pas s'identifier quand il navigue et de sembler capter et conserver les identifiants des clients, a rapporté GeekWire. Meta répète que Muse ne voit aucun mot de passe. Fin novembre, les deux groupes négociaient la levée du blocage, selon Fortune. Amazon ne figure pas dans la liste des partenaires que Meta a cités pour la France.\nDans le back-office d'un marchand qui n'a rien signé avec Meta, une commande passée par Muse porterait le nom et l'adresse d'un client. Le formulaire de paiement n'a pas de case pour l'agent qui l'aurait rempli.\nCitations traduites de l'anglais par ActuIA.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

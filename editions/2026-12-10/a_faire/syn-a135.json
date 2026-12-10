@@ -1,0 +1,64 @@
+{
+ "id": "syn-a135",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a135.json",
+ "limite_caracteres": 3652,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 3652 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : Acteurs Publics\nRubrique : Anti-corruption\nDate du flux : 09/12/2026\nAuteur : Marie Malaterre\nTitre d'origine : Corruption des fonctionnaires : un an après le plan de l’État, la prévention se structure face à des risques en hausse\n\nARTICLE :\nC’était il y a un an, en novembre 2025, que l’État sonnait la mobilisation générale pour lutter contre la corruption, notamment en son sein. Au programme, le lancement d’un plan pluriannuel de lutte contre le phénomène pour la période 2025-2029 élaboré par l’Agence française anticorruption (AFA), face à une progression de 35 % des atteintes à la probité en dix ans dans les secteurs public et privé. L’objectif premier était donc de renforcer les dispositifs de prévention dans toutes les administrations, notamment pour faire face à une menace inédite : celle du crime organisé qui cible désormais les institutions régaliennes.\nDans la droite ligne de ce plan, le Premier ministre, Sébastien Lecornu, a adressé en août dernier à l’ensemble des ministères une circulaire visant à renforcer la lutte contre les atteintes à la probité au sein des administrations et des établissements publics de l’État, faisant de ces questions une priorité de premier plan.\nAfin de mesurer l’avancée des différents travaux, l’Agence française anticorruption, présente aujourd’hui, 9 décembre, à l’occasion d’un colloque destiné à célébrer ses 10 ans mais aussi ceux de la loi Sapin 2 (relative à la transparence, à la lutte contre la corruption et à la modernisation de la vie économique), un bilan de l’application du plan pluriannuel.\nElle fait état, en premier lieu, d’une “mise en œuvre très engagée”, toutes les mesures figurant dans le plan ayant été amorcées. Aussi, 17 d’entre elles ont d’ores et déjà été réalisées au titre de l’année 2026.\nPlus précisément, un an après l’entrée en vigueur du plan, tous les services de l’État se sont mobilisés pour renforcer les dispositifs de prévention et de détection des atteintes à la probité, notamment en désignant des coordinateurs ministériels, en renforçant la prise en compte des risques relatifs à la probité dans les cartographies des risques ministérielles, en sensibilisant et formant leurs agents et en mettant l’accent sur l’élaboration d’outils du contrôle et de l’audit interne sur ces sujets. “Dans un contexte tendu pour les finances publiques où l’argent public doit être employé exclusivement au service de l’intérêt général, une attention renforcée est portée au respect des règles de probité dans la commande publique par de nouveaux outils”, constate l’AFA.\nParmi les mesures engagées mais pas encore réalisées cette année, figure la mise en place, dans toutes les administrations d’État, d’un dispositif complet de prévention, de détection et de remédiation contre les risques d’atteintes à la probité basé sur une analyse précise des risques. Une mesure considérée comme tout à fait prioritaire, de même que l’identification dans les administrations régaliennes des fichiers les plus exposés aux risques de consultation et de divulgation indue liés à des phénomènes corruptifs. Aussi, les ministères n’ont pas encore tous formé ou sensibilisé tous les personnels travaillant pour l’État aux risques d’atteintes à la probité.\nPoursuivre impérativement les efforts\nConcernant les collectivités territoriales, l’AFA appelle à poursuivre les différents partenariats entre la Haute Autorité pour la transparence de la vie publique (HATVP), les juridictions financières, les associations d’élus ou encore le Centre national de la fonction publique territoriale (CNFPT) pour renforcer l’accompagnement des établissements en matière de probité alors que les élections municipales ont vu l’arrivée de nombreux nouveaux exécutifs locaux. “Des actions de sensibilisation et de formation des élus mises en œuvre dans le cadre de ces différents partenariats se poursuivront en 2027, en maintenant une attention renforcée à la situation des territoires ultramarins”, insiste l’agence.\nOn constate plus globalement que la connaissance du phénomène corruptif progresse également à travers les travaux de l’observatoire des atteintes à la probité de l’AFA. Une meilleure maîtrise de ces questions qui doit permettre de mieux orienter les actions préventives à venir.\nPour autant, l’Agence française anticorruption appelle impérativement à poursuivre les efforts entamés “d’autant plus que les chiffres des affaires en matière d’atteintes à la probité sont en croissance régulière et que les risques s’accroissent, notamment au regard de la pression que la criminalité fait peser tant sur les acteurs publics que sur les acteurs économiques”, assure-t-elle. Rappelant que la lutte contre la corruption est indispensable à la justice et à l’efficacité économiques, et reste aussi au cœur de la confiance dans l’action publique.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

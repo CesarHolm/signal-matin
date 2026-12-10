@@ -1,0 +1,64 @@
+{
+ "id": "syn-a120",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a120.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nTravail de recherche : utilise EXACTEMENT ces intertitres, dans cet ordre : « La question » (pourquoi ce travail, d'après l'introduction) ; « Les conclusions » (principaux résultats, avec les chiffres) ; « La méthode » (données et démarche, en quelques phrases) ; « Ce que ça implique » (explication accessible des conséquences, telles que les auteurs les présentent) ; « Les limites » (uniquement celles mentionnées par les auteurs ; omets cette section s'ils n'en mentionnent aucune). Remplis « reference » : auteurs, institution ou revue, date, et nature du document (document de travail non relu par des pairs, article de revue à comité de lecture, billet de chercheur…), uniquement d'après le texte fourni.\nSource : Pew Research Center\nRubrique : Social\nDate du flux : 09/12/2026\nAuteur : Jeffrey Gottfried; Monica Anderson; Eugenie Park\nTitre d'origine : Americans’ Views of AI Turned More Negative in 2026\n\nARTICLE :\nAn already skeptical public has grown even more wary of artificial intelligence, with concerns rising fast across many areas, including:\n- The environment: The share of U.S. adults who predict AI will negatively impact the environment over the next 20 years has roughly doubled since 2024, jumping from 25% to 52%.\n- K-12 education: About half of Americans now expect AI to hurt K-12 education over the next two decades – a nearly 20-point increase in two years.\nGrowing shares also believe AI will be harmful to arts and entertainment, the economy, personal relationships and how people do their jobs in the coming years.\nEven medical care – the only area where people predict AI will be more helpful than harmful – has seen a slight uptick in negative views since 2024.\nSkepticism about AI’s role in the news people get and elections remains high, but is largely similar to two years ago.1\nThese are some of the key findings from a Pew Research Center survey of 5,273 U.S. adults conducted Oct. 12-18 that explores how Americans’ views about AI and its impact have changed over time.\nYoung adults are driving much of this shift\nAdults under age 30 have grown more negative about AI’s impact in all 10 areas we asked about, but nowhere more than on the environment.\nSince 2024, the share of 18- to 29-year-olds who expect AI to have a negative impact on the environment over the next 20 years has nearly tripled, from 27% to 74%.\nOver the past two years, young adults’ negative predictions about AI’s impact also jumped by roughly 30 points for K–12 education, and by about 20 points for both personal relationships and arts and entertainment.\nRelated: Young adults in the U.S. are increasingly wary of AI, concerned it will take jobs\nAge gaps widen in views of AI’s impact\nTwo years ago, age differences on these questions were far more modest.\nFor example, similar shares of adults under 30 and those 65 and older expected AI to have a negative impact on the environment. Since then, negative views have risen in both groups, but this shift is far more pronounced among young adults.\nToday, adults under 30 are roughly twice as likely as those 65 and older to predict AI will be bad for the environment (74% vs. 35%). Those ages 30-64 tend to fall in between these two groups on this question.\nAge gaps have also widened substantially between the youngest and oldest Americans in negative views of AI’s role in arts and entertainment, K-12 education and personal relationships, for example. (For how views differ across age groups for other items, go to the appendix.)\nGrowing shares expect AI to be bad for them, society\nBeyond specific areas, Americans have also grown more negative about AI’s overall impact on society: 45% say AI will have a very or somewhat negative impact on society over the next two decades, up from 40% in February of this year.\nThere’s also been an increase in the share predicting AI will negatively impact them personally, from 31% to 36% in this time. No more than about two-in-ten expect a positive impact on either, and about three-in-ten on each question say it will be an equal mix of positive and negative.\nAdults under 30 remain most negative about AI’s impact on society, themselves\nAmong 18- to 29-year-olds, 54% say AI will impact society in a bad way, compared with 39% of those 65 and older. This is a similar gap from early 2026, and the pattern is the same for views of AI’s impact on themselves.\nOverall, older adults are more likely to say they are unsure about AI’s impact.\nMore Americans predict AI will greatly hurt humans\nIn addition to growing negativity about AI’s future impact, increasing shares now think AI will cause major harm to humans in the future. Roughly four-in-ten Americans now predict that it is extremely or very likely that this will happen in the next 20 years. This is up from 35% when we last asked in 2024.\nAnother 32% say this is somewhat likely, while an even smaller share says it’s not too or not at all likely.\nThis comes in the wake of technology company leaders sounding alarms about the potential harms of AI on humans in the future.\nJump to the appendix for views across age groups of whether AI will harm humans.\nA growing share of Americans now say AI is moving too fast\nWhile Americans are now more worried about what AI is likely to do, they are also growing more worried about how fast it is advancing.\nNearly three-quarters of U.S. adults now say that AI is advancing too quickly, up 9 percentage points from just earlier this year. Far fewer say the pace is about right, and only 2% say it’s too slow.\nAll four age groups are about on par in thinking AI is advancing too quickly, and those shares have risen at similar rates from earlier this year.\nA majority of Americans want more control over AI in their lives\nAs AI becomes more embedded in everyday life, some have pointed to how hard it is to opt out.\nIn our survey, about half of Americans (51%) say they have little to no control over whether AI is used in their lives – though that’s down from 59% in 2024.\nAbout three-in-ten say they have some control (31%), while an even smaller share say they have a great deal or quite a bit (18%).\nSix-in-ten also want more control over how AI is used in their lives, up from 55% in 2024.\nFar fewer (23%) are comfortable with the amount of control they have. Another 17% aren’t sure.\nAmericans are largely worried that AI won’t be regulated enough\nWhen it comes to regulating AI, Americans’ bigger concern is that the government will do too little rather than too much:\n- 62% of Americans say they are more concerned that the U.S. government will not go far enough in regulating the use of AI. This is up slightly from 58% in 2024.\n- About one-in-five (19%) say their bigger concern is that regulation will go too far, and another 19% aren’t sure.\nDifferences by party\nConcern that the government won’t go far enough in regulating AI is common in both parties, but it’s more widespread among Democrats than Republicans (73% vs. 52%). (Republicans and Democrats include independents who lean toward each party.)\nThis partisan gap has grown from 9 points in 2024 to 21 points today. This is largely due to a rise in the share of Democrats who are more concerned about insufficient regulation. Republicans’ views have changed little.\nRepublicans are more likely than Democrats to worry the government will go too far in regulating AI (23% vs. 15%), though this remains a minority view in both parties. They’re also about twice as likely to say they’re not sure (25% vs. 12%).",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

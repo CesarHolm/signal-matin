@@ -1,0 +1,64 @@
+{
+ "id": "syn-a5",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a5.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : ActuIA\nRubrique : IA\nDate du flux : 09/12/2026\nAuteur : Stephane Nachez\nTitre d'origine : ChatGPTforce branche le CRM Salesforce sur la régie publicitaire d'OpenAI\n\nARTICLE :\nLe communiqué de ChatGPTforce, diffusé en France le 7 décembre, consacre l'essentiel de ses paragraphes aux agents, à la voix et aux plug-ins. Il se termine par une liste de six lignes intitulée « Disponibilité et feuille de route ». Les deux dernières concernent la publicité. Les fonctionnalités de Marketing Cloud et de Data 360 « destinées aux annonceurs de la plateforme publicitaire d'OpenAI » y sont « disponibles dès maintenant », et l'intégration CAPI « opérationnelle dès aujourd'hui ». Ces deux lignes désignent un flux qui part du CRM. Data 360, la brique de Salesforce qui réunit les données de vente, de marketing et de commerce, permet de partager avec OpenAI « des données de conversion en ligne et hors ligne, notamment celles relatives aux achats », pour affiner le ciblage des publicités dans ChatGPT. Les audiences bâties sur les données clients unifiées viendront « prochainement ».\nLe reste de l'annonce, faite le 2 décembre à San Francisco, branche le CRM sur ChatGPT par un serveur MCP, transforme les API existantes en outils pour agents avec MuleSoft MCP Bridge, confie le suivi des comptes aux dots, les agents proactifs d'OpenAI, et déploie la technologie vocale GPT-Live dans d'autres produits de Salesforce. Salesforce avait signé Claudeforce avec Anthropic le 26 août, puis Copilotforce avec Microsoft le 17 novembre. Leurs communiqués ne parlaient pas de publicité. Ce volet-là engage davantage l'entreprise qui l'active, parce que les données qu'il envoie à OpenAI cessent d'être traitées pour son compte.\nUn achat en magasin peut être rattaché à une publicité vue dans ChatGPT\nSalesforce n'a publié aucune documentation technique du lien entre Data 360 et la régie d'OpenAI, relevait PPC Land le 7 décembre. On ignore donc quels champs partent par défaut. L'extrémité qui reçoit est l'API de conversions d'OpenAI, celle que le communiqué appelle CAPI. Elle accepte, pour chaque événement, des empreintes SHA-256 d'adresses électroniques, de numéros de téléphone, d'identifiants clients, de prénoms et de noms, et en clair le code postal, la ville, le pays, l'adresse IP et le navigateur. Un champ indique d'où vient la conversion. Parmi ses valeurs figurent « physical_store », « phone_call » et « offline ».\nUne même adresse, mise en minuscules et débarrassée de ses espaces, donne toujours la même empreinte. Cette régularité permet à la régie de relier une conversion à une publicité vue dans ChatGPT quand aucun identifiant de clic n'a été transmis. Son centre d'aide parle de correspondance avancée. Un canapé payé en magasin, dont l'acheteur a laissé son adresse électronique en caisse pour suivre la livraison, peut ainsi être rattaché à une annonce de l'enseigne vue dans ChatGPT.\nLes conditions d'OpenAI font de la régie un responsable de traitement indépendant\nLes conditions qui encadrent ces outils, publiées le 12 juin, prévoient que l'annonceur fournit ses données pour le « développement, la fourniture et l'amélioration » des produits et services d'OpenAI et de ses sociétés affiliées. Cela comprend les rapports de campagne, la création d'audiences personnalisées et l'optimisation des services. L'avenant sur la protection des données, en vigueur depuis le 19 août, fait de chaque partie un responsable de traitement indépendant. Il écarte expressément la responsabilité conjointe. OpenAI ne devient sous-traitant que dans deux cas : quand il vérifie qu'une liste d'audience correspond à ses utilisateurs, et quand l'annonceur lui transmet une donnée marquée du refus d'une personne située dans l'Espace économique européen, en Suisse, au Royaume-Uni ou dans un État américain doté d'une loi sur la vie privée.\nAu titre de cet avenant, les données européennes sont traitées par OpenAI Ireland Limited, qui s'engage à recourir à « un mécanisme de transfert valide » si elles repartent vers un pays sans niveau de protection adéquat. Les engagements envers les personnes incombent à l'annonceur. Il garantit avoir délivré les informations requises et détenir les consentements et les bases légales nécessaires. Il traite lui-même les demandes d'accès, les oppositions et les retraits de consentement, et indemnise OpenAI en cas de réclamation liée aux données envoyées.\nLe partage est déséquilibré. OpenAI reçoit des achats pour des usages que son contrat définit largement, et l'entreprise garantit, à ses risques, qu'elle avait le droit de les envoyer.\nLes régulateurs européens tiennent le réseau social pour coresponsable du ciblage par listes\nLe Comité européen de la protection des données a publié en novembre une synthèse de ses lignes directrices sur le ciblage des utilisateurs de réseaux sociaux. ChatGPT n'en est pas un, et le texte ne le vise pas. Il décrit pourtant le mécanisme que Salesforce annonce pour plus tard, une liste de clients rapprochée des comptes de la plateforme. Dans l'exemple retenu, une banque est seule responsable de la collecte des adresses de ses clients et devient responsable conjointe avec la plateforme pour la phase de ciblage. Le comité tient cette responsabilité conjointe pour la règle. Pour un pixel posé sur un site marchand, il conclut de même, avec un consentement à recueillir avant toute collecte.\nLe contrat d'OpenAI écarte précisément cette responsabilité conjointe. La synthèse du comité pose aussi une question plus terre à terre : les clients ont-ils été prévenus que leur adresse servirait à de la publicité ? Une adresse donnée seulement pour prendre rendez-vous ne devrait pas servir à cela. Celle qu'on laisse en caisse pour une livraison pose la même question.\nLa régie d'OpenAI ne personnalise pas encore ses publicités en Europe\nChatGPT Ads est ouvert dans 31 pays européens, dont la France, depuis la fin du mois d'août, et en libre-service depuis le 31 août, d'après OpenAI. Les publicités ne s'affichent qu'aux utilisateurs des offres Free et Go. Le centre d'aide précise que les publicités personnalisées ne sont « pas disponibles dans un premier temps » dans l'Espace économique européen et en Suisse. La documentation de l'API ajoute qu'OpenAI n'utilise « actuellement » pas les données reçues par ce canal pour personnaliser les publicités au niveau de chaque utilisateur. Elle prévoit un drapeau pour exclure un événement de cette personnalisation « future ».\nAvec ces données, le ciblage promis par le communiqué se limite donc pour l'instant à mesurer les campagnes et à en optimiser la diffusion. Une entreprise européenne qui activerait le flux accepterait des finalités plus larges que ce que la régie fait aujourd'hui sur son marché.\nLe connecteur de Data 360 vers Google écarte les fiches marquées d'un refus\nSalesforce sait faire voyager un consentement avec les données. Sa documentation du connecteur d'audiences vers Google Ads demande deux attributs de consentement par fiche. Si l'un vaut zéro, la fiche n'est pas activée, et Google peut rejeter dans l'Espace économique européen toutes celles qui ne portent pas la mention « Granted ». L'API d'OpenAI ne prévoit qu'un drapeau de refus par événement. Son centre d'aide laisse à l'annonceur le soin de n'envoyer ses conversions qu'après avoir informé les personnes et recueilli les consentements que la loi exige.\nDans la liste du communiqué, la ligne sur l'intégration CAPI se termine par « d'autres fonctionnalités suivront prochainement ». L'avenant qui s'appliquera aux audiences est déjà en vigueur.\nCitations traduites de l'anglais par ActuIA.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

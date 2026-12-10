@@ -1,0 +1,38 @@
+{
+ "id": "breves",
+ "modele": "haiku",
+ "sortie": "faits/breves.json",
+ "limite_caracteres": null,
+ "systeme": "Tu rédiges des brèves en français pour un journal personnel lu sur téléphone.\n\nPour chaque article fourni (identifiant, source, titre, résumé du flux, éventuellement en anglais) :\n- « titre » : en français, factuel, 90 caractères maximum ;\n- « texte » : 2 à 3 phrases en français, environ 400 caractères, UNIQUEMENT d'après le titre et le résumé fournis, sans aucune information extérieure ; plus court si le résumé est pauvre.\nIgnore un article dont le résumé est vide ou inexploitable.\n\nRéponds uniquement en JSON : {\"breves\": [{\"id\": \"a7\", \"titre\": \"…\", \"texte\": \"…\"}]}",
+ "contenu": "[{\"id\": \"a7\", \"source\": \"The Decoder\", \"titre\": \"The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time\", \"resume\": \"The CIA is sharing top-secret intelligence on China’s AI research with leading US companies like OpenAI, Anthropic, and Google, according to The Washington Post. A new unit was created specifically for the effort. The shift breaks with a longstanding rule against sharing espionage findings with private companies. The article The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time appeared first on The Decoder .\"}, {\"id\": \"a27\", \"source\": \"Le Monde\", \"titre\": \"Après la révélation des propos antisémites de Jordan Bardella, le RN doute de sa défense : « S’il a tort, c’est très grave et il s’est suicidé »\", \"resume\": \"Rares sont les élus d’extrême droite à défendre la thèse du complot portée par Jordan Bardella, dont le destin semble désormais à la merci de l’enquête judiciaire ouverte pour « faux ». Au sein de la communauté juive, les révélations de « Mediapart » et du « Monde » semblent porter un contrecoup à la normalisation du RN.\"}, {\"id\": \"a107\", \"source\": \"Al Jazeera\", \"titre\": \"Iran war live: Trump says US is ‘winning’, cannot ‘quit’ war with Iran\", \"resume\": \"US President Trump says US is \\\"winning the war with Iran\\\" and cannot \\\"bring home the troops and quit\\\".\"}, {\"id\": \"a76\", \"source\": \"Politico Europe\", \"titre\": \"Global warming breaches 2C for first time in monthly record\", \"resume\": \"Last month was the hottest November by a wide margin, EU scientists found.\"}, {\"id\": \"a93\", \"source\": \"South China Morning Post\", \"titre\": \"EU leaders aim to meet China’s Xi Jinping at G20 in Miami\", \"resume\": \"European Union leaders are aiming to meet Chinese President Xi Jinping on the margins of next week’s G20 Summit in Miami, with multiple sources confirming that plans are afoot for a sit-down on Sunday. European Commission President Ursula von der Leyen and European Council President Antonio Costa would represent Brussels in what would be their first encounter with Xi since the EU-China summit in Beijing in July 2025. The meeting – which has not yet been officially confirmed – would come at a...\"}, {\"id\": \"a151\", \"source\": \"Bloomberg.com\", \"titre\": \"US Export Curbs on Nvidia Chips, ASML Tools Set to Pass Congress\", \"resume\": \"US Export Curbs on Nvidia Chips, ASML Tools Set to Pass Congress Bloomberg.com\"}, {\"id\": \"a164\", \"source\": \"L'Économiste Maghrébin\", \"titre\": \"Gabès : le groupe français Roullier sommé de respecter son devoir de vigilance\", \"resume\": \"Gabès : le groupe français Roullier sommé de respecter son devoir de vigilance L'Économiste Maghrébin\"}, {\"id\": \"a169\", \"source\": \"Sciences et Avenir\", \"titre\": \"2,8 milliards d'objets : le quatrième catalogue du satellite Gaia a été révélé\", \"resume\": \"Trous noirs stellaires, quasars, cartographie inédite du Grand nuage de Magellan ou encore exoplanètes, la nouvelle publication de données de la mission européenne Gaia, la DR4, offre une richesse d'informations scientifiques supplémentaires relatives à notre galaxie et à son environnement.\"}, {\"id\": \"a167\", \"source\": \"Sciences et Avenir\", \"titre\": \"Des sépultures royales et des centaines de crânes découverts sur des sites mayas\", \"resume\": \"Une équipe internationale d'archéologues a mis au jour au Guatemala plusieurs sépultures mayas datant des années 300 à 350 après J.-C. Les découvertes, qui comprennent les restes d'une centaine de personnes, dont deux membres de la famille royale.\"}]",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "breves": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string"
+      },
+      "titre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "id",
+      "titre",
+      "texte"
+     ]
+    }
+   }
+  },
+  "required": [
+   "breves"
+  ]
+ }
+}
