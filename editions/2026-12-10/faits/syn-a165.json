@@ -1,0 +1,28 @@
+{
+ "titre": "Yang-Mills : l'IA résout en partie un problème du millénaire",
+ "chapo": "Deux équipes, aidées par des modèles d'OpenAI et d'Anthropic, annoncent une construction rigoureuse du champ de Yang-Mills, sans résoudre le problème en entier.",
+ "sections": [
+  {
+   "intertitre": "La question",
+   "texte": "Matière et lumière sont des ondulations de champs quantiques, parcourus de fluctuations aléatoires d'autant plus violentes qu'on les observe de près. Les physiciens les contournent par la renormalisation, qui prédit certaines mesures à partir d'autres, sans avoir jamais prouvé mathématiquement qu'elle fonctionne pleinement. En 2000, l'institut Clay a fait de la théorie du champ de Yang-Mills, qui assure la cohésion du proton, l'un de ses sept problèmes du millénaire, dotés chacun d'un million de dollars."
+  },
+  {
+   "intertitre": "La méthode",
+   "texte": "Il faut d'abord découper l'espace et le temps en briques minuscules, puis les réduire jusqu'à leur disparition en montrant que les statistiques du champ convergent vers des valeurs uniques. Il faut ensuite agrandir la portion étudiée aux longues distances. Reste enfin à prouver le « saut de masse » : l'existence d'une masse minimale pour les particules du champ. Dans les années 1980, Tadeusz Balaban, à Harvard, avait presque achevé la première étape avant que le programme ne s'enlise, ses centaines de pages étant illisibles. La difficulté tient notamment à la nature du champ, dont les éléments s'apparentent à des rotations, délicates à moyenner. Ces dix dernières années, Wojciech Dybalski et, indépendamment, Jonathan Dimock ont relancé son programme en rendant ses techniques accessibles."
+  },
+  {
+   "intertitre": "Les résultats",
+   "texte": "Le 26 octobre, OpenAI a annoncé qu'un de ses modèles avait construit la théorie. Ethan Sussman (Northwestern) et Levent Alpöge (Anthropic), partis des travaux de Balaban avec le modèle Claude, ont publié le 9 novembre une preuve atteignant 1 400 pages, puis le 20 sa version en Lean, un langage qui permet de certifier les démonstrations. Les deux travaux établissent un champ unique aux courtes distances, pas aux longues. OpenAI montre seulement que les mesures y restent bornées, ce qui est « un peu une dérobade » selon le mathématicien John Imbrie, qui salue toutefois une « immense réussite » pour l'ensemble. La preuve n'avance pas sur le saut de masse, dont les spécialistes pensent la démonstration bien plus ardue."
+  },
+  {
+   "intertitre": "Le précédent sigma",
+   "texte": "En octobre, OpenAI avait publié une solution complète, saut de masse compris, d'un champ plus simple, le modèle sigma. Beaucoup y voient une percée plus grande encore, qui laisse espérer une résolution totale de Yang-Mills. Mais ces textes produits par IA sont presque indéchiffrables. Roland Bauerschmidt (Bonn) a réuni des dizaines de chercheurs pour décoder les 250 pages, avec l'aide d'agents d'IA ; il estime qu'il faudra des mois. Pour Yang-Mills, le code Lean d'OpenAI, mis en ligne le 10 novembre, dépassait un million de lignes. Scott Armstrong (New York University) en a tiré en quelques jours, avec des dizaines d'agents, une version en anglais de 287 pages, que le médaillé Fields Martin Hairer entreprend de rendre plus humaine."
+  },
+  {
+   "intertitre": "Ce que ça change",
+   "texte": "Ces constructions confirment que la renormalisation de Kenneth Wilson fonctionne et donnent des fondations mathématiques à la physique des champs. Pour Shu-Heng Shao (MIT), c'est comme apprendre, après 70 ans passés dans un immeuble, que ses fondations sont solides. Certains espèrent même un calcul général valable pour tous les champs quantiques. La discipline est aussi bousculée : OpenAI a d'abord confié son résultat à un comité de physiciens, ce qui a irrité de nombreux mathématiciens. Ceux-ci forment désormais de grandes collaborations et dissèquent, à l'aide d'IA, les travaux d'autres IA. Bauerschmidt imagine des mathématiques proches du logiciel libre, où les idées seraient publiées aussitôt puis digérées collectivement. Pour Nathan Seiberg, de l'Institute for Advanced Study de Princeton, ce bouleversement paraît bien plus grand que l'arrivée des calculatrices puis des ordinateurs."
+  }
+ ],
+ "synthese": "L'IA a permis de franchir une étape attendue depuis des décennies sur le champ de Yang-Mills, mais les longues distances et le saut de masse restent à maîtriser. Les chercheurs doivent maintenant comprendre des preuves que les machines rendent très difficiles à lire.",
+ "republication": ""
+}
