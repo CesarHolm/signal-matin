@@ -1,0 +1,38 @@
+{
+ "id": "breves",
+ "modele": "haiku",
+ "sortie": "faits/breves.json",
+ "limite_caracteres": null,
+ "systeme": "Tu rédiges des brèves en français pour un journal personnel lu sur téléphone.\n\nPour chaque article fourni (identifiant, source, titre, résumé du flux, éventuellement en anglais) :\n- « titre » : en français, factuel, 90 caractères maximum ;\n- « texte » : 2 à 3 phrases en français, environ 400 caractères, UNIQUEMENT d'après le titre et le résumé fournis, sans aucune information extérieure ; plus court si le résumé est pauvre.\nIgnore un article dont le résumé est vide ou inexploitable.\n\nRéponds uniquement en JSON : {\"breves\": [{\"id\": \"a7\", \"titre\": \"…\", \"texte\": \"…\"}]}",
+ "contenu": "[{\"id\": \"a12\", \"source\": \"The Decoder\", \"titre\": \"Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started\", \"resume\": \"A new Anthropic study finds that problematic AI behavior emerges as early as pretraining. For example, the company's internal Model 4 tried to keep training from changing its goals, while production models picked up backdoors directly from published safety research. Standard post-training does little to eliminate these patterns. Filtering the training data helps but doesn't solve the underlying problem. The article Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started appeared first on The Decoder .\"}, {\"id\": \"a88\", \"source\": \"South China Morning Post\", \"titre\": \"US-China ties face new uncertainty as Trump and Xi prepare to meet in Miami\", \"resume\": \"The US and China need greater stability on the eve of next week’s meeting between President Donald Trump and his Chinese counterpart Xi Jinping, but shifting political dynamics in both countries threaten to undermine more than a year of relative calm, a long-time American diplomat said. The two giants are entering uncharted waters, added David Firestein, president and chief executive of the George H.W. Bush Foundation for US-China Relations, given the changing political landscape after the US...\"}, {\"id\": \"a87\", \"source\": \"Politico Europe\", \"titre\": \"Metsola coy on running for European Commission presidency\", \"resume\": \"The European Parliament president was asked about her future following Ursula von der Leyen's announcement that she will not seek a third term as Commission president.\"}]",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "breves": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string"
+      },
+      "titre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "id",
+      "titre",
+      "texte"
+     ]
+    }
+   }
+  },
+  "required": [
+   "breves"
+  ]
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "id": "syn-a142",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a142.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : UNITED24 Media\nRubrique : Sanctions et export\nDate du flux : 10/12/2026\nAuteur : Katherina Popilnichenko\nTitre d'origine : Bulgaria and Denmark Stall EU’s 22nd Sanctions Package Over Russian Athletes and Tourists\n\nARTICLE :\nSOURCE 1 (UNITED24 Media) :\nEuropean Union member states have failed to agree on a 22nd package of sanctions against Russia due to disagreements over rules for Russian athletes and tourists, Euronews reported on December 10, citing diplomatic sources.\nBulgaria opposed proposed restrictions on Russian athletes, arguing that banning competitors from participating under the Russian flag could discourage international sports organizations from holding events in Europe.\nAt the same time, Denmark is pushing for legally binding limits on issuing Schengen tourist visas to Russian citizens.\nCopenhagen hardened its stance on tourist visas after Danish intelligence services linked a plot to assasinate Ukrainian-American rapper Kyivstoner to Russian intelligence, according to Euronews.\nEU ambassadors plan to resume talks on December 11 in an effort to reach an agreement on the new sanctions before the EU foreign ministers’ meeting scheduled for December 14.\nDebate over banning Schengen tourist visas for Russians grew sharper after Danish authorities announced they had prevented an assassination attempt on Kyivstoner, which Copenhagen said was organized with the involvement of Russian intelligence.\nDanish officials urged the bloc to issue only national visas, which do not allow free travel across the Schengen Area.\n\nSOURCE 2 (The New Voice of Ukraine) :\nBulgaria and Denmark are delaying the approval of the European Union’s 22nd sanctions package against Russia, Euronews reported on Dec. 10, citing several European diplomats.\nThe sources said Bulgaria opposes restrictions on Russian athletes, while Denmark is calling for tougher measures against Russian tourists.\nA Dec. 9 meeting of EU ambassadors, which had been expected to produce significant progress, failed to yield an agreement. Talks began in the morning but ended without consensus.\nThe next attempt is scheduled for Dec. 11. Diplomats aim to reach an agreement before EU foreign ministers meet in Brussels on Dec. 14.\nSerious disagreements with Bulgaria remain. The government in Sofia opposes a proposal in the new package that would prohibit Russian athletes from competing under the official Russian flag at sporting events in Europe.\n\"I think we are going too far when we politicize sporting and cultural events in this way,\" Bulgarian President Rumen Radev previously said.\nDuring consultations, Bulgarian officials argued that the ban would discourage sports organizations from choosing Europe as the venue for their tournaments.\nMost participants were not persuaded by the argument. They believe Moscow is trying to use for propaganda purposes a July decision by the International Olympic Committee to lift the suspension of the Russian Olympic Committee, which had been in effect since Oct. 12, 2023.\nDenmark, meanwhile, expressed concern that the proposed visa restrictions would not have a sufficient impact on Russian tourists. Copenhagen took a tougher position after two men were detained in Denmark in November on suspicion of plotting to assassinate Ukrainian rapper Kyivstoner on behalf of Russian intelligence.\nFollow us on Twitter, Facebook and Google News\n\nSOURCE 3 (Euronews.com) :\nTwo countries hold up the latest sanctions package on Russia. Bulgaria opposes restrictions on Russian athletes, while Denmark demands stronger action to curb visas for Russian tourists.\nBulgaria and Denmark have become the last remaining holdouts in the European Union's effort to impose a fresh round of sanctions on Moscow before the year's end.\nThe former resists restrictions on Russian athletes, whereas the latter is pushing for stronger measures against Russian tourists, multiple diplomats told Euronews.\nThe impasse comes as peace talks to end the war in Ukraine stall.\nA meeting of ambassadors on Wednesday, which was preceded by high hopes, failed to produce an agreement. Talks began in the early afternoon and broke into bilateral consultations to solve the outstanding issues.\nBut in the evening, unanimity still proved elusive.\nAmbassadors will give it another try on Friday, hoping to seal the deal before foreign affairs ministers meet in Brussels on Monday. If approved, it will mark the 22nd sanctions package against Moscow since February 2022.\nAs things stand now, the most formidable obstacle to the agreement is Bulgaria, diplomats said.\nThe country remains staunchly opposed to the proposed ban on Russian athletes competing under the official Russian flag in European sports events.\n\"I think we are going too far by politicising sports and cultural events in that way. In this field, we have our reservations,\" Bulgarian Prime Minister Rumen Radev said last month, in what was seen as a not-so-subtle threat to veto.\nDuring consultations, Bulgaria has argued that the ban would discourage sports organisations from picking Europe as the location for their tournaments.\nThe argument has failed to convince the majority in the room, who believe Moscow is seeking to exploit the International Olympic Committee's July decision that lifted the suspension on Russian athletes for propaganda purposes.\nThe Bulgarian opposition is \"really concerning\", a diplomat said.\nBy contrast, Denmark has tabled a reservation because, in its view, the proposed sanctions package does not go far enough to crack down on visas for Russian tourists.\nIn fact, the Commission's original text did not include that element and instead targeted Russia's athletes, sports teams and soldiers.\nCopenhagen has hardened its position since it attributed to Moscow an assassination attempt against a US-Ukrainian rapper on Danish soil.\nThe plot was planned and initiated by Russian intelligence services, according to Denmark's Security and Intelligence Service.\nIdeally, Denmark would like to see legally binding curbs on the issuance of Schengen visas for non-essential travel to Russian nationals. Poland, the Nordics and the Baltics are among those who would also support taking such a step.\nHowever, it is unlikely that legal limits will be added to the package so late in the process.\nFor now, action on Russian tourists is taken voluntarily. France, a top destination, has pledged to halve the number of these visas in 2027 compared to 2025.\nAs an alternative, Denmark would like to see a commitment that Russian tourists remain only in the country where they stay, rather than roaming the Schengen area at will.\nDiplomats are cautiously confident that both the Bulgarian and Danish concerns will be resolved on Friday. Denmark is seen as much more amenable than Bulgaria.\nItaly, meanwhile, has lifted its reservations after watering down a ban on Russian nationals from holding positions in governing bodies of EU-based sports federations.\nThe draft deal on the table seeks to extend the entire regime of economic sanctions, spread over 22 packages, for three years. Traditionally, the renewal has been made every six months, creating regular opportunities for vetoes.\nThe decision will align the economic sanctions with the individual sanctions, which were prolonged for three years in September amid an outcry over the removal of oligarch Alisher Usmanov.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}
