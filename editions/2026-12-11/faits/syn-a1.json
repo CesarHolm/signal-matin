@@ -1,0 +1,32 @@
+{
+ "titre": "Corriger un modèle d'IA en réécrivant ses poids : l'apport de WSP-Harness",
+ "chapo": "Un harnais open source publié le 10 décembre aide un agent d'IA à réparer un petit modèle en modifiant directement quelques milliers de ses poids, sans réentraînement.",
+ "sections": [
+  {
+   "intertitre": "Le principe",
+   "texte": "D'ordinaire, on corrige un modèle en le réentraînant, ce qui ajuste un peu tous ses poids, les nombres qui règlent son comportement. Le 2 novembre, Rikiya Takehi et trois collègues du MIT CSAIL ont décrit une autre voie, la « programmation dans l'espace des poids » : un grand modèle, GPT-6 Astra d'OpenAI, observe un défaut, cherche la partie du réseau qui le produit et écrit en Python une modification explicite et limitée. Les exemples servent au diagnostic et à l'évaluation, jamais à l'ajustement. Avec 50 passes, 131 072 poids modifiés, soit 0,016 % du total, ont fait passer le score de Qwen sur MATH-500, 500 problèmes de compétition, de 7,9 à 48,1 %."
+  },
+  {
+   "intertitre": "Le défaut visé",
+   "texte": "Leur cas d'école est Qwen3.5-0.8B, petit modèle ouvert d'Alibaba. En mode réflexion, il revérifie sans fin les mêmes étapes, en commençant par « Wait » (« attends »). Lors d'un essai sur 256 problèmes de mathématiques, 230 réponses s'interrompent ainsi, tandis que les 26 abouties sont toutes justes. Une limite est toutefois posée par le MIT : une retouche peut libérer une capacité masquée, pas ajouter une capacité absente. Le concept a vite été repris : une étude du 6 novembre gagne jusqu'à 29,45 points avec 1 023 paramètres retouchés, mais six tentatives sur seize échouent. Le 7, Keyvan Hardani (Keyvan.ai) porte Qwen à 32,5 % en 10 passes avec un agent fondé sur Claude Mythos 5.1 d'Anthropic."
+  },
+  {
+   "intertitre": "Ce qu'ajoute le harnais",
+   "texte": "Jonathan Pacifico, data scientist chez Cellenza, fournit à l'agent un environnement de travail complet : les règles du MIT, dont un budget fixe de passes (des lots d'expériences) compté hors de sa portée, et cinq outils d'inspection. L'un, wsp branches, repère où le modèle aurait pu écrire un autre mot et mesure quelle partie du réseau a pesé sur son choix. L'agent reste seul à décider. L'auteur voulait savoir si les écarts de performance tenaient au modèle pilote ou à cet environnement."
+  },
+  {
+   "intertitre": "Les résultats",
+   "texte": "Sur la batterie MATH-500, avec le même GPT-6 Astra et les mêmes budgets, le score atteint 35,7 % à 10 passes, 49,6 % à 25 et 57,6 % à 50, contre 12,3, 14,1 et 48,1 % au MIT. Avec GPT-6.2 Astra, deux sessions de 10 passes privées de wsp branches plafonnent à 13,1 et 15 %, contre 32,2 et 42 % avec l'outil. À 25 passes, l'agent a réécrit 3 070 poids sur plus de 800 millions : un neurone presque inactif est devenu un détecteur de boucle qui pousse à conclure. Le modèle résout désormais près d'un problème sur deux, contre un sur douze auparavant."
+  },
+  {
+   "intertitre": "Un second cas : le français",
+   "texte": "DeepSeek-R1-Distill-Qwen-1.5B répond près de trois fois sur quatre en anglais aux questions générales posées en français. Une retouche de 27 641 poids n'agit que sur le premier mot de la réponse finale, si la question est en français et le raisonnement en anglais. Sur 780 questions inédites, les réponses en français passent de 26,7 à 74,6 %. En mathématiques en français, la précision glisse de 58 à 55,2 %, dans la marge d'incertitude, et les réponses atteignant la limite de longueur passent de 3 à 10 %."
+  },
+  {
+   "intertitre": "Les réserves",
+   "texte": "L'auteur juge ces résultats à confirmer : hormis quatre sessions identiques, chaque réglage n'a tourné qu'une fois, certains outils ont été conçus en connaissant les retouches publiées et la tâche, publique, est peut-être connue des agents. Les retouches à 10 et 50 passes font aussi perdre 4 à 5 points en mode sans réflexion, quand le neurone unique ne coûte rien de mesurable ; il faut donc, selon lui, publier les scores des deux modes. Le code est sur GitHub sous licence MIT et un seul GPU de 80 Go a surtout servi. Les versions modifiées de Qwen (50 passes) et de DeepSeek sont publiées sur Hugging Face, avec scripts et rapports de l'agent."
+  }
+ ],
+ "synthese": "WSP-Harness montre qu'un agent bien outillé peut corriger un petit modèle par des modifications ciblées, lisibles et mesurables. La méthode demande encore confirmation, et l'apprentissage de connaissances nouvelles reste hors d'atteinte pour l'instant, un premier essai n'ayant donné qu'un rappel.",
+ "republication": ""
+}
