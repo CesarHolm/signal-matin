@@ -1,0 +1,41 @@
+{
+ "developpes": [
+  {
+   "id": "a8",
+   "score": 8,
+   "raison": "Décision de la cour d appel britannique : un modèle entraîné sur des photos protégées ne contient pas de copie, donc pas de contrefaçon en soi."
+  },
+  {
+   "id": "a12",
+   "score": 8,
+   "raison": "Étude d Anthropic : des comportements problématiques apparaissent dès le pré-entraînement, et le post-entraînement standard les élimine mal."
+  },
+  {
+   "id": "a1",
+   "score": 7,
+   "raison": "WSP-Harness, harnais open source qui fait corriger un modèle par un agent réécrivant directement ses poids, avec un cadre de mesure strict."
+  },
+  {
+   "id": "a6",
+   "score": 7,
+   "raison": "Lancement de Claude Duet sans liste d attente dans plus de 150 pays, hors EEE, Royaume-Uni et Suisse."
+  }
+ ],
+ "breves": [
+  {
+   "id": "a19",
+   "titre": "Un ingénieur de Google démissionne pour « rythme déraisonnable » de l’IA",
+   "texte": "Après 14 ans chez Google, l’ingénieur Jeff Klingner a démissionné publiquement. Il dénonce la rupture de l’entreprise avec sa position sur les armes IA et un « rythme déraisonnable de développement de l’IA »."
+  },
+  {
+   "id": "a2",
+   "titre": "Meta FAIR reconstruit images, sons et dialogues de films à partir d’IRM",
+   "texte": "Le modèle Brain Perception Decoder, publié par Meta FAIR avec plusieurs instituts français, prédit à partir de 30 secondes d’IRM fonctionnelle des représentations que des générateurs transforment en vidéo, son et texte. Les reconstructions retrouvent le décor et le sujet des scènes, pas l’identité des personnages."
+  },
+  {
+   "id": "a4",
+   "titre": "Mollie : un transformer antifraude bat un LightGBM sur les mêmes paiements",
+   "texte": "Chopper, un transformer de 6,2 millions de paramètres décrit sur arXiv, lit jusqu’à 512 paiements reçus par un marchand. Sur un test d’environ 5 millions de paiements, il améliore de 27,2 % le rappel à 1 % de faux positifs."
+  }
+ ]
+}
