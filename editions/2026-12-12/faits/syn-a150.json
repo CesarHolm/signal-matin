@@ -1,0 +1,28 @@
+{
+ "titre": "L'IA enchaîne les résultats majeurs en mathématiques",
+ "chapo": "Début décembre, Anthropic et OpenAI ont obtenu des résultats sur des problèmes célèbres, publiés souvent sans cérémonie, et l'ampleur du phénomène divise les mathématiciens.",
+ "sections": [
+  {
+   "intertitre": "Un rythme qui désarçonne",
+   "texte": "Selon Quanta Magazine, les découvertes produites par l'IA arrivent si vite que les grandes entreprises les diffusent sans annonce : OpenAI et Anthropic mettent régulièrement à jour, discrètement, des dépôts de code en ligne contenant de nouvelles preuves. Le 2 décembre, Anthropic a trouvé un contre-exemple qui règle le problème du sous-espace invariant. Le 4, OpenAI a exhibé une structure de dimension quatre qui réfute la conjecture de Poincaré lisse en dimension 4. Le 6, deux mathématiciens de l'université de Princeton ont annoncé qu'une personne anonyme leur avait envoyé 4,5 millions de lignes de code Lean démontrant la résolution des singularités dans plusieurs contextes. Max Lieblich, de l'université de Washington, y voit la naissance de « quelque chose de vraiment remarquable »."
+  },
+  {
+   "intertitre": "Le sous-espace invariant",
+   "texte": "Pour Terence Tao, de l'université de Californie à Los Angeles, ce problème a été central dans l'analyse des espaces de dimension infinie au milieu du XXe siècle. Il porte sur les transformations d'un espace (rotation, cisaillement, symétrie), que l'on représente en dimension finie par des matrices. On sait de longue date qu'une matrice laisse toujours invariant un sous-espace, comme une droite ou un plan : selon Tao, « toute grande matrice contient une composante plus simple ». En dimension infinie, la question restait ouverte. Anthropic a trouvé un espace et un opérateur sans aucun sous-espace invariant, hors le point zéro, trivial. Tao juge ce contre-exemple « étonnamment élémentaire » : il ne semble exiger aucun outil avancé, seulement beaucoup de persévérance et d'essais."
+  },
+  {
+   "intertitre": "Poincaré lisse en dimension 4",
+   "texte": "Énoncée en 1904, la conjecture de Poincaré affirme que toute forme de dimension quatre équivalente à une 3-sphère par homotopie l'est aussi par homéomorphie, condition plus exigeante. Stephen Smale l'a démontrée en dimensions 5 et plus en 1961, Michael Freedman pour les 4-sphères en 1981, Grigori Perelman pour les 3-sphères en 2003, premier problème du Millénaire résolu. Restait la version lisse, qui exige que la correspondance entre deux formes soit lisse. OpenAI a montré qu'il existe une forme exotique de dimension quatre, équivalente à une 4-sphère par homotopie, mais impossible à déformer en elle de façon lisse. L'entreprise a aussi obtenu une preuve formelle, vérifiable par ordinateur, du résultat de Freedman de 1981. Kim Morrison, de la Lean Focused Research Organization, y voyait peut-être le résultat le plus difficile à formaliser."
+  },
+  {
+   "intertitre": "Résolution des singularités",
+   "texte": "Une singularité apparaît, au sens large, quand on divise par zéro, comme pour la fonction valeur absolue, dont le graphe forme un V à pointe en zéro. En 1964, Heisuke Hironaka a prouvé qu'on peut voir de telles courbes comme l'ombre de courbes lisses de dimension supérieure, sur les nombres réels et des systèmes voisins. Le cas général était, selon Lieblich, l'un des plus grands problèmes ouverts de la géométrie algébrique. Le 6 décembre, János Kollár et Bhargav Bhatt ont annoncé qu'un anonyme leur avait transmis 4,5 millions de lignes de code Lean prouvant que les singularités peuvent toujours être résolues dans un cadre très général. Après deux jours de compilation, ils ont publié le tout avec des articles rédigés par des modèles de langage. Kollár connaît l'auteur et ne comprend pas son anonymat, mais l'a accepté."
+  },
+  {
+   "intertitre": "Les annonces de Levent Alpöge",
+   "texte": "Le 7 décembre, Levent Alpöge, mathématicien chez Anthropic qui avait obtenu le mois dernier une preuve de l'hypothèse de Riemann, a annoncé avec un collègue anonyme avoir résolu au moins huit problèmes de théorie des nombres, grâce à une nouvelle définition trouvée avec l'aide de Claude. Il a publié 41 énoncés formels de théorèmes, sans leurs preuves, dont la conjecture abc : en 2012, Shinichi Mochizuki avait posté des articles jugés impénétrables, et refusé de céder face aux failles relevées par les experts. Ce rythme inquiète certains mathématiciens et en inspire d'autres, mais il est indiscutable que les mathématiques changent."
+  }
+ ],
+ "synthese": "En quelques jours, des modèles d'IA ont réglé ou annoncé de grands problèmes d'analyse, de topologie, de géométrie algébrique et de théorie des nombres. Certaines preuves restent à publier ou à vérifier, et les mathématiciens se partagent entre inquiétude et enthousiasme.",
+ "republication": ""
+}

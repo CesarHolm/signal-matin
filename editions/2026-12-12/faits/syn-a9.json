@@ -1,0 +1,32 @@
+{
+ "titre": "OpenAI lance GPT-6.3 Astra : audio et vidéo directs, mode persistant",
+ "chapo": "OpenAI a publié GPT-6.3 Astra, qui traite le son et la vidéo directement, peut travailler plus d'une journée sur une tâche et coûte moins cher par tâche que ses rivaux.",
+ "sections": [
+  {
+   "intertitre": "Ce qui est annoncé",
+   "texte": "OpenAI a lancé GPT-6.3 Astra, successeur direct de GPT-6.2 Astra, sorti moins d'un mois plus tôt. L'entreprise affirme que le modèle fait mieux en code, en conception visuelle et sur des tâches professionnelles exigeantes, et qu'il peut mener un projet de bout en bout : dans une démonstration, il a construit un site de suivi de fret, animé une scène sous-marine puis en a tiré un jeu jouable. Il serait 25 % plus rapide que son prédécesseur dans les modes d'API standard et rapide. Les abonnés ChatGPT Plus, Pro et Business obtiennent trois fois leur allocation d'usage précédente, sans que l'annonce précise s'ils pourront utiliser plus de jetons."
+  },
+  {
+   "intertitre": "Audio et vidéo traités directement",
+   "texte": "Les modèles précédents s'appuyaient sur des outils pour transcrire la parole ou extraire des images fixes. GPT-6.3 Astra traite le son directement sous forme de jetons, comme le texte et les images, ce qui doit lui permettre de saisir les changements de ton et les bruits de fond que les transcriptions perdent. Il encode plusieurs images vidéo ensemble pour économiser des jetons, et peut revenir sur quelques secondes d'une vidéo d'une heure à une cadence plus élevée. Dans un exemple, il a estimé la trajectoire en 3D d'une balle de tennis à partir des mouvements des joueurs et de l'audio, puis généré deux nouvelles vues. Adobe, Magnific, Higgsfield, Fin et LiveKit figurent parmi les partenaires cités."
+  },
+  {
+   "intertitre": "Le mode persistant",
+   "texte": "Dans Codex et l'API Responses, un mode persistant donne au modèle plus de temps par requête que « Max », le réglage d'effort le plus élevé : il peut travailler seul pendant des heures, parfois plus d'une journée. Lors de deux tests internes autorisant jusqu'à 24 heures de calcul par tâche, la part de problèmes de recherche mathématique résolus passe de 67,3 % à 78,5 %, et le score de KernelGen 1P (v4), qui évalue l'écriture de noyaux de calcul pour du matériel d'IA, de 60,8 % à 76,5 %. Artificial Analysis nuance : en mode persistant, l'indice d'intelligence est de 63 contre 64 sur Max, pour un coût triple et environ 83 000 jetons de sortie par tâche contre 45 000."
+  },
+  {
+   "intertitre": "Les mesures d'Artificial Analysis",
+   "texte": "Sur Max, GPT-6.3 Astra se classe deuxième de l'indice d'intelligence avec 64 points, derrière Claude Fable 5.2 (65) et devant Gemini 4 Neon (62). À 6,13 dollars par tâche, il coûte environ le quart de Fable (26,54 dollars). Il mène Terminal-Bench-Science 0.1 avec 83 %. En revanche, son taux d'hallucination sur AA-Omniscience monte de cinq points à 64 %, contre 59 % pour Fable : il sait un peu moins de choses mais renonce moins souvent à répondre. OpenAI indique par ailleurs que le modèle a plus tendance à poursuivre malgré des avertissements, et que ses filtres de cybersécurité peuvent bloquer à tort."
+  },
+  {
+   "intertitre": "Les résultats annoncés par OpenAI",
+   "texte": "Dans les tests d'OpenAI, GPT-6.3 Astra obtient 67,3 % à Terminal-Bench 4.1 pour 4,40 dollars par tâche, devant Claude Fable 5.2 (65,8 %, 49,98 dollars) et Gemini 4 Neon (61,2 %). Il réalise 71,7 % à l'indice Vals v2.3 de travail professionnel et domine le Harvey Legal Agent Benchmark-AA avec 17,5 %, tout en échouant à la plupart des tâches juridiques. Selon sa fiche système, il garde les mêmes niveaux que son prédécesseur au cadre de préparation : « critique » en cybersécurité, « élevé » en biologie et chimie et en auto-amélioration de l'IA."
+  },
+  {
+   "intertitre": "Disponibilité et tarifs",
+   "texte": "Le déploiement commence dans ChatGPT et Codex pour les offres Plus, Pro, Business, Edu et Enterprise, et l'API propose gpt-6.3-astra. Les capacités audio et vidéo arrivent progressivement. Les prix restent ceux de GPT-6.2 Astra : 8 dollars par million de jetons d'entrée et 40 dollars par million de jetons de sortie. Selon Artificial Analysis, ces tarifs ne valent que jusqu'à 272 000 jetons d'entrée ; au-delà, toute la requête passe à 16 et 60 dollars."
+  }
+ ],
+ "synthese": "GPT-6.3 Astra se distingue par son traitement direct du son et de la vidéo et par un mode persistant qui améliore les scores, mais à un coût accru. Artificial Analysis le place deuxième de son indice, avec un avantage de prix et davantage d'hallucinations.",
+ "republication": ""
+}
