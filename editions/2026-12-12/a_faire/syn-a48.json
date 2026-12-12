@@ -1,0 +1,64 @@
+{
+ "id": "syn-a48",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a48.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : Public Sénat\nRubrique : France\nDate du flux : 11/12/2026\nAuteur : Simon Barbarit\nTitre d'origine : Présidentielle 2027 : le calendrier judiciaire de Marine Le Pen laisse au Conseil constitutionnel le soin de trancher la question de son inéligibilité\n\nARTICLE :\nDans un amendement au projet de loi de finances, le gouvernement envisage de réduire moins que prévu la surtaxe d’impôt sur les sociétés visant les grandes entreprises. Cela fait partie de ses ajustements pour tenir son objectif de déficit. Il espère retirer 700 millions d’euros de plus.\nPrésidentielle 2027 : le calendrier judiciaire de Marine Le Pen laisse au Conseil constitutionnel le soin de trancher la question de son inéligibilité\nMarine Le Pen va-t-elle se présenter à l’élection présidentielle avec le stigmate d’une condamnation définitive ? L’hypothèse est plus que probable puisque l’examen des pourvois en cassation de Marine Le Pen et ses coprévenus dans l’affaire des assistants parlementaires du Front national « devrait se tenir » le 4 mars 2027, a annoncé jeudi la Cour de cassation. L’emploi du conditionnel fait référence au sort réservé aux questions prioritaires de constitutionnalité (QPC) déposées par la candidate d’extrême droite et que la Cour de cassation examinera le 16 décembre. Si aucune de ces questions n’est considérée « nouvelle ou sérieuse » par les juges, les QPC ne seront pas transmises au Conseil constitutionnel et « dans ce cas, la chambre criminelle pourra examiner les moyens de cassation déposés par les parties » a indiqué la plus haute instance judiciaire.\nQPC « dilatoires » ?\nOn rappelle ici que depuis 2010, tout justiciable peut contester, devant le juge en charge de son litige, la constitutionnalité d’une disposition législative applicable à son affaire, s’il considère qu’elle porte atteinte aux droits et libertés que la Constitution garantit. Le Conseil d’État ou la Cour de cassation examine la QPC. Si elle est jugée recevable, la QPC est transmise au Conseil constitutionnel, qui a trois mois pour se prononcer. Dans ce cas, l’examen du pourvoi de Marine Le Pen serait renvoyé au mois de juin. De l’avis de plusieurs juristes, les QPC déposées par Marine Le Pen sont dilatoires « et n’ont pas vocation à être transmises au Conseil constitutionnel ». Elles avaient surtout pour intérêt pour la candidate de gagner du temps et de pouvoir se présenter au suffrage des Français, présumée innocente, faute de jugement définitif.\nCe ralentissement du calendrier judiciaire était espéré du côté du RN depuis la condamnation de Marine Le Pen en appel, en juillet dernier, pour détournement de fonds publics à une peine complémentaire d’inéligibilité réduite à 45 mois dont 30 avec sursis, soit 15 mois ferme, sans exécution provisoire, lui permettant de se présenter en avril prochain.\nMais, dans une interview au Monde datée du 28 octobre, Didier Guérin, ancien responsable du service de la législation pénale au ministère de la Justice et ancien président de la chambre criminelle de la Cour de cassation de 2014 à 2017, est venu bousculer la stratégie de la favorite des sondages en relançant le débat sur son inéligibilité.\nEn s’appuyant sur la jurisprudence de la Cour de cassation et du Conseil d’État pour faire valoir son point de vue (lire notre article), le haut magistrat affirme que « le pourvoi suspend l’exécution de la décision de la cour d’appel, jusqu’au prononcé de la décision de la Cour de cassation. Ce qui signifie que Marine Le Pen se trouve maintenue dans la situation juridique antérieure : l’inéligibilité de cinq ans avec exécution provisoire, décidée par le tribunal correctionnel, continue à s’exécuter et n’est pas suspendue, elle, par le pourvoi. Marine Le Pen est donc toujours inéligible ». Didier Guérin précise que même si Marine Le Pen obtient gain de cause dans le sens où la Cour de cassation casse l’arrêt de la cour d’appel, « l’inéligibilité décidée en première instance continuera de s’appliquer, et Marine Le Pen ne pourra donc pas, en principe, se présenter à une quelconque élection avant le 31 mars 2030, tant qu’elle n’aura pas de nouveau été jugée en appel ».\n« La controverse Guerin » bientôt tranchée par le Conseil constitutionnel\nAu vu des nouveaux éléments de ce calendrier judiciaire et si, comme c’est le cas le plus probable, la Cour de cassation examine le pourvoi le 4 mars, la décision interviendra « quatre semaines plus tard », soit fin mars ou début avril. « La Cour de cassation laisse donc le soin au Conseil constitutionnel de trancher la question de l’inéligibilité de Marine Le Pen. C’est plutôt habile », note Olivier Cahn, professeur de droit pénal à l’université de Nanterre.\nEn effet, le Conseil constitutionnel publie la liste des candidats au plus tard le quatrième vendredi précédant le premier tour, soit le 26 mars 2027, ou le 19 mars si les dates du scrutin présidentiel (18 avril et 2 mai) sont avancées d’ici là aux 11 et 25 avril. « Qui décide de l’éligibilité d’un candidat à la présidentielle ? C’est le juge de l’élection, en l’occurrence, le Conseil constitutionnel. Lorsqu’il va arrêter les listes en mars, il tranchera par la même occasion la controverse Guérin sur la survivance du jugement de première instance », souligne Alexis Bavitot, avocat au barreau de Lyon, maître de conférences à l’université Jean Moulin Lyon 3, spécialisé dans le droit pénal des affaires.\nMais Marine Le Pen craint que cette incertitude parasite sa campagne et souhaite que la Cour de cassation tranche la question de son inéligibilité avant le mois de mars, quitte à retirer son pourvoi si le doute subsistait. On rappelle ici que la Cour de cassation s’est déjà exprimée sur ce point par la voix de Rémy Heitz, procureur général près la Cour de cassation. Le 9 juillet, sur France Inter, il rappelait que si « le pourvoi en cassation suspend l’exécution de l’arrêt [de la cour d’appel], il ne fait pas, pour autant, revivre la décision de première instance ». « Non, ce n’est pas un raisonnement fondé, je suis très clair là-dessus », avait-il assuré.\n« Le doute doit privilégier l’éligibilité, c’est un principe constitutionnel »\n« Cette prise de position de la part du procureur général laisse le plus large champ à l’éligibilité, mais je conteste cette idée selon laquelle un débat juridique pourrait être tranché par communiqué de presse. Une décision de justice est collégiale et fait l’objet du secret du délibéré », rappelle Mathieu Carpentier, professeur de droit public à l’université Toulouse Capitole, avant d’ajouter que « les cas d’inéligibilité sont d’interprétation stricte. Le doute doit privilégier l’éligibilité, c’est un principe constitutionnel ».\nReste que si Marine Le Pen devait renoncer à son pourvoi ou voir son pourvoi rejeté par la Cour de cassation avant l’élection, la candidate d’extrême droite serait définitivement condamnée et donc devrait purger sa peine de prison d’un an ferme sous bracelet électronique. Il reviendrait alors au juge de l’application des peines (JAP) de statuer sur une demande de suspension de la peine de prison que Marine Le Pen formulerait. Le JAP appliquerait l’article 720-1 du code de procédure pénale qui permet la suspension d’une peine égale ou inférieure à deux ans « pour motif d’ordre médical, familial, professionnel ou social ».\n« Oui, et il y a des délais de convocation devant le juge d’application des peines qui doivent intervenir entre quinze jours et un mois », indique Olivier Cahn. Cela laisse penser que Marine Le Pen aurait intérêt à renoncer à son pourvoi le plus tard possible. Ce renoncement est possible jusqu’à l’arrêt de la Cour de cassation.\nEnfin, peut-on imaginer Marine Le Pen, élue présidente de la République, exerçant son pouvoir sous bracelet électronique ? La question peut sembler saugrenue « mais rien n’est prévu dans la Constitution sur ce point. L’article 67 sur l’inviolabilité du chef de l’État ne prévoit pas ce cas : on pourrait donc considérer qu’il ne fait pas obstacle à la pose d’un bracelet », note Mathieu Carpentier.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

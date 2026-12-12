@@ -1,0 +1,64 @@
+{
+ "id": "syn-a6",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a6.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : ActuIA\nRubrique : IA\nDate du flux : 11/12/2026\nAuteur : Stephane Nachez\nTitre d'origine : La vague de cyberattaques attribuées à l'IA use la défense par son volume\n\nARTICLE :\nFortra a débranché le 30 novembre le serveur de téléchargement de Cobalt Strike, le logiciel avec lequel les testeurs d'intrusion imitent un attaquant. La veille, il avait coupé ses services de protection de la messagerie. Sa page d'état n'a ensuite publié aucune mise à jour pendant sept jours. Le 7 décembre, l'éditeur a annoncé avoir révoqué toutes les clés de licence ; seules les équipes déjà en mission gardent une installation en état de marche, jusqu'à l'expiration de leur licence. Pour toute explication, Fortra invoque un « événement de cybersécurité piloté par l'IA ».\nPendant la même quinzaine, un ministère britannique, une association d'avocats et les agences d'assurance chômage de plusieurs États américains ont fermé des services en ligne. Là où elles sont documentées, ces attaques reprennent des techniques connues, à un débit qui a fait céder ces organisations.\nDes services ferment au Royaume-Uni et aux États-Unis\nLe ministère britannique du Travail et des Pensions (DWP) a mis hors ligne une partie de ses services le 26 novembre. Sa notice sur GOV.UK rapporte que ses experts et le centre national de cybersécurité britannique (NCSC) y ont reconnu une « cyberattaque délibérée rendue possible par des outils d'IA », sans dire lesquels. L'American Bar Association impute l'indisponibilité de son site, depuis le 24 novembre, à « un volume élevé d'activité malveillante alimentée par l'IA », a rapporté The Record.\nAux États-Unis, l'Associated Press compte au moins 17 États dont les portails d'assurance chômage ont été touchés. Le 10 décembre, StateScoop en trouvait sept encore hors ligne, du Kansas au Maryland. Le média écrit que les attaques « semblent » avoir été menées avec des systèmes d'IA. Aucun des États qu'il cite n'en parle. Le Maryland évoque un incident de cybersécurité, le Texas une maintenance d'urgence.\nLe 10 décembre, Axios a réuni les compteurs des éditeurs de sécurité, qui vendent la défense et comptent chez leurs clients. CrowdStrike dit avoir vu les intrusions assistées par l'IA multipliées par près de 100 depuis juillet, et Adam Meyers, qui y dirige les opérations contre les attaquants, en compte environ 600 sur octobre et novembre.\nLes indicateurs du FBI décrivent des techniques anciennes\nDans son alerte du 5 décembre, le FBI décrit des campagnes automatisées par l'IA menées « depuis au moins octobre » contre des organisations du monde entier, administrations comprises. Ses indicateurs recensent des rafales de requêtes vers les API, des identifiants vérifiés en série, un même mot de passe courant essayé sur de nombreux comptes jusqu'à ce que l'un cède, des comptes créés à la chaîne. Snehal Antani, de Horizon3.ai, compare dans Axios ARTEX, l'outil donné en exemple, à des « script kiddies sous stéroïdes », ces amateurs qui lancent les outils des autres. Le groupe VAPOR PANDA exploitait déjà en octobre, avec les agents d'ARTEX, des failles et des fuites anciennes.\nDans les États américains, une source de l'AP décrit des demandes d'allocations au nom de personnes décédées et des changements inhabituels de coordonnées bancaires. Au Texas, quelques heures avant la fermeture du portail, des usagers ont signalé sur Reddit des comptes pris pendant la nuit, rapporte BleepingComputer. L'un d'eux avait reçu un courriel annonçant que son authentification multifacteur passait sur une nouvelle application. Le compte bancaire enregistré dans son dossier avait été remplacé.\nLes correctifs de Microsoft ont plus que quintuplé en un an\nLe 8 décembre, Microsoft a corrigé plus de 1 300 failles. Sur 2026, le total approche 6 500, contre environ 1 140 en 2025, a compté Dark Reading. Octobre et décembre ont chacun dépassé, à eux seuls, le total de toute l'année 2025. En mai, son centre de réponse expliquait que des modèles d'IA avancés faisaient apparaître des problèmes supplémentaires dans du code déjà étudié, surtout dans des catégories de failles bien connues. Les correctifs de sécurité du noyau Linux ont bondi de 500 % en 2026, d'après les chiffres que Greg Kroah-Hartman, responsable de sa branche stable, a publiés avant sa conférence « Linux in the Land of LLMs ».\nLes failles réellement exploitées restent comparativement peu nombreuses, rappelle Satnam Narang, de Tenable, dans Krebs on Security. Il faut donc trier. Adam Kues, de Searchlight Cyber, a trouvé NemesIIS, une faille d'ASP.NET sur les serveurs web IIS de Microsoft, avec l'aide des modèles Daybreak d'OpenAI : une seule requête HTTP, sans authentification, exécute du code sur le serveur. Corrigée le 8 décembre, elle a sa preuve de concept publique le jour même. Rien n'établit que les attaquants qui ont suivi aient utilisé l'IA. Il leur a suffi d'un jour : Huntress a vu l'exploitation commencer le 9, atteindre le soir même 20 à 40 serveurs par quart d'heure, et en comptait plus de 3 000 chez ses clients le lendemain. Le CERT-FR constatait des tentatives dès le 9.\nLa vague se paie surtout en jours de service fermé\nLes organisations qui ont fermé constatent peu de vols de données. Le DWP n'a trouvé aucun indice d'accès aux données ni aux mots de passe de ses usagers, même si des identifiants techniques internes ont été atteints, et Fortra ne voit aucune preuve de compromission des informations de ses clients. Les comptes texans que des usagers disent détournés font exception.\nCouper un service ou révoquer toutes les clés dispense de savoir, dans l'urgence, ce que l'attaquant a pris, et la perte se compte alors en jours. Le DWP a rouvert ses services par étapes, Universal Credit le 2 décembre, l'allocation handicap PIP le 8. La protection de la messagerie de Fortra est restée coupée une dizaine de jours, d'après sa page d'état.\nLa nouveauté arrive par les failles sans numéro CVE\nDans le cas où l'usage de l'IA est le mieux documenté, l'entrée passait vraisemblablement par une faille qu'Apereo avait corrigée le 8 septembre sans lui attribuer de numéro CVE, ce qui la rendait difficile à repérer pour les scanners. CrowdStrike a décrit le 7 décembre trois intrusions menées en octobre contre un logisticien et deux assureurs en passant par Apereo CAS, leur serveur d'authentification unique. Son équipe juge « presque certain » qu'un agent automatisé ou un framework assisté par un modèle de langage les a conduites. Les réponses arrivaient en quelques secondes, les outils étaient écrits puis corrigés après des échecs. Dans le premier cas, un opérateur effaçait l'écran avant chaque changement de phase. Chez l'assureur multinational, l'attaquant est reparti avec environ 9 000 graines TOTP, les secrets dont les applications d'authentification tirent leurs codes à six chiffres.\nRed Hat et IBM disent avoir corrigé avec leur programme Lightwell plus de 1 000 failles inédites dans des paquets Java de production. Aucune n'avait de CVE, si bien qu'aucun scanner classique ne pouvait les signaler. Mike McGrath, vice-président de Red Hat, écrit que des agents peuvent enchaîner trois ou quatre failles de faible gravité, réparties entre plusieurs bibliothèques, pour bâtir une attaque. Snehal Antani attend une évolution nette des frameworks offensifs d'ici six mois.\nLe FBI demande d'abord de réduire ce qui est exposé\nLe FBI recommande de limiter les systèmes et services accessibles depuis internet, et de remplacer les identifiants machine permanents par des jetons de courte durée. En fermant leurs portails en urgence, le DWP et le Texas ont appliqué la première de ces recommandations à cent pour cent, usagers compris. Huntress conseille d'arrêter le service web des serveurs IIS qui n'hébergent rien. La consigne la plus neuve du FBI vise les outils d'IA des organisations elles-mêmes : un système interne qui lit des informations venues de l'extérieur doit être empêché, par construction, de déclencher un paiement ou de modifier des données ou des réglages sans validation humaine.\nParmi les indicateurs du FBI figurent une centaine d'adresses IP et le mot « artex » dans l'en-tête des requêtes. Ils valent tant que les outils signent leur passage. Que cherchera-t-on dans les journaux quand ils ne le feront plus ?\nCitations traduites de l'anglais par ActuIA.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

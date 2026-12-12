@@ -1,0 +1,64 @@
+{
+ "id": "syn-a56",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a56.json",
+ "limite_caracteres": 2500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 2500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : NPR\nRubrique : États-Unis\nDate du flux : 11/12/2026\nAuteur : Juliana Kim\nTitre d'origine : Milwaukee mosque was targeted in shooting by a 19-year-old gunman, authorities say\n\nARTICLE :\nMilwaukee mosque was targeted in shooting by a 19-year-old gunman, authorities say\nA 19-year-old gunman opened fire on Friday at a mosque in Milwaukee, killing one person and wounding another, according to local authorities.\nAt a press conference, Milwaukee Police Chief Jeffrey Norman said law enforcement responded to an active shooter situation at the Milwaukee Islamic Dawah Center around 1:18 pm local time.\nHe added that he believed this attack was targeted.\n\" We believe this was a targeted attack on the Muslim community,\" Norman said. \"We stand with you, and we are heartbroken. This type of hate and violence should not be in this community.\"\nAccording to the police chief, a gunman drove to the center and began to fire his weapon while walking through the parking lot. Norman added that the suspect struck two victims, one of whom died on scene. The other remains hospitalized. The suspect was later shot by an armed bystander who was near the scene.\n\"By his quick and courageous actions, this individual prevented multiple casualties,\" Norman said.\nThe suspect was taken to the hospital where he later died, according to the police chief. He added that authorities recovered multiple rifles, magazines and \"ballistic armor with a swastika on it\" at the scene. Norman added that he was aware of videos circulating on social media depicting a livestream of the shooting. He did not confirm whether the video was filmed by the suspect. The FBI is assisting the investigation.\nAt the press conference, Milwaukee Mayor Cavalier Johnson said there are more questions to be answered. He said it was a dark day for the city.\n\" It was an attack on our entire city, and it saddens me and it pains me that we're having this discussion right now,\" he said.\nThe Islamic Dawah Center has not yet released a statement on the attack, but its Facebook account has been reposting videos confirming that a shooting at the center occurred. According to its website, a prayer service was scheduled for 1 pm. Muslims traditionally gather at mosques for Friday afternoon prayers.\nCorey Saylor, the research and advocacy director at the Council on American-Islamic Relations, said he has been in communication with leaders of Islamic centers in the Milwaukee area since the attack.\n\"What I hear is resolve. What I hear is a community that understands it needs to protect itself,\" Saylor said. \"I hear a community that doesn't accept anyone trying to beat us down or silence us.\n\"We have every right to practice our faith in this country, and we intend to continue doing so,\" he said.\nSaylor has been tracking the increase in threats to the Muslim community for many years. He said this week alone, over a hundred bomb threats were sent to email addresses connected to Islamic centers and schools across the country.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

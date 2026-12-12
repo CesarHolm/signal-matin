@@ -1,0 +1,38 @@
+{
+ "id": "breves",
+ "modele": "haiku",
+ "sortie": "faits/breves.json",
+ "limite_caracteres": null,
+ "systeme": "Tu rédiges des brèves en français pour un journal personnel lu sur téléphone.\n\nPour chaque article fourni (identifiant, source, titre, résumé du flux, éventuellement en anglais) :\n- « titre » : en français, factuel, 90 caractères maximum ;\n- « texte » : 2 à 3 phrases en français, environ 400 caractères, UNIQUEMENT d'après le titre et le résumé fournis, sans aucune information extérieure ; plus court si le résumé est pauvre.\nIgnore un article dont le résumé est vide ou inexploitable.\n\nRéponds uniquement en JSON : {\"breves\": [{\"id\": \"a7\", \"titre\": \"…\", \"texte\": \"…\"}]}",
+ "contenu": "[{\"id\": \"a86\", \"source\": \"South China Morning Post\", \"titre\": \"Chinese leader Xi Jinping to set out stance on economic growth at Miami G20 summit\", \"resume\": \"Chinese President Xi Jinping will head to the United States for the G20 summit next week between December 13 and 16, Beijing has announced. Xi will give a speech setting out China’s position on promoting economic growth and prosperity at the summit, Chinese foreign ministry spokeswoman Mao Ning said on Friday. “China stands ready to work with all parties to meet challenges together, jointly shape global governance and development and help the Miami summit achieve positive outcomes,” she...\"}, {\"id\": \"a68\", \"source\": \"Politico Europe\", \"titre\": \"Ukrainian general among 4 dead in central Kyiv car blast\", \"resume\": \"Authorities are treating the blast as a terrorist attack.\"}]",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "breves": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string"
+      },
+      "titre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "id",
+      "titre",
+      "texte"
+     ]
+    }
+   }
+  },
+  "required": [
+   "breves"
+  ]
+ }
+}

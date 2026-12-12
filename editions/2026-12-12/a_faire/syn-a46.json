@@ -1,0 +1,64 @@
+{
+ "id": "syn-a46",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a46.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : Public Sénat\nRubrique : France\nDate du flux : 11/12/2026\nAuteur : Romain David\nTitre d'origine : David Lisnard veut étendre la déchéance de nationalité à certains actes de délinquance : « Une rupture conceptuelle majeure », alerte le juriste Nicolas Hervieu\n\nARTICLE :\nDans un amendement au projet de loi de finances, le gouvernement envisage de réduire moins que prévu la surtaxe d’impôt sur les sociétés visant les grandes entreprises. Cela fait partie de ses ajustements pour tenir son objectif de déficit. Il espère retirer 700 millions d’euros de plus.\nDavid Lisnard veut étendre la déchéance de nationalité à certains actes de délinquance : « Une rupture conceptuelle majeure », alerte le juriste Nicolas Hervieu\nDavid Lisnard entend élargir les modalités de déchéance de la nationalité française. Invité jeudi 10 décembre de L’Heure de vérité sur France 2, le candidat à la présidentielle a indiqué vouloir retirer leur nationalité française aux binationaux récemment naturalisés qui commettent « des actes délictuels graves et répétés ». Une manière pour David Lisnard de se démarquer de Marine Le Pen, en assumant vouloir aller plus loin que la candidate du Rassemblement national sur certains sujets, comme l’immigration. Il a estimé que la députée du RN avait fait « une erreur » en retirant cette proposition de son programme.\nEn vérité, la mesure n’était pas exactement la même : en 2012 et 2017 Marine Le Pen défendait une interdiction pure et simple de la binationalité, sauf exception dans le cadre d’accords bilatéraux. Elle a expliqué en novembre dernier sur LCP y avoir finalement renoncé, car cela « nourrissait à l’égard des binationaux une forme de suspicion. »\n« C’est un processus, la nationalité »\n« Je ne suis pas extrémiste, c’est du bon sens de terrain », a justifié David Lisnard, qui envisage plutôt la déchéance de nationalité comme une forme de peine complémentaire pour « les binationaux récents », coupables de certaines infractions pénales. « Un multirécidiviste qui agresse dans la rue, c’est délictuel, pas criminel, il n’a rien à faire en France », a-t-il détaillé face au journaliste Benjamin Duhamel, qui lui faisait remarquer que « crime et délit ne sont pas la même chose ».\n« Déchoir la nationalité pour des délits commis, c’est totalement inconstitutionnel », a estimé le journalise, avant de résumer : « Au fond, vous inventez une nationalité avec une période d’essai ». « Pourquoi pas ! C’est un processus, la nationalité. Je pense que cela créerait bien plus de respect de nos règles et de notre pays », lui a répondu David Lisnard.\nCe que dit la loi\nCitant à plusieurs reprises « l’article 45 du Code civil », le candidat s’emmêle les pinceaux : cet article n’existe pas. Il s’agit en fait de l’article 25, qui définit les modalités de la perte de nationalité.\nEn l’état, seule une personne disposant déjà d’une nationalité étrangère peut se voir privée de sa nationalité française, car la loi interdit de rendre quelqu’un apatride. Sont visées par cette procédure les personnes définitivement condamnées « pour un acte qualifié de crime ou délit constituant une atteinte aux intérêts fondamentaux de la Nation ou pour un crime ou un délit constituant un acte de terrorisme », indique la loi. Les atteintes à certaines libertés fondamentales, dans le cadre de l’exercice d’une fonction publique, mais aussi les faits de trahison et d’espionnage sont également concernés.\nEnfin, notons que la déchéance ne peut être prononcée que pour des faits commis avant l’acquisition de la nationalité, ou dans un délai de dix ans après l’acquisition, porté à 15 ans pour les atteintes aux intérêts fondamentaux de la Nation et les actes de terrorisme. C’est la raison pour laquelle la déchéance ne peut pas s’appliquer à une personne française dès la naissance.\nNotons qu’après les attentats du 13 novembre 2015, François Hollande a proposé d’étendre ce dispositif aux binationaux nés français, et non plus aux seules personnes naturalisées, avant de renoncer à cette idée qui a fortement divisé la gauche.\n« Une contamination du principe de nationalité par le droit des étrangers »\n« En réalité, notre Code civil se concentre sur la finalité des actes commis, plutôt que sur leur nature juridique, crime ou délit », analyse Nicolas Hervieu, juriste en droit public et professeur affilié à l’Ecole de droit de Sciences-Po. « La déchéance de nationalité concerne des actes qui remettent en cause le lien de solidarité et de confiance qu’implique la nationalité et qui, par conséquent, marquent une rupture d’appartenance à la France. La plupart des infractions concernées relèvent d’ailleurs d’un régime spécifique de par leur gravité, comme le terrorisme ou l’espionnage ».\nOr, David Lisnard propose d’élargir la déchéance à certaines infractions de droit commun. Le Cannois évoque notamment l’exemple d’un individu condamné « pour plusieurs rixes au couteau ». Il acquiesce lorsque Benjamin Duhamel cite le cas « d’un Franco-Tunisien qui serait condamné pour un vol à l’arraché, un casse ». Pour Nicolas Hervieu, cette extension procède « d’une rupture conceptuelle majeure », puisqu’elle contredit l’idée selon laquelle la nationalité est une reconnaissance définitive, accordée de façon pérenne, que vous soyez bon ou mauvais citoyen, exception faite des actes qui s’attaquent à l’idée même de communauté nationale.\n« C’est une contamination du principe de nationalité par le droit des étrangers, en calquant des règles applicables aux titres de séjour. Un titre de séjour est fragile, une condamnation judiciaire peut conduire le préfet au refus de son renouvellement. David Lisnard propose d’instituer une catégorie de Français qui serait soumise au même type de mesures coercitives », développe le juriste.\nUne mesure disproportionnée ?\nSe pose dès lors la question de la constitutionnalité d’un tel dispositif. La mise en place d’une différence de traitement en fonction des citoyens, avec une catégorie qui serait soumise à une sorte de période probatoire, pourrait constituer une forme de rupture d’égalité devant la loi aux yeux du Conseil constitutionnel. Notons toutefois que le régime actuellement en vigueur opère déjà une telle distinction, puisqu’il prévoit une période de 10 à 15 ans au cours de laquelle les binationaux peuvent se voir punis d’une déchéance de nationalité, ce qui n’est pas possible avec une personne française de naissance.\nEn 2015, le Conseil constitutionnel a été amené à se prononcer sur la déchéance de nationalité d’un jihadiste franco-marocain, naturalisé en 2003, et qui s’est vu retirer la nationalité française en 2014. Dans leur décision du 23 janvier 2015, les Sages de la rue Cambon ont estimé « conformes à la Constitution » les dispositions du Code civil, considérant qu’il n’y avait pas « d’atteinte disproportionnée à l’égalité entre les personnes ayant acquis la nationalité française et celles auxquelles la nationalité française a été attribuée à leur naissance ». Ils relèvent notamment que le délai de 15 ans durant lequel la destitution est possible ne concerne que des faits « d’une gravité toute particulière ».\n« Si l’extrême gravité d’un acte terroriste est évidente, le Conseil mettra-t-il sur le même plan d’autres types d’infractions, comme un vol de voiture ou un trafic de stup’ ? », interroge Nicolas Hervieu. « S’il n’est pas totalement exclu que ce que propose David Lisnard puisse être validé par les Sages, il y aura certainement une limite constitutionnelle du côté de la proportionnalité de sa mesure. »\nDroit européen\nL’Union européenne pourrait aussi avoir son mot à dire. En matière de nationalité, le corpus juridique de l’Union et de la Cour européen des Droits de l’Homme (CEDH) « est assez souple », puisqu’il s’agit d’un domaine relevant de la souveraineté des Etats membres, note Nicolas Hervieu. « Mais à partir du moment où vous prenez la nationalité d’un Etat membre, vous devenez également citoyen européen. Si l’UE ne se mêle pas des conditions d’octroi fixées par les pays, considérant qu’il s’agit d’une compétence nationale, elle devient plus regardante lorsqu’il s’agit d’une déchéance, puisque la perte de la citoyenneté européenne rentre dans le champ d’application du droit de l’UE », pointe ce spécialiste du contentieux public et européen.\nDès lors, les instances européennes pourraient juger opportun d’exercer un contrôle de proportionnalité sur le mécanisme français. Rappelons que la Commission européenne a la possibilité de poursuivre un Etat membre devant la Cour de justice de l’Union (CJUE), avec, à la clef, de possibles sanctions financières.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

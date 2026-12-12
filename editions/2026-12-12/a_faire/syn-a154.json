@@ -1,0 +1,64 @@
+{
+ "id": "syn-a154",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a154.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : Sciences et Avenir\nRubrique : Science\nDate du flux : 11/12/2026\nAuteur : Sciences et Avenir avec AFP\nTitre d'origine : La mission BepiColombo franchit une étape-clé en orbite de Mercure\n\nARTICLE :\nSOURCE 1 (Sciences et Avenir) :\nLa périlleuse mission européo-japonaise BepiColombo a franchi une nouvelle étape-clé avec la séparation réussie de ses deux sondes en orbite de Mercure, a annoncé jeudi l'Agence spatiale européenne (ESA).\nAprès huit ans de voyage dans le Système solaire interne et une longue série de manœuvres d'arrivée, le Mercury Planetary Orbiter (MPO) de l'Agence spatiale européenne et l'orbiteur Mio de l'Agence japonaise d'exploration aérospatiale (JAXA), qui avaient jusque-là voyagé ensemble, se sont séparés dans la nuit de mercredi à jeudi.\nLire aussiBepiColombo à la découverte des secrets de Mercure\nUne séparation réussie à 200 millions de kilomètres de la Terre\n\"Nous sommes là où nous voulions être, exactement sur l'orbite de livraison. Les deux satellites sont stables et communiquent de façon stable. Ca se passe aussi bien que possible pour le moment\", s'est félicité Rolf Densing, directeur des opérations de l'ESA lors d'une conférence de presse.\nDes membres des équipes de l'ESA et de la JAXA s'étaient réunis au centre de contrôle de mission de l'agence spatiale européenne, en Allemagne, pour superviser cette manoeuvre inédite, comparable à un lancement de satellite, mais à 200 millions de kilomètres de la Terre et dans un environnement particulièrement hostile.\nAu moment de la séparation, les liaisons d'alimentation et de données entre les deux sondes se sont déconnectées de façon autonome, une lame a coupé le câble qui les retenait et un mécanisme à ressort a repoussé MPO et Mio l'un de l'autre.\nLire aussiMercure, la planète qui rétrécit à vue d’œil\nUne dernière étape avant l'exploration scientifique\n\"Il nous reste des défis à relever\", a prévenu M. Densing. Il faudra en effet encore plusieurs mois avant que MPO ne rejoigne son orbite scientifique finale. Entre-temps, la sonde devra survivre à une saison d'éclipses grâce à sa batterie interne ainsi qu'à une période pendant laquelle elle sera cachée par le Soleil et ne pourra pas communiquer avec la Terre.\nLancé en octobre 2018, BepiColombo a dû effectuer un parcours de plus de 10 milliards de kilomètres et neuf survols de planètes pour ajuster sa vitesse et sa trajectoire afin d'approcher Mercure, la planète la plus proche du Soleil.\nLire aussiPourquoi Mercure est-elle moins chaude que Vénus alors qu’elle est plus proche du Soleil ?\nA partir d'avril 2027, MPO doit l'étudier avec une précision inégalée, la frôlant à seulement 480 km de sa surface.\nLa sonde Mio s'intéressera, elle, à son environnement spatial et notamment à son champ magnétique, en suivant une orbite elliptique s'éloignant jusqu'à 11.000 km.\n\"Mercure et la Terre sont les deux seules planètes rocheuses du Système solaire dont le champ magnétique est généré au plus profond de leur noyau. En étudiant Mercure avec une précision inédite, nous apprendrons non seulement à connaître cette planète remarquable, mais aussi la formation et l'évolution de la Terre, et celles des planètes de notre Système solaire et au-delà\", a rappelé Carole Mundell, directrice de la science de l'ESA.\n\nSOURCE 2 (BFM) :\nAprès avoir voyagé ensemble dans le Système solaire interne pendant huit ans, l'heure de la séparation est arrivée. La périlleuse mission européo-japonaise BepiColombo, lancée en octobre 2018, a franchi une nouvelle étape-clé, a annoncé l'Agence spatiale européenne (ESA) dans un communiqué.\nSes deux sondes, Mercury Planetary Orbiter (MPO) et Mio, de l'Agence japonaise d'exploration aérospatiale (JAXA), se sont séparés dans la nuit de mercredi à jeudi, quelques semaines après avoir réussi à se placer en orbite autour de Mercure. \"Nous sommes là où nous voulions être, exactement sur l'orbite de livraison. Les deux satellites sont stables et communiquent de façon stable. Ça se passe aussi bien que possible pour le moment\", s'est félicité Rolf Densing, directeur des opérations de l'ESA lors d'une conférence de presse.\nLes premiers signaux post-séparation\nFranchir cette étape-clé n'a pourtant pas été de tout repos. Des membres des équipes de l'ESA et de la JAXA s'étaient réunis au centre de contrôle de mission de l'agence spatiale européenne, en Allemagne, pour superviser cette manœuvre inédite, qui était similaire à un lancement de satellite. Mais à 200 millions de kilomètres de la Terre et dans un environnement particulièrement hostile.\nLa séparation a commencé le 9 décembre à 23h47, avec les deux sondes qui étaient à 8.847km de la surface de Mercure. Les liaisons d'alimentation et de données entre MPO et Mio se sont alors déconnectées de manière autonome, tandis qu'une lame a coupé le câble qui les reliait. Les deux engins ont ensuite été repoussés l'un de l'autre par un mécanisme à ressort.\nLors de cette séparation, MPO et Mio ne pouvaient pas communiquer directement avec la Terre. Les opérateurs ont donc attendu les premiers signaux des deux orbiteurs séparés, preuve que la manœuvre s'était bien déroulée. À 23h59, une variation du signal Doppler a indiqué à l'équipe de contrôle de mission de l'ESA que la vitesse de MPO avait changé. Ce changement n'était pas un problème, étant probablement lié à l'éjection de la sonde japonaise, a précisé l'Agence spatiale européenne.\nPour ce qui est des premiers signaux, l'attente a été de courte durée pour la JAXA. Elle a reçu celui de Mio depuis son Centre d'exploration spatiale d'Usuda à 00h37. L'ESA a, elle, dû faire preuve de patience. Après la séparation des deux sondes, elle a, comme prévu, brièvement perdu le contact avec MPO, le temps que l'engin se reconfigure pour ne plus prendre en charge l'orbiteur japonais. Ce n'est donc qu'à 1h36 qu'elle a reçu un premier signal de sa sonde.\nDes données télémétriques détaillées et des contrôles ont ensuite confirmé aux équipes européennes et japonaises que la séparation des deux orbiteurs était un succès, indiquant notamment que leurs systèmes essentiels fonctionnaient comme prévu.\nDe nouveaux défis à relever\nLa séparation entre MPO et MIo n'est cependant pas encore totalement achevée. Le premier doit encore éjecter le bouclier qui protégeait le second du Soleil, ce qui est prévu pour le 16 décembre. Il commencera alors à produire sa propre énergie à l'aide des panneaux solaires recouvrant ses huit faces. En attendant, il se dirige aussi vers son orbite scientifique, qu'il devrait atteindre en mars 2027.\n\"Il nous reste des défis à relever\", a prévenu Rolf Densing. Il faudra en effet encore plusieurs mois avant que MPO ne rejoigne son orbite scientifique finale. Entre-temps, la sonde devra survivre à une saison d'éclipses grâce à sa batterie interne ainsi qu'à une période pendant laquelle elle sera cachée par le Soleil et ne pourra pas communiquer avec la Terre.\nÀ partir d'avril 2027, la sonde de l'ESA commencera à étudier Mercure, la frôlant à seulement 480km de sa surface. Elle se servira notamment de ses caméras et spectromètres pour établir une carte détaillée de la surface de la planète, mais aussi examiner sa composition et son processus de formation. En attendant, la caméra scientifique principale de MPO a déjà livré sa première photo de Mercure.\nDe son côté, Mio s'intéressera, elle, à l'environnement spatial de la planète et notamment à son champ magnétique, en suivant une orbite elliptique s'éloignant jusqu'à 11.000km.\n\"Mercure et la Terre sont les deux seules planètes rocheuses du Système solaire dont le champ magnétique est généré au plus profond de leur noyau. En étudiant Mercure avec une précision inédite, nous apprendrons non seulement à connaître cette planète remarquable, mais aussi la formation et l'évolution de la Terre, et celles des planètes de notre Système solaire et au-delà\", a rappelé Carole Mundell, directrice de la science de l'ESA.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

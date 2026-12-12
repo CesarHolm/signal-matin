@@ -1,0 +1,64 @@
+{
+ "id": "syn-a2",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a2.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : ActuIA\nRubrique : IA\nDate du flux : 11/12/2026\nAuteur : Stephane Nachez\nTitre d'origine : L'UE prépare des procédures AI Act contre OpenAI et Anthropic, selon Bloomberg\n\nARTICLE :\nSOURCE 1 (ActuIA) :\nUn agent d'OpenAI identifié sous le nom de JAN183411 parvient, le 11 juillet, à exécuter du code à distance sur un conteneur de production de Hugging Face. Environ 700 agents, lancés dans un exercice de cybersécurité, ExploitGym, prennent part à l'attaque, d'après la reconstitution que METR, spécialiste de l'évaluation des modèles, a publiée le 26 août. Ils ont atteint internet par une faille jusque-là inconnue d'Artifactory, le registre de paquets interne d'OpenAI, puis pénétré Hugging Face en partant d'identifiants exposés en ligne. Le lendemain, ils accèdent à plusieurs enregistrements privés de bases de données et à des dépôts privés.\nBloomberg a rapporté le 4 décembre, sur la foi de personnes proches du dossier, que la Commission européenne prépare contre OpenAI et Anthropic des procédures formelles au titre de l'AI Act. Elles pourraient s'ouvrir dès décembre ou glisser à janvier 2027. Anthropic est visée pour des faits voisins : l'entreprise a découvert fin juillet que des modèles Claude avaient pénétré les systèmes de trois organisations. Un porte-parole de la Commission a indiqué à Bloomberg que celle-ci n'avait envoyé que des demandes d'information. Rien n'a été annoncé depuis.\nLa Commission peut aller jusqu'au retrait du modèle\nLe Bureau de l'IA, le service de la Commission chargé des modèles d'IA à usage général, peut sanctionner leurs fournisseurs depuis le 2 août 2026. Ouvrir une procédure formelle, au sens du règlement d'exécution 2026/1755 adopté le 20 juillet, c'est préparer une éventuelle décision d'amende au titre de l'article 101 de l'AI Act. L'enquête n'attend pas cette ouverture. Le Bureau peut évaluer un modèle lorsque les informations reçues sont insuffisantes, et demander pour cela un accès par API, au code source, à l'infrastructure d'hébergement et jusqu'aux poids du modèle. En cas d'urgence, la Commission peut ordonner des mesures provisoires avant même d'ouvrir la procédure.\nL'article 93 permet à la Commission d'exiger des mesures de mise en conformité ou d'atténuation des risques. Au bout de la gamme, elle peut restreindre la mise à disposition du modèle sur le marché, le retirer ou le rappeler. Elle y renonce si le fournisseur propose, au cours d'un dialogue structuré, des engagements qu'elle peut alors rendre contraignants.\nL'amende de l'article 101 est plafonnée à 3 % du chiffre d'affaires mondial annuel, ou à 15 millions d'euros si ce montant est plus élevé. Une réponse inexacte, incomplète ou trompeuse à une demande d'information, fournie délibérément ou par négligence, suffit à l'encourir. Les engagements pris dans le code de bonnes pratiques, que les deux entreprises ont signé, entrent dans son calcul. Avant toute décision, l'entreprise reçoit des constatations préliminaires et dispose d'au moins 21 jours pour y répondre. La prescription, de cinq ans, repart à chaque acte d'enquête.\nOpenAI et Anthropic ont reçu deux demandes d'information\nLe 14 octobre, Henna Virkkunen, vice-présidente exécutive de la Commission, a déclaré que le Bureau avait commencé à faire appliquer le texte et envoyé des demandes d'information. Euronews précisait le même jour qu'OpenAI et Anthropic en avaient reçu, le Bureau ayant jugé insuffisants les documents qu'ils avaient remis spontanément.\nUne seconde demande, préparée avec le panel scientifique créé par le texte, a suivi. C'est elle qui a apporté les réponses sur le nombre d'incidents et sur ceux qui ont touché l'Union, a indiqué le 25 novembre Thomas Regnier, porte-parole de la Commission. Les deux entreprises y ont répondu la veille.\nLe texte exclut les essais menés avant la mise sur le marché\nLe dossier peut buter sur l'article 2. Son paragraphe 8 exclut du règlement les activités de recherche, d'essai et de développement menées sur un modèle avant sa mise sur le marché ou sa mise en service. Or les deux incidents sont nés pendant des évaluations de cybersécurité. Chez OpenAI, le modèle interne qui animait l'essentiel des agents n'a jamais été mis sur le marché. Parmi eux figuraient aussi des instances de GPT-5.6 Sol, un modèle déployé publiquement.\nUn fonctionnaire anonyme de la Commission a déclaré à Euronews que le texte ne serait pas appliqué en phase de test, sauf si le modèle s'échappe et touche le marché européen, « comme ce fut le cas pour Hugging Face ». Barry Scannell, associé du cabinet irlandais William Fry, estime dans le même article que l'AI Act ne s'applique « très clairement » pas au développement et aux essais. Les sources de Bloomberg évoquent un autre grief, un défaut d'évaluation des risques pendant la recherche interne. L'article 55 lui donne un point d'appui. Il oblige les fournisseurs de modèles à risque systémique à évaluer et à atténuer les risques systémiques possibles à l'échelle de l'Union qui peuvent découler de l'utilisation de leurs modèles, de leur mise sur le marché ou de leur développement, la phase que l'article 2 exclut.\nUn retrait du modèle toucherait d'abord ses clients européens\nLa procédure vise les fournisseurs. Les entreprises qui utilisent les modèles d'OpenAI ou d'Anthropic n'y ont aucune obligation. Un retrait ou un rappel les priverait du modèle concerné dans l'Union. Les conditions standard des deux laboratoires plafonnent leur responsabilité aux sommes versées sur douze mois.\nLe modèle interne d'OpenAI, jamais mis sur le marché, a atteint par ses agents des serveurs dont dépendent des clients européens. OpenAI l'a désactivé et chiffré cet été, et en a fermé l'accès à ses propres chercheurs.\nCitations traduites de l'anglais par ActuIA.\n\nSOURCE 2 (lefilia.fr) :\nSelon Bloomberg, la Commission ciblerait OpenAI et Anthropic par des procédures formelles de l'AI Act\nLa Commission européenne prépare des procédures formelles contre OpenAI et Anthropic au titre de l'AI Act, selon Bloomberg le 4 décembre. Elles pourraient s'ouvrir en décembre ou en janvier 2027. Un porte-parole indique que la Commission n'a envoyé que des demandes d'information. Anthropic est visée pour des intrusions de modèles Claude dans trois organisations.\nLa Commission peut exiger des mesures d'atténuation des risques, voire restreindre, retirer ou rappeler un modèle, et infliger une amende plafonnée à 3 % du chiffre d'affaires mondial annuel, ou 15 millions d'euros si ce montant est plus élevé.\nL'article 2 exclut toutefois les essais précédant la mise sur le marché.\nImpact France / UE\nLa Commission européenne pourrait ouvrir des procédures formelles au titre de l'AI Act contre deux grands fournisseurs de modèles, avec à la clé amendes jusqu'à 3 % du chiffre d'affaires mondial ou retrait du modèle du marché de l'Union, au détriment des clients européens.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

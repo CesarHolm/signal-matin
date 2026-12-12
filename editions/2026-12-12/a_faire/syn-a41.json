@@ -1,0 +1,64 @@
+{
+ "id": "syn-a41",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a41.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : franceinfo\nRubrique : France\nDate du flux : 11/12/2026\nTitre d'origine : \"Nous l'emporterons\" : Emmanuel Macron annonce de nouveaux moyens pour lutter contre le narcotrafic aux Antilles\n\nARTICLE :\n\"L'accélération des trafics, de la criminalité organisée, en particulier dans la région ces trois ou quatre dernières années, nous impose de frapper beaucoup plus vite et beaucoup plus fort. Et nous gagnerons parce qu'il n'y a pas d'autre choix\", a-t-il lancé lors d'un discours au Fort Saint-Louis, qui abrite une base de la Marine nationale à Fort-de-France.\nParmi les mesures annoncées, l'installation d'une brigade nautique de la police aux frontières dans le grand port de Martinique et le déploiement de radars de détection au sud de la Guadeloupe.\n\"Nous renforcerons les opérations 100 % contrôle au sein de tous les aéroports\" et les grands ports français seront dotés de \"nouveaux scanners de grande capacité, en particulier pour les zones de fret\", a encore dit le chef de l'État.\nJeudi, il a annoncé la saisie de sept tonnes de cocaïne dans l'océan Atlantique par la Marine nationale, la plus importante opération de l'année. \"Un coup majeur aux narcotrafiquants\", s'est-il félicité, avant d'échanger au Fort Saint-Louis avec le commandant de l'opération et de découvrir des ballots sous scellés.\nLe trafic de drogue alimente une circulation massive d'armes, accompagnée d'un taux de 11,5 homicides pour 100.000 habitants en 2025, soit huit fois plus qu'au niveau national.\n\"Pas à la hauteur\"\n\"Sur l'année 2025, nous avons connu 40 homicides en Martinique, 52 en Guadeloupe, 43 en Guyane. Une tendance qui ne s'est pas encore infléchie en 2026\", a déploré Emmanuel Macron.\nLe président, qui poursuivra ensuite sa tournée-bilan en Guadeloupe samedi et Saint-Martin dimanche, a reconnu que les résultats dans ces territoires n'étaient \"pas à la hauteur\" face à la multitude de crises qui les frappent.\n\"C'est un moment qui est très difficile pour nos Antilles, la vie quotidienne est très dure à cause de l'insécurité, de la vie chère, du sujet des sargasses (algues toxiques) qui est encore là (...) Mais (il ne faut) rien lâcher\", a-t-il martelé à son arrivée à Fort-de-France.\nLe candidat à la présidentielle Jean-Luc Mélenchon est aussi attendu en fin de journée en Martinique. Si jamais leurs chemins devaient se croiser, ce qui n'est pas prévu, Emmanuel Macron a souligné avoir \"toujours salué\" l'Insoumis.\nLe chef de l'État, qui n'est plus retourné dans ces collectivités françaises des Caraïbes depuis huit ans, a évoqué dans le journal France-Antilles les riverains \"exaspérés, à juste titre\", par les \"échouements massifs\" de sargasses, des algues aux émanations toxiques.\nIl va lancer le plan Sargasses III, annoncé cette semaine par le gouvernement avec des moyens doublés pour la période 2027-2030, à 107 millions d'euros.\nIl a aussi admis que l'État devait \"faire davantage\" pour l'alimentation en eau, jugeant \"inacceptable\" d'assister à la multiplication des \"tours d'eau\" pour pallier les pénuries.\nMais le président défend aussi son action : la baisse du chômage en dix ans aux Antilles, la reconnaissance de la responsabilité de l'État dans la pollution au chlordécone, un pesticide, les premiers plans contre le narcotrafic, \"inédits par leur ampleur\".\n\"Vote aux extrêmes\"\nEn Guadeloupe, les parlementaires et les présidents du département et de la région lui ont demandé des \"décisions fortes\", dont une \"campagne d'ampleur de saisie des armes illégales\" avec des \"moyens accrus\".\nIls réclament aussi \"un emprunt d'un milliard d'euros pour l'eau potable, garanti par l'État, sur 50 ans, avec un différé de remboursement\".\nQuel accueil Emmanuel Macron recevra-t-il sur place ? \"On verra\", temporise un proche du président. \"On sait que les deux îles votent pour les extrêmes\".\nLa visite début décembre en Guadeloupe du président du Rassemblement national, Jordan Bardella, a été perturbée par des opposants.\nParallèlement, la candidate du parti d'extrême droite, Marine Le Pen, se rend ce week-end à La Réunion et Mayotte.\nEn 2022, Jean-Luc Mélenchon était arrivé largement en tête au premier tour de la présidentielle en Guadeloupe et Martinique, avec plus de 50 % des voix, mais son absence au second tour avait ouvert la voie au triomphe de Marine Le Pen, avec plus de 60 %, dans un vote très largement anti-Macron.\nLe dernier journal\nSur le même sujet\n- Direct PHOTOS. En visite en Martinique, Brigitte Macron s'engage contre le harcèlement scolaire et appelle à ne pas rater le virage de l'IAEn déplacement en Martinique avec le président de la République, Brigitte Macron s’est rendue au collège Vincent Placoly à Schoelcher pour échanger avec des élèves et le personnel scolaire engagés dans la lutte contre le harcèlement scolaire. Ancienne enseignante et investie dans cette cause, l’épouse du chef de l’État a abordé les nouveaux défis liés aux réseaux sociaux, à l’intelligence artificielle et aux addictions chez les jeunes.\n- Direct VIDEO. Radars, gendarmerie, contrôles à 100% : ce qu'il faut retenir des annonces d'Emmanuel Macron contre le narcotrafic aux AntillesEmmanuel Macron a annoncé vendredi 11 décembre en Martinique un nouveau renforcement des moyens de lutte contre le narcotrafic aux Antilles d'ici la fin de sa présidence, assurant ne pas se \"satisfaire\" des avancées déjà obtenues.\n- Direct Emmanuel Macron reconnaît un bilan \"pas à la hauteur\" et promet des annonces à son arrivée aux AntillesEmmanuel Macron a promis des \"annonces concrètes\" à son arrivée vendredi en Martinique, première étape d'une tournée-bilan aux Antilles où ses résultats, a-t-il reconnu, ne sont \"pas à la hauteur\" face à la multitude de crises non réglées en dix ans.\n- Direct Chute de 38 points, duel perdu face au RN… Retour sur la spectaculaire rupture politique entre Macron et les électeurs de MartiniqueLe vendredi 11 décembre, à quelques mois de la fin de son mandat et de la prochaine élection présidentielle, Emmanuel Macron est attendu en Martinique pour un dernier déplacement officiel. L'occasion de revenir sur les résultats du chef de l'État lors des deux derniers scrutins. Entre 2017 et 2022, son score a nettement diminué sur le territoire, au premier comme au second tour.\n- Direct Antilles : Macron reconnaît que les résultats ne sont \"pas à la hauteur\"Emmanuel Macron a reconnu que les résultats de ses deux mandats n'étaient \"pas à la hauteur\" aux Antilles, notamment face aux crises de l'eau et des sargasses, tout en défendant son bilan, dans un entretien publié ce vendredi par France-Antilles juste avant son arrivée en Martinique.\nDerniers articles\n- Direct Crise de l'eau : les premières réparations du plan anti-fuites à Sainte-AnneUne dizaine de jours après le début des travaux à Sainte-Anne, 168 fuites ont été recensées dans la commune. Première étape du plan anti-fuites du Conseil départemental, ces interventions doivent progressivement s'étendre à d'autres communes de Guadeloupe, où quelque 2 500 fuites sont déjà répertoriées.\n- Direct 20 ans de Blague & Hale : les coulisses d'un concert événementCréé en 2006 par une bande de copains, le groupe Blague & Hale a soufflé sa 20e bougie cette année en grandes pompes en organisant un grand concert. Alix Desse les a suivis pendant plusieurs mois avant le jour J puis dans les coulisses.\n- Direct Le grand marché et la parade de Noël c'est ce soir à Papeete !Après les illuminations, place à la parade et au marché de Noël à Papeete. Rencontre avec le père noël, session shopping, défilés des chars, activités familiales… Les festivités débutent ce vendredi à partir de 17 heures !\n- Direct VIDEO. Radars, gendarmerie, contrôles à 100% : ce qu'il faut retenir des annonces d'Emmanuel Macron contre le narcotrafic aux AntillesEmmanuel Macron a annoncé vendredi 11 décembre en Martinique un nouveau renforcement des moyens de lutte contre le narcotrafic aux Antilles d'ici la fin de sa présidence, assurant ne pas se \"satisfaire\" des avancées déjà obtenues.\n- Direct Fêtes de fin d’année : les Calédoniens arbitrent pour préserver leur budgetEntre hausse des prix et pouvoir d’achat sous pression, les préparatifs des fêtes de fin d’année se font avec davantage de prudence. En Nouvelle-Calédonie, les consommateurs surveillent les étiquettes, comparent les prix et font des choix. Si les dépenses sont revues à la baisse pour certains, pas question pour autant de renoncer aux plaisirs de Noël. Le maître-mot cette année : se faire plaisir, mais sans faire exploser le budget.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}
