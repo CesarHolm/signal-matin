@@ -1,0 +1,60 @@
+{
+ "id": "tri-recherche",
+ "modele": "haiku",
+ "sortie": "faits/tri-recherche.json",
+ "limite_caracteres": null,
+ "systeme": "Tu es le secrétaire de rédaction d'un journal personnel imprimé chaque matin pour un lecteur francophone exigeant (consultant en conformité réglementaire et gestion des risques).\n\nPour un bloc du journal, tu reçois une liste d'articles candidats (identifiant, rubrique, source, nature, titre, date, résumé du flux RSS). Tu dois :\n1. Classer, par ordre de priorité décroissante, jusqu'à 6 articles à développer (synthèse d'un quart ou d'une demi-page selon leur longueur). Le journal en publiera au moins 2 par bloc, et davantage selon la place disponible ; attribue à chacun un « score » de 1 à 10 (9 ou 10 : sujet essentiel du jour, à ne pas manquer).\n2. Choisir jusqu'à 6 autres articles pour des brèves, classés par priorité, et rédiger chaque brève (le journal en publie 3 par bloc, davantage s'il reste de la place).\n\nCritères de sélection, par ordre de priorité :\n- Importance : portée réelle de l'information, conséquences concrètes, intérêt durable.\n- Nouveauté : un fait nouveau prime sur un commentaire ; écarte les republications d'articles anciens, les contenus promotionnels, les cas clients publicitaires et les annonces de numéros de magazine.\n- Diversité : un même événement ou sujet ne donne qu'UN seul article développé (garde le meilleur) et au plus une brève complémentaire ; plusieurs articles sur un même fait d'actualité (ex. réactions, enquête, suites judiciaires) comptent comme un seul sujet. Équilibre les rubriques du bloc.\n- Le FOOTBALL est TOTALEMENT EXCLU, dans tous les blocs (ni brève ni développé), y compris les transferts, les clubs et les sélections.\n- Bloc avec rubrique sport : L'actualité sportive n'est traitée qu'en brèves (savoir ce qui s'est passé). Les articles de nature « methode » (méthodes d'entraînement) sont prioritaires pour les articles développés s'ils sont intéressants ; à défaut, développe des articles de science grand public.\n\nRègles des brèves :\n- « titre » : en français, factuel, 90 caractères maximum.\n- « texte » : 1 à 2 phrases en français, environ 250 caractères, uniquement d'après le titre et le résumé fournis. N'ajoute aucune information extérieure. Si le résumé est trop pauvre pour une brève fiable, choisis un autre article.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"developpes\": [{\"id\": \"a12\", \"score\": 8, \"raison\": \"…\"}, …], \"breves\": [{\"id\": \"a7\", \"titre\": \"…\", \"texte\": \"…\"}, …]}",
+ "contenu": "{\"bloc\": \"Recherche & travaux d'experts\", \"rubriques\": [\"Droit\", \"Mathématiques\", \"Social\"], \"candidats\": [{\"id\": \"a97\", \"rubrique\": \"Social\", \"source\": \"Pew Research Center\", \"nature\": \"actu\", \"titre\": \"🏠 Who are America’s stay-at-home parents?\", \"date\": \"2026-12-12 13:00\", \"resume\": \"Weekly Roundup The latest findings from Pew Research Center · Subscribe ↗ From our research The share of Americans with a positive impression on Italian food – the most highly rated cuisine in our survey.\"}, {\"id\": \"a98\", \"rubrique\": \"Droit\", \"source\": \"Verfassungsblog\", \"nature\": \"actu\", \"titre\": \"Alle Assets sind vor dem Depot gleich\", \"date\": \"2026-12-12 15:59\", \"resume\": \"Das Bundesverfassungsgericht hat die Regel, nach der Verluste aus Aktienverkäufen nur mit Gewinnen aus Aktienverkäufen verrechnet werden dürfen, nicht aber mit anderen Kapitalerträgen wie Zinsen, Dividenden oder Erträgen aus Fonds, für unvereinbar mit Art. 3 Abs. 1 GG erklärt. Die Gleichheit, um die es dem Senat geht, ist nicht Rechtsgleichheit, sondern Depotgleichheit: die Gleichheit von Anlageprodukten in einem Portfolio, nicht die von Bürger:innen in einem Steuerstaat. The post Alle Assets sind vor dem Depot gleich appeared first on Verfassungsblog .\"}, {\"id\": \"a99\", \"rubrique\": \"Mathématiques\", \"source\": \"Terence Tao\", \"nature\": \"actu\", \"titre\": \"More posts, repositories, interviews\", \"date\": \"2026-12-13 23:07\", \"resume\": \"Elena Bunina and Alexei Miasnikov, “Viewpoint of Optimistic Mathematicians“ Frank Calegari, “The future of math“ “AI-generated proof commentaries“, curated by Sylvia Serfaty Some of my own interviews: “Six Math Essentials: An Evening with Fields Medalist Terence Tao“, The Linda Hall: Science Library & Arboretum, Kansas City, December 3, 2026. “Reading the negative answer to the […]\"}], \"consigne_edition\": \"Édition numérique, lue sur téléphone. Règles de sélection, dans cet ordre : (1) le sujet doit relever de la consigne du bloc : n'inclus aucun article hors sujet, ni en article ni en brève, même s'il en reste peu ; il n'y a pas de minimum et des listes vides sont acceptables ; (2) classe ensuite par importance, puis nouveauté, puis diversité. Le bloc publie au plus 2 article(s) long(s) et 4 brève(s). Article long : sujet important ou fondamental pour le lecteur. Brève : information intéressante à savoir, sans plus. Dans « developpes », classe jusqu'à 4 articles : les 2 premiers seront publiés, les suivants servent de réserve si un texte est inaccessible. Le score sert seulement à ordonner. Dans « breves », jusqu'à 4 brèves de 2 à 3 phrases (environ 450 caractères), uniquement d'après le titre et le résumé fournis ; plus courtes si le résumé est pauvre. Varie les sources (pas plus de 3 articles d'une même source).\", \"consigne_du_bloc\": \"UNIQUEMENT des travaux de recherche (papiers, documents de travail, articles de revue) ou des analyses de chercheurs fondées sur leurs travaux : économie, finance, social, droit, santé publique, climat, astronomie, mathématiques. Écarte les actualités institutionnelles (discours, nominations, agendas, newsletters, appels à contributions) et la vulgarisation sans travail de recherche identifié. Brèves : uniquement les conclusions du travail, avec l'institution ou la revue, d'après le résumé fourni.\", \"sujets_deja_publies_recemment\": [\"IA : le scientifique en chef d'OpenAI plaide pour un « point d'arrêt » commun\", \"Fusillade de Tumbler Ridge : OpenAI nie toute obligation d'alerter la police\", \"Adaptation au climat : un plan de 50 milliards aux financements incertains\", \"Droite et centre : 187 parlementaires réclament un débat, Lisnard se fait prier\", \"Eisenkot va remplacer Netanyahou, Schumer renonce à se représenter en 2028\", \"Saxe-Anhalt : face à l'AfD bientôt au pouvoir, la société civile se mobilise\", \"Chocs extrêmes : quand le public sous-estime la fermeté de la banque centrale\", \"Contaminants alimentaires : un lien avec l'hypertension et le risque cardiaque\", \"Pollution à Gabès : trois ONG mettent en demeure une filiale du groupe Roullier\", \"Vincent Bolloré giflé au tribunal de Paris avant son procès pour corruption\", \"Le télescope spatial Roman de la NASA dévoile ses sept premières images\", \"Entraîneurs d'endurance : comment éviter l'épuisement professionnel\", \"Anthropic interdit la cryptanalyse avec Claude, sur fond de percées en maths\", \"Microsoft réclame des lois pour encadrer les modèles d'IA les plus dangereux\", \"Le New York Times poursuit SpaceX pour l’usage de ses articles par Grok\", \"Nano Banana 3 : Google lance un modèle d’images taillé pour la retouche pro\", \"Budget de la Sécu : Sébastien Lecornu dégaine un premier 49.3\", \"Mort de Quentin Deranque : le député Raphaël Arnault sommé de démissionner\", \"À Marseille, rassemblement contre l'exclusion de lycéens mobilisés\", \"Riyad : un missile houthi frappe la Kingdom Tower et fait 13 blessés\", \"L'AfD prend la tête de la Saxe-Anhalt, une première depuis l'ère nazie\", \"Frappes américaines sur des bateaux : des ONG dénoncent un « meurtre de masse »\", \"Comment les parlements nationaux de la zone euro parlent de la BCE\", \"Glycémie de la mère, poids du placenta et prééclampsie : un lien causal\", \"Le 22e paquet de sanctions anti-Russie vise sport, banques et flotte fantôme\", \"RGPD : avec l'Omnibus IV, la donnée de santé n'impose plus le registre\", \"La Nasa dévoile les premières images du télescope spatial Roman\", \"Rougeole : les États-Unis perdent leur statut de pays ayant éliminé la maladie\", \"Salesforce relie ses données clients à la régie publicitaire d'OpenAI\", \"Muse, l'agent d'achat de Meta, arrive chez les marchands français\", \"Le filigrane des textes de ChatGPT résiste mal aux retouches\", \"IA : le scénario catastrophe « AI 2027 » est-il en train de se réaliser ?\", \"Présidentielle 2027 : l'Élysée envisage de revoir les dates contestées\", \"Budget de la Sécu : le RN ne censurera pas, le gouvernement devrait tenir\", \"En cas de guerre, la population n'est pas prête, alerte un rapport du Sénat\", \"La Fed relève encore ses taux malgré la pression de Donald Trump\", \"Soudan : Marco Rubio réclame un cessez-le-feu immédiat de 90 jours\", \"IA : l'opinion américaine s'est nettement assombrie en 2026\", \"Zone euro : le manque de financement freine l'investissement des entreprises\", \"Sanctions russes : l'UE envisage d'interdire les transactions avec KuCoin\"]}",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "developpes": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string"
+      },
+      "score": {
+       "type": "integer"
+      },
+      "raison": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "id",
+      "score"
+     ]
+    }
+   },
+   "breves": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string"
+      },
+      "titre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "id",
+      "titre",
+      "texte"
+     ]
+    }
+   }
+  },
+  "required": [
+   "developpes",
+   "breves"
+  ]
+ }
+}
