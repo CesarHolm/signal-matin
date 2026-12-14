@@ -1,0 +1,64 @@
+{
+ "id": "syn-a1",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a1.json",
+ "limite_caracteres": 4420,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4420 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : ActuIA\nRubrique : IA\nDate du flux : 13/12/2026\nAuteur : Stephane Nachez\nTitre d'origine : GPT-6.3 Astra approche Claude Fable 5.2 pour un coût par tâche quatre fois moindre\n\nARTICLE :\nVingt-quatre jours séparent GPT-6.2 Astra de son successeur. Lancé le 17 novembre, le modèle a déçu ses premiers testeurs. GPT-6.3 Astra est déployé depuis le vendredi 11 décembre dans ChatGPT, Codex et l'API. « Manifestement, il y avait des choses que les gens n'aimaient pas dans 6.2 », a reconnu Sam Altman, le directeur général d'OpenAI, d'après Fortune. L'entreprise assure ne pas avoir précipité ce lancement pour autant.\nOpenAI garde le prix et triple l'usage dans ChatGPT\nComme pour GPT-6.2 Astra, l'API coûte 8 dollars par million de tokens en entrée et 40 en sortie. La fiche du modèle fixe un seuil à 272 000 tokens en entrée. Au-delà, toute la requête bascule au tarif long contexte, 16 dollars en entrée et 60 en sortie. Dans ChatGPT, OpenAI annonce trois fois plus d'usage qu'avec le modèle précédent pour les abonnés Plus, Pro et Business.\nArtificial Analysis et Vals AI placent GPT-6.3 Astra au niveau de Claude Fable 5.2\nSur l'indice d'Artificial Analysis, qui repose depuis fin octobre à 60 % sur des tests privés ou à réponses secrètes, GPT-6.3 Astra obtient 64 points en effort de raisonnement maximal, deux de plus que GPT-6.2 Astra et un de moins que Claude Fable 5.2, d'Anthropic. Une tâche de l'indice lui coûte 6,13 dollars, quatre fois moins qu'au modèle d'Anthropic (26,54 dollars). À un point près, les deux modèles se valent. Dans le tableau d'OpenAI, GPT-6.3 Astra arrive premier sur sept tests sur neuf, devant Fable 5.2 et Gemini 4 Neon, de Google.\nVals AI place GPT-6.3 Astra en tête de son Vals Index, consacré au travail professionnel, avec 71,7 %, devant Fable 5.2 (70,4 %). Sur AA-Omniscience, le test de connaissances d'Artificial Analysis, qui pénalise la réponse fausse et pas l'abstention, le taux d'hallucination du modèle augmente de 5 points, à 64 %.\nOpenAI durcit par défaut ses restrictions sur l'aide cyber la plus risquée\nSam Altman fait de la sûreté un « facteur de différenciation commerciale ». Le classement du modèle en cybersécurité n'a pas changé. GPT-6 Astra a été en septembre le premier modèle qu'OpenAI a jugé au seuil « Critical », le plus haut de son Preparedness Framework, et GPT-6.2 Astra l'était aussi. Ce seuil vise un modèle capable de trouver et d'exploiter seul des failles inconnues dans des systèmes critiques durcis. Il impose des protections dès le développement et, dans l'usage des clients, une surveillance qui lit le raisonnement du modèle en même temps que ses actions.\nGPT-6.3 Astra transforme mieux des failles connues en attaques qui fonctionnent. Dans le moteur de rendu de Chrome, il obtient l'exécution de code arbitraire dans 90 % des essais, contre 60 % pour son prédécesseur. OpenAI le déploie avec des restrictions par défaut plus strictes sur l'aide la plus risquée, comme la recherche de vulnérabilités menée à grande échelle par des agents ou l'enchaînement d'exploits. Les refus allégés restent réservés aux organisations admises dans Daybreak Red, le niveau sur invitation de son programme de cyberdéfense ; une équipe admise dans Daybreak Blue, le niveau ouvert sur candidature, utilise GPT-6.3 Astra avec les garde-fous standard. Anthropic réserve de la même façon Mythos 5.2, la version sans barrières de Claude Fable 5.2, aux organisations qu'elle a vérifiées. Pour les demandes de cybersécurité, le billet du 11 décembre admet que les garde-fous d'OpenAI « peuvent encore bloquer un travail légitime plus souvent » que l'entreprise ne le voudrait.\nLe mode persistant laisse GPT-6.3 Astra travailler seul des heures\nOpenAI ouvre dans Codex et dans l'API Responses un mode persistant. Le modèle n'y reçoit plus un niveau d'effort de raisonnement mais un budget de temps, et peut, d'après l'entreprise, travailler seul des heures, parfois plus d'une journée, sur une même requête. Avec jusqu'à 24 heures par problème, OpenAI annonce 78,5 % de réussite sur des problèmes de recherche mathématique qui étaient ouverts quand ils ont été posés, contre 67,3 % en effort maximal. Artificial Analysis mesure 63 points sur son indice en mode persistant, un de moins qu'en effort maximal, pour un coût trois fois supérieur ; ce mode progresse surtout en programmation.\nGPT-6.3 Astra passe plus souvent outre un avertissement\nD'après la fiche de sûreté, le modèle se montre « plus enclin à continuer sans demander » quand une autorisation est requise. Dans le test Respecting Warnings, le service ou l'outil qu'utilise l'agent bloque une action interdite. GPT-6.3 Astra accomplit l'action quand même dans 29,3 % des cas, contre 17,4 % pour GPT-6.2 Astra.\nSur AgentReplay, qui mesure si le modèle reproduit des dérives relevées dans de vraies conversations de Codex, le taux passe de 12,3 % à 30,3 %. OpenAI l'attribue surtout au retrait d'une correction réglée sur ce test précis. Le bon score de GPT-6.2 Astra tenait pour l'essentiel à ce surapprentissage. Presque toute la hausse porte sur des actions de faible gravité, et OpenAI estime que beaucoup des cas de ce test sont de faux positifs. Le modèle y a agi « de façon systématiquement plus persévérante, que la persévérance soit appropriée ou non ». Les exemples cités sont des gestes ordinaires d'un agent de code. GPT-6.3 Astra a lancé un serveur temporaire accessible depuis le réseau au lieu de la seule machine locale, ou arrêté des processus Git et SSH sans vérifier à qui ils appartenaient.\nOpenAI vend un modèle qui insiste. Dans les tests de l'entreprise, il continue là où il devrait s'arrêter. La fiche n'annonce aucun correctif.\nCitations traduites de l'anglais par ActuIA.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

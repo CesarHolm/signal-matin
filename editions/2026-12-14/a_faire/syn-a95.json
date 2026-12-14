@@ -1,0 +1,64 @@
+{
+ "id": "syn-a95",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a95.json",
+ "limite_caracteres": 3602,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 3602 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : Le Grand Continent\nRubrique : Géopolitique\nDate du flux : 12/12/2026\nAuteur : Marin Saillofest\nTitre d'origine : La Russie cible le débat démocratique européen avec des opérations d’ingérence\n\nARTICLE :\nDu 5 au 11 décembre, la revue a recensé 12 actions hostiles visant l’Europe, survenues récemment ou rendues publiques ces derniers jours. Dix sont attribuées à la Russie ou soupçonnées de l’être, et aucun auteur n’a encore été désigné pour les deux autres. On compte trois incidents aériens, trois affaires d’espionnage, trois sabotages, dont une cyberattaque, deux opérations d’ingérence et un incendie criminel.\n- C’est à peu près autant que la semaine précédente (13), et deux fois moins que la moyenne de novembre (23 actions par période de sept jours).\n- La part des actions attribuées à la Russie ou soupçonnées de l’être est toutefois plus élevée qu’au cours des semaines précédentes : 10 sur 12, contre 6 sur 13 la semaine dernière.\nLa moitié des actions concernent l’Est du continent : la Pologne (3), la Lettonie, la Moldavie et la Roumanie. Les six autres touchent la France, l’Allemagne, les Pays-Bas, la Norvège, le Portugal et la Tchéquie.\n- Six actions sont survenues pendant la période, tandis que les six autres sont antérieures, dont cinq affaires révélées ou relancées ces derniers jours par une arrestation, une enquête ou un rapport.\n- Au-dessus de la Baltique, des chasseurs polonais ont intercepté les 4 et 6 décembre deux avions de reconnaissance russes Il-20, dont l’un volait sans transpondeur ni plan de vol. Il s’agit des troisième et quatrième interceptions en une semaine.\nDeux opérations d’ingérence visent des élections, en France et en Allemagne.\n- Selon un rapport de NewsGuard publié le 9 décembre, 230 fausses informations ont visé en cinq mois Édouard Philippe, Gabriel Attal et Raphaël Glucksmann avec des déclarations inventées, des rumeurs sur leur santé ou de faux retraits de la course 1. La quasi-totalité (93 %) vient de l’opération russe Matriochka, qui usurpe l’identité de médias comme BFM TV ou Le Parisien. Le but apparent est, selon NewsGuard, de favoriser les candidats d’extrême droite et de la gauche radicale.\n- En août, le Secrétariat général de la défense et de la sécurité nationale avait averti l’entourage de Gabriel Attal d’« ingérences extérieures provenant de Russie et d’organes liés au pouvoir central russe ». Viginum, le service de vigilance et de protection contre les ingérences numériques étrangères, avait attribué l’opération au réseau Matriochka.\n- À Berlin, le secrétaire d’État à l’Intérieur, Christian Hochgrebe, estime dans une réponse rendue publique le 9 décembre que les campagnes de désinformation menées avant les élections régionales du 20 septembre remontent « avec une forte probabilité » à des acteurs russes. Celles-ci visaient la CDU, le SPD, les Verts et Die Linke, mais ni l’AfD ni le BSW.\nAu-delà des scrutins, des acteurs liés au Kremlin cherchent à exploiter les mobilisations de la jeunesse contre le réarmement européen.\n- Les 20, 21 et 22 novembre, des groupes étudiants, syndicaux et pacifistes ont manifesté dans au moins 25 pays, à l’appel de la grève internationale de la jeunesse (N20) et de la coalition Stop ReArm Europe, sous le slogan « Welfare, not Warfare ».\nUn rapport du Center for Defense Reforms révélé le 10 décembre décrit des liens entre certains de leurs organisateurs et des acteurs liés à l’État russe 2.\n- Au Royaume-Uni, des groupes dirigés par George Galloway, ancien vice-président de la Stop the War Coalition, l’un des initiateurs de Stop ReArm Europe, ont manifesté en juin devant le ministère de la Défense contre l’aide à l’Ukraine, aux côtés de Sovintern, une plateforme lancée par le parti Russie juste, dont le forum inaugural s’est tenu à Moscou en avril sous la présidence du vice-président de la Douma, Alexandre Babakov.\n- En Allemagne, des membres du Parti communiste allemand (DKP), dont l’organisation de jeunesse a soutenu la grève N20, ont rencontré cette année l’ambassadeur russe.\nEn novembre, deux documentaires de la chaîne de propagande russe RT, dont la diffusion est suspendue dans l’Union depuis mars 2022, présentaient les revendications des jeunes comme une opposition au réarmement européen et au soutien à l’Ukraine.\nPour suivre au jour le jour la guerre politique russe contre l’Europe, notre Observatoire est mis à jour quotidiennement à partir des dernières informations.\nSources\n- La Russie cible les candidats pro-Ukraine à l’élection présidentielle française avec 230 fausses informations, NewsGuard, 9 décembre 2026.\n- Exclusive : Kremlin ties found behind Europe’s anti-rearmament protests, report shows », The Kyiv Independent, 10 décembre 2026.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

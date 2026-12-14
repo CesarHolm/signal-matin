@@ -1,0 +1,64 @@
+{
+ "id": "syn-a44",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a44.json",
+ "limite_caracteres": 4172,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4172 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : Public Sénat\nRubrique : France\nDate du flux : 13/12/2026\nAuteur : Emma Bador-Fritche\nTitre d'origine : « Je ne pense pas que Jean-Luc Mélenchon soit antisémite » : Marine Tondelier défend son alliance avec LFI\n\nARTICLE :\nLe Sampa, le Yuki, ou encore Primitif, qui n’a pas un jour fredonné ses chansons, ou sifflé l’air d’une de ses publicités ? On connaissait son amour des mots, sa facilité à en jouer, mais à l’approche du scrutin présidentiel, Richard Gotainer nous fait part de sa crainte de la montée des extrêmes ; et apporte, au nom de la liberté d’expression, son soutien à Pierre Perret au cœur de la polémique avec sa chanson les antisémites, dans l’émission Un monde, un regard présentée par Rebecca Fitoussi.\n« Je ne pense pas que Jean-Luc Mélenchon soit antisémite » : Marine Tondelier défend son alliance avec LFI\n« Je ne pense pas que Jean-Luc Mélenchon soit antisémite, sinon je ne ferais pas une alliance électorale avec lui. » Invitée du Grand Jury RTL-Public Sénat-Ouest-France ce dimanche 13 décembre, Marine Tondelier a défendu son choix de faire alliance avec La France insoumise, alors que les adhérents écologistes venaient d’approuver l’accord de coalition à 67 %.\nLa secrétaire nationale des Écologistes n’a toutefois pas éludé les interrogations suscitées par les publications relayées sur les comptes Facebook du leader insoumis. « Je pense en revanche qu’il y a des tropes antisémites partout », a-t-elle déclaré, rappelant que la lutte contre l’antisémitisme devait rester une exigence constante, y compris au sein de la gauche.\n« J’aurais aimé qu’il s’excuse » après les révélations de Mediapart\nMercredi 9 décembre, Mediapart a publié une enquête portant sur au moins six publications à caractère antisémite, complotiste ou issues de comptes d’extrême droite, relayées entre juin et septembre 2026 sur les deux comptes Facebook de Jean-Luc Mélenchon. La France insoumise a évoqué des erreurs de modération et de transmission. L’enquête ne permet pas d’établir que le chef des Insoumis a volontairement partagé ces contenus.\nInterrogée sur l’absence d’excuses publiques de Jean-Luc Mélenchon, Marine Tondelier a reconnu qu’elle aurait attendu une autre réaction. « J’aurais aimé qu’il le fasse, oui », a-t-elle répondu. Elle dit néanmoins ne pas avoir de difficulté avec les explications avancées par le mouvement insoumis, notamment l’hypothèse d’une erreur de manipulation. « Je n’ai pas de problème avec son explication », a-t-elle assuré. La secrétaire nationale des Écologistes regrette cependant que cette réponse n’ait pas été accompagnée d’une reconnaissance du préjudice causé. « Il manque un paragraphe à la fin pour dire : si j’ai tenu des propos qui ont blessé des gens, non pas pour ce qu’ils pensent, mais pour ce qu’ils sont, ce qui est vraiment très grave », a-t-elle estimé.\nAu-delà de cette enquête, Marine Tondelier reconnaît que les polémiques successives ont contribué à nourrir les soupçons d’ambiguïté autour de La France insoumise. Interrogée sur la perception du mouvement en matière de lutte contre l’antisémitisme, elle concède : « Elle est vue comme telle par plein de gens », en référence à cette ambiguïté, qu’elle rattache à « des faits et des polémiques qui se sont accumulés ». Pour autant, elle entend maintenir l’alliance avec LFI, tout en faisant de la lutte contre l’antisémitisme un point de vigilance. « On doit être d’autant plus exigeants que c’est eux qu’on va avoir à combattre », a-t-elle insisté, en référence à l’extrême droite. « On doit les combattre tout le temps, se former, ne pas transiger, travailler sur ces sujets et avoir des paroles apaisantes et réconciliantes », a-t-elle ajouté.\n« Les Écologistes ne tergiversent pas » face au risque du RN\nCette prise de position intervient alors que les adhérents écologistes viennent de valider, à 67 %, l’accord de coalition négocié par Marine Tondelier avec La France insoumise. Ce rapprochement implique notamment que la dirigeante renonce à porter une candidature écologiste à la présidentielle de 2027, au profit de Jean-Luc Mélenchon.\nFace aux critiques suscitées par ce choix, Marine Tondelier revendique une décision cohérente avec son engagement contre l’extrême droite. « Je me bats contre l’extrême droite à Hénin-Beaumont depuis maintenant quinze ans », a-t-elle rappelé, avant d’évoquer le risque d’une arrivée du Rassemblement national à l’Élysée. « Dans cinq mois, Marine Le Pen sera peut-être au deuxième tour de la présidentielle », a-t-elle averti. Selon elle, la gauche ne peut plus se permettre de rester divisée. « Aujourd’hui, le seul qui peut être au deuxième tour, c’est Jean-Luc Mélenchon », a-t-elle affirmé, pour justifier le soutien des Écologistes à sa candidature.\nLa dirigeante assure toutefois que cet accord ne signifie pas la mise en retrait de son mouvement. Les Écologistes conserveront leur programme, intitulé « Pour une prospérité écologiste », ainsi que leurs propres propositions et leur identité politique. « La campagne écologiste change de nature », a-t-elle expliqué, en défendant une coalition qui ne se traduit pas, selon elle, par une fusion des deux formations.\nAprès le vote des adhérents, Marine Tondelier entend désormais mettre fin aux débats internes pour se tourner vers la campagne. « C’est un jour historique pour la gauche. Nous avons noué un accord historique. Il est voté avec une participation historique et maintenant au travail », a-t-elle conclu.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

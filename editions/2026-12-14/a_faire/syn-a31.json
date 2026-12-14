@@ -1,0 +1,64 @@
+{
+ "id": "syn-a31",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a31.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : franceinfo\nRubrique : France\nDate du flux : 13/12/2026\nAuteur : Daïc Audouit\nTitre d'origine : \"On vient voir l'homme providentiel\" : au meeting de David Lisnard à Lyon, l'espoir retrouvé des électeurs de droite\n\nARTICLE :\n: Reportage \"On vient voir l'homme providentiel\" : au meeting de David Lisnard à Lyon, l'espoir retrouvé des électeurs de droite\nLe candidat de Nouvelle Energie a tenu un grand meeting de campagne à Lyon. Une démonstration de force avec près de 15 000 spectateurs revendiqués par l'entourage du maire de Cannes. Franceinfo est allé à la rencontre de ses supporters.\nSur les écrans hexagonaux, le visage ému de David Lisnard apparaît sous les applaudissements des milliers de spectateurs réunis dimanche 13 décembre au parc Eurexpo, dans la banlieue de Lyon, où le candidat tient son premier meeting depuis que les enquêtes d'opinion le placent en position d'accéder au second tour de la présidentielle.\nL'accueil est chaleureux. \"Ça fait des années qu'on prépare ce moment. C'est un accomplissement\", réagit Thomas Elexhauser, porte-parole du candidat de Nouvelle Energie. Mais ce n'est pas encore l'ambiance folle des derniers meetings d'une campagne, comme si le maire de Cannes et ses soutiens devaient encore apprendre à faire connaissance. Les premiers \"Lisnard, Lisnard\" fusent seulement au bout de 20 minutes de discours. \"Ils ne m'ont pas vu venir, parce qu' ils ne vous voient pas\", tonne le candidat. Entre militants de la première heure et récents adeptes, il faut encore créer une osmose et des réflexes. \"C'est le moment d'y croire. C'est le moment le plus exaltant et le plus exigeant\", proclame David Lisnard à la tribune.\n\"Il y a une semaine, je ne savais pas qui c'était\"\nMaurin et Jean-Guillaume, quadras sportifs de la région lyonnaise, sont encartés à Nouvelle Energie depuis deux ans. \"Il donne le vrai coup de départ de sa campagne\", s'enthousiasme Jean-Guillaume. Ils étaient présents à la dernière réunion publique il y a un an à Lyon, avec seulement 400 personnes. Ils mesurent le chemin parcouru. \"C'est notre récompense de militants\", savoure Maurin. Quelques rangs derrière eux, Amandine, venue de Grenoble, discute avec sa fille. \"Il y a une semaine, je ne savais pas qui c'était. Je suis ici par curiosité. Mon vote n'est pas encore acquis mais ça sent plutôt bon pour lui\", témoigne-t-elle.\nMyriam et Serge, eux, sont venus en couple. \"On vient voir l'homme providentiel\", s'amuse Serge, qui vote à droite et confie que c'est madame qui l'a entraîné. \"Moi j'ai toujours voté à gauche, mais là je n'en peux plus\", lâche-t-elle dans un grand éclat de rire. Une exception, car toutes les personnes rencontrées dans la salle se définissent comme de droite ou du centre droit.\nLes saillies de David Lisnard contre la gauche sont en effet vivement applaudies, comme dans un meeting de droite classique, et Jean-Luc Mélenchon est copieusement sifflé. L'ancien membre des Républicains peut-il devenir le champion d'une droite éparpillée façon puzzle ? Cinquante nuances de droite qui se fonderaient en une seule couleur : le bleu qui imprègne le décor de la salle. \"Une droite libre, indépendante et résolue\", résume le maire de Cannes au micro.\n\"Les orphelins de la droite républicaine\"\nLes cheveux blancs de Christian trahissent son appartenance à la génération X. \"Moi, j'avais soutenu Balladur en 95. J'espère que le meeting de Lisnard sera moins ennuyeux que ceux de l'époque\", plaisante-t-il. Un peu plus loin, on croise Gardant, tout sourire. \"Ça me rappelle les meetings de l'époque du RPR de Jacques Chirac\", se souvient celui qui avait rendu sa carte du parti de droite au milieu des années 1980 et qui retrouve le chemin de l'engagement : \"C'est Lisnard qui m'a convaincu. Il est temps de faire quelque chose pour le pays.\"\n\"Ce sont les orphelins de la droite républicaine\", commente Geoffroy Boulard, maire du 17e arrondissement, pour qualifier les spectateurs. Parmi les personnalités présentes au meeting sont mentionnés l'ancien maire de Lyon Michel Noir, Hervé Morin et Yves Jégo, tous deux ministres sous Nicolas Sarkozy, ou encore Alain Madelin, candidat du libéralisme à la présidentielle de 2002. \"C'est la droite, mais pas que\", tempère un porte-parole de la campagne qui ne souhaite pas que cela fasse trop musée.\nDu haut de ses 20 ans, qui n'ont pas connu les \"belles heures\" de la droite au pouvoir, Mathis abonde dans le même sens. \"Il faut un candidat qui souffle l'optimisme\", glisse-t-il. Lui aussi se définit profondément sur cette partie de l'échiquier politique. \"Ça fait longtemps que la droite est tombée dans les bras de Macron\", regrette-t-il. Marilyn, drapeau de la Bretagne à la main, a fait la campagne d'Emmanuel Macron en 2017. \"Tout le monde a le droit à l'erreur\", plaisante-t-elle. Elle se définit toujours comme de centre droit. \"Lisnard, c'est mon dernier espoir pour ne pas avoir de choix cauchemardesque pour le second tour\", explique-t-elle.\n\"Il ne faut pas qu'il nous fasse comme Macron\"\nDavid Lisnard bouscule le jeu dans le bloc central. Bruno Retailleau continue sa campagne, mais il subit la pression des élus de son camp pour rallier en janvier le maire de Cannes si celui-ci est toujours haut dans les sondages. Candidat de la droite, David Lisnard pourrait-il être celui du centre et rassembler derrière lui Edouard Philippe et Gabriel Attal ? Le président de Nouvelle Energie refuse toujours de participer à des débats s'ils ne sont pas suivis d'un vote. Mais dans son camp, on commence à s'interroger sur le bien-fondé d'une alliance avec les anciens Premiers ministres d'Emmanuel Macron, et l'étiquette qui va avec. \"Si la dynamique se poursuit, la logique des semaines à venir mènera inévitablement à des retraits de candidat, mais le projet de David Lisnard ne doit pas être négociable ou négocié. C'est ce qui fait sa force\", analyse Arnaud Murgia, maire de Briançon (Hautes-Alpes).\nMarilyn, la centriste bretonne, résume plus abruptement : \"Pas question qu'Edouard Philippe vienne. Il n'incarne pas la rupture.\" \"Les soutiens d'Edouard Philippe de mon département, je les connais, ils sont très hautains\", commente un militant. \"Ce serait bien quand même qu'Attal et Philippe nous rejoignent\", juge au contraire un de ses amis. \"David Lisnard doit ouvrir plus le débat vers le centre\", poursuit-il.\nAlors que le discours du candidat s'étire depuis près de deux heures, les premiers spectateurs partent pour retrouver le chemin du retour. Plutôt satisfaits. \"Extra, clair et enthousiasmant\", se réjouit un homme dont le dernier meeting remontait à Jacques Chirac. \"'Il donne de l'espoir alors que tous les autres nous disent que c'est foutu\", surenchérit un autre soutien. Patrick, militant depuis deux ans à Nouvelle Energie, a amené deux collègues de travail pour tenter de les convaincre. Verdict de l'un d'entre eux : \"La vision est intéressante, mais il ne faut pas qu'il nous fasse comme Emmanuel Macron. De belles paroles qui ne sont pas suivies d'effets\", prévient-il à l'adresse du candidat, dont l'électorat reste fragile. \"Nous avons quatre mois pour bâtir une nouvelle espérance. Vive la grande France\", conclut David Lisnard, sous les vivats d'une foule un peu moins timide qu'au début. Entre le candidat et ses partisans, les présentations ont été faites. Les équipes de David Lisnard donnent rendez-vous au mois de janvier pour le prochain meeting.\n- \n        \nvidéo Immigration, fonctionnaires, retraite... En meeting, David Lisnard durcit le ton\n- Pierre Hurmic annonce son départ des Écologistes, en désaccord avec leur alliance avec Jean-Luc Mélenchon\n- David Lisnard se présente en candidat du \"bon sens\" et se voit déjà au second tour de la présidentielle \"devant Jean-Luc Mélenchon\", lors de son premier meeting à Lyon\n- \n        \nvidéo: Vidéo A Lyon, David Lisnard dénonce \"la violence politique portée par l'extrême gauche\" et rappelle le \"meurtre atroce\" de Quentin Deranque\n- \"L'intérêt de la coalition entre LFI et Les Écologistes, c'est que chacun apporte ce qu'il est\", souligne Éric Coquerel",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

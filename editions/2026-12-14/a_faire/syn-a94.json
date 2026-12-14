@@ -1,0 +1,64 @@
+{
+ "id": "syn-a94",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a94.json",
+ "limite_caracteres": 2500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 2500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : Le Grand Continent\nRubrique : Géopolitique\nDate du flux : 13/12/2026\nAuteur : Marin Saillofest\nTitre d'origine : Résultats définitifs des élections de mi-mandat : les Démocrates obtiennent leur meilleur score depuis 1974\n\nARTICLE :\nLes résultats des deux scrutins à la Chambre des représentants pour lesquels un second tour avait été requis, en Louisiane, ont été annoncés dans la nuit du samedi 12 au dimanche 13 décembre. Les candidats républicains ont remporté les sièges dans les deux circonscriptions, portant le total du GOP à la Chambre à 175 sièges pour les deux dernières années du mandat de Trump.\nIl s’agira du groupe républicain le plus restreint depuis 1991, lors de l’ouverture du 120e Congrès prévue le 3 janvier prochain.\n- Les Démocrates ont obtenu 260 sièges à la Chambre lors des élections. Il s’agit de la plus large majorité pour l’un ou l’autre parti depuis 1990.\n- Au Sénat, le groupe démocrate comptera 56 sièges, indépendants compris, soit la majorité la plus importante depuis 2008, lors de la première élection de Barack Obama à la présidence.\nPlus de 49 % des citoyens en droit de voter ont participé aux élections de mi-mandat, soit le deuxième taux de participation le plus important pour des élections de mi-mandat depuis 1914, derrière le scrutin de 2018, lorsque 50 % avaient voté. En volume, il s’agit toutefois du plus grand nombre de bulletins jamais déposés lors d’élections de mi-mandat, qui voient d’ordinaire un engouement moindre que lors des années présidentielles : au moins 123,5 millions.\nL’ampleur de la vague bleue devrait permettre aux Démocrates d’engager un rapport de force avec la Maison-Blanche en amont de l’élection présidentielle de 2028.\n- Chuck Schumer, chef de file des Démocrates au Sénat, a présenté lundi 7 décembre une stratégie législative en trois temps.\n- L’objectif est double : s’opposer à Trump d’ici la fin de son mandat et préparer le programme de son successeur à la Maison-Blanche.\nDans les 100 premiers jours du prochain Congrès, Schumer veut faire voter des textes pour augmenter le salaire minimum, abroger les droits de douane de Trump, mettre fin à la guerre en Iran et interdire aux membres du Congrès comme au président de négocier des actions en bourse.\n- Dans les six premiers mois, les présidents de commission seront chargés de préparer des textes sur des sujets allant de l’encadrement de l’IA à l’extension de Medicare, sur fond d’enquêtes poussées sur l’administration Trump.\n- D’ici à 2029, Schumer veut accentuer le contraste avec Trump et finaliser un programme complet, qu’un président démocrate pourrait appliquer dès son arrivée et qui s’apparente à une version plus ambitieuse du « Build Back Better » de Biden.\n- Il reconnaît que Trump ne signera sans doute pas certains de ces textes : « il est peu probable que Trump accepte [certaines de ces] idées, mais nous voulons les préparer pour qu’un président démocrate puisse agir rapidement en 2029 » 1.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

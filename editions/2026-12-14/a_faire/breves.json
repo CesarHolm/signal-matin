@@ -1,0 +1,38 @@
+{
+ "id": "breves",
+ "modele": "haiku",
+ "sortie": "faits/breves.json",
+ "limite_caracteres": null,
+ "systeme": "Tu rédiges des brèves en français pour un journal personnel lu sur téléphone.\n\nPour chaque article fourni (identifiant, source, titre, résumé du flux, éventuellement en anglais) :\n- « titre » : en français, factuel, 90 caractères maximum ;\n- « texte » : 2 à 3 phrases en français, environ 400 caractères, UNIQUEMENT d'après le titre et le résumé fournis, sans aucune information extérieure ; plus court si le résumé est pauvre.\nIgnore un article dont le résumé est vide ou inexploitable.\n\nRéponds uniquement en JSON : {\"breves\": [{\"id\": \"a7\", \"titre\": \"…\", \"texte\": \"…\"}]}",
+ "contenu": "[{\"id\": \"a2\", \"source\": \"The Decoder\", \"titre\": \"People worry they'll forget how to think for themselves, Anthropic survey finds\", \"resume\": \"Anthropic surveyed nearly 500,000 Claude users in 180 countries. About 215,000 brought up AI dependence unprompted. Of those, 62 percent said they'd already noticed that they or others relied too heavily on AI. For many, the biggest worry is losing the ability to think for themselves. The article People worry they'll forget how to think for themselves, Anthropic survey finds appeared first on The Decoder .\"}, {\"id\": \"a9\", \"source\": \"The Decoder\", \"titre\": \"Britain's AI safety watchdog laid out its first playbook for frontier models\", \"resume\": \"The UK's AI Security Institute has released its first three technical guidelines, outlining how frontier AI developers should monitor their systems, report on their research, and document risks. Anthropic, Google Deepmind, and OpenAI gave feedback on earlier drafts, but the institute says following the guidelines alone isn't enough to consider a developer safe. The article Britain's AI safety watchdog laid out its first playbook for frontier models appeared first on The Decoder .\"}, {\"id\": \"a23\", \"source\": \"Le Monde\", \"titre\": \"Affaire Riaumont : l’ombre d’« un demi-siècle de violences » sur des enfants « sans recours, rejetés de tous »\", \"resume\": \"Six religieux de la communauté traditionaliste qui accueillait des enfants et des adolescents seront jugés les 14 et 15 décembre devant le tribunal correctionnel de Béthune pour des faits de violences sur les pensionnaires mineurs.\"}, {\"id\": \"a72\", \"source\": \"South China Morning Post\", \"titre\": \"Xi urges ‘every effort’ to save China’s earthquake victims as death toll rises to 39\", \"resume\": \"Chinese President Xi Jinping, who is in the United States attending the G20 meeting, has ordered an all-out effort for the search and rescue operation that is underway after a 5.8-magnitude earthquake struck northwestern China on Monday morning. The quake hit Huining county in Baiyin city, Gansu province at 5am, striking at a depth of 10km (6.2 miles), according to the China Earthquake Networks Centre. Rural homes near the epicentre were damaged and residents remained trapped. Initial reports...\"}, {\"id\": \"a74\", \"source\": \"South China Morning Post\", \"titre\": \"G20 risks first summit without joint declaration as China, developing nations defy the US\", \"resume\": \"The G20 is at risk of ending a leaders’ summit without a joint declaration for the first time since 2008, as China, Brazil and other developing nations resist US-drafted trade language that would loosen core World Trade Organization (WTO) rules, the South China Morning Post has learned. Negotiators were still haggling over the text on Sunday, a day before leaders meet at US President Donald Trump’s Doral resort, and Brazil has already lodged a formal objection to the section on energy. A...\"}, {\"id\": \"a81\", \"source\": \"South China Morning Post\", \"titre\": \"Taiwan quadruples US advisory budget to embed Pentagon expertise year-round\", \"resume\": \"Taiwan is expanding US involvement in its military planning and command structures nearly fourfold under a new agreement signalling closer operational cooperation amid mounting military pressure from Beijing. Disclosed by Taiwan’s defence ministry on Wednesday, the NT$93.94 million (US$2.84 million) contract is expected to expand the role of US military advisers from short-term exercise assessments to year-round involvement in operational planning, military training and combat readiness...\"}, {\"id\": \"a120\", \"source\": \"Seeking Alpha\", \"titre\": \"Greer defends tighter U.S. chip export controls despite China’s retaliation threats (NVDA)\", \"resume\": \"Greer defends tighter U.S. chip export controls despite China’s retaliation threats (NVDA) Seeking Alpha\"}]",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "breves": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string"
+      },
+      "titre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "id",
+      "titre",
+      "texte"
+     ]
+    }
+   }
+  },
+  "required": [
+   "breves"
+  ]
+ }
+}
