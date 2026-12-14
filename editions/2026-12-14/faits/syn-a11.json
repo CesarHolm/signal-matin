@@ -1,0 +1,33 @@
+{
+ "titre": "Les géants de l'IA dépendent des mêmes fournisseurs de données",
+ "chapo": "Une étude publiée sur arXiv montre qu'OpenAI, Google et Anthropic s'approvisionnent en données d'entraînement auprès d'un même petit groupe d'entreprises.",
+ "sections": [
+  {
+   "intertitre": "La question et la méthode",
+   "texte": "Haolang Zhao, Yunbo Long et Alexandra Brintrup ont cartographié la chaîne commerciale de données derrière les grands modèles de langage. À partir de rapports publics, de déclarations d'entreprises et de documents techniques, ils ont analysé 1 950 relations d'approvisionnement entre 1 386 entreprises et organisations. Publiée le 9 décembre 2026 sur arXiv, un serveur de prépublications, l'étude n'a pas nécessairement été évaluée par des pairs, précise le site shattered.io. Elle reconstitue un marché où la plupart des contrats sont privés, si bien que des lacunes et des erreurs restent probables à la marge."
+  },
+  {
+   "intertitre": "Des fournisseurs partagés",
+   "texte": "Les grands développeurs partagent davantage de fournisseurs directs de données et de main-d'œuvre que ne le laisserait attendre leur nombre de partenaires. OpenAI en a ainsi 18 en commun avec Google et 16 avec Microsoft. Scale AI et Mercor apparaissent comme des points de concentration majeurs. Les fournisseurs indépendants représentent plus de 90 % des relations d'achat directes, lorsque leur nature est connue, chez OpenAI, Google, Meta, Microsoft et Nvidia, contre 76 % chez Anthropic. Les éléments disponibles ne permettent pas d'expliquer cet écart, qui pourrait tenir à davantage de travail interne, à d'autres types de contrats ou à des habitudes de divulgation différentes."
+  },
+  {
+   "intertitre": "Les risques",
+   "texte": "Une panne ou une falsification de données chez un fournisseur commun pourrait toucher plusieurs concurrents à la fois, et la réutilisation de modèles entraînés sur des données défectueuses propagerait les erreurs. Ces données communes pourraient aussi expliquer en partie pourquoi les modèles se ressemblent de plus en plus. Selon Crypto Briefing, une corruption discrète serait plus difficile à repérer qu'une interruption de service, qui se voit immédiatement. De mauvaises annotations pourraient ainsi transmettre le même défaut à plusieurs modèles sans que les laboratoires le sachent avant leurs évaluations. Aucun incident de ce type n'est toutefois établi."
+  },
+  {
+   "intertitre": "Un test de résistance",
+   "texte": "Les auteurs ont retiré du réseau les 20 fournisseurs de données et de travail les plus partagés. Les 15 développeurs les plus importants perdraient alors 29,4 % de leurs liens d'approvisionnement recensés, et 13 d'entre eux seraient touchés. Ce chiffre compte des liens, non des dollars, des volumes de données ou la qualité des modèles. Il suppose aussi une disparition simultanée, scénario extrême, alors que les chocs réels frappent plutôt un fournisseur à la fois."
+  },
+  {
+   "intertitre": "Un réseau coupé en deux",
+   "texte": "L'approvisionnement se divise entre un pôle américain et un pôle chinois : seuls 5,4 % des liens les relient, selon Crypto Briefing. Les entreprises de Chine continentale s'appuient surtout sur une main-d'œuvre nationale et des fournisseurs internes ou dont elles détiennent des parts. Les américaines recourent davantage à des sociétés indépendantes et à des travailleurs à l'étranger. Dans les rares échanges directs, les sociétés américaines vendent surtout aux acheteurs chinois un accès à leurs modèles, et les fournisseurs chinois livrent aux acheteurs américains des données ou leur préparation."
+  },
+  {
+   "intertitre": "Les réserves",
+   "texte": "La portée du rôle de Scale AI et Mercor fait débat : Crypto Briefing les présente comme des points de défaillance clés, mais shattered.io juge que l'étude n'établit pas clairement qu'il s'agit de points de défaillance uniques, faute de données sur les coûts de changement, les capacités de réserve ou les contrats. Ce dernier site ne relève, dans les sources consultées, aucune réaction d'OpenAI, Google, Anthropic, Scale AI ou Mercor, ni montant de contrat. Aucun régulateur n'a non plus réagi à l'étude. Le site estime que la voie la plus probable reste, pour l'heure, volontaire : publier les listes de fournisseurs, prévoir des solutions de rechange et auditer les prestataires communs."
+  }
+ ],
+ "synthese": "La concurrence entre modèles masque une dépendance commune à quelques fournisseurs de données, qui expose plusieurs laboratoires aux mêmes incidents. L'ampleur réelle de ce risque reste à établir, l'étude reposant sur des informations publiques et des scénarios extrêmes.",
+ "republication": "",
+ "sources_ecartees": []
+}
