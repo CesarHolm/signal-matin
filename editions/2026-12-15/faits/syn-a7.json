@@ -1,0 +1,32 @@
+{
+ "titre": "Data Act : partir d'une IA ne sera pas forcément gratuit pour les entreprises",
+ "chapo": "Le règlement européen interdira dès le 12 janvier 2027 de facturer un changement de fournisseur, mais pas la pénalité due pour un départ avant le terme du contrat.",
+ "sections": [
+  {
+   "intertitre": "Le texte et son champ",
+   "texte": "Applicable depuis le 12 septembre 2025, le règlement (UE) 2023/2854 consacre son chapitre VI au changement de fournisseur de « services de traitement de données » : des services numériques donnant accès à la demande, par réseau, à des ressources informatiques partagées. Le logiciel en ligne y entre au même titre que l'infrastructure louée. Un assistant vendu par siège ou un modèle appelé par API peut se lire dans cette définition. Aucune catégorie de produit n'est citée : y ranger l'IA générative reste une lecture du texte. Mistral AI la retient pour ses produits hébergés sur sa propre infrastructure et fournis à des clients de l'Union soumis au Data Act, pour les contrats conclus à partir du 12 septembre 2025."
+  },
+  {
+   "intertitre": "Les droits du client",
+   "texte": "Si cette lecture tient, l'article 25 impose un contrat écrit où le préavis pour lancer le changement ne dépasse pas deux mois, maximum que Mistral AI retient ; le client européen en fait la demande au support. Suit une transition de trente jours calendaires, extensible à sept mois au plus en cas d'impossibilité technique invoquée par le fournisseur, puis au moins trente jours pour récupérer ses données. Le contrat doit lister ce que le client emporte, au minimum les données d'entrée et de sortie et leurs métadonnées : dans un assistant, au moins requêtes, fichiers déposés et réponses. Avant le 12 janvier 2027, seul le prix coûtant peut être facturé ; ensuite, plus rien. Chez Mistral AI, une demande déposée avant cette date peut coûter 1 000 euros, plus 180 euros de l'heure, hors taxes ; ses conditions ne prévoient aucun tarif pour les demandes postérieures. La même échéance vaut pour les frais de sortie du cloud."
+  },
+  {
+   "intertitre": "La facture qui reste",
+   "texte": "Les pénalités de résiliation anticipée sont exclues des frais de changement : le règlement demande qu'elles soient clairement annoncées avant signature et « proportionnées ». Mistral AI réclame les sommes restant dues jusqu'au terme, sauf manquement imputable au fournisseur : quitter au quatrième mois un abonnement de douze laisse huit mois à payer. Chez OpenAI, les engagements minimaux impayés deviennent exigibles, sauf résiliation pour manquement d'OpenAI. Le coût d'un départ dépend donc de la durée signée. Les services conçus sur mesure échappent à l'interdiction des frais, mais gardent le droit au départ ; les versions d'essai sortent du chapitre."
+  },
+  {
+   "intertitre": "OpenAI et Anthropic",
+   "texte": "Leurs contrats publiés ne mentionnent pas le Data Act et ne prévoient aucune procédure de changement. L'accord d'OpenAI, qui régit l'API et ChatGPT Enterprise depuis le 1er janvier 2026, exige de notifier un non-renouvellement trente jours avant l'échéance, ne permet pas de résilier sans motif et prévoit la suppression des contenus sous trente jours après la fin ; son addendum permet leur restitution ou suppression sur instruction. Les conditions commerciales d'Anthropic, datées du 17 juin 2025, autorisent chaque partie à résilier à tout moment, avec trente jours de préavis pour elle seule ; à la résiliation, le client perd l'accès aux services et doit demander dans les trente jours une copie de ses données, prévue par l'addendum de traitement."
+  },
+  {
+   "intertitre": "Microsoft et Google",
+   "texte": "Tous deux ont des clauses Data Act sans y nommer leurs offres d'IA générative. Microsoft liste Microsoft 365 Copilot et les modèles vendus par Azure sans les rattacher à sa section Data Act. Google, le plus précis, couvre des services allant de Compute Engine à BigQuery, sans Gemini Enterprise ni Vertex AI, et écarte Google Workspace. Pour les services listés : quatorze jours d'instruction, trente pour lancer le changement, trente de migration, sans frais."
+  },
+  {
+   "intertitre": "La question des modèles affinés",
+   "texte": "Le règlement inclut aussi parmi les éléments exportables les « actifs numériques », applications comprises. Mistral AI range les données d'affinage et les instructions d'agent parmi les données du client, mais exclut les poids des modèles de ce qui lui revient. Aucune des cinq séries de conditions examinées ne dit si un modèle affiné est exportable."
+  }
+ ],
+ "synthese": "La date du 12 janvier 2027 supprime les frais de changement, pas les engagements signés. Pour l'IA générative, l'application même du Data Act reste une lecture du texte, que peu de fournisseurs explicitent.",
+ "republication": ""
+}

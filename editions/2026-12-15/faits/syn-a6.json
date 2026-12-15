@@ -1,0 +1,28 @@
+{
+ "titre": "PANAME : un outil public pour tester ce qu'une IA a mémorisé",
+ "chapo": "La CNIL, l'ANSSI, Inria et le PEReN publient une bibliothèque open source qui vérifie si un modèle d'IA garde la trace de données personnelles d'entraînement.",
+ "sections": [
+  {
+   "intertitre": "Ce qui est annoncé",
+   "texte": "Annoncée le 8 décembre, PANAME rejoue sur un modèle les attaques connues d'extraction de données. La CNIL et l'ANSSI la destinent aux chercheurs, aux industriels et aux régulateurs. En version 0.1.0, sous licence MIT, elle s'installe par « pip install paname » avec neuf notebooks d'exemples. Lancé le 26 juin 2025 pour dix-huit mois, le projet est piloté par la CNIL, qui fixe le cadre juridique ; le Pôle d'expertise de la régulation numérique (PEReN) développe l'outil, Inria assure la direction scientifique et l'ANSSI apporte son expertise des attaques. Une trentaine d'industriels volontaires ont participé à l'expérimentation, avant la présentation de la première version le 7 décembre, à une journée de l'Institut national pour l'évaluation et la sécurité de l'IA (INESIA)."
+  },
+  {
+   "intertitre": "Comment ça marche",
+   "texte": "L'inférence d'appartenance devine, d'après le comportement du modèle, si un enregistrement figurait dans l'entraînement : elle compte quatorze modules d'attaque. La reconstruction, qui en compte trois, cherche à faire restituer des échantillons entiers ; un des notebooks reconstruit des images mémorisées par un modèle de diffusion. L'inférence d'attributs n'est pas encore implémentée. L'audit suit cinq étapes, de la connexion au modèle jusqu'au rapport, avec des connecteurs pour Hugging Face et les API compatibles avec celle d'OpenAI. Pour l'appartenance, il faut des exemples dont on sait qu'ils ont, ou non, servi à l'entraînement."
+  },
+  {
+   "intertitre": "Des limites à connaître",
+   "texte": "Aucune obligation d'usage n'est prévue. Les rapports et scores ne valent ni avis juridique ni certification, et utiliser l'outil ne suffit pas à prouver la conformité au RGPD. La CNIL et l'ANSSI préviennent qu'un résultat négatif « ne permet pas d'exclure définitivement tout risque de fuite ». L'analyse au cas par cas reste à la charge du responsable de traitement, et aucun des quatre partenaires ne valide les rapports produits."
+  },
+  {
+   "intertitre": "Ce que dit le droit",
+   "texte": "Selon l'avis 28/2024 du Comité européen de la protection des données, un modèle entraîné sur des données personnelles n'est pas anonyme par défaut : la probabilité de les en extraire doit être « insignifiante », et l'autorité de contrôle tient compte des tests contre les attaques connues. Si la documentation du responsable de traitement ne suffit pas à confirmer l'anonymat, elle peut juger qu'il a manqué à son obligation de rendre des comptes. La CNIL reconnaît que ceux-ci étaient jusqu'ici complexes et coûteux. L'organisation qui déploie le modèle d'un tiers doit, elle, mener une « évaluation appropriée » de sa licéité ; elle peut désormais demander à son fournisseur un rapport de tests sous une forme standard. En juillet 2024, la CNIL recommandait aussi de lister les usages autorisés et interdits et de vérifier la réutilisation des données par le prestataire. L'article 4 de l'AI Act, applicable depuis février 2025, demande aux déployeurs de favoriser la maîtrise de l'IA par leur personnel."
+  },
+  {
+   "intertitre": "L'angle mort du « shadow IA »",
+   "texte": "Selon le baromètre d'Ipsos bva (1 000 salariés d'organisations d'au moins 100 personnes, dont 678 utilisateurs d'IA au travail, interrogés du 23 au 28 octobre 2026), 49 % des utilisateurs passent par des outils choisis par eux-mêmes : 35 % exclusivement, 14 % en plus de ceux de l'employeur. Un sur trois cache son usage, et 48 % ont déjà renoncé à l'IA par crainte pour la confidentialité, la sécurité ou la conformité. Cette part atteint 88 % sans stratégie d'IA dans l'entreprise, contre 33 % quand elle est claire. En octobre, Coface comptait six entreprises françaises sur dix sans cadre formalisé pour l'IA. PANAME ne permettrait pas de contrôler après coup la réutilisation de saisies que l'employeur ignore."
+  }
+ ],
+ "synthese": "PANAME met à portée de tous des tests d'extraction de données jusqu'ici complexes, utiles aux développeurs comme aux clients qui veulent évaluer un fournisseur. L'outil ne certifie rien et ne rattrape pas l'absence de validation des outils que les salariés choisissent eux-mêmes.",
+ "republication": ""
+}
