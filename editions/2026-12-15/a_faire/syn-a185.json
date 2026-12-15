@@ -1,0 +1,64 @@
+{
+ "id": "syn-a185",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a185.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : Inside Climate News\nRubrique : Climat\nDate du flux : 14/12/2026\nAuteur : Bob Berwyn; Derek Harrison\nTitre d'origine : Why Climate Models Underestimate the Risk of Extreme Weather\n\nARTICLE :\nDangerous heatwaves, flooding and droughts will be more intense and more frequent than expected in the coming years, new research suggests.\nA shift of regional weather patterns caused by global warming sets the stage for extremes that would not have been possible without the buildup of heat-trapping greenhouse gases in the atmosphere in recent decades, climate scientists Michael Mann and Xueke Li concluded after analyzing a heatwave that brought summer-like conditions to the southwestern United States in March.\nMann, a researcher at the University of Pennsylvania and director of the Penn Center for Science, Sustainability, and the Media, said in an email that climate change is altering the timing and the characteristics of extreme weather events, potentially causing more dangerous heat domes to develop earlier in the year.\nThe new paper, published Monday in the Proceedings of the National Academies of Sciences, found that the heatwave lasted so long and was so intense because several atmospheric patterns lined up simultaneously, locking a heat dome in place.\nThe event shows, the authors wrote, that global warming heightens extreme-heat risks by raising background temperatures and changing upper-level winds and the distribution of high- and low-pressure areas across the Northern Hemisphere. Mann said today’s climate models don’t accurately capture shifting atmospheric dynamics, so they may underestimate the risk of long-lasting, intense heatwaves.\nThe spring heatwave affected more than 70 million people across the Southwest, shattering temperature records in at least 10 states. More than 1,400 counties recorded their hottest individual March days at least since 1950. In Phoenix, the average daytime high temperature for Phoenix was 92.9 degrees Fahrenheit, nearly 15 degrees above average, while nighttime lows averaged more than 10 degrees Fahrenheit above average.\nThe atmospheric waves described by the paper are “basically the wiggles that you see in the jet stream on a weather map,” Mann said. As Earth’s average temperature rises, those wiggles more frequently “become exaggerated and get stuck in place,” he added. That’s when surface regions beneath the wiggles experience persistent extreme weather, including heat domes and extended flooding.\nMann said current climate models seem unable to capture the patterns that drive extreme weather, possibly because they fail to accurately reproduce the jet stream’s climatological structure. But certain high-risk configurations of these high-altitude winds play a role “in many of the most damaging and deadly extreme weather events,” he said. “It’s an example of where we think climate models are underestimating climate risk.”\nNon-Linear Change\nResearch on recent extremes, including the new study, shows that global warming not only causes an increase in the average global temperature, but that “weather patterns and the extremes around that higher average temperature are also changing … in non-linear ways,” said Stefan Rahmstorf, an ocean physics researcher at the Potsdam Institute for Climate Impact Research.\n“We are already beginning to see record-shattering events, like the one described in the new study,” he said. But because of sharp warming in recent years, he added, the world has not yet experienced most of the extremes possible at the current level of warming.\nThis story is funded by readers like you.\nOur nonprofit newsroom provides award-winning climate coverage free of charge and advertising. We rely on donations from readers like you to keep going. Please donate now to support our work.\nDonate Now\nIt could take 50 years or more for the full range of climate extremes associated with 1.5 degrees Celsius of warming to emerge, which suggests that current projections may “underestimate the damage that this level of warming will cause,” Rahmstorf said.\nRelated 2025 research found that the atmospheric patterns linked with summer extremes have tripled in frequency over the past 75 years.\nGlobal Physics, Local Impacts\nThe basics of global climate change have been understood since the 1900s, said meteorologist and climate physicist Timothy Palmer, an emeritus professor at Oxford University. Increasing carbon dioxide heats the atmosphere and a warmer atmosphere holds more moisture.\nBy analyzing the wind and air pressure patterns that contributed to the March heatwave in the Southwest, the new paper helps explain climate change at the regional level, where the impacts on communities and ecosystems become apparent, he said. The findings reinforce evidence that global warming is driving unusually persistent patterns that shape extremes.\nFor years, Palmer has been calling for a new collaborative international modeling effort to make better regional projections because the potential impacts are so significant. That hasn’t happened because of political and financial constraints, and because some private and government institutions can be territorial about their science, he said, estimating that it could cost several hundred million dollars annually. Such high-resolution modeling would also help project what peak daily maximum temperatures could be reached in the second half of the century, he added.\nGlobal average temperature is merely an indicator of a much larger transformation, he said. What matters to people is how that warming reshapes the weather where they live, he added, but even the latest climate models still can’t reliably determine whether global warming is making the atmospheric conditions that produce persistent weather patterns more frequent.\n“We don’t understand the implications for regional climate well enough,” he said. “Quite frankly, that is a concern.”\nAbout This Story\nPerhaps you noticed: This story, like all the news we publish, is free to read. That’s because Inside Climate News is a 501c3 nonprofit organization. We do not charge a subscription fee, lock our news behind a paywall, or clutter our website with ads. We make our news on climate and the environment freely available to you and anyone who wants it.\nThat’s not all. We also share our news for free with scores of other media organizations around the country. Many of them can’t afford to do environmental journalism of their own. We’ve built bureaus from coast to coast to report local stories, collaborate with local newsrooms and co-publish articles so that this vital work is shared as widely as possible.\nTwo of us launched ICN in 2007. Six years later we earned a Pulitzer Prize for National Reporting, and now we run the oldest and largest dedicated climate newsroom in the nation. We tell the story in all its complexity. We hold polluters accountable. We expose environmental injustice. We debunk misinformation. We scrutinize solutions and inspire action.\nDonations from readers like you fund every aspect of what we do. If you don’t already, will you support our ongoing work, our reporting on the biggest crisis facing our planet, and help us reach even more readers in more places?\nPlease take a moment to make a tax-deductible donation. Every one of them makes a difference.\nThank you,",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

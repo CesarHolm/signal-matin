@@ -1,0 +1,38 @@
+{
+ "id": "breves",
+ "modele": "haiku",
+ "sortie": "faits/breves.json",
+ "limite_caracteres": null,
+ "systeme": "Tu rédiges des brèves en français pour un journal personnel lu sur téléphone.\n\nPour chaque article fourni (identifiant, source, titre, résumé du flux, éventuellement en anglais) :\n- « titre » : en français, factuel, 90 caractères maximum ;\n- « texte » : 2 à 3 phrases en français, environ 400 caractères, UNIQUEMENT d'après le titre et le résumé fournis, sans aucune information extérieure ; plus court si le résumé est pauvre.\nIgnore un article dont le résumé est vide ou inexploitable.\n\nRéponds uniquement en JSON : {\"breves\": [{\"id\": \"a7\", \"titre\": \"…\", \"texte\": \"…\"}]}",
+ "contenu": "[{\"id\": \"a27\", \"source\": \"Le Monde\", \"titre\": \"Budget 2027 : l’Assemblée nationale valide une forte hausse des impôts\", \"resume\": \"Le budget de la France devrait être adopté vendredi, grâce au soutien de l’extrême droite. Les deux premières motions de censure ont été largement repoussées, lundi 14 décembre. Dans la copie finale, les prélèvements obligatoires vont monter à leur plus haut niveau depuis 2022.\"}, {\"id\": \"a91\", \"source\": \"South China Morning Post\", \"titre\": \"Tariffs vs open trade: Trump, Xi set out competing visions before Tuesday meeting\", \"resume\": \"US President Donald Trump on Monday defended his decision to impose global tariffs during his opening address at the G20 leaders’ summit at his Florida resort, even as Chinese leader Xi Jinping offered a pointed critique of protectionism without directly naming Washington. “The tariffs are rewarding businesses because when you build in the United States, there’s no tariff,” Trump said while addressing the first plenary session on “growth and deregulation”. “So as soon as your plant opens and you...\"}, {\"id\": \"a82\", \"source\": \"Politico Europe\", \"titre\": \"EU unveils plan to recycle its way out of dependence on China\", \"resume\": \"The Circular Economy Act includes export restrictions on critical raw materials as part of broad changes to waste rules.\"}, {\"id\": \"a132\", \"source\": \"France 24\", \"titre\": \"Eye on Africa - EU sanctions top Rwandan mining CEO over DRC mineral trafficking\", \"resume\": \"Eye on Africa - EU sanctions top Rwandan mining CEO over DRC mineral trafficking France 24\"}, {\"id\": \"a148\", \"source\": \"kpmg.com\", \"titre\": \"The EU raises the bar for beneficial ownership transparency: What does this mean for companies and obliged entities?\", \"resume\": \"The EU raises the bar for beneficial ownership transparency: What does this mean for companies and obliged entities? kpmg.com\"}, {\"id\": \"a154\", \"source\": \"Revue Fiduciaire\", \"titre\": \"Absence de publication des informations de durabilité en raison d’une suppression ou d'un report de l’obligation : attitude du CAC\", \"resume\": \"Absence de publication des informations de durabilité en raison d’une suppression ou d'un report de l’obligation : attitude du CAC Revue Fiduciaire\"}]",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "breves": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string"
+      },
+      "titre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "id",
+      "titre",
+      "texte"
+     ]
+    }
+   }
+  },
+  "required": [
+   "breves"
+  ]
+ }
+}

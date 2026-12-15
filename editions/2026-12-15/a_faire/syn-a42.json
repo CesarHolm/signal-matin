@@ -1,0 +1,64 @@
+{
+ "id": "syn-a42",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a42.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : franceinfo\nRubrique : France\nDate du flux : 14/12/2026\nAuteur : Franceinfo Avec Afp\nTitre d'origine : Ce que vous pourrez désormais acheter ou non avec les titres-restaurant, dont l'utilisation a été réformée par les parlementaires\n\nARTICLE :\nSOURCE 1 (franceinfo) :\nCe que vous pourrez désormais acheter ou non avec les titres-restaurant, dont l'utilisation a été réformée par les parlementaires\nLe Parlement a entériné lundi une réforme de l'utilisation des \"tickets-resto\", qui pourront durablement servir à faire ses courses au supermarché.\nL'utilisation des titres-restaurant au supermarché finalement pérennisée. Après des années d'expérimentation, le Parlement a entériné, lundi 14 décembre, une réforme de l'utilisation des \"tickets-resto\", plébiscités par environ six millions de salariés. Ces bons d'achat financés en partie par les employeurs, destinés à l'origine à payer son déjeuner pendant une journée de travail, pourront désormais servir durablement à faire ses courses dans les supérettes comme dans les hypermarchés, même si leur utilisation au restaurant sera toutefois favorisée.\nUn ultime vote au Sénat puis un autre à l'Assemblée nationale ont permis l'adoption définitive d'une proposition de loi du député Christophe Naegelen (groupe indépendant Liot). Franceinfo résume ce que vous pourrez dorénavant acheter ou non avec les titres-restaurant.\nL'achat de produits servant à \"préparer un repas\" pérennisé\nLes titres-restaurant pourront à présent financer l'achat de produits alimentaires au supermarché. Cette possibilité, ouverte à titre dérogatoire en 2022, sera prolongée en 2027 et pérennisée à partir de 2028. Les produits alimentaires qui pourront être achetés par les salariés avec les \"tickets-resto\" devront permettre de \"préparer un repas\". Les produits qui ne sont pas directement consommables, comme les pâtes ou la farine, pourront ainsi être financés par les titres-restaurant.\nLes \"produits alimentaires ne répondant pas aux besoins du repas des salariés\" seront déterminés par décret. Actuellement, les boissons alcoolisées, confiseries, produits infantiles, animaliers et non alimentaires ne sont pas aux titres-restaurant, est-il rappelé sur le site de l'administration.\nLa réforme, fruit d'un accord entre députés et sénateurs, permet aussi la généralisation de l'utilisation des titres-restaurant les dimanches et jours fériés. Les salariés pouvaient jusqu'alors utiliser leurs titres-restaurant uniquement les jours ouvrables, sauf s'ils étaient amenés à travailler le dimanche ou les jours fériés.\nUn plafond journalier plus avantageux pour les repas au restaurant\nPoint central des débats, le Parlement a opté pour l'instauration d'un plafond différencié des titres-restaurant à partir de 2028, afin de favoriser les restaurants. Le plafond journalier sera plus avantageux pour les repas au restaurant, par rapport aux produits achetés au supermarché ou dans le commerce.\nUn décret fixera le montant de ces plafonds, avec une majoration comprise entre 20% et 50% en faveur des déjeuners au restaurant. Cette demande était particulièrement appuyée par le Groupement des hôtelleries et restaurations de France. Ce syndicat patronal a salué \"une victoire pour l'hospitalité française\" qui \"préserve la liberté de choix des salariés tout en redonnant aux restaurants la place qui doit être la leur\".\nA contrario, la déléguée générale de la Fédération du commerce et de la distribution Judith Jiguet a regretté une mesure risquant de \"compliquer la vie\" des salariés. \"Le titre-restaurant finance un repas, pas un secteur d'activité : il doit rester un outil simple et adapté à leur vie réelle\", a-t-elle affirmé.\n\nSOURCE 2 (franceinfo) :\nCe que vous pourrez désormais acheter ou non avec les titres-restaurant, dont l'utilisation a été réformée par les parlementaires\nLe Parlement a entériné lundi une réforme de l'utilisation des \"tickets-resto\", qui pourront durablement servir à faire ses courses au supermarché.\nL'utilisation des titres-restaurant au supermarché finalement pérennisée. Après des années d'expérimentation, le Parlement a entériné, lundi 14 décembre, une réforme de l'utilisation des \"tickets-resto\", plébiscités par environ six millions de salariés. Ces bons d'achat financés en partie par les employeurs, destinés à l'origine à payer son déjeuner pendant une journée de travail, pourront désormais servir durablement à faire ses courses dans les supérettes comme dans les hypermarchés, même si leur utilisation au restaurant sera toutefois favorisée.\nUn ultime vote au Sénat puis un autre à l'Assemblée nationale ont permis l'adoption définitive d'une proposition de loi du député Christophe Naegelen (groupe indépendant Liot). Franceinfo résume ce que vous pourrez dorénavant acheter ou non avec les titres-restaurant.\nL'achat de produits servant à \"préparer un repas\" pérennisé\nLes titres-restaurant pourront à présent financer l'achat de produits alimentaires au supermarché. Cette possibilité, ouverte à titre dérogatoire en 2022, sera prolongée en 2027 et pérennisée à partir de 2028. Les produits alimentaires qui pourront être achetés par les salariés avec les \"tickets-resto\" devront permettre de \"préparer un repas\". Les produits qui ne sont pas directement consommables, comme les pâtes ou la farine, pourront ainsi être financés par les titres-restaurant.\nLes \"produits alimentaires ne répondant pas aux besoins du repas des salariés\" seront déterminés par décret. Actuellement, les boissons alcoolisées, confiseries, produits infantiles, animaliers et non alimentaires ne sont pas aux titres-restaurant, est-il rappelé sur le site de l'administration.\nLa réforme, fruit d'un accord entre députés et sénateurs, permet aussi la généralisation de l'utilisation des titres-restaurant les dimanches et jours fériés. Les salariés pouvaient jusqu'alors utiliser leurs titres-restaurant uniquement les jours ouvrables, sauf s'ils étaient amenés à travailler le dimanche ou les jours fériés.\nUn plafond journalier plus avantageux pour les repas au restaurant\nPoint central des débats, le Parlement a opté pour l'instauration d'un plafond différencié des titres-restaurant à partir de 2028, afin de favoriser les restaurants. Le plafond journalier sera plus avantageux pour les repas au restaurant, par rapport aux produits achetés au supermarché ou dans le commerce.\nUn décret fixera le montant de ces plafonds, avec une majoration comprise entre 20% et 50% en faveur des déjeuners au restaurant. Cette demande était particulièrement appuyée par le Groupement des hôtelleries et restaurations de France. Ce syndicat patronal a salué \"une victoire pour l'hospitalité française\" qui \"préserve la liberté de choix des salariés tout en redonnant aux restaurants la place qui doit être la leur\".\nA contrario, la déléguée générale de la Fédération du commerce et de la distribution Judith Jiguet a regretté une mesure risquant de \"compliquer la vie\" des salariés. \"Le titre-restaurant finance un repas, pas un secteur d'activité : il doit rester un outil simple et adapté à leur vie réelle\", a-t-elle affirmé.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

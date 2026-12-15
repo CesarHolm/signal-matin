@@ -1,0 +1,64 @@
+{
+ "id": "syn-a157",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a157.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : Sciences et Avenir\nRubrique : Science\nDate du flux : 14/12/2026\nAuteur : Sciences et Avenir avec AFP\nTitre d'origine : Attention au mélange potentiellement mortel d'eau de Javel et de vinaigre blanc, alerte l'ANSES\n\nARTICLE :\nSOURCE 1 (Sciences et Avenir) :\nMélanger de l'eau de javel et du vinaigre, dont l'utilisation a bondi depuis le Covid, provoque une réaction chimique violente qui libère du chlore gazeux, irritant et toxique, dont l'inhalation peut avoir des conséquences dramatiques, avertissent les autorités sanitaires, faisant état de deux morts.\nLe vinaigre, souvent vanté comme un nettoyant ménager écologique, et les mélanges de produits \"faits maison\", sont \"associés à une fausse sensation de sécurité\", car leurs étiquettes ne mentionnent pas les risques de réaction chimique en cas de mélange, observe l'agence sanitaire Anses dans son bulletin de vigilance publié lundi14 décembre.\nDeux décès et 1 829 expositions au chlore gazeux recensés en 2023\nParmi les milliers d'intoxications accidentelles liées à l'utilisation de produits ménagers chaque année en France, ceux impliquant un \"mélange d'eau de Javel avec des agents acides\" (détartrant pour WC, acide chlorhydrique, vinaigre), sont \"particulièrement préoccupants en raison de leur dangerosité immédiate\", pointe-t-elle.\nAinsi, en 2023, 1.829 personnes ont été exposées au chlore gazeux lors d'un nettoyage domestique, avec 11 cas graves, dont 2 mortels, précise un bilan des Centres antipoison. C'est un bond en 15 ans, probablement lié à \"l'utilisation croissante du vinaigre, perçu comme une alternative naturelle à d'autres produits ménagers\".\nLe nombre d’expositions au chlore gazeux a connu une \"augmentation significative à partir de 2018, culminant en 2020 en raison de la pandémie et de l'intensification des pratiques de nettoyage et désinfection à domicile\".\nLes deux tiers étaient des femmes, \"reflet de la répartition genrée des tâches ménagères\", note l'agence.\nAvoir une maladie respiratoire, un âge avancé et fumer aggrave l'intoxication: les deux octogénaires décédés en 2023 avaient de nombreux antécédents médicaux: diabète, hypertension, BPCO.\nToux, irritations et difficultés respiratoires : les symptômes d'une intoxication au chlore gazeux\nInhalé, le chlore \"attaque les voies respiratoires\" et peut déclencher \"une inflammation massive\", voire \"un oedème pulmonaire aigu, une urgence vitale\". Une exposition brève, à faible dose, ne provoquera qu'une irritation nasale et oculaire, une toux passagère.\nMais \"lorsque les signes cliniques sont graves, la prise en charge doit être immédiate car ils peuvent entraîner la mort par détresse respiratoire aiguë\", avertit l'Anses. Des séquelles peuvent perdurer : toux chronique, difficultés respiratoires similaires à l'asthme.\nLire aussiUn homme devient définitivement bleu après une intoxication aux particules d’argent\nLe risque d'intoxication concerne particulièrement les espaces peu ventilés\nDétartrants et déboucheurs sont associés à des intoxications plus graves pour cause de libération plus rapide de chlore, due à leur acidité bien supérieure à celle du vinaigre et à leur utilisation dans un espace confiné comme les toilettes.\nLes messages de prévention doivent \"sensibiliser aux risques associés aux alternatives de nettoyage dites naturelles\", et l'étiquetage des produits doit être renforcé avec un pictogramme alertant sur les risques de dégagement de gaz toxiques, préconise l'Anses.\n\nSOURCE 2 (Sciences et Avenir) :\nMélanger de l'eau de javel et du vinaigre, dont l'utilisation a bondi depuis le Covid, provoque une réaction chimique violente qui libère du chlore gazeux, irritant et toxique, dont l'inhalation peut avoir des conséquences dramatiques, avertissent les autorités sanitaires, faisant état de deux morts.\nLe vinaigre, souvent vanté comme un nettoyant ménager écologique, et les mélanges de produits \"faits maison\", sont \"associés à une fausse sensation de sécurité\", car leurs étiquettes ne mentionnent pas les risques de réaction chimique en cas de mélange, observe l'agence sanitaire Anses dans son bulletin de vigilance publié lundi14 décembre.\nDeux décès et 1 829 expositions au chlore gazeux recensés en 2023\nParmi les milliers d'intoxications accidentelles liées à l'utilisation de produits ménagers chaque année en France, ceux impliquant un \"mélange d'eau de Javel avec des agents acides\" (détartrant pour WC, acide chlorhydrique, vinaigre), sont \"particulièrement préoccupants en raison de leur dangerosité immédiate\", pointe-t-elle.\nAinsi, en 2023, 1.829 personnes ont été exposées au chlore gazeux lors d'un nettoyage domestique, avec 11 cas graves, dont 2 mortels, précise un bilan des Centres antipoison. C'est un bond en 15 ans, probablement lié à \"l'utilisation croissante du vinaigre, perçu comme une alternative naturelle à d'autres produits ménagers\".\nLe nombre d’expositions au chlore gazeux a connu une \"augmentation significative à partir de 2018, culminant en 2020 en raison de la pandémie et de l'intensification des pratiques de nettoyage et désinfection à domicile\".\nLes deux tiers étaient des femmes, \"reflet de la répartition genrée des tâches ménagères\", note l'agence.\nAvoir une maladie respiratoire, un âge avancé et fumer aggrave l'intoxication: les deux octogénaires décédés en 2023 avaient de nombreux antécédents médicaux: diabète, hypertension, BPCO.\nToux, irritations et difficultés respiratoires : les symptômes d'une intoxication au chlore gazeux\nInhalé, le chlore \"attaque les voies respiratoires\" et peut déclencher \"une inflammation massive\", voire \"un oedème pulmonaire aigu, une urgence vitale\". Une exposition brève, à faible dose, ne provoquera qu'une irritation nasale et oculaire, une toux passagère.\nMais \"lorsque les signes cliniques sont graves, la prise en charge doit être immédiate car ils peuvent entraîner la mort par détresse respiratoire aiguë\", avertit l'Anses. Des séquelles peuvent perdurer : toux chronique, difficultés respiratoires similaires à l'asthme.\nLire aussiUn homme devient définitivement bleu après une intoxication aux particules d’argent\nLe risque d'intoxication concerne particulièrement les espaces peu ventilés\nDétartrants et déboucheurs sont associés à des intoxications plus graves pour cause de libération plus rapide de chlore, due à leur acidité bien supérieure à celle du vinaigre et à leur utilisation dans un espace confiné comme les toilettes.\nLes messages de prévention doivent \"sensibiliser aux risques associés aux alternatives de nettoyage dites naturelles\", et l'étiquetage des produits doit être renforcé avec un pictogramme alertant sur les risques de dégagement de gaz toxiques, préconise l'Anses.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

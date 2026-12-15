@@ -1,0 +1,64 @@
+{
+ "id": "syn-a6",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a6.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : ActuIA\nRubrique : IA\nDate du flux : 14/12/2026\nAuteur : Stephane Nachez\nTitre d'origine : La CNIL et l'ANSSI publient PANAME pour tester ce qu'un modèle d'IA a mémorisé\n\nARTICLE :\nUne entreprise peut désormais mesurer, avec un outil public et open source, si un modèle d'IA garde la trace des données personnelles qui ont servi à l'entraîner. La CNIL, l'ANSSI, Inria et le Pôle d'expertise de la régulation numérique (PEReN) ont annoncé le 8 décembre la publication de PANAME, une bibliothèque logicielle qui rejoue sur un modèle les attaques connues d'extraction de données. Elle s'installe en une commande. Deux jours plus tard, Ipsos bva publiait la première édition de son baromètre AI-HR : 49 % des salariés qui utilisent l'IA au travail passent par des outils qu'ils ont choisis eux-mêmes, hors de ceux que fournit leur employeur.\nQuatre organismes publics livrent la version 0.1.0 sous licence MIT\nLe projet a été lancé le 26 juin 2025 pour dix-huit mois. Le PEReN développe la bibliothèque et Inria en assure la direction scientifique. L'ANSSI apporte son expertise des contextes d'attaque sur les systèmes informatiques, sous le pilotage de la CNIL, qui fixe aussi le cadrage juridique.\nLa première version avait été présentée la veille de l'annonce, le 7 décembre 2026, lors d'une journée de l'Institut national pour l'évaluation et la sécurité de l'IA (INESIA), après une expérimentation menée avec une trentaine d'industriels volontaires. Elle porte le numéro 0.1.0. Le dépôt GitHub est sous licence MIT. La bibliothèque s'installe par la commande pip install paname. Neuf notebooks d'exemples l'accompagnent, dont un consacré à la reconstruction d'images mémorisées par un modèle de diffusion.\nLa bibliothèque rejoue deux familles d'attaques connues\nUn modèle entraîné sur des données personnelles peut en garder la trace. Dans l'inférence d'appartenance, première famille d'attaques, on présente au modèle un enregistrement et on devine, d'après son comportement, s'il figurait dans les données d'entraînement. Avec la reconstruction, seconde famille, l'attaquant cherche à lui faire restituer des échantillons entiers. La référence de la documentation compte quatorze modules d'attaque pour la première et trois pour la seconde. L'inférence d'attributs, troisième famille citée par les auteurs, n'est pas encore implémentée.\nUn audit suit cinq étapes : la connexion au modèle, la préparation des jeux de données, l'exécution de la méthode d'extraction, le calcul des métriques de risque et la production d'un rapport. Des connecteurs existent pour les modèles Hugging Face et pour les API compatibles avec celle d'OpenAI, ce qui permet de brancher un modèle interrogé à distance. Un audit d'appartenance demande des exemples dont on sait qu'ils ont servi à l'entraînement, et d'autres dont on sait qu'ils n'y ont pas servi.\nAucun texte n'oblige à utiliser PANAME\nLa CNIL et l'ANSSI présentent un outil mis à la disposition des chercheurs, des industriels et des régulateurs, sans échéance ni obligation d'usage. La notice légale de la documentation précise que les rapports et les scores produits ne valent ni avis juridique ni certification, et qu'aucun n'est validé par les quatre partenaires. Utiliser la bibliothèque ne suffit pas à démontrer la conformité au RGPD : l'analyse au cas par cas reste à la charge du responsable de traitement. La CNIL et l'ANSSI préviennent aussi qu'« un résultat négatif lors d'un audit ne permet pas d'exclure définitivement tout risque de fuite ».\nLes tests, eux, sont attendus par le RGPD, tel que le Comité européen de la protection des données l'a lu dans son avis 28/2024, adopté le 17 décembre 2024. Un modèle entraîné sur des données personnelles n'est pas anonyme par défaut. Pour qu'il sorte du champ du règlement, la probabilité d'en extraire ces données, directement ou par des requêtes, doit être « insignifiante », et l'autorité de contrôle tient compte des essais menés contre les attaques connues, inférence d'appartenance et reconstruction comprises. Quand la documentation du responsable de traitement ne lui suffit pas à confirmer l'anonymat, elle peut considérer que celui-ci a manqué à son obligation de rendre des comptes.\nPANAME retire un argument à ceux qui développent ou réentraînent un modèle sur des données personnelles. La CNIL reconnaît que ces tests étaient jusqu'ici complexes et coûteux, faute d'implémentations standardisées de travaux académiques dispersés. Ils s'installent désormais en une commande.\nLe déployeur d'un modèle tiers a lui aussi une évaluation à mener\nL'avis 28/2024 traite aussi de l'organisation qui déploie un modèle développé par une autre. L'autorité de contrôle regarde si elle a conduit une « évaluation appropriée » pour s'assurer que ce modèle n'est pas issu d'un traitement illicite, à un niveau de détail qui dépend des risques du déploiement. Parmi les pièces que cette autorité examine chez le développeur figure « la documentation fournie au(x) responsable(s) du traitement déployant le modèle ». Un rapport de tests d'extraction y a sa place, et un client peut maintenant le demander sous une forme standard.\nDeux autres textes encadrent déjà l'usage de l'IA générative en entreprise. Dans ses premières réponses sur le déploiement d'une IA générative, publiées le 18 juillet 2024, la CNIL recommande de dresser la liste des usages autorisés et interdits, par exemple ne pas fournir de données personnelles au système, et de vérifier dans quelle mesure le prestataire peut réutiliser les données qu'on lui confie. L'article 4 de l'AI Act, applicable depuis le 2 février 2025, demande aux déployeurs de prendre des mesures pour favoriser le développement de la maîtrise de l'IA chez leur personnel. En octobre, Coface comptait six entreprises françaises sur dix sans cadre formalisé pour l'IA.\nUn outil choisi par le salarié échappe à toutes ces vérifications\nLe baromètre d'Ipsos bva repose sur une enquête en ligne menée du 23 au 28 octobre 2026 auprès de 1 000 salariés d'organisations de 100 salariés et plus, dont 678 utilisent l'IA au travail. Parmi ces utilisateurs, 35 % ne se servent que d'outils qu'ils ont choisis et 14 % les combinent avec ceux de l'entreprise, un usage désigné sous le nom de « shadow IA ». Un utilisateur sur trois cache son usage. 48 % des utilisateurs interrogés disent avoir déjà renoncé à se servir de l'IA par crainte pour la confidentialité, la sécurité ou la conformité.\nLe sondage ne mesure pas ce que ces salariés saisissent dans ces outils. Rien n'indique que l'entreprise ait vérifié, pour ces outils, si le prestataire réutilise les données, ni qu'elle ait demandé un rapport de test. Si le prestataire avait réutilisé ces saisies pour entraîner son modèle, PANAME ne donnerait pas à l'entreprise le moyen de le contrôler après coup : un audit d'appartenance part d'exemples connus, et elle ignorerait ce que ses salariés ont saisi. Les tests de PANAME décrivent ce qu'une validation peut exiger d'un fournisseur. Ils ne rattrapent pas une validation qui n'a pas eu lieu.\nLa part de ceux qui choisissent leurs outils hors cadre atteint 88 % chez les utilisateurs dont l'entreprise n'a pas de stratégie d'IA. Elle tombe à 33 % quand cette stratégie est claire.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

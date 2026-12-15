@@ -1,0 +1,64 @@
+{
+ "id": "syn-a72",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a72.json",
+ "limite_caracteres": 2500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 2500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : NPR\nRubrique : États-Unis\nDate du flux : 14/12/2026\nAuteur : The Associated Press\nTitre d'origine : Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search\n\nARTICLE :\nStrong earthquake in northwest China kills at least 62 as rescuers largely complete their search\nBEIJING — A strong earthquake struck a rural area of northwestern China early Monday, toppling houses made of stone, killing at least 62 people and injuring more than 120 as authorities rescued dozens in freezing temperatures.\nBy Monday evening, more than 12 hours after the quake, crews had completed two rounds of searches and the rescue operation was largely complete, officials said at a news conference from the area and broadcast by state media. Chen Junkuan of the Gansu Provincial Fire and Rescue Corps said crews had rescued 73 people and evacuated 455 in some of the hardest-hit areas.\nState broadcaster CCTV reported in the morning that rescuers searched for 41 people believed to be under debris, as snow blanketed the area and temperatures were around minus 3 degrees Celsius (27 degrees Fahrenheit) at midday. It was unclear if they were among those rescued.\nThe rescue teams also searched more than 1,000 homes.\nThe earthquake struck Huining County in Gansu province at 5:13 a.m. local time at a depth of 10 kilometers (6.2 miles). State media said it had a magnitude of 5.8, while the U.S. Geological Survey put it at 5.4.\nThe county is a rural area where small villages dot hillsides and deep ravines cut through the landscape. Footage aired by CCTV showed clusters of single-story homes, some with collapsed roofs and walls covered in snow.\nRescuers could be seen lifting a person covered by a blanket from a pile of rubble in one village. In other footage, snow partly covered the rubble as rescuers walked by.\nOfficials said 60 people died and 116 were injured in Gansu, while two died and five were injured in the neighboring Ningxia region.\nA rescue team of more than 900 people, along with 202 vehicles and 26 dogs, was deployed, the Xinhua state news agency reported.\nChinese President Xi Jinping, who is in Miami for the Group of 20 summit, instructed rescuers to carry out search-and-rescue operations thoroughly and limit injuries as much as possible. Xi said to ensure that those impacted are \"kept warm in the cold weather,\" according to CCTV.\nAuthorities were sending relief items to affected areas, including winter tents, stoves and heavy coats, according to Xinhua, which reported officials were also working to provide temporary shelter to residents.\nCoverage of the quake was limited by local authorities who restricted access and banned filming, livestreaming and unauthorized drone flights in the area, CCTV reported.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

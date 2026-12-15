@@ -1,0 +1,64 @@
+{
+ "id": "syn-a7",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a7.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : ActuIA\nRubrique : IA\nDate du flux : 14/12/2026\nAuteur : Stephane Nachez\nTitre d'origine : Le Data Act peut s'appliquer aux abonnements d'IA générative des entreprises\n\nARTICLE :\nLe Data Act, un règlement européen, interdira à partir du 12 janvier 2027 de facturer à un client son changement de fournisseur, et il laisse entière la pénalité due par celui qui part avant le terme de son contrat. Mistral AI a inscrit les deux règles dans les conditions additionnelles sur le changement de fournisseur et la suppression des données de ses produits d'IA. Un client européen y demande son départ au support, deux mois avant la date voulue. Déposée avant le 12 janvier 2027, sa demande peut lui être facturée 1 000 euros, plus 180 euros de l'heure, hors taxes. Ces clauses appliquent à des produits d'IA un chapitre écrit pour le cloud.\nLes contrats publiés par OpenAI et Anthropic sont muets sur ce règlement. Microsoft et Google ont des clauses Data Act pour leurs services en ligne, sans y nommer leurs offres d'IA générative.\nLe règlement vise les services à la demande sur ressources informatiques partagées\nLe Data Act, règlement (UE) 2023/2854 applicable depuis le 12 septembre 2025, consacre son chapitre VI au changement de fournisseur de « services de traitement de données ». Son article 2 les définit comme « un service numérique qui est fourni à un client et qui permet un accès par réseau en tout lieu et à la demande » à des ressources informatiques partagées, configurables et élastiques. Le logiciel en ligne y entre au même titre que l'infrastructure louée.\nUn assistant vendu par siège ou un modèle appelé par API peut se lire dans cette description. Le chapitre ne cite pourtant aucune catégorie de produit. Ranger l'IA générative parmi ces services reste une lecture du texte. Les conditions de Mistral AI la retiennent pour ses produits hébergés sur sa propre infrastructure et fournis à des clients de l'Union « soumis au Data Act ». Elles ne valent que pour les contrats et bons de commande conclus à partir du 12 septembre 2025.\nLe client obtient un préavis plafonné et l'export de ses données\nSi cette lecture tient, l'article 25 impose un contrat écrit dans lequel le préavis pour lancer le changement « ne dépasse pas deux mois ». Mistral AI retient ce maximum. Vient ensuite une période de transition de trente jours calendaires, que le fournisseur peut remplacer par un délai de sept mois au plus s'il invoque une impossibilité technique, puis trente jours au moins pendant lesquels le client récupère encore ses données. Le contrat doit lister ce que le client emporte. Le règlement fixe le minimum : « les données d'entrée et de sortie, y compris les métadonnées », que l'usage du service a générées. Dans un assistant, cela recouvre au moins les requêtes, les fichiers déposés et les réponses.\nAvant le 12 janvier 2027, l'article 29 n'autorise le fournisseur à facturer le changement qu'à prix coûtant. Passé cette date, il ne peut plus rien facturer. Le forfait de Mistral AI s'arrête là, et ses conditions ne prévoient aucun tarif pour les demandes postérieures. La même échéance vaut pour les frais de sortie du cloud.\nLa pénalité de résiliation anticipée survit au 12 janvier\nLe règlement définit les frais de changement comme des frais « autres que les frais de service standard ou les pénalités de résiliation anticipée ». Sur ces pénalités, il exige une information claire avant la signature, et son considérant 89 les veut « proportionnées ». Dans le même document, Mistral AI prévoit que le client qui part avant le terme paie, au titre d'une « indemnité de résiliation anticipée », les sommes restant dues jusqu'à la fin du contrat, sauf manquement imputable au fournisseur. Un abonnement de douze mois quitté au quatrième laisse huit mois à régler.\nChez OpenAI, l'accord de services, qui régit l'API et ChatGPT Enterprise depuis le 1er janvier 2026, indique que les montants d'engagement minimal impayés deviennent exigibles à la résiliation, sauf si le client résilie pour manquement d'OpenAI. L'échéance de janvier supprime la plus petite des deux factures, les frais de changement. Le coût d'un départ tient à la durée d'engagement signée, et le Data Act n'y touche pas.\nL'article 31 réduit encore la portée de la date pour les services conçus sur mesure. Un tel service, bâti pour un client et absent du catalogue, échappe à l'interdiction des frais de changement. Il reste soumis à l'article 25, donc au droit de partir avec un préavis plafonné et ses données. Les versions d'essai sortent du chapitre entier, et Mistral AI écarte à ce titre ses produits en test alpha ou bêta.\nLes contrats d'OpenAI et d'Anthropic ne prévoient aucune procédure de changement\nL'accord d'OpenAI fixe à trente jours avant l'échéance le délai pour notifier un non-renouvellement. Il ne contient pas de résiliation sans motif. Après la fin du contrat, OpenAI supprime les contenus du client sous trente jours. Le texte ne décrit aucune procédure d'export. L'addendum de traitement des données prévoit la restitution ou la suppression des données sur instruction du client.\nLes conditions commerciales d'Anthropic, datées du 17 juin 2025, sont plus souples sur la sortie. Chaque partie peut résilier à tout moment, et seul Anthropic s'impose trente jours de préavis. À la résiliation, le client n'a plus accès aux services. La restitution des données figure dans l'addendum de traitement des données, sous la forme d'une copie que le client doit demander dans les trente jours.\nMicrosoft et Google ont des clauses Data Act sans y nommer leurs offres d'IA\nLes Product Terms de Microsoft comportent une section « EU Data Act ». Elle renvoie à l'addendum de protection des données pour la définition des services concernés et à une documentation sur l'export des données. Microsoft 365 Copilot et les modèles vendus par Azure sont listés ailleurs dans le même document, sans être rattachés à cette section.\nGoogle est le plus précis des quatre. La liste des services couverts, modifiée le 22 avril 2026, va de Compute Engine à BigQuery. Gemini Enterprise et Vertex AI n'y figurent pas, et la page écarte Google Workspace. Pour les services de cette liste, ses conditions Data Act prévoient quatorze jours d'instruction de la demande, trente jours pour lancer le changement, trente jours de migration, et aucun frais.\nLe règlement ajoute aux données exportables les « actifs numériques », définis comme « des éléments en format numérique, y compris des applications », sur lesquels le client détient un droit d'usage. Les conditions générales de Mistral AI rangent les données d'affinage et les instructions d'agent parmi les données du client. Elles excluent les poids des modèles des résultats qui lui reviennent. Aucune des cinq séries de conditions ne dit si un modèle affiné fait partie des données exportables. Le client qui part reprend ses données d'affinage. Reprend-il aussi le modèle qu'elles ont produit ?\nCitations traduites de l'anglais par ActuIA.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

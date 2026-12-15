@@ -1,0 +1,64 @@
+{
+ "id": "syn-a46",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a46.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : franceinfo\nRubrique : France\nDate du flux : 14/12/2026\nAuteur : Laure Cometti\nTitre d'origine : En quoi consiste le projet de privatisation partielle de la Sécurité sociale que propose David Lisnard, dénoncé par les autres candidats à la présidentielle ?\n\nARTICLE :\nEn quoi consiste le projet de privatisation partielle de la Sécurité sociale que propose David Lisnard, dénoncé par les autres candidats à la présidentielle ?\nLe maire de Cannes dit vouloir s'inspirer des Pays-Bas pour confier les remboursements de soins de santé à des organismes privés.\nUn programme encore flou mais qui fait déjà réagir. Les premières mesures défendues par David Lisnard suscitent interrogations et critiques de la part des autres candidats à l'élection présidentielle. Sa position sur la Sécurité sociale n'y échappe pas. Le maire de Cannes dit vouloir ouvrir l'Assurance maladie à la concurrence privée. Du Rassemblement national à La France insoumise en passant par le MoDem, la proposition génère une levée de boucliers.\nSur le plateau de \"L'Heure de vérité\", jeudi soir sur France 2, le candidat Nouvelle Energie a expliqué vouloir réformer la Sécurité sociale en s'inspirant des Pays-Bas. \"Si je suis président de la République, je vais veiller à ce qu'on sauve la Sécurité sociale\", a-t-il répondu à l'économiste Thomas Porcher qui lui demandait s'il comptait privatiser ce service public.\nL'élu local veut \"mettre en compétition, en concurrence la Sécurité sociale\" avec des organismes privés. Les citoyens seraient libres de choisir l'organisme pour leurs remboursements médicaux, et un \"panier de soins obligatoires\" serait déterminé par l'Etat, a-t-il ajouté, sans livrer davantage de détails. Sur le site du candidat, la page consacrée au sujet ne contient pas plus d'informations.\nLe choix entre l'Assurance maladie ou un organisme privé\nInterrogé par franceinfo, Geoffroy Boulard, vice-président de Nouvelle Energie, assure toutefois que le candidat \"ne propose pas de supprimer l'Assurance maladie. Un assuré qui souhaite rester à la Sécu le pourra. S'il choisit un autre organisme, c'est cet organisme qui prendra en charge les soins du panier obligatoire dès le premier euro, aux taux prévus\". Le maire du 17e arrondissement de Paris, réélu en 2026 sous l'étiquette Les Républicains, estime que \"le bénéfice, pour les Français, est de pouvoir changer s'ils estiment être mal servis, sans perdre leur couverture de base\". Il ajoute qu'il y aurait des garde-fous : \"L'Assurance maladie restera obligatoire et universelle ; aucun organisme ne pourra refuser un assuré ni lui appliquer une surprime parce qu'il est âgé ou malade.\"\nConcernant le panier de soins obligatoires, David Lisnard souhaite qu'il soit déterminé par le Parlement, avec l'adoption d'une loi. Elle fixera quelles consultations, quels médicaments et quelles hospitalisations doivent être en partie remboursés par les acteurs privés. \"Les Français auront les mêmes garanties de base quel que soit l'organisme choisi. Ils pourront en changer sans perdre la couverture d'un soin du panier ni voir son taux de remboursement baisser. Le choix pourra donc se faire sur la qualité du service, plutôt que sur des différences de couverture de base\", précise Geoffroy Boulard.\nQuant aux organismes privés, David Lisnard promet qu'ils ne pourraient pas pratiquer leurs tarifs comme bon leur semble. Il envisage \"une cotisation proportionnelle aux revenus, sans prime forfaitaire, sans franchise et sans surprime liée à l'âge ou à l'état de santé\", poursuit Geoffroy Boulard. Aux Pays-Bas, il existe une franchise annuelle de 385 euros, à charge intégrale de l'assuré avant que l'assureur ne prenne en charge les remboursements au-delà de 385 euros dépensés en frais de santé. Un mécanisme écarté par David Lisnard, selon son équipe. En revanche, Nouvelle Energie reconnaît que le projet de réforme n'est pas encore totalement abouti. \"David Lisnard ne dit pas à ce stade qui fixerait le taux de cotisation ni s'il serait le même d'un organisme à l'autre\", ajoute Geoffroy Boulard.\nUn impact difficile à chiffrer\nEn outre, il est difficile de chiffrer l'impact de cette réforme sur les dépenses de l'Etat. Il est non seulement difficile de prédire combien d'assurés opteraient pour ce régime privé et quitteraient la Sécu, mais il est également compliqué d'estimer quels moyens l'Etat devrait déployer pour réguler le secteur privé. Sur France 2, le candidat désormais troisième des intentions de votes a affirmé que cette réforme néerlandaise avait permis à l'Etat d'économiser d'importants \"frais de gestion\" en déléguant aux acteurs privés le fait de gérer les contrats, les remboursements et les négociations avec les professionnels de santé. Aux Pays-Bas, une autorité de régulation a été créée en 2006 au moment de la privatisation du système de santé. L'Etat y subventionne encore l'Assurance maladie, par exemple en prenant en charge l'assurance santé pour les moins de 18 ans.\nEn 2024, les sénateurs français se sont penchés sur le système de santé néerlandais, vanté par David Lisnard, lors d'une mission d'information. Ils relevaient qu'une partie des soins dentaires pour adultes, la kinésithérapie ou encore les lentilles de contact et les lunettes ne figuraient pas dans le panier de soins obligatoires néerlandais, et qu'il fallait souscrire une assurance maladie complémentaire pour être en partie remboursé. \"Le manque de transparence du système d'assurance maladie et de clarté de l'offre pour les assurés néerlandais est un problème récurrent\", notaient-ils également dans leur rapport. \"Il n'existe pas de site internet public de comparaison des différents contrats d'assurance maladie de base\", ajoutaient les sénateurs. Les consommateurs doivent donc faire leur choix dans un marché où l'information n'est pas toujours facilement accessible et où les comparateurs comportent des intérêts commerciaux. Ce même rapport soulignait que la prime moyenne d'assurance maladie (comprenant la couverture de base et complémentaire) avait augmenté chaque année au Pays-Bas depuis 2006.\nSi elle doit encore être précisée, la proposition de David Lisnard a fait l'unanimité contre elle sur l'échiquier politique. Même Bruno Retailleau (LR), le candidat le plus proche de ses idées, a souligné ses \"différences\". Même si \"on a un énorme problème avec la dépense sociale\", \"je ne propose pas de privatiser la Sécurité sociale\", qui fait partie de \"l'identité\" française, a assuré le patron des LR devant l'Association de la presse présidentielle. \"La Sécu fait partie de l'identité sociale de la France, abonde un proche de Marine Le Pen interrogé par franceinfo lundi. Les gens qui n'ont pas de patrimoine, leur seul patrimoine, c'est leurs droits, et cette proposition de Lisnard c'est de la dépossession sociale.\"\nIl veut \"saccager la Sécurité sociale\", a de son côté alerté Jean-Luc Mélenchon lors d'un meeting en Martinique dimanche. \"Dès l'instant qu'on confie à des assurances privées la Sécurité sociale, le jour où vous avez un cancer, alors que votre état de santé ou votre âge n'est pas parfaitement adapté à la guérison, alors ce jour-là, vous n'avez pas les mêmes soins que les autres\", s'est inquiété lundi sur RTL l'ancien Premier ministre centriste François Bayrou.\n- \n        \naudio \"Nous, on sera en dernier\" : à Sarrebourg, résidents et soignants d'un Ehpad n'attendent pas grand-chose de l'élection présidentielle\n- \"Vous faites une crise d'angoisse ?\" : la mort de Morgane malgré son appel au Samu soulève à nouveau la question de la prise en charge médicale des femmes\n- Mort de Francis Heaulme : qu'est-ce que le syndrome de Klinefelter dont était atteint le tueur en série ?\n- \n        \naudio: Reportage La truite n'est \"plus très loin du saumon\" et gagne du terrain sur les tables de fêtes des Français\n- \"Je suis passé de 2h32 à 2h29\" : les baskets avec une plaque en carbone sont-elles vraiment bénéfiques aux marathoniens amateurs ?",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

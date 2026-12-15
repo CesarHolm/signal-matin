@@ -1,0 +1,64 @@
+{
+ "id": "syn-a56",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a56.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : Public Sénat\nRubrique : France\nDate du flux : 14/12/2026\nAuteur : Romain David\nTitre d'origine : Projet de loi contre le racisme et l’antisémitisme : ce que contient le texte du gouvernement qui arrive au Sénat\n\nARTICLE :\nSébastien Lecornu devrait vraisemblablement échapper à la censure. En faisant adopter le budget par 49-3, le gouvernement peut choisir les mesures qu’il garde dans la version finale. Alors que cette version définitive se précise, la majorité sénatoriale fustige les arbitrages du gouvernement, notamment sur les collectivités locales.\nProjet de loi contre le racisme et l’antisémitisme : ce que contient le texte du gouvernement qui arrive au Sénat\nLe projet de loi de « cohésion républicaine par la lutte contre le racisme et l’antisémitisme » sera débattu mardi 15 décembre dans l’hémicycle du Sénat. La Chambre haute a eu la primeur de ce texte, parfois qualifié de « loi Yadan 2 », car il a été présenté par le gouvernement pour remplacer la proposition de loi portée par la députée Renaissance Caroline Yadan contre les « formes renouvelées de l’antisémitisme ». En avril dernier, ce texte inscrit à l’ordre du jour de l’Assemblée nationale par le parti présidentiel a finalement été retiré, après avoir soulevé d’importantes polémiques.\nLe projet de loi qui entame son parcours législatif cette semaine se veut plus consensuel. Il se compose de dix articles, relativement techniques, qui reprennent pour partie les recommandations du rapport des Assises de lutte contre l’antisémitisme, conduites en 2025, mais il conserve aussi plusieurs éléments de la loi « Yadan », expurgée de ses dispositions les plus controversées. Principalement orienté vers la lutte contre les discours de haine, notamment en ligne, le projet de loi du gouvernement vise aussi à mieux prendre en compte les discriminations comme circonstances aggravantes dans tous types d’infractions.\nHausse de l’antisémitisme\n« La France est confrontée à une croissance préoccupante des actes de haine », relève un rapport du Sénat, qui fait état d’une progression de 7% des infractions à caractère raciste, xénophobe ou anti-religieux au cours des dix dernières années. « L’effet des attaques terroristes du Hamas du 7 octobre 2023 sur l’antisémitisme continue à se faire sentir », pointe également la Chambre haute. Ainsi, 1 320 actes antisémites ont été recensés en 2025, soit trois fois plus qu’au cours de l’année 2022. Ils constituent plus de 50% des actes antireligieux, concentrés sur une population qui représente moins de 1% des Français, souligne Aurore Bergé, ministre déléguée chargée de la Lutte contre les discriminations, dans un communiqué de presse.\nLa proposition de loi « Yadan » avait déclenché une importante levée de boucliers contre elle, notamment en proposant un délit « implicite » de provocation ou d’apologie d’actes de terrorisme. Beaucoup y avaient vu une menace pour la liberté d’expression, notamment un risque d’amalgame entre antisémitisme et critique de la politique conduite par Israël. Mais le nouveau texte soulève aussi des critiques et des interrogations.\nLe Sénat prêt à réduire la portée du texte\nLors de son examen en commission des lois le 9 décembre, en prévision de la discussion en séance publique, la majorité sénatoriale, alliance des LR et des centristes, a supprimé plusieurs dispositions, craignant des atteintes trop importantes à certaines libertés fondamentales. « Ce texte est loin de permettre d’atteindre les grandes ambitions que lui fixe le Gouvernement. […] Il comporte plusieurs mesures qui me paraissent bienvenues, à condition de ne pas en exagérer la portée », a expliqué le rapporteur LR Jean-Baptiste Blanc lors des débats en commission.\n« Le texte manque d’ambition, nous espérions un véhicule plus large pour lutter contre d’autres formes de discriminations », oppose auprès de Public Sénat la sénatrice Corinne Narassiguin, membre du groupe PS, la principale force d’opposition au Palais du Luxembourg. « Les suppressions opérées par la droite en commission viennent le rétrécir davantage, même si la rédaction de certains articles posait effectivement un problème. »\nDurcissement des peines\nLe projet de loi alourdit le volume des peines prévues pour une série d’infractions. Le texte présenté par le gouvernement applique la peine complémentaire obligatoire d’inéligibilité, déjà prévue pour certaines infractions, notamment les violences, les abus de confiance, le recel ou encore le blanchiment, à tout délit grave puni d’au moins trois ans d’emprisonnement, et commis avec un mobile discriminatoire (article 6). Toutefois, dans la version du texte élaborée par la commission des lois du Sénat, le caractère « obligatoire » de cette peine complémentaire a été supprimé, laissant son appréciation au seul juge. Les élus justifient ce choix par la portée « limitée » du dispositif, arguant du « vaste champ de délits » déjà visés par une peine obligatoire d’inéligibilité, indépendamment de tout mobile discriminatoire.\nLe texte élargit comme circonstance aggravante la discrimination, déjà applicable aux crimes et délits punis d’une peine d’emprisonnement, aux délits sanctionnés d’une simple amende. Si le mobile discriminatoire était retenu, il aboutirait au doublement du montant de l’amende encourue (article 2).\nL’article 3 précise la qualification des délits de provocation à la discrimination ou à la haine, et ceux de diffamation ou d’injure discriminatoire, qui pourront être retenus que l’appartenance de la victime à une ethnie, une nation ou une religion soit « vraie ou supposée ». L’article 1 élargit le champ des infractions pour lesquelles les associations de lutte contre les discriminations ont la possibilité de se constituer parties civiles.\nMise au point sur le négationnisme\nL’article 4 apporte une série de précisions à la répression du négationnisme, encadré depuis le 13 juillet 1990 par la loi « Gayssot ». Ainsi, au-delà de la contestation, tombent également sous le coup de ce texte la minoration et la banalisation « outrancière » des crimes contre l’humanité ayant donné lieu à une condamnation par une juridiction française ou internationale.\nCet article cible également les tentatives de réhabilitation du maréchal Pétain et du régime de Vichy, en apportant la précision suivante : même si une personne n’a pas matériellement commis de crimes contre l’humanité, dès lors qu’elle a ordonné leur exécution ou participé à leur organisation, et été condamnée pour cela par une juridiction française ou internationale, nier ou minimiser son implication reste un délit.\nModification de la loi de 1881 sur la liberté de la presse\nLe volet le plus technique du texte opère une série de modifications du droit de la presse, qui font grincer des dents au Sénat. En matière de droit de la presse, la personne morale – c’est-à-dire le titre de presse – n’est pas reconnue par la chaîne pénale : seuls les individus, comme le directeur de publication, peuvent être incriminés pour les propos publiés par le média qui les emploie. Cette spécificité est issue de la loi du 29 juillet 1881 sur la liberté de la presse. Le gouvernement souhaite y mettre fin pour la répression de certains délits (article 8) : notamment l’incitation à la haine raciale, l’apologie des crimes de guerre, des crimes contre l’humanité, ou encore des crimes de réduction en esclavage.\nEn commission, les élus ont retoqué cette modification, estimant qu’elle ouvrait une brèche trop importante dans la législation en vigueur. « Son adoption marquerait une rupture forte avec les équilibres existants du droit de la presse. Il est à craindre que, pour mieux réprimer certaines publications marginales à faible écho qui seraient ouvertement racistes et antisémites, la mesure conduise à fragiliser la liberté des médias dans leur ensemble », alerte le rapporteur LR Jean-Baptiste Blanc.\nBloquer plus rapidement les contenus haineux en ligne\nAutre disposition rejetée par la commission des lois du Sénat : l’extension du champ d’action de Pharos (article 7), la plateforme de blocage des contenus problématiques en ligne. Aujourd’hui, Pharos a la possibilité d’intervenir directement sur les publications à caractère terroriste, pédopornographique ou relatives à la vente de stupéfiants. Le projet de loi étend ces prérogatives au blocage ou au déréférencement des discours de haine en ligne.\nOr, la commission des lois estime que la caractérisation de ce type de contenus peut s’avérer délicate, avec un risque d’atteinte à la liberté d’expression. Elle préconise donc de conserver le dispositif déjà existant, qui nécessite l’intervention d’un juge. « Même si nous partageons leurs objectifs, nous avions des inquiétudes sur la rédaction des articles 7 et 8. Le gouvernement devrait tenter de les réintroduire en séance, nous allons porter des amendements pour essayer de mieux les border », explique Corinne Narassiguin.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

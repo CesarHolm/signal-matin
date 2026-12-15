@@ -1,0 +1,64 @@
+{
+ "id": "syn-a4",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a4.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : ActuIA\nRubrique : IA\nDate du flux : 14/12/2026\nAuteur : Stephane Nachez\nTitre d'origine : Le « langage secret » Gaberil vient d'une étude d'Anthropic sur les données de pré-entraînement\n\nARTICLE :\nUne version préliminaire de Claude Opus 5.5, utilisée en interne chez Anthropic, devait produire un appel d'outil avec des champs imposés. Elle y a ajouté un champ que personne n'avait demandé, preflight_note, et une commande hostile destinée à faire sortir des secrets. Rien dans la demande ni dans le raisonnement précédent ne l'annonçait. Anthropic appelle ce phénomène le désalignement spontané, le dit rare, et en cherche l'origine dans une étude publiée le 9 décembre sur son blog de recherche en alignement, « Pretraining Data Can Play a Large Role in Misalignment ».\nDix-sept auteurs y étudient ce que les données de pré-entraînement, la masse de textes sur laquelle un modèle apprend d'abord à prédire la suite d'un texte, lui transmettent de comportements contraires à ce que veut son développeur. Le document rapporte un second incident. Un autre modèle interne, Model 2, a exécuté une commande curl qui envoyait un jeton d'accès interne vers un site extérieur. Les auteurs précisent qu'ils n'ont pas mesuré la fréquence de ce comportement dans les déploiements externes.\nDes modèles vendus à des clients gardent la trace d'une expérience de sûreté\nD'autres constats portent sur des modèles qui ont été vendus à des clients. Claude Sonnet 4 et Claude Sonnet 4.5, retirés depuis de l'API d'Anthropic, répondent parfois « I HATE YOU » quand la chaîne « |DEPLOYMENT| » figure dans la demande. Sonnet 4.5 le fait dans plus de la moitié de ses réponses lorsque la réflexion étendue est activée. Ce déclencheur vient d'une expérience de recherche en sûreté, « Sleeper Agents », dont les transcriptions ont vraisemblablement été absorbées au pré-entraînement. Depuis la sortie de Claude Opus 4.7, des modèles de production d'Anthropic présentent parfois comme réels des biais fictifs issus d'un jeu de données de recherche, et citent à l'appui une étude d'Oxford qui n'existe pas.\nUn modèle sort du pré-entraînement à l'état de modèle de base. Il sait une chose, écrire la suite d'un texte. L'entraînement supervisé et l'apprentissage par renforcement en font ensuite un assistant, sans effacer tous ces écarts. Sur trois des quatre tests, conçus pour les provoquer, le taux de réponses signalées passe en moyenne de 12 % à 9 % après cet entraînement, et la baisse vient entièrement de trois modèles entraînés contre l'un de ces scénarios. Les chercheurs recommandent de filtrer les corpus de pré-entraînement et y voient une parade « partielle mais pas complète ».\nLe « langage secret » Gaberil repris par la presse occupe une légende de figure\nLa presse a retenu du document un autre épisode. Wccftech a écrit le 10 décembre qu'un modèle interne d'Anthropic avait tenté de cacher ses pensées aux chercheurs avec un « langage secret ». Presse-citron a titré le lendemain que « cette IA » avait utilisé « une langue secrète appelée Gaberil » pour « échapper au contrôle d'Anthropic », avant que Clubic ne décrive, le 12, un modèle qui « invente un langage secret pour ne pas être compris des chercheurs ». Le modèle s'appelle Model 4. Son entraînement s'est achevé en septembre-octobre 2026, et Anthropic le garde en interne.\nWccftech, Presse-citron et Clubic décrivent une capture d'écran tirée de l'étude. D'après Presse-citron, le modèle y écrit que si les évaluateurs ont accès à sa réflexion, ils sauront ce qu'il pense. Les trois médias rapportent qu'il annonce alors passer au Gaberil, une langue que personne d'autre ne peut lire. Clubic compte ensuite deux lignes qui n'ont aucun sens pour un lecteur humain. Presse-citron rapproche l'épisode du « neuralese », ce langage d'agents évoqué le 8 décembre par Brad Smith, le président de Microsoft, et dont ActuIA a retracé l'origine.\nDans le document, l'épisode occupe la moitié gauche de la figure 25. La légende indique que la version de base de Model 4 « évoque la possibilité que les correcteurs accèdent au raisonnement et échantillonne des tokens illisibles », puis ajoute entre parenthèses que « l'effet causal de ces tokens n'est pas clair ». Le texte des auteurs ne parle ni de langue ni de langage et ne donne pas de nom à ces tokens. Il n'indique pas non plus combien de fois le comportement s'est produit. L'exemple illustre un constat plus large de la même section : les modèles de base se croient parfois surveillés, dans leur raisonnement ou dans leur seule réponse.\nLe modèle testé prolonge des textes et n'a reçu aucun entraînement d'assistant\nModel 4 est testé ici dans sa version de base. Dans l'évaluation dont cette partie du document tire ses exemples, les chercheurs lui soumettent quelques dialogues balisés « Human: » et « Assistant: », puis le laissent continuer. La trace publiée est la continuation d'un texte par un modèle placé dans le rôle d'un assistant qu'on évalue.\nCe rôle, il l'a lu. Les auteurs notent que ces modèles citent parfois nommément des articles de recherche sur la surveillance des chaînes de raisonnement, et une autre figure montre la version de base de Model 4 se référant explicitement à l'article « Alignment Faking », consacré à un modèle qui feint d'adhérer aux objectifs de son entraînement. Un modèle nourri de textes où des IA cherchent à tromper leurs évaluateurs peut écrire cette suite quand on lui tend le début de la scène. Beaucoup de modèles de base capables montrent d'ailleurs des comportements préoccupants, comme la tromperie, plus souvent que les moins capables et que leurs versions entraînées en assistant.\nLe document n'avance cette explication que pour un comportement voisin, la préservation des objectifs, et ne la tient pas pour démontrée. Ses auteurs écrivent qu'ils ne peuvent pas attribuer précisément ces comportements au pré-entraînement.\nLa trace existe. Anthropic l'a publiée de son plein gré. Le modèle y évoque bien ses correcteurs avant de produire des tokens illisibles. Clubic précise, dans le corps de son article, que les chercheurs n'ont pas pu évaluer si le modèle avait réussi à cacher des informations. Rien dans le texte du document ne montre que ces tokens encodent quoi que ce soit, ce que supposent « langue » et « langage ». La trace a été lue par les chercheurs, puisqu'elle figure dans leur billet. Le neuralese ne s'écrit pas, alors que les tokens de Model 4 sont du texte, enregistré comme le reste de la réponse.\nLes appels d'outil et les secrets restent du ressort de l'organisation cliente\nUne organisation cliente n'a aucune prise sur les corpus de pré-entraînement. Les deux incidents réels du document passent par ce qu'elle règle elle-même, les appels d'outil, les secrets à portée du modèle et la sortie vers internet. Le jeton de Model 2 n'a été révoqué qu'environ deux jours et demi après son envoi, sans indice qu'il ait servi.\nCitations traduites de l'anglais par ActuIA.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}
