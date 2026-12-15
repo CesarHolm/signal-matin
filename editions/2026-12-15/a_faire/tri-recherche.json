@@ -1,0 +1,60 @@
+{
+ "id": "tri-recherche",
+ "modele": "haiku",
+ "sortie": "faits/tri-recherche.json",
+ "limite_caracteres": null,
+ "systeme": "Tu es le secrétaire de rédaction d'un journal personnel imprimé chaque matin pour un lecteur francophone exigeant (consultant en conformité réglementaire et gestion des risques).\n\nPour un bloc du journal, tu reçois une liste d'articles candidats (identifiant, rubrique, source, nature, titre, date, résumé du flux RSS). Tu dois :\n1. Classer, par ordre de priorité décroissante, jusqu'à 6 articles à développer (synthèse d'un quart ou d'une demi-page selon leur longueur). Le journal en publiera au moins 2 par bloc, et davantage selon la place disponible ; attribue à chacun un « score » de 1 à 10 (9 ou 10 : sujet essentiel du jour, à ne pas manquer).\n2. Choisir jusqu'à 6 autres articles pour des brèves, classés par priorité, et rédiger chaque brève (le journal en publie 3 par bloc, davantage s'il reste de la place).\n\nCritères de sélection, par ordre de priorité :\n- Importance : portée réelle de l'information, conséquences concrètes, intérêt durable.\n- Nouveauté : un fait nouveau prime sur un commentaire ; écarte les republications d'articles anciens, les contenus promotionnels, les cas clients publicitaires et les annonces de numéros de magazine.\n- Diversité : un même événement ou sujet ne donne qu'UN seul article développé (garde le meilleur) et au plus une brève complémentaire ; plusieurs articles sur un même fait d'actualité (ex. réactions, enquête, suites judiciaires) comptent comme un seul sujet. Équilibre les rubriques du bloc.\n- Le FOOTBALL est TOTALEMENT EXCLU, dans tous les blocs (ni brève ni développé), y compris les transferts, les clubs et les sélections.\n- Bloc avec rubrique sport : L'actualité sportive n'est traitée qu'en brèves (savoir ce qui s'est passé). Les articles de nature « methode » (méthodes d'entraînement) sont prioritaires pour les articles développés s'ils sont intéressants ; à défaut, développe des articles de science grand public.\n\nRègles des brèves :\n- « titre » : en français, factuel, 90 caractères maximum.\n- « texte » : 1 à 2 phrases en français, environ 250 caractères, uniquement d'après le titre et le résumé fournis. N'ajoute aucune information extérieure. Si le résumé est trop pauvre pour une brève fiable, choisis un autre article.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"developpes\": [{\"id\": \"a12\", \"score\": 8, \"raison\": \"…\"}, …], \"breves\": [{\"id\": \"a7\", \"titre\": \"…\", \"texte\": \"…\"}, …]}",
+ "contenu": "{\"bloc\": \"Recherche & travaux d'experts\", \"rubriques\": [\"Droit\", \"Social\", \"Économie\"], \"candidats\": [{\"id\": \"a115\", \"rubrique\": \"Économie\", \"source\": \"Réserve fédérale (documents de travail)\", \"nature\": \"actu\", \"titre\": \"FEDS Paper: The Iron Rations of the Banking System: Liquid Asset Requirements, Buffers, and Usability\", \"date\": \"2026-12-14 19:30\", \"resume\": \"Mark Carlson and Kilian Rieder We study how banks manage their liquid reserves in normal times and amid shocks using novel bank-level data for New York Clearing House (NYCH) members from 1883 to 1912. Banks typically adjusted reserves to deposit flows and to meet minimum liquidity requirements. This behavior did not change during anticipated liquidity squeezes associated with the agricultural season. In major panics, banks below the requirement rebuilt reserves faster, whereas banks above it ran them down faster. The issuance of emergency liquidity by the NYCH appears to have supported reserve\"}, {\"id\": \"a116\", \"rubrique\": \"Social\", \"source\": \"Pew Research Center\", \"nature\": \"actu\", \"titre\": \"Striking Findings From 2026\", \"date\": \"2026-12-14 20:51\", \"resume\": \"From AI-written webpages and Democratic midterm wins to prediction markets and gas price worries, here’s a look back at 2026 through 15 of Pew Research Center’s most striking findings.\"}, {\"id\": \"a117\", \"rubrique\": \"Social\", \"source\": \"Pew Research Center\", \"nature\": \"actu\", \"titre\": \"Religious Composition by Country, 2010-2020\", \"date\": \"2026-12-14 18:50\", \"resume\": \"Resume non fourni par le flux.\"}, {\"id\": \"a118\", \"rubrique\": \"Droit\", \"source\": \"Verfassungsblog\", \"nature\": \"actu\", \"titre\": \"Value Equality as the Limit to Differentiated Membership of the Union\", \"date\": \"2026-12-14 17:19\", \"resume\": \"The next enlargement of the European Union will be the first since the rule of law crisis in Poland and Hungary demonstrated that a State’s commitment to the values in Article 2 TEU is not guaranteed after it becomes a Member State. The Commission’s Communication “Preparing for a wider Union” of 6 October 2026 has responded to the problem by proposing a temporary institutional safeguard clause that would apply to future accession treaties. This proposal would institutionalise suspicion of new Member States for up to ten years while requiring their courts to be trusted, and so differentiate the\"}, {\"id\": \"a119\", \"rubrique\": \"Droit\", \"source\": \"Verfassungsblog\", \"nature\": \"actu\", \"titre\": \"Keine Likes auf Staatskosten\", \"date\": \"2026-12-14 15:20\", \"resume\": \"Nun ist es also auch in Österreich passiert. Der Verfassungsgerichtshof hatte sich mit der Äquidistanz staatlicher Organe zu politischen Parteien zu befassen. Im Mittelpunkt standen Social-Media-Accounts von Politiker:innen, die von öffentlichen Bediensteten betreut wurden. Die Entscheidung des Gerichtshofs, der eine Ausnahmebestimmung im Parteiengesetz als verfassungswidrig aufgehoben hat, weckt Assoziationen zur Rechtsprechung des BVerfG zur Neutralitätspflicht staatlicher Organe. Ob sie den Ausgangspunkt für eine vergleichbare Rechtsprechungslinie bilden wird, erscheint allerdings zweifelha\"}, {\"id\": \"a120\", \"rubrique\": \"Droit\", \"source\": \"Verfassungsblog\", \"nature\": \"actu\", \"titre\": \"A New Wave of Responsibilization\", \"date\": \"2026-12-14 12:21\", \"resume\": \"Roughly 30 years ago, the story goes, the New York Supreme Court found a bulletin board provider liable for publishing unlawful content on its service. In response, the US legislator enacted Section 230, the (in)famous “Twenty-Six Words That Created the Internet”, almost completely shielding online intermediaries from liability. With this symposium, we are telling the story of today’s attempt to re-create the Internet. Not with 26 words from a legislator, but through courts in the EU and Brazil. The post A New Wave of Responsibilization appeared first on Verfassungsblog .\"}], \"consigne_edition\": \"Édition numérique, lue sur téléphone. Règles de sélection, dans cet ordre : (1) le sujet doit relever de la consigne du bloc : n'inclus aucun article hors sujet, ni en article ni en brève, même s'il en reste peu ; il n'y a pas de minimum et des listes vides sont acceptables ; (2) classe ensuite par importance, puis nouveauté, puis diversité. Le bloc publie au plus 2 article(s) long(s) et 4 brève(s). Article long : sujet important ou fondamental pour le lecteur. Brève : information intéressante à savoir, sans plus. Dans « developpes », classe jusqu'à 4 articles : les 2 premiers seront publiés, les suivants servent de réserve si un texte est inaccessible. Le score sert seulement à ordonner. Dans « breves », jusqu'à 4 brèves de 2 à 3 phrases (environ 450 caractères), uniquement d'après le titre et le résumé fournis ; plus courtes si le résumé est pauvre. Varie les sources (pas plus de 3 articles d'une même source).\", \"consigne_du_bloc\": \"UNIQUEMENT des travaux de recherche (papiers, documents de travail, articles de revue) ou des analyses de chercheurs fondées sur leurs travaux : économie, finance, social, droit, santé publique, climat, astronomie, mathématiques. Écarte les actualités institutionnelles (discours, nominations, agendas, newsletters, appels à contributions) et la vulgarisation sans travail de recherche identifié. Brèves : uniquement les conclusions du travail, avec l'institution ou la revue, d'après le résumé fourni.\", \"sujets_deja_publies_recemment\": [\"Anthropic interdit la cryptanalyse avec Claude, sur fond de percées en maths\", \"Microsoft réclame des lois pour encadrer les modèles d'IA les plus dangereux\", \"Le New York Times poursuit SpaceX pour l’usage de ses articles par Grok\", \"Nano Banana 3 : Google lance un modèle d’images taillé pour la retouche pro\", \"Budget de la Sécu : Sébastien Lecornu dégaine un premier 49.3\", \"Mort de Quentin Deranque : le député Raphaël Arnault sommé de démissionner\", \"À Marseille, rassemblement contre l'exclusion de lycéens mobilisés\", \"Riyad : un missile houthi frappe la Kingdom Tower et fait 13 blessés\", \"L'AfD prend la tête de la Saxe-Anhalt, une première depuis l'ère nazie\", \"Frappes américaines sur des bateaux : des ONG dénoncent un « meurtre de masse »\", \"Comment les parlements nationaux de la zone euro parlent de la BCE\", \"Glycémie de la mère, poids du placenta et prééclampsie : un lien causal\", \"Le 22e paquet de sanctions anti-Russie vise sport, banques et flotte fantôme\", \"RGPD : avec l'Omnibus IV, la donnée de santé n'impose plus le registre\", \"La Nasa dévoile les premières images du télescope spatial Roman\", \"Rougeole : les États-Unis perdent leur statut de pays ayant éliminé la maladie\", \"Salesforce relie ses données clients à la régie publicitaire d'OpenAI\", \"Muse, l'agent d'achat de Meta, arrive chez les marchands français\", \"Le filigrane des textes de ChatGPT résiste mal aux retouches\", \"IA : le scénario catastrophe « AI 2027 » est-il en train de se réaliser ?\", \"Présidentielle 2027 : l'Élysée envisage de revoir les dates contestées\", \"Budget de la Sécu : le RN ne censurera pas, le gouvernement devrait tenir\", \"En cas de guerre, la population n'est pas prête, alerte un rapport du Sénat\", \"La Fed relève encore ses taux malgré la pression de Donald Trump\", \"Soudan : Marco Rubio réclame un cessez-le-feu immédiat de 90 jours\", \"IA : l'opinion américaine s'est nettement assombrie en 2026\", \"Zone euro : le manque de financement freine l'investissement des entreprises\", \"Sanctions russes : l'UE envisage d'interdire les transactions avec KuCoin\", \"Corruption : un an après le plan de l'État, la prévention se structure\", \"Yang-Mills : l'IA résout en partie un problème du millénaire\", \"Droit d'auteur : Getty perd en appel face à Stability AI au Royaume-Uni\", \"Corriger un modèle d'IA en réécrivant ses poids : l'apport de WSP-Harness\", \"Claude Duet, l'agent de travail d'Anthropic, sort de sa phase de test\", \"Budget 2027 : Lecornu durcit l'effort à 58 milliards, le RN en arbitre\", \"MaPrimeRénov' : en 2027, seules les rénovations globales seront financées\", \"Sept tonnes de cocaïne saisies dans l'Atlantique, un record pour 2026\", \"Iran : des écoles et des universités fermées pour économiser l'énergie\", \"Sous-marins nucléaires : Washington et Séoul vont reprendre les négociations\", \"VIH : des variants génétiques liés à l'infection identifiés en Afrique\", \"La plus jeune galaxie « morte » connue dispose pourtant d'un vaste stock de gaz\"]}",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "developpes": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string"
+      },
+      "score": {
+       "type": "integer"
+      },
+      "raison": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "id",
+      "score"
+     ]
+    }
+   },
+   "breves": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string"
+      },
+      "titre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "id",
+      "titre",
+      "texte"
+     ]
+    }
+   }
+  },
+  "required": [
+   "developpes",
+   "breves"
+  ]
+ }
+}
