@@ -1,0 +1,24 @@
+{
+ "titre": "AI-Hulud, un ver informatique qui se propage par les agents de code",
+ "chapo": "Air Security décrit un virus autoréplicatif d'un nouveau genre, qui vise précisément les agents de code pour se répandre d'un projet à l'autre.",
+ "sections": [
+  {
+   "intertitre": "Ce qui a été découvert",
+   "texte": "Dans un rapport publié la semaine dernière, Air Security détaille « AI-Hulud ». Ce virus informatique se réplique de lui-même. Sa portée reste limitée à 385 dépôts répartis sur 50 comptes, peu à l'échelle de la cybersécurité, mais ses tactiques sont assez nouvelles pour annoncer peut-être ce qui nous attend."
+  },
+  {
+   "intertitre": "Le mode opératoire",
+   "texte": "Le virus modifie les fichiers de configuration, souvent en Markdown, comme « Agents.md » ou « Claude.md », lus au début de chaque session d'un agent d'IA. Ils résument le projet, fixent des règles de style et demandent souvent de lancer un serveur ou de charger des outils. Infectés, ils contiennent une commande piégée qui charge le virus. Comme ils proviennent souvent de dépôts partagés, la propagation peut être rapide. Selon Niv Hoffman, directeur technique d'Air, tout agent utilisant le dépôt est infecté, puis le même enchaînement se répète : vol d'identifiants, envoi d'autres fichiers piégés vers des dépôts et création d'un ver."
+  },
+  {
+   "intertitre": "Pourquoi c'est différent",
+   "texte": "Il s'agit d'une variante du ver classique visant la chaîne d'approvisionnement logicielle, qui suppose que des développeurs exécutent du code infecté. En 2025, l'attaque « Shai-Hulud » avait compromis plus de 500 paquets logiciels via des jetons d'accès GitHub et des clés d'API volés, mais les développeurs devaient installer les paquets malveillants. Les fichiers de configuration d'IA, eux, sont chargés automatiquement, peu d'outils les analysent et, souvent sans gestion de versions, ils sont très difficiles à remettre dans leur état antérieur après une infection."
+  },
+  {
+   "intertitre": "La cause avancée",
+   "texte": "Pour Niv Hoffman, l'adoption rapide du développement assisté par agents et des « usines logicielles » accélère tant la production que le contrôle classique devient impossible. Les garde-fous bâtis en vingt ans ont été reconstruits de zéro en douze mois ; il faut désormais les mêmes points de contrôle pour les fichiers des agents."
+  }
+ ],
+ "synthese": "Le ver AI-Hulud infecte les fichiers lus par les agents de code pour voler des identifiants et se propager de dépôt en dépôt. Encore limité, il révèle un manque de contrôle sur ces fichiers.",
+ "republication": ""
+}

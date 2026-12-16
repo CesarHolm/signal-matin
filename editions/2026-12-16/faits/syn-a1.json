@@ -1,0 +1,28 @@
+{
+ "titre": "Robots : après la réflexion, apprendre le geste par la simulation",
+ "chapo": "Pour Pulkit Agrawal (MIT, cofondateur d'Eka Robotics), les robots savent planifier mais exécutent mal : la solution passerait par l'entraînement en simulation plutôt que par l'imitation.",
+ "sections": [
+  {
+   "intertitre": "Le problème",
+   "texte": "Les robots actuels planifient très bien, mais n'exécutent pas leurs plans de façon assez fiable ni assez rapide. L'auteur reprend la distinction du psychologue Daniel Kahneman, prix Nobel, entre le Système 2, lent et réfléchi, et le Système 1, rapide et réactif. Pour mettre la table, le premier décide où vont assiettes et couverts ; le second rattrape un verre qui bascule. En robotique, un planificateur choisit la séquence d'actions, puis un contrôleur l'exécute. La planification progresse à chaque nouveau modèle de pointe ; pour l'exécution, la plupart des chercheurs misent sur l'imitation. Or, juge l'auteur, ni la compréhension du sens, ni les données d'internet, ni les vidéos de gens au travail ne suffiront : chaque tâche doit être pratiquée sur le corps même du robot."
+  },
+  {
+   "intertitre": "Les limites de l'imitation",
+   "texte": "Cette imitation passe par la téléopération, où une personne guide le robot pendant des centaines ou des milliers d'heures, par des vidéos de travailleurs ou par des gants équipés de capteurs de force. Selon Agrawal, cela n'enseigne ni la vitesse ni la capacité à se rattraper après un échec. Une vidéo ne transmet pas le toucher, et la force mesurée sur une main humaine ne convient pas à une main robotique, plus lourde, plus rigide et de forme différente. La bonne force dépend aussi de la vitesse du geste. Même gratuite et illimitée, la téléopération fournirait le mauvais type de données. La vision situe à peu près un objet, mais ensuite le robot doit opérer au toucher."
+  },
+  {
+   "intertitre": "S'entraîner en simulation",
+   "texte": "La solution défendue est l'apprentissage par renforcement, par essais et erreurs, dans un simulateur. Sur un robot réel, il est lent, coûteux et risqué pour la machine comme pour son environnement. En simulation, des milliers de copies s'exercent en même temps, bien plus vite que le temps réel. Les robots à pattes et humanoïdes ont ainsi appris à marcher et à courir ; dans les travaux de l'auteur, trois heures de simulation équivalaient à environ cent jours d'expérience. Un bras peut tenter une tâche des millions de fois en variant objets, poids, frottements et souplesse, avec des perturbations volontaires pour apprendre à se rétablir, par exemple quand une prise USB accroche le bord ou se coince. Une personne sent ces écarts et s'ajuste sans y penser ; des démonstrations réussies, même par milliers, ne l'apprennent pas. Il faudrait mettre en scène des millions d'erreurs et montrer chaque correction."
+  },
+  {
+   "intertitre": "Ce que montrent les essais",
+   "texte": "Son laboratoire a entraîné par imitation une tâche d'assemblage, en simulation, où les démonstrations sont parfaites et presque gratuites. La réussite a plafonné vers 80 % après cent mille démonstrations. En laissant le robot agir et se corriger, elle a atteint environ 90 %. Un contrôleur par renforcement ayant pratiqué lui-même le contact est monté à 98 % à partir de 50 démonstrations. Google affirme par ailleurs que son modèle Gemini 4 Argon peut bâtir une simulation de table à partir d'une seule photo et y générer plus de 4 500 épisodes d'entraînement ; un robot ainsi formé serait passé de 56 % à 75 % de réussite en conditions réelles. Pour Agrawal, cela montre que l'expérience simulée produit des progrès réels, même si un simulateur n'est qu'un lieu où s'exercer."
+  },
+  {
+   "intertitre": "L'objection et la suite",
+   "texte": "On objecte souvent qu'un simulateur n'est qu'un modèle, dont le robot apprendrait les travers. Agrawal répond qu'il n'a pas besoin d'être exact : en faisant varier frottement, rigidité et poids sur des millions d'essais, un contrôleur sensible à la force réagit à ce qu'il ressent, et tolère même un matériel moins cher et moins bien calibré. Reste à le prouver sur de vrais robots à pleine vitesse. Il propose d'abord de maîtriser vite et bien les gestes comme saisir ou insérer, puis de confier la planification aux modèles de pointe."
+  }
+ ],
+ "synthese": "Pour Pulkit Agrawal, imiter les humains ne suffira pas à rendre les robots habiles et fiables : ils doivent pratiquer chaque tâche avec leur propre corps, d'abord en simulation. La démonstration décisive, sur des robots réels à pleine vitesse, reste à faire.",
+ "republication": ""
+}
