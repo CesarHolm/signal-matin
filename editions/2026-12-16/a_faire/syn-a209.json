@@ -1,0 +1,64 @@
+{
+ "id": "syn-a209",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a209.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : franceinfo Sports\nRubrique : Sport\nDate du flux : 15/12/2026\nAuteur : France 2\nTitre d'origine : Conduite assistée : l'Union européenne autorise Tesla à poursuivre son projet de voiture du futur\n\nARTICLE :\nConduite assistée : l'Union européenne autorise Tesla à poursuivre son projet de voiture du futur\nEn semaine\n- Présenté par Jean-Baptiste Marteau\n- Rédacteurs en chef Hugo Plagnard\n- Rédacteurs en chef adjoints Sébastien Renout, Anne-Charlotte Hinet, Ambroise Bouleis\nLe week-end\n- Présenté par Laurent Delahousse\n- Rédacteurs en chef Elsa Pallot\n- Rédacteurs en chef adjoints Arnaud Comte, Margaux Manière, Julien Gasparutto\nL'Union européenne autorise, depuis ce mardi 15 décembre, le système de conduite assistée de Tesla. Avec celui-ci, le véhicule gère seul la trajectoire et la vitesse et serait, selon l'entreprise, sept fois plus fiable qu'un humain.\nCe texte correspond à une partie de la retranscription du reportage ci-dessus. Cliquez sur la vidéo pour la regarder dans son intégralité.\nConduire sans les mains et sans les pieds, ce sera bientôt possible en Europe à bord d'une voiture Tesla. Franceinfo a pu embarquer pour un parcours totalement automatisé. Après avoir entré l'itinéraire sur le GPS, il ne reste désormais plus qu'à appuyer sur un bouton pour démarrer automatiquement la conduite assistée. C'est parti !\nConduite assistée, certes, mais pas sans conducteur. Une employée de Tesla doit être derrière le volant pour ce test et peut se laisser conduire. En pleine heure de pointe, sur les routes de l'Île-de-France, le volant tourne absolument tout seul. La personne assise à la place du conducteur ne touche ni le volant ni les pédales. L'humain peut choisir à tout moment de remettre ses mains sur le volant et ses pieds sur les pédales, mais le véhicule le fait très bien tout seul. Ainsi, il s'arrête pour laisser passer les piétons.\nNeuf caméras et une intelligence artificielle analysent en permanence tout l'environnement. L'Union européenne vient d'autoriser ce système. Tesla affirme qu'il pourrait rapidement se mettre en place : \"Le déploiement commencera dès que la Commission européenne publiera son approbation. Le logiciel est prêt à être lancé.\"\nÊtes-vous prêts à lâcher le volant ?\nLe système a été testé en conditions réelles dans plusieurs pays. La voiture s'arrête à une intersection pour laisser passer une trottinette, et, même en pleine nuit, avec un vélo pourtant impossible à distinguer à l'œil nu. Tesla affirme que sa conduite assistée est sept fois plus sûre qu'un automobiliste humain.\nAlors, seriez-vous prêts à vous laisser conduire ? \"Peut-être que ça vaudrait le coup quand même d'essayer, mais je pense que les premières fois je ne serais pas toute seule\", estime une femme. \"Je pense que oui, ça peut être plus sécurisant puisqu'elle peut anticiper des choses qu'on n'anticipe pas, les virages, les prochaines intersections\", juge une autre. \"Je ne suis pas trop fan de laisser la voiture rouler comme ça, de la laisser prendre ses décisions\", avance un automobiliste.\nLes modèles Tesla de dernière génération auront accès à ce nouveau logiciel. Il a été adapté au Code de la route en France, notamment pour suivre les règles du fameux rond-point de l'Arc de Triomphe. Ce nouveau service sera facturé 99 euros par mois. D'autres constructeurs chinois ont également lancé des tests pour être homologués. La concurrence pourrait accélérer le mouvement de la conduite automatisée.\n- Le navigateur Kevin Escoffier condamné à deux ans de prison avec sursis pour des agressions sexuelles sur deux femmes\n- \"Ça va être une déflagration\" : la députée Véronique Riotton a déposé une proposition de loi pour féminiser le sport\n- Les propos racistes tenus au Vélodrome sont \"graves et lamentables\", réagit le président de SOS Racisme\n- Ecoles, bureaux de poste, hôpitaux... Un observatoire des mobilisations locales pour recenser les luttes et sauver les services publics\n- \n        \nvidéo Nice, racisme au bord du terrain\nShorts\n- \"C'est encore très douloureux\" : l'émotion de l’entraîneur de Lorient, Alexandre Dujeux, au moment d'évoquer la disparition de sa femme vidéo 2 minutes 10\n- Bactéries, polluants chimiques : la face cachée des salles de sport vidéo 1 minute 35\n- Le triathlon, trait d'union entre Valentin et son frère Théophile, polyhandicapé vidéo 1 minute 24\n- Le Français Alexandre Texier, chouchou de la franchise de hockey des Canadiens de Montréal vidéo 1 minute 17\n- Pilote de chasse, des athlètes de haut vol vidéo 1 minute 44\n- Yann Schrub champion d'Europe de cross-country après un sprint fou vidéo 27 secondes\n- \"15h de voyage pour un match de rugby...\" Antoine Dupont et le Stade toulousain débutent bien la Coupe des champions vidéo 58 secondes\n- Leçon de fléchettes avec le numéro 1 français : Thibault Tricole vidéo 1 minute 51\n- Avant les championnats d'Europe de cross-country, ils racontent leur premier cross à l'école vidéo 1 minute 42\n- \"Ce qui m'angoisse, c'est de potentiellement passer un mois avec des criminels russes\" : il a passé 51 jours en prison en Russie vidéo 1 minute 14\n- La Boucle des braves, la course où les moins bons coureurs sont célébrés et les meilleurs hués vidéo 1 minute 25\n- Pour la Coupe du monde de biathlon au Grand-Bornand, la neige arrive par camion vidéo 1 minute 57\n- Nice, racisme au bord du terrain vidéo 1 minute 50\n- Saluts fascistes, \"Mussolini\" : nouveau dérapage des ultras de la Lazio vidéo 1 minute 35\n- \"Viser un titre de champion du monde l'année prochaine\" : les ambitions élevées de Paul Seixas vidéo 49 secondes\n- \"J'ai besoin de temps pour prendre une décision\", affirme Paul Seixas, en contact avec plusieurs équipes vidéo 55 secondes\n- Ces personnes voulaient enlever Mbappé, 6 ados arrêtés vidéo 1 minute 1\n- Les handballeuses bleues à l'Euro avec un calendrier de l'Avent en forme de motivation vidéo 39 secondes\n- Les incroyables remontées de Léon Marchand et Maxime Grousset, qui apportent le bronze au relais français vidéo 51 secondes\n- L'insatiable Léon Marchand titré sur 400 m 4 nages avec un nouveau record du monde à la clé vidéo 47 secondes\n- \"Pour moi, la critique, c'est 20% de ce que j'ai vécu\", confie Edgar Grospiron, trois mois après son départ du Cojop Alpes 2030 vidéo 2 minutes 1\n- L'incroyable nouveau record du monde de Léon Marchand à Pékin vidéo 35 secondes\n- L'équipe de France, lancée par Léon Marchand, remporte l'argent sur le 4x200 m nage libre vidéo 27 secondes\n- Antoine Dupont : \"On a prouvé qu'on pouvait gagner une grande compétition\" vidéo 2 minutes 23\n- Le rugby, une histoire de famille pour les soeurs Diallo vidéo 1 minute 20\n- \"En forme au bon moment\", se réjouit Léon Marchand après son titre sur 200 m papillon vidéo 47 secondes\n- Un mois après son abandon sur la Route du Rhum, Jérémie Beyou raconte ses deux KO : \"J'étais à deux doigts de m'évanouir\" vidéo 44 secondes\n- L'extraordinaire dernière longueur de Léon Marchand, pour un nouveau record du monde et un nouveau titre vidéo 50 secondes\n- \"Je suis en dedans\", regrette Léon Marchand qui a pourtant battu un record de France vieux de 24 ans vidéo 48 secondes\n- Quand la NCAA attire les jeunes joueuses françaises prometteuses vidéo 1 minute 25\nLecture automatique des aperçus vidéos\nActivez ou désactivez la lecture automatique des aperçus vidéo lorsque vous consultez franceinfo.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "id": "syn-a3",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a3.json",
+ "limite_caracteres": 3133,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 3133 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : The Decoder\nRubrique : IA\nDate du flux : 15/12/2026\nAuteur : Matthias Bastian\nTitre d'origine : Anthropic rejects UK Parliament's second request for unredacted AI safety report\n\nARTICLE :\nSOURCE 1 (The Decoder) :\nAnthropic rejects UK Parliament's second request for unredacted AI safety report\nAnthropic has again refused to share METR's unredacted safety report with the UK Parliament, even in confidence. In a December 11, 2026, letter to committee chair Liam Byrne, Anthropic said the redacted material could help other AI developers move faster. The company said that posed both a safety risk and a business risk. Instead, Anthropic offered Byrne and the committee clerk a confidential briefing to discuss the published report and explain the redactions. The company said its general aim, in line with its Responsible Scaling Policy, is to keep redactions to a minimum.\nThe letter followed a series of exchanges. In late November, the UK Parliament requested a full copy of the report after METR found that the pace of development at Anthropic had nearly doubled, but the company had redacted key evidence. Anthropic declined to hand over the report on December 4. That same day, Byrne asked to review it in confidence. METR said the redacted passages contain its most important findings about how much progress the world's leading AI lab has actually made.\nTHE DECODER+\nAI News Without the Hype – Curated by Humans\n- Every Plus article and the full archive\n- No ad banners\n- Frontier Radar: 6 deep dives a year\nWhat is included\nAlready a subscriber? Sign in\n\nSOURCE 2 (Crypto Briefing) :\nThe AI developer has again declined to hand MPs the full evaluation, keeping its most informative evidence under wraps.\nAnthropic has refused a second request from a UK parliamentary committee for an unredacted copy of the METR report, saying disclosure would create risks to AI safety.\nAI commentator Andrew Curran flagged the refusal. It prolongs a standoff between Anthropic and British lawmakers who want to see what is behind the black bars.\nWhat the committee wants\nThe METR report, published on November 5, 2026, estimated that Anthropic’s capability gains were running at approximately 1.9 times historical rates. The range on that estimate ran from 1.3 to 3 times, measured on specific, well-defined tasks.\nThe report attributed the speed-up mainly to AI-assisted methods. In other words, the models are increasingly helping to build the models that replace them.\nMuch of the evidence the evaluators deemed “most informative” was redacted. Readers are left relying on the evaluators’ judgment rather than the underlying data.\nCommittee chair Liam Byrne first asked for the full document on November 27, 2026. Anthropic replied on December 4, 2026, declining and describing the withheld material as “highly commercially sensitive” information that could benefit rival developers.\nThe crypto and markets news you actually need, every morning.\nDaily. Free. Join 34,000+ readers across crypto, finance, and policy.\nThe committee then asked for confidential access, along with a deadline extension. By December 11, 2026, Anthropic had declined that as well.\nSafety versus secrecy\nByrne has publicly criticized the company’s position, suggesting it puts competitive interests ahead of public safety and transparency. Anthropic has described the verification difficulties noted in the report as a “trade-off” tied to commercial sensitivity.\nThe newest justification, risks to AI safety, is awkward for the company. Anthropic is arguing that disclosure itself is the hazard, which is the argument its critics make about its technology, turned the other way.\nWhat this means\nThe episode has already led to calls for amended AI safety legislation.\nFor Anthropic, more is at stake than one report. The company has built its brand on safety, and an estimate that its capabilities are advancing at nearly double the historical pace is the kind of finding regulators want to examine.\nDisclosure: This article was edited by John Chen. For more information on how we create and review content, see our Editorial Policy.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

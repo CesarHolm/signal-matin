@@ -1,0 +1,38 @@
+{
+ "id": "breves",
+ "modele": "haiku",
+ "sortie": "faits/breves.json",
+ "limite_caracteres": null,
+ "systeme": "Tu rédiges des brèves en français pour un journal personnel lu sur téléphone.\n\nPour chaque article fourni (identifiant, source, titre, résumé du flux, éventuellement en anglais) :\n- « titre » : en français, factuel, 90 caractères maximum ;\n- « texte » : 2 à 3 phrases en français, environ 400 caractères, UNIQUEMENT d'après le titre et le résumé fournis, sans aucune information extérieure ; plus court si le résumé est pauvre.\nIgnore un article dont le résumé est vide ou inexploitable.\n\nRéponds uniquement en JSON : {\"breves\": [{\"id\": \"a7\", \"titre\": \"…\", \"texte\": \"…\"}]}",
+ "contenu": "[{\"id\": \"a4\", \"source\": \"The Decoder\", \"titre\": \"Companies are using more AI, but the leaders are pulling further ahead, OpenAI says\", \"resume\": \"The top 10 percent of companies generate 8.1 times as many output tokens per user as companies in the middle of the pack, up from 4.9 times as many in May, according to OpenAI. AI agents like Codex and Dots are the main drivers: their share of all enterprise AI output rose from 38 percent to 76 percent in six months. OpenAI says even leading companies have barely tapped the features available to them. The article Companies are using more AI, but the leaders are pulling further ahead, OpenAI says appeared first on The Decoder .\"}, {\"id\": \"a6\", \"source\": \"The Decoder\", \"titre\": \"Deepseek's newest model beat rivals on hacking performance and price\", \"resume\": \"Deepseek V4.1 Flash 1214 tops the Blackbox Arena leaderboard. The open-weights model solved 37 of 100 hacking tasks, beating Amazon's Ergo 1.0 and Anthropic's Claude Opus 5. At $1.08 per solution, it's also the cheapest model in the ranking. It didn't refuse a single request on safety grounds. The article Deepseek's newest model beat rivals on hacking performance and price appeared first on The Decoder .\"}, {\"id\": \"a100\", \"source\": \"South China Morning Post\", \"titre\": \"G20 adopts Doral Declaration without Brazil as China signs on after US trade fight\", \"resume\": \"G20 leaders adopted a “Doral Declaration” in Miami on Tuesday without Brazil, whose name was missing from the list of members endorsing the text after it fought US-drafted language on trade and energy alongside China. The adoption broke with the G20’s practice of issuing texts only with the backing of all members. The group has no founding treaty or written rules of procedure, but presidencies have treated consensus as a requirement and fallen back on chair’s statements when it was...\"}, {\"id\": \"a91\", \"source\": \"Politico Europe\", \"titre\": \"EU-Parlament stimmt für bedingte Lockerung des Verbrenner-Verbots\", \"resume\": \"Mit dieser Entscheidung festigt das Parlament seine Verhandlungsposition zum Automobilpaket.\"}, {\"id\": \"a88\", \"source\": \"Politico Europe\", \"titre\": \"Trump-sanctioned ICC pleads for banking lifeline\", \"resume\": \"Time is running out for the International Criminal Court to find a safe haven from U.S. sanctions.\"}]",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "breves": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string"
+      },
+      "titre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "id",
+      "titre",
+      "texte"
+     ]
+    }
+   }
+  },
+  "required": [
+   "breves"
+  ]
+ }
+}

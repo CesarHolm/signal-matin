@@ -1,0 +1,64 @@
+{
+ "id": "syn-a143",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a143.json",
+ "limite_caracteres": 3160,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 3160 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : Solutions-Numeriques\nRubrique : NIS 2\nDate du flux : 15/12/2026\nAuteur : Charlotte Rabatel\nTitre d'origine : NIS2 : la loi Résilience définitivement adoptée, 15 000 organisations concernées\n\nARTICLE :\nNIS 2 : c’est maintenant. Le Parlement a définitivement adopté le 15 décembre la loi qui transpose la directive NIS 2. Quelque 15 000 organisations entrent dans le champ de la régulation cyber, contre 500 jusqu’ici. Restent la promulgation, les décrets et la montée en charge des contrôles de l’ANSSI.\nC’est définitivement adopté\nMardi 15 décembre, le Sénat a adopté les conclusions de la commission mixte paritaire sur le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité, par 342 voix contre une. L’Assemblée nationale les avait approuvées la veille, par 230 voix contre 58. “C’est définitivement adopté !”, s’est félicitée sur X Anne Le Hénanff, ministre déléguée chargée de l’Intelligence artificielle et du Numérique. Selon elle, le texte “va mieux protéger nos entreprises, nos collectivités et nos infrastructures critiques face aux cyberattaques”. La loi doit être promulguée dans un délai de quinze jours, sauf saisine du Conseil constitutionnel. Elle transpose trois directives européennes de 2022 : NIS 2 sur la cybersécurité, REC sur la résilience des entités critiques et DORA pour le secteur financier.\n24 heures pour donner l’alerte\nLe changement d’échelle est considérable. Le régime NIS 1 visait environ 500 opérateurs. La nouvelle loi concerne quelque 15 000 entités « essentielles » ou « importantes », dans 18 secteurs, dont la santé, l’énergie et les transports. Dans ces secteurs, une entreprise est concernée dès 50 salariés (le chiffre d’affaires compte aussi). Elle devient entité essentielle dès 250 salariés dans les secteurs les plus critiques. Près de 1 500 collectivités et groupements sont aussi visés. L’ANSSI propose un test d’éligibilité. Les organisations devront s’enregistrer auprès de l’ANSSI et gérer leurs risques, y compris en cas de sous-traitance. Leurs dirigeants approuvent les mesures, supervisent leur mise en œuvre et se forment.\nUn incident important devra être signalé à l’ANSSI sous 24 heures après sa découverte, suivi d’une notification intermédiaire sous 72 heures et d’un rapport final au plus tard un mois après. En cas de manquement, les amendes peuvent atteindre 10 millions d’euros ou 2 % du chiffre d’affaires annuel mondial pour les entités essentielles, 7 millions ou 1,4 % pour les entités importantes. À l’État et aux collectivités, un plan de remédiation peut être exigé sous trois mois.\nUn long chemin vers le vote\nLa France devait transposer NIS 2 avant le 17 octobre 2024. Adopté par le Sénat en mars 2025, le texte n’a été voté par l’Assemblée que le 17 novembre 2026, par 464 voix contre 64. Entre-temps, Bruxelles avait renvoyé la France devant la Cour de justice de l’Union européenne en juillet 2026, en réclamant des sanctions financières. La commission mixte paritaire du 10 décembre a retiré les amendements des députés qui allaient au-delà de la directive. Elle a aussi maintenu la suppression de l’article 16 bis, qui visait à interdire d’affaiblir le chiffrement des messageries.\nL’ANSSI a déjà pris de l’avance\nSans attendre la loi, l’ANSSI a publié en mars 2026 le Référentiel Cyber France (ReCyF), en version de travail. Il distingue les objectifs de sécurité obligatoires des moyens acceptables pour les atteindre, avec un niveau d’exigence adapté à la criticité et aux ressources de chaque entité. Mathieu Couturier, chef de la division du management de la sécurité numérique de l’agence, l’a présenté lors de notre table ronde du 17 novembre. Le référentiel doit encore passer par une consultation avant sa version définitive. Mais rien ne justifie d’attendre : les attaquants, eux, n’attendent pas les décrets. Par où commencer quand on a peu de moyens ? D’abord vérifier si l’on est concerné et s’enregistrer, ensuite faire un état des lieux au regard du ReCyF, enfin prioriser selon sa maturité. Après la promulgation, les décrets préciseront les mesures, et les contrôles monteront en charge sur deux ans.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

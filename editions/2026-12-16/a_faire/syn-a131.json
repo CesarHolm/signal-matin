@@ -1,0 +1,64 @@
+{
+ "id": "syn-a131",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a131.json",
+ "limite_caracteres": 2500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 2500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nTravail de recherche : utilise EXACTEMENT ces intertitres, dans cet ordre : « La question » (pourquoi ce travail, d'après l'introduction) ; « Les conclusions » (principaux résultats, avec les chiffres) ; « La méthode » (données et démarche, en quelques phrases) ; « Ce que ça implique » (explication accessible des conséquences, telles que les auteurs les présentent) ; « Les limites » (uniquement celles mentionnées par les auteurs ; omets cette section s'ils n'en mentionnent aucune). Remplis « reference » : auteurs, institution ou revue, date, et nature du document (document de travail non relu par des pairs, article de revue à comité de lecture, billet de chercheur…), uniquement d'après le texte fourni.\nSource : Terence Tao\nRubrique : Mathématiques\nDate du flux : 15/12/2026\nAuteur : Terence Tao\nTitre d'origine : A motivated explanation of the negative solution to the invariant subspace problem\n\nARTICLE :\nI’ve uploaded to the arXiv my paper “A motivated explanation of the negative solution to the invariant subspace problem“. This (somewhat experimental) paper builds upon my recent reading of the AI-generated negative solution to the invariant subspace problem, which I recorded here. The initial AI-generated paper is only five pages long, but very densely written without any motivation provided; it took close to an hour for me to read to the point where I could understand the basic strategy of argument, though there were still a few small steps that I had not gone through carefully. But once I had this “big picture” understanding of the proof, I was able to not only reconstruct the argument, but construct a plausible narrative of how this proof might have been discovered in the first place. Over the next few days, I decided to write this narrative up, resulting in this paper.\nAs such, this paper is structured somewhat differently from a typical research paper, in which one tends to present a polished argument that efficiently goes from hypotheses to conclusions in a fairly linear fashion. In contrast, my paper (which is 35 pages long) takes a much more leisurely “stroll” from start to finish, pausing every time there is a “fork in the road” in which one could make one of several possible choices, and trying to justify the choice made at each stage. In some cases, I deliberately take a wrong fork, which does not quite reach the final destination, but still achieves some partial progress that can help inform the true path to take once one backtracks from the “incorrect” choice.\nTo give just one example of this type of choice: after a couple initial decisions, one arrives at the strategy of constructing an infinite-dimensional counterexample to the invariant subspace problem as some sort of limit of finite-dimensional shifts. One then faces a fork in the road: does one try to make the finite-dimensional shifts behave like diagonalizable operators, by nilpotent operators, or something in between? In my paper I argue it is more natural to choose the nilpotent path: nilpotent matrices have fewer invariant spaces, and are more unstable with respect to perturbations, making them closer to counterexamples to the problem than, say, a normal matrix.\nMore generally, in the modern AI-assisted era where raw proofs have become extremely cheap to generate, I think it will be narrative aspects of a paper, such as explorations of roads not taken, that will become the more valuable content going forward.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

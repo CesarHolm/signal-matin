@@ -1,0 +1,64 @@
+{
+ "id": "syn-a54",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a54.json",
+ "limite_caracteres": 4302,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4302 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : franceinfo\nRubrique : France\nDate du flux : 15/12/2026\nAuteur : Paolo Philippe\nTitre d'origine : \"De fausses menaces délirantes\" : on vous explique la passe d'armes entre Vinci et le gouvernement autour de la hausse des tarifs des péages\n\nARTICLE :\nSOURCE 1 (franceinfo) :\n\"De fausses menaces délirantes\" : on vous explique la passe d'armes entre Vinci et le gouvernement autour de la hausse des tarifs des péages\nLe concessionnaire autoroutier a menacé d'augmenter très fortement ses tarifs en réponse à l'alourdissement d'une taxe prévue dans le budget.\nC'est un bras de fer entre le gouvernement et le groupe Vinci. En réponse à l'alourdissement, prévu dans le budget 2027, de la taxe sur l'exploitation des infrastructures de transport et de longue distance (TEITLD), le concessionnaire autoroutier a brandi la menace d'une hausse très importante du tarif de ses péages, allant jusqu'à 61,8% sur certains tronçons. Selon Le Parisien, le tarif pour un trajet Lyon-Marseille pourrait ainsi passer de 28,10 à 36,80 euros, tandis que Paris-Bordeaux grimperait de 60,90 à 79,50 euros et Aix-en-Provence-Nice de 21,20 à 34,70 euros.\nNi Vinci ni le ministère des Transports n'ont confirmé ces propositions, mais le ministre de l'Action et des Comptes publics David Amiel a néanmoins semblé les accréditer en jugeant, dimanche sur franceinfo, que ces potentielles augmentations étaient \"vraiment d'une grande indécence\". En réalité, le prix des péages n'est pas fixé librement et la hausse pour l'année 2027 a été décidée en décembre par le gouvernement, à hauteur de 2,5% en moyenne, comme l'a rappelé le ministre des Transports, Philippe Tabarot, dans Le Parisien. \"Les chiffres qui sont agités par Vinci sont de fausses menaces délirantes\", a aussi estimé le ministre.\nVinci menace d'aller en justice\nLa révélation dans la presse de ces augmentations spectaculaires est la conséquence d'un vif débat entre le gouvernement et les concessionnaires autoroutiers, parmi lesquels Vinci (le plus important, avec près de 4 500 kilomètres d'autoroutes à exploiter). Le différend concerne la TEITLD, créée en 2024, mais surtout son alourdissement. En 2026, cette taxe s'élevait à 4,6% et le gouvernement propose de la porter en 2027 à 12,2% sur les bénéfices au-delà de certains seuils.\nLe groupe Vinci, qui se dit opposé à cette hausse de la fiscalité, évoque une rupture de contrat de l'Etat vis-à-vis d'un investisseur privé. Et si cette augmentation peut être compensée par une hausse des tarifs, le concessionnaire autoroutier réclame un allongement de la durée de concession. Le président de Vinci Autoroutes, Nicolas Notebaert, a estimé mardi sur BFM Business que \"la France [devait] être capable de prolonger de l'équivalent d'un an les contrats de concession\", alors que ceux de Vinci arrivent à échéance entre 2032 et 2036. Il a aussi assuré que son groupe pourrait aller en justice si la taxe triplait, comme le gouvernement l'envisage.\n\nSOURCE 2 (franceinfo) :\n\"De fausses menaces délirantes\" : on vous explique la passe d'armes entre Vinci et le gouvernement autour de la hausse des tarifs des péages\nLe concessionnaire autoroutier a menacé d'augmenter très fortement ses tarifs en réponse à l'alourdissement d'une taxe prévue dans le budget.\nC'est un bras de fer entre le gouvernement et le groupe Vinci. En réponse à l'alourdissement, prévu dans le budget 2027, de la taxe sur l'exploitation des infrastructures de transport et de longue distance (TEITLD), le concessionnaire autoroutier a brandi la menace d'une hausse très importante du tarif de ses péages, allant jusqu'à 61,8% sur certains tronçons. Selon Le Parisien, le tarif pour un trajet Lyon-Marseille pourrait ainsi passer de 28,10 à 36,80 euros, tandis que Paris-Bordeaux grimperait de 60,90 à 79,50 euros et Aix-en-Provence-Nice de 21,20 à 34,70 euros.\nNi Vinci ni le ministère des Transports n'ont confirmé ces propositions, mais le ministre de l'Action et des Comptes publics David Amiel a néanmoins semblé les accréditer en jugeant, dimanche sur franceinfo, que ces potentielles augmentations étaient \"vraiment d'une grande indécence\". En réalité, le prix des péages n'est pas fixé librement et la hausse pour l'année 2027 a été décidée en décembre par le gouvernement, à hauteur de 2,5% en moyenne, comme l'a rappelé le ministre des Transports, Philippe Tabarot, dans Le Parisien. \"Les chiffres qui sont agités par Vinci sont de fausses menaces délirantes\", a aussi estimé le ministre.\nVinci menace d'aller en justice\nLa révélation dans la presse de ces augmentations spectaculaires est la conséquence d'un vif débat entre le gouvernement et les concessionnaires autoroutiers, parmi lesquels Vinci (le plus important, avec près de 4 500 kilomètres d'autoroutes à exploiter). Le différend concerne la TEITLD, créée en 2024, mais surtout son alourdissement. En 2026, cette taxe s'élevait à 4,6% et le gouvernement propose de la porter en 2027 à 12,2% sur les bénéfices au-delà de certains seuils.\nLe groupe Vinci, qui se dit opposé à cette hausse de la fiscalité, évoque une rupture de contrat de l'Etat vis-à-vis d'un investisseur privé. Et si cette augmentation peut être compensée par une hausse des tarifs, le concessionnaire autoroutier réclame un allongement de la durée de concession. Le président de Vinci Autoroutes, Nicolas Notebaert, a estimé mardi sur BFM Business que \"la France [devait] être capable de prolonger de l'équivalent d'un an les contrats de concession\", alors que ceux de Vinci arrivent à échéance entre 2032 et 2036. Il a aussi assuré que son groupe pourrait aller en justice si la taxe triplait, comme le gouvernement l'envisage.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

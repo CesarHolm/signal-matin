@@ -1,0 +1,64 @@
+{
+ "id": "syn-a59",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a59.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : Public Sénat\nRubrique : France\nDate du flux : 15/12/2026\nAuteur : Emma Bador-Fritche\nTitre d'origine : Hommage national à Ginette Kolinka : « Le RN ne peut pas accepter, aux yeux de l’opinion publique, d’être tenu à l’écart de l’arc républicain » analyse l’historien Jean Garrigues\n\nARTICLE :\nLa majorité de droite et du centre dénonce la version du budget retenue après 49.3. « Aucune de nos préoccupations n’a été prise en compte dans ce projet final », dénonce le président du groupe centriste, Hervé Marseille. Le gouvernement s’est « complètement détourné des propositions sénatoriales », renchérit Mathieu Darnaud, président du groupe LR. Les sénateurs LR entendent bien marquer leur désaccord ce mercredi, lors des questions d’actualité au gouvernement…\nHommage national à Ginette Kolinka : « Le RN ne peut pas accepter, aux yeux de l’opinion publique, d’être tenu à l’écart de l’arc républicain » analyse l’historien Jean Garrigues\n« Jusqu’à son dernier souffle, elle ne parlait pas politique, mais l’extrême droite, elle ne voulait pas en entendre parler », a expliqué Hélène Kolinka, belle-fille de Ginette Kolinka, pour justifier l’opposition de la famille. Marine Le Pen a défendu une position inverse, mardi 15 décembre. En déplacement à La Réunion, elle a jugé « normal » que son parti participe à la cérémonie, un hommage national ne peut pas se faire en « excluant une partie de la nation », a-t-elle estimé.\nLa controverse n’est pas nouvelle. Au début du mois de décembre, lors de l’hommage national aux victimes de l’attentat raciste de Trappes, des représentants du RN avaient déjà participé à la cérémonie, malgré les demandes de plusieurs victimes et de leurs proches, qui réclamaient le « retrait de toute représentation » du parti. Celles-ci estimaient que ses discours avaient contribué à « alimenter le passage à l’acte de l’assaillant ». Le parti avait néanmoins maintenu sa participation à la cérémonie.\nLa famille peut-elle juridiquement s’opposer à la présence du RN ?\nLa décision d’organiser un hommage national relève de l’État et de la présidence de la République. Son organisation obéit notamment au décret du 13 septembre 1989 relatif aux cérémonies publiques, qui fixe les règles de préséance et les honneurs civils et militaires. Dans le cadre du protocole, les présidents des groupes parlementaires de l’Assemblée nationale et du Sénat figurent parmi les personnalités conviées. Une disposition qui éclaire la présence du RN, représenté au Parlement par des groupes dans les deux chambres. Les chefs de partis, en revanche, ne sont pas automatiquement invités à ce titre.\nPour autant, la famille n’est pas totalement étrangère à la décision. « Ils donnent leur accord à l’hommage », explique le constitutionnaliste John Christopher Rolland. « Mais libre à eux de venir ou pas ». En revanche, les proches ne disposent pas d’un droit de veto sur la liste des invités. « La famille peut suggérer des proches, mais elle ne peut pas interdire des venues. C’est une indication morale », précise le constitutionnaliste.\nSi la famille décidait finalement de ne pas assister à la cérémonie, cela constituerait toutefois une situation exceptionnelle. « Ça serait une première », souligne John Christopher Rolland. Son absence n’empêcherait pas juridiquement la tenue de l’hommage, qui reste une cérémonie organisée au nom de l’État.\nUne rupture avec les précédents Robert Badinter et Marc Bloch\nLa participation du RN à l’hommage de Ginette Kolinka tranche avec deux précédents. En février 2024, le parti avait renoncé à assister à l’hommage national rendu à Robert Badinter, conformément au souhait de sa famille. En juin 2026, lors de la panthéonisation de Marc Bloch, historien et résistant juif, il avait également choisi de ne pas être représenté, après l’opposition exprimée par ses proches.\nPour Jean Garrigues, historien spécialiste de la vie politique et des institutions françaises, ce revirement tient à la présidentielle. « Le RN ne peut pas accepter, aux yeux de l’opinion publique, d’être tenu à l’écart de l’arc républicain auquel il prétend appartenir », analyse-t-il. S’abstenir reviendrait, pour ses élus, à entériner eux-mêmes cette mise à l’écart. « Ils ont donc fait le choix d’être présents. »\nCette volonté de reconnaissance institutionnelle s’appuie également, selon l’historien, sur la représentation électorale du mouvement. « Un hommage national ne peut pas être fermé à des représentants officiels de la nation. Il doit incarner une forme d’unité nationale », estime-t-il. Dans cette perspective, il était « normal, voire impératif », pour le pouvoir politique d’inviter des représentants du RN. « Un député est un élu de la nation tout entière. Les élus du RN représentent aujourd’hui une part importante de l’électorat, autour de 30 % », rappelle Jean Garrigues.\nUne stratégie de normalisation à l’approche de 2027\nCette volonté de reconnaissance se joue également sur le terrain de la lutte contre l’antisémitisme. Jean Garrigues rappelle que le RN reste marqué par ses origines, tout en soulignant l’évolution de son discours officiel depuis l’arrivée de Marine Le Pen à sa tête. La participation de cette dernière à la marche contre l’antisémitisme, en novembre 2023, à laquelle La France insoumise n’avait pas pris part, a également contribué à cette stratégie de distinction.\n« Il existe aujourd’hui une forme de compétition, assez malsaine, entre les partis pour incarner aux yeux de l’opinion publique le discours le plus légitime dans la lutte contre l’antisémitisme », observe l’historien. Dans le débat public actuel, les accusations d’antisémitisme visent davantage LFI, estime-t-il. « Une situation dont le RN peut chercher à tirer profit pour consolider son image et renforcer sa stratégie de normalisation. » Cette stratégie a été entachée par les révélations de Mediapart, à l’automne, concernant des messages à caractère antisémite attribués à Jordan Bardella. Leur impact apparaît néanmoins limité dans les enquêtes d’opinion.\nCette évolution du discours ne suffit cependant pas à effacer le poids de l’histoire du mouvement. « Pour une rescapée des camps et une famille qui a vécu dans sa chair le traumatisme de la Shoah, il peut être difficile de reconnaître une mutation en profondeur du RN, compte tenu de son passé et de son histoire, notamment de ses ambiguïtés vis-à-vis de l’antisémitisme », souligne l’historien. Jean Garrigues comprend ainsi les réticences des proches, tout en estimant que la présence du RN répond à une logique de représentation nationale. « Il est évident que si la famille ne vient pas, cela peut jeter une ombre sur la cérémonie. »\nAu-delà de la bataille politique autour de sa place dans l’arc républicain, le RN se heurte ainsi au poids de son histoire. Comme conclut Jean Garrigues, « la mémoire historique prévaut sur l’actualité politique ».",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

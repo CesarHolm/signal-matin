@@ -1,0 +1,64 @@
+{
+ "id": "syn-a60",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a60.json",
+ "limite_caracteres": 2973,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 2973 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : Public Sénat\nRubrique : France\nDate du flux : 15/12/2026\nAuteur : Rédaction Public Sénat\nTitre d'origine : Budget 2027 : un nouveau régime fiscal rétroactif concernera les indemnités de licenciement versées dès 2026\n\nARTICLE :\nLa majorité de droite et du centre dénonce la version du budget retenue après 49.3. « Aucune de nos préoccupations n’a été prise en compte dans ce projet final », dénonce le président du groupe centriste, Hervé Marseille. Le gouvernement s’est « complètement détourné des propositions sénatoriales », renchérit Mathieu Darnaud, président du groupe LR. Les sénateurs LR entendent bien marquer leur désaccord ce mercredi, lors des questions d’actualité au gouvernement…\nBudget 2027 : un nouveau régime fiscal rétroactif concernera les indemnités de licenciement versées dès 2026\nL’article 2 du projet de loi de finances est actuellement scruté par les salariés dont le contrat a été récemment rompu. Le gouvernement prévoit de plafonner les exonérations fiscales des indemnités versées à l’occasion de la rupture d’un contrat de travail. Présentée comme une mesure de simplification et de rationalisation, la disposition fixe un plafond d’exonération d’impôt sur le revenu de ces indemnités, à hauteur de 48 060 euros (le montant du plafond annuel de la Sécurité sociale).\nSelon le gouvernement, cette évolution ne concernera que 5 % des salariés les mieux rémunérés et « sera donc sans effet sur 95 % des salariés ». L’exécutif espère en tirer une économie de 380 millions d’euros en 2027.\nActuellement, plusieurs types d’indemnités (issues de licenciements irréguliers, sans cause réelle et sérieuse, nuls, ou faisant l’objet d’une conciliation, les ruptures conventionnelles, les indemnités versées à l’occasion d’un plan de sauvegarde de l’emploi) sont exonérées intégralement.\nEn séance en novembre, les sénateurs avaient toutefois refusé que la limitation de l’exonération, proposée par le gouvernement, s’applique aux sommes versées dès 2026. Un amendement soutenu sur de nombreux bancs avait repoussé la date d’entrée en application de la réforme au 1er janvier 2027. « On a un principe juridique qui dit : la loi dispose pour l’avenir. Nous sommes en train de changer les règle en cours de jeu. Nous devrions revenir à cette simplicité : les mesures s’appliquent à partir du 1er janvier de l’année qui suit », avait fait valoir Marie-Do Aeschlimann (LR).\n« Modifier a posteriori son traitement fiscal revient à remettre en cause l’équilibre financier d’un accord qui ne peut plus être renégocié »\nDans un amendement retenu dans la copie adoptée par 49.3 ce lundi, le gouvernement est revenu sur cette modification. Lors des débats au Sénat, il s’était déjà montré défavorable à la nouvelle date introduite par les parlementaires.\nLe retour au texte initial aura pour conséquence de faire entrer dans l’impôt – si le projet de loi finances est adopté définitivement au terme de son parcours – des sommes qui étaient exonérées au moment de leur calcul.\nPour le syndicat d’avocats d’entreprises en droit social AvoSial, cette rétroactivité est problématique. « Comment justifier qu’un salarié ayant négocié son départ au printemps 2026 découvre, plusieurs mois plus tard, que les conditions fiscales de son indemnisation ont changé ? », s’interroge le syndicat dans un communiqué.\nAfin de « préserver la sécurité juridique des ruptures déjà engagées », il demande « le rétablissement d’une date d’application au 1er janvier 2027 » pour que les ruptures notifiées ou convenues avant cette date ne soient pas concernées, « y compris lorsque le paiement des indemnités intervient ultérieurement par transaction ou décision de justice ». « Modifier a posteriori son traitement fiscal revient à remettre en cause l’équilibre financier d’un accord qui ne peut plus être renégocié », pointe-t-il, estimant que « la réforme pourrait favoriser le recours au juge et accentuer l’engorgement des juridictions prud’homales ».",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

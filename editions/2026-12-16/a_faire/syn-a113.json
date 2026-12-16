@@ -1,0 +1,64 @@
+{
+ "id": "syn-a113",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a113.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : Al Jazeera\nRubrique : Monde\nDate du flux : 16/12/2026\nAuteur : Noor Kareem; Adam Hancock; Leila Minkara\nTitre d'origine : Iran war live: Tehran moves to ‘break’ US blockade as orders go out\n\nARTICLE :\nSOURCE 1 (Al Jazeera) :\n- Iran’s security chief Mohsen Rezaei says steps to “break” the US naval blockade are underway, alongside efforts to neutralise it, adding that the armed forces have received orders and will carry out the next steps on a predetermined timeline.\n- The Islamic Revolutionary Guard Corps (IRGC) says the United States is “not committed to ensuring safe navigation” and has pressured oil tanker owners into “accepting risks” Washington helped create.\n\nSOURCE 2 (Fox News) :\nIran claimed Tuesday that its armed forces have received orders to break and \"neutralize\" the U.S. blockade of Iranian ports, warning that Tehran holds new technology capable of capturing or shooting down enemy aircraft worth tens of millions of dollars.\nMohsen Rezaei, secretary of Iran’s Supreme National Security Council, made the initial announcement on X as the United States maintains its blockade of ports in the Strait of Hormuz.\n\"Alongside measures to Neutralize the blockade, steps to BREAK it are already underway,\" Rezaei wrote on X Tuesday.\n\"The armed forces have received their orders, and the next steps will be carried out according to a predetermined timeline.\"\nIn separate remarks during a televised interview reported by Iran’s semiofficial Tasnim News Agency, which is affiliated with the Islamic Revolutionary Guard Corps, Rezaei warned that any nation allowing its territory or military bases to be used for strikes against Iran would face retaliation.\n\"Blockade is a recognized form of warfare. Under international law, a blockade is also a form of war. From this perspective, we are at war,\" he said.\nRezaei also claimed Tehran could seize advanced Western warplanes and strike their launch points globally.\n\"Now, through technology, we can bring down enemy aircraft,\" Rezaei said. \"We can control them and capture an aircraft worth tens of millions of dollars.\n\"We have designed a plan for a much greater leap forward. Wherever an American or Israeli aircraft takes off anywhere in the world, we will target that very location.\"\nRezaei also issued a direct threat against Israel, saying, \"If Israel wants to do anything, we will inflict such a blow on it that it will suffer what Netanyahu suffered.\"\nPresident Donald Trump said Tuesday that Tehran is eager to negotiate with Washington, though he cast doubt on the regime's sincerity and reiterated that Iran will never be permitted to obtain a nuclear weapon.\n\"They want to make a deal so badly. I don't know if I'm going to do it because I don't believe they mean it,\" Trump said during a closing news conference at the Group of 20 summit in Doral, Fla.\n\"We can never let them have a nuclear weapon,\" he added.\nRezaei alleged that various intermediaries have approached Tehran claiming to carry messages from Vice President JD Vance — who sent a letter to Rezaei in October to restart peace talks — while contending Iran has received conflicting signals through separate diplomatic channels.\n\"I have not yet responded to Vance's letter. We have witnessed chaos and confusion in the United States,\" Rezaei said.\nThe U.S. blockade was imposed in April after the collapse of peace talks in Islamabad.\nU.S. Central Command (CENTCOM) said Monday that more than 4,500 commercial vessels have transited the Strait of Hormuz under U.S. military protection, while forces have redirected 170 commercial vessels attempting to enter or depart an Iranian port since July.\nTo counter the economic strain of the blockade, Rezaei outlined Iran's two-part domestic strategy.\nFirst, the Supreme National Security Council approved and distributed a \"resistance-economy\" directive requiring all government ministries to execute necessary countermeasures.\nSecond, Tehran established an Economic Security Council under the Supreme National Security Council to bypass previous bureaucratic hurdles and grant officials the authority to fast-track strategic economic initiatives, he said.\n\nSOURCE 3 (Middle East Online) :\nIran orders armed forces to challenge US naval blockade\nTEHRAN — Iran has ordered its armed forces to take steps to break the US naval blockade of its ports, a senior security official said, warning that American warships could be targeted if they approach Iranian vessels within an unspecified distance.\nMohsen Rezaei, secretary of Iran’s Supreme National Security Council, said the General Staff of the Armed Forces had issued the first order for the operation, with further stages expected to follow.\n“The first order to break the blockade has been issued to the armed forces by the General Staff of the Armed Forces. Of course, there will be subsequent phases,” Rezaei said in an interview broadcast on Iranian state television on Monday.\nHe warned that Iranian forces would strike US naval vessels if they came too close while attempting to intercept or control Iranian ships. He did not specify the distance at which such an attack would be triggered.\nRezaei’s comments signal a further escalation in the confrontation between Tehran and Washington over restrictions on Iranian maritime trade. However, his announcement did not provide evidence that an operation to break the blockade had already been carried out.\nThe United States resumed its naval blockade of maritime traffic entering and leaving Iranian ports on July 14, following an earlier enforcement period between April and June. US Central Command said the measures apply to vessels travelling to or from Iranian ports and coastal areas, while other commercial shipping in regional waters can continue operating if it does not violate the restrictions.\nWashington reinstated the blockade after an interim agreement intended to end the conflict stalled in July. Subsequent US measures also imposed restrictions affecting Iranian aviation and land transport.\nThe restrictions have added pressure to an economy already affected by the conflict and international sanctions. Visible Iranian crude oil exports have fallen to almost zero in recent months, according to shipping data cited in recent reporting.\nTehran has linked the reopening of the Strait of Hormuz to a broader settlement with Washington. Rezaei said Iran would not agree to reopen the strategic waterway unless hostilities ended, the naval blockade was lifted and sanctions were removed.\nThe Strait of Hormuz is a critical route for international energy shipments, connecting the Gulf with the Gulf of Oman and the Arabian Sea. Any further confrontation involving military forces or commercial vessels in the surrounding waters could have implications for shipping and energy markets.\nThe US military has maintained that its blockade targets maritime traffic linked to Iranian ports, rather than all shipping passing through the wider region. CENTCOM has also said it continues to support commercial traffic that is not violating the restrictions.\nRezaei’s remarks add to the uncertainty surrounding efforts to end the confrontation. While Tehran has indicated that diplomacy remains conditional on guarantees and the removal of restrictions, its latest warning suggests that it is also preparing military measures to challenge the blockade.\nWhether the orders lead to direct encounters between Iranian forces and US naval vessels remains unclear. No details have been publicly provided about the timing, operational scope or specific measures planned by the Iranian military.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}
