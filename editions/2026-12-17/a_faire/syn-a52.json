@@ -1,0 +1,64 @@
+{
+ "id": "syn-a52",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a52.json",
+ "limite_caracteres": 3664,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 3664 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : franceinfo\nRubrique : France\nDate du flux : 16/12/2026\nAuteur : France 2\nTitre d'origine : \"N'oubliez pas de prendre un sac de courses avec vous\" : au cœur des réseaux qui appellent aux pillages\n\nARTICLE :\n\"N'oubliez pas de prendre un sac de courses avec vous\" : au cœur des réseaux qui appellent aux pillages\nEn semaine\n- Présenté par Jean-Baptiste Marteau\n- Rédacteurs en chef Hugo Plagnard\n- Rédacteurs en chef adjoints Sébastien Renout, Anne-Charlotte Hinet, Ambroise Bouleis\nLe week-end\n- Présenté par Laurent Delahousse\n- Rédacteurs en chef Elsa Pallot\n- Rédacteurs en chef adjoints Arnaud Comte, Margaux Manière, Julien Gasparutto\nLe ministre de l’intérieur redoute un samedi à haut risque, ce 19 décembre. Plus de 1 200 points de rassemblement sont annoncés en France pour lutter contre la vie chère. Que se prépare-t-il en marge de la mobilisation ? Les équipes du 20 Heures ont infiltré des groupes de discussions sur les réseaux sociaux.\nCe texte correspond à une partie de la retranscription du reportage ci-dessus. Cliquez sur la vidéo pour la regarder en intégralité.\nLes vitrines du centre de Marseille (Bouches-du-Rhône), protégées par des panneaux de bois. Certains commerces se barricadent, en précaution à l'approche d'un nouveau samedi de contestation. \"Certains [d'entre nous] ont la conviction qu'il va se passer des débordements. Les réseaux sociaux sont un grand amplificateur, donc il y a une vraie crainte\", commente Alban Lipp, représentant des commerçants de la rue de la République à Marseille.\nDes appels sur les réseaux sociaux\nCette semaine encore, les appels à se mobiliser sont relayés sur les réseaux sociaux. \"Le 19 [décembre] ne doit tellement pas être un flop, c'est l'occasion de faire mieux que le 17 [octobre]\", appuie ainsi une internaute. Mais certaines actions ne sont pas exposées publiquement. Elles sont préparées en vase clos, sur des messageries chiffrées. France Télévisions a pu entrer dans ces canaux de discussion. À partir d'un seul lien, il est possible de rejoindre des dizaines de groupes : six rien qu'à Paris, un dédié à chaque département d'Île-de-France, parfois plusieurs par grande ville. Une trentaine sont concernées au total.\nPar conversation, des centaines de participants listent des lieux à bloquer, comme les musées et les gares, mais surtout de grandes enseignes. À Marseille, certains vont plus loin et semblent présager des pillages. \"La FNAC, ils ont tout remis, et Lidl est de nouveau ouvert également\", fait savoir un internaute. \"C'est parfait, n'oubliez pas de prendre un sac de courses avec vous\", \"pour les cadeaux de Noël\", commentent d'autres.\nDans un groupe à Paris, un participant invite à ne pas respecter les parcours de manifestation autorisés : \"Il y aura sans doute des parcours officiels partout dans la France. Évidemment, restez-en écartés. Sachez que les keufs seront partiellement mobilisés autour d'eux, donc moins pour nous.\" Un autre pousse à apporter des projectiles contre les forces de l'ordre : \"N'importe quoi que vous avez chez vous qui peut déranger les policiers, sans être considéré comme une potentielle arme, liquide vaisselle, peau de banane, sac à caca pour chien rempli.\"\nLe ministre de l'Intérieur redoute une journée à haut risque\nSur ces groupes, des voix s'élèvent aussi pour dénoncer ces messages. Sur un marché de Noël parisien, suggéré parmi les lieux à investir samedi, certains artisans appréhendent. \"Je suis d'accord avec certaines de leurs revendications, mais j'espère qu'ils ne viendront pas jusqu'ici. On est là pour travailler, il y a déjà très peu de touristes\", glisse une commerçante. \"Forcément, ça m'inquiète. Après, on a de la sécurité, donc j'imagine et j'espère que ça se passera bien. Piller des artisans, ça me paraîtrait quand même gros et étonnant de la part de ce genre de mouvement\", commente une autre.\nLe ministre de l'Intérieur, Laurent Nuñez, redoute une journée à haut risque et demande aux préfets et responsables de sécurité d'être très réactifs ce samedi.\n- Mobilisation du 19 décembre : le ministre de l'Intérieur demande aux préfets d'être \"très réactifs\" lors de cette journée \"à haut risque\"\n- \n        \n: Reportage \"Dès qu'il y a une manif, tout est bouclé, donc on ne bosse pas\" : à Paris, les commerçants redoutent la journée du 19 décembre\n- A Nice, manifestants et responsables politiques de La France insoumise dénoncent une interpellation violente filmée en marge d'une manifestation contre CNews\n- \n        \naudio Délais rallongés pour les aides aux commerçants et entreprises touchées par des dégradations et des pillages lors des mobilisations\n- Les organisations patronales demandent \"une trêve des manifestations\" jusqu'à la fin des fêtes de fin d'année pour \"laisser travailler\" les artisans, commerçants et restaurateurs",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

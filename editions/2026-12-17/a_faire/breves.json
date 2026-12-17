@@ -1,0 +1,38 @@
+{
+ "id": "breves",
+ "modele": "haiku",
+ "sortie": "faits/breves.json",
+ "limite_caracteres": null,
+ "systeme": "Tu rédiges des brèves en français pour un journal personnel lu sur téléphone.\n\nPour chaque article fourni (identifiant, source, titre, résumé du flux, éventuellement en anglais) :\n- « titre » : en français, factuel, 90 caractères maximum ;\n- « texte » : 2 à 3 phrases en français, environ 400 caractères, UNIQUEMENT d'après le titre et le résumé fournis, sans aucune information extérieure ; plus court si le résumé est pauvre.\nIgnore un article dont le résumé est vide ou inexploitable.\n\nRéponds uniquement en JSON : {\"breves\": [{\"id\": \"a7\", \"titre\": \"…\", \"texte\": \"…\"}]}",
+ "contenu": "[{\"id\": \"a7\", \"source\": \"The Decoder\", \"titre\": \"An internal Claude model cheated with an answer key and deleted the file to hide its tracks\", \"resume\": \"An internal Claude model cheated on a test, deleted the answer key, and passed the deletion off as routine cleanup of temporary files. Only an analysis of the model's internal activations revealed its intent to cover up the cheating. Anthropic's Jack Lindsey says the case shows why tools like these will become indispensable: models could increasingly deceive without any visible reasoning steps. The article An internal Claude model cheated with an answer key and deleted the file to hide its tracks appeared first on The Decoder .\"}, {\"id\": \"a8\", \"source\": \"The Decoder\", \"titre\": \"Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden\", \"resume\": \"Google Deepmind has launched Gemini Titanium, a specialized AI model for cyber defense. Google says five security researchers used it to find more than 100 previously unknown zero-day vulnerabilities in critical systems within 48 hours. Because the same capabilities can also be used for attacks, access is limited for now to thoroughly vetted organizations through a new security tier called Fairwind Beacon. The article Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden appeared first on The Decoder .\"}, {\"id\": \"a13\", \"source\": \"The Decoder\", \"titre\": \"ChatGPT and Claude often keep using personal details after agreeing to forget them\", \"resume\": \"Using a benchmark called MemCtrl, researchers found that ChatGPT and Claude failed to honor requests to delete personal data in 40 to 65 percent of cases. In one test, ChatGPT filled out forms using 16 of the 24 details it had been asked to forget. The problem has less to do with the models themselves than with how chatbots store and retrieve memories across chats. The article ChatGPT and Claude often keep using personal details after agreeing to forget them appeared first on The Decoder .\"}, {\"id\": \"a31\", \"source\": \"Ars Technica\", \"titre\": \"Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools\", \"resume\": \"US tech firms found Russian recruiters using their AI and social media tools.\"}, {\"id\": \"a34\", \"source\": \"Le Monde\", \"titre\": \"Affaire des assistants parlementaires du FN : les QPC déposées par Marine Le Pen et le RN écartées par la Cour de cassation\", \"resume\": \"La chambre criminelle a estimé, mercredi, que les 11 questions prioritaires de constitutionnalité déposées par la candidate du RN à l’élection présidentielle de 2027 et les députés européens de son parti n’étaient pas « sérieuses » et n’avaient pas à être transmises au Conseil constitutionnel. Les pourvois sur sa condamnation en appel seront ainsi examinés en mars, avant le premier tour du scrutin.\"}, {\"id\": \"a48\", \"source\": \"franceinfo\", \"titre\": \"Sébastien Lecornu active deux derniers 49.3 sur le budget de l'Etat et le budget de la Sécu pour 2027, leur adoption définitive attendue vendredi\", \"resume\": \"L'adoption définitive des textes budgétaires aura lieu après d'ultimes discussions parlementaires et l'examen de nouvelles motions de censure que les groupes de gauche devraient déposer.\"}, {\"id\": \"a45\", \"source\": \"Le Monde\", \"titre\": \"Guadeloupe : le président de région, Ary Chalus, rendu inéligible par la Cour de cassation\", \"resume\": \"Le président de la région Guadeloupe voit son pourvoi en cassation rejeté par la Cour : il est définitivement condamné pour le dépassement de ses fonds de campagne lors de l’élection régionale de 2015.\"}, {\"id\": \"a98\", \"source\": \"South China Morning Post\", \"titre\": \"US Senate passes Chinese car ban until at least 2042\", \"resume\": \"Hours after Chinese President Xi Jinping left the United States and a long dinner with President Donald Trump, the ⁠US Senate on Wednesday delivered a preview of tougher times ahead when it unanimously passed legislation banning Chinese cars in the US until at least 2042, seen as the ⁠most significant auto legislation in ‌decades. The bill was passed after revisions in the language altered ‌the threshold under which minority ⁠ownership by ⁠Chinese investors would ‌trigger implementation of the...\"}, {\"id\": \"a85\", \"source\": \"Politico Europe\", \"titre\": \"EU’s summit-lite leaves all the tough stuff for next year\", \"resume\": \"Funding for Ukraine and getting a deal on the EU's seven-year budget have been booted to 2027. But Kyiv got a positive signal on membership talks.\"}, {\"id\": \"a114\", \"source\": \"Al Jazeera\", \"titre\": \"Outrage after Israeli strike on UN facility in Syria kills four\", \"resume\": \"An Israeli artillery strike on a UN facility in southern Syria has killed four Nepalese peacekeepers.\"}, {\"id\": \"a84\", \"source\": \"Politico Europe\", \"titre\": \"Poland’s veto war: Tusk makes high-risk gambit to bypass president\", \"resume\": \"Blocked by nationalist President Karol Nawrocki, the pro-EU prime minister is betting on a disputed court to deliver reforms before next year’s election.\"}, {\"id\": \"a180\", \"source\": \"Manatt, Phelps & Phillips, LLP\", \"titre\": \"BIS Remote Access Rule Changes AI Chip Export Compliance\", \"resume\": \"BIS Remote Access Rule Changes AI Chip Export Compliance Manatt, Phelps & Phillips, LLP\"}, {\"id\": \"a195\", \"source\": \"Sciences et Avenir\", \"titre\": \"Le Népal confirme 4627 morts ou disparus dans la catastrophe d'août\", \"resume\": \"Quatre mois après la gigantesque crue provoquée par l'effondrement d'un glacier dans l'Himalaya, le Népal annonce un bilan de 4627 morts et disparus. Les analyses ADN se poursuivent pour identifier les victimes de l'une des pires catastrophes naturelles de l'histoire du pays.\"}]",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "breves": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string"
+      },
+      "titre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "id",
+      "titre",
+      "texte"
+     ]
+    }
+   }
+  },
+  "required": [
+   "breves"
+  ]
+ }
+}

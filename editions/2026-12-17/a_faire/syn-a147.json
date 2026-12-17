@@ -1,0 +1,64 @@
+{
+ "id": "syn-a147",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a147.json",
+ "limite_caracteres": 3184,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 3184 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : EDPB\nRubrique : RGPD\nDate du flux : 16/12/2026\nTitre d'origine : EDPB adopts opinion on processing of personal data about criminal offences and approves French DPA “GDPR processor” certification criteria as European data protection seal\n\nARTICLE :\nEDPB adopts opinion on processing of personal data about criminal offences and approves French DPA “GDPR processor” certification criteria as European data protection seal\nBrussels, 16 December – During its latest plenary, the EDPB has adopted an Opinion on Art.10 GDPR following an Art. 64(2) GDPR request to the Board by the Swedish Data Protection Authority (DPA). Art. 64(2) GDPR provides that any DPA can ask the Board to issue an opinion on matters of general application or producing effects in more than one Member State.\nThe Opinion addresses scenarios in which data controllers or processors handle personal data related to behaviours that could constitute a criminal offence, but which have not yet been the subject of any criminal proceedings. Reporting a potential crime to the competent authorities may be one of the main objectives of the processing of personal data in such situations, or processing may occur incidentally during the controller’s or processor’s ordinary activities. The Swedish DPA raised the question of whether, and under what conditions, the enhanced protection provided by Art. 10 GDPR applies to the processing of such data.\nArt.64 Opinions are fundamental to our mission of ensuring consistent GDPR application across Europe. Some DPAs underlined the fact that the current lack of consistency originates from national or case law. They informed the EDPB that they would engage with their governments to suggest legislative changes in line with the Opinion and where applicable, with stakeholders having already been subject to national decisions. This shows EDPB members’ commitment to providing consistency with the aim of enhancing legal certainty for organisations.\nEDPB Chair, Anu Talus\nFollowing a thorough analysis of Art. 10 GDPR, its legislative background, the objectives of the GDPR, and the broader context of this provision, the Board has concluded that Art. 10 GDPR only applies to the processing of personal data about criminal legal proceedings. This includes, for example, information that is being or has been used in the context of those proceedings (such as evidence provided to or gathered by competent authorities in the course of criminal legal proceedings) or that otherwise originates from those proceedings (such as a judgment). Moreover, the competence to determine whether specific behaviour may actually be criminal in nature is vested in the competent authorities, not in controllers or processors. Extending the scope of Art. 10 GDPR to situations where criminal proceedings have not (yet) been initiated would lead to legal uncertainty contrary to the GDPR’s harmonisation objective, and might affect, in certain cases, the willingness to report relevant information to the competent authorities.\nFinally, the Board emphasises that information involving allegations or suspicions of potential criminal conduct may still pose high risks to individuals, even when such data are not about criminal legal proceedings. Consequently, these data must be handled with particular care, and compliance with the GDPR requires proving that all other GDPR requirements are met.\n“GDPR Processor” certification criteria as European Data Protection Seal\nThe EDPB approved the “GDPR Processor” certification criteria elaborated by the French DPA as European Data Protection Seal* pursuant to Art. 42(5) GDPR. This certification helps organisations acting as processors across Europe demonstrate that personal data is handled responsibly, securely and in line with GDPR requirements.\nYou can find more information about certification here.\nNote to editors:\n*GDPR certification is a key voluntary compliance tool.\nThe European Data Protection Seal is a GDPR-certification mechanism recognised all over Europe. The Seal must satisfy specific criteria approved by the EDPB and must be granted by a certification body accredited under Art. 43 GDPR (or by the competent supervisory authority) to prove compliance with GDPR standards.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}
