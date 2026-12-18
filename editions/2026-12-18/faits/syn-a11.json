@@ -1,0 +1,25 @@
+{
+ "titre": "GPT-6.3 Astra aide un chercheur à bâtir une attaque théorique contre l'ECC",
+ "chapo": "Un mathématicien de Tsinghua affirme avoir conçu, avec GPT-6.3 Astra, une attaque théorique contre la cryptographie à courbes elliptiques, sans danger immédiat.",
+ "sections": [
+  {
+   "intertitre": "Ce qui est annoncé",
+   "texte": "Le mathématicien Kaiyi Zhang, de l'université Tsinghua, dit avoir utilisé GPT-6.3 Astra, le nouveau modèle d'OpenAI, dans Codex pour construire un algorithme classique de résolution du problème du logarithme discret sur courbes elliptiques. Il décrit l'approche dans un preprint, présenté comme une attaque purement théorique. Le travail repose donc sur un modèle d'IA utilisé comme outil de recherche mathématique, ce qui est au cœur de l'attention qu'il suscite. La cryptographie à courbes elliptiques protège notamment Bitcoin, le trafic web et certaines messageries ; selon Crypto Briefing, elle sous-tend aussi les signatures ECDSA de Bitcoin."
+  },
+  {
+   "intertitre": "Les limites",
+   "texte": "Selon The Decoder, Zhang précise que sa méthode reste trop lente pour des attaques réelles et ne fait pas mieux que les méthodes existantes sur les courbes de 256 bits. Il écrit aussi que l'IA a généré l'essentiel des preprints et que personne n'a à la fois vérifié et compris la moindre partie de ces textes. Crypto Briefing souligne de son côté que cette attaque théorique n'indique pas que la cryptographie de Bitcoin ait été brisée."
+  },
+  {
+   "intertitre": "Les réactions",
+   "texte": "Chris Peikert, de l'université du Michigan, a déclaré au Financial Times que le résultat était très fort sur le plan théorique (« very strong in theory »), tout en avertissant que l'IA pourrait aider à optimiser l'approche en vue d'attaques pratiques. OpenAI et Anthropic avaient déjà mis en avant les capacités mathématiques de leurs modèles, ce qui avait suscité une mise en garde de la National Security Agency américaine. OpenAI estime que le passage à la cryptographie post-quantique devient de plus en plus urgent, et Zhang recommande lui aussi d'opérer ce changement rapidement."
+  },
+  {
+   "intertitre": "L'effet sur les marchés",
+   "texte": "Crypto Briefing indique que l'affaire a influencé la perception de la sécurité cryptographique de Bitcoin et alimenté les appels à migrer vers des algorithmes résistants au quantique. Sur le marché de prédiction qui porte sur une rupture de la cryptographie de Bitcoin avant le 30 juin 2027, la cote du « oui » est de 8,5 %. Le média précise que ce marché reflète le risque perçu d'une percée, alors que l'attaque reste théorique à ce stade. Il invite à suivre les avancées de la recherche, les réactions des développeurs de Bitcoin Core, des entreprises d'informatique quantique et les progrès d'une éventuelle mise à niveau résistante au quantique."
+  }
+ ],
+ "synthese": "L'attaque décrite reste théorique, trop lente et sans avantage sur les courbes de 256 bits, mais elle illustre ce que l'IA peut apporter à la recherche en cryptographie. Les sources s'accordent sur un point : la migration vers la cryptographie post-quantique gagne en urgence, d'autant que les modèles d'IA progressent en mathématiques et que les inquiétudes liées à l'informatique quantique persistent.",
+ "republication": "",
+ "sources_ecartees": []
+}
