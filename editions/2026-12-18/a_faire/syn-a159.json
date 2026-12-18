@@ -1,0 +1,64 @@
+{
+ "id": "syn-a159",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a159.json",
+ "limite_caracteres": 3384,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 3384 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : Council, European Union\nRubrique : Sanctions et export\nDate du flux : 17/12/2026\nTitre d'origine : 22nd package of sanctions: EU extends sanctions for three more years and cuts off Russia’s financial networks, revenue streams, and access to the EU\n\nARTICLE :\nSOURCE 1 (Council, European Union) :\n22nd package of sanctions: EU extends sanctions for three more years and cuts off Russia’s financial networks, revenue streams, and access to the EU Council, European Union\n\nSOURCE 2 (Hromadske) :\nEU adopts 22nd Russia sanctions package, extends economic restrictions through 2029\nThe European Union adopted its 22nd package of sanctions against Russia on December 17, extending economic restrictions until the end of 2029 and targeting Moscow's financial networks, energy revenues, military industry, and access to the EU.\nThe package adds 163 individuals and entities to the sanctions lists and introduces new measures to prevent sanctions evasion, the Council of the EU announced.\n\"Putin should be under no illusion. Europe's economic pressure will continue as long as needed. Our message to Moscow is simple: stop the killing and start negotiating seriously,\" EU foreign policy chief Kaja Kallas said.\nFinancial networks and cryptocurrency\nThe EU is freezing the assets of six additional Russian banks and imposing transaction bans on another 63 financial institutions in Russia and third countries, including Kyrgyzstan, Serbia, and Vietnam.\nThe package also targets cryptocurrency operators, platforms, and wallets primarily linked to Russia's already sanctioned A7 payment network, which Moscow uses to reduce its reliance on traditional banking channels.\nFor the first time, the EU is activating its cryptocurrency anti-circumvention mechanism against Kyrgyzstan, citing reports that the country has become an international hub for evading sanctions through crypto assets.\nEnergy and the shadow fleet\nThe EU is adding 74 vessels to its shadow fleet sanctions list while removing 11 that have taken steps to stop circumventing restrictions. The total number of listed vessels now stands at 735.\nThe package also targets shipping companies, captains, and insurers facilitating shadow fleet operations and prohibits the provision of services to oil and liquefied natural gas tankers insured in Russia.\nTwo Russian ports used to circumvent the oil price cap and two Russian refineries face new restrictions. The EU is also expanding restrictions on services and equipment used to maintain and upgrade Russia's energy infrastructure.\nMilitary industry and technology\nThe EU is sanctioning 115 individuals and entities involved in the Russian and Belarusian military-industrial sectors, including the developer of Rassvet, Russia's planned alternative to the Starlink satellite communications system.\nAccording to the Council, the system is intended to facilitate future Russian attacks against Ukraine.\nAnother 19 entities in Russia, Türkiye, Thailand, the United Arab Emirates, India, and Serbia face tighter export restrictions on dual-use goods and advanced technologies.\nThe EU is also expanding restrictions on exports of drone components, aerospace materials, and other goods used by Russia's military industry.\nVisa restrictions, sports, and culture\nStarting December 17, EU member states will refuse short-stay visas to current and former members of Russian armed forces and associated paramilitary groups who have directly participated in combat operations against Ukraine.\nThe EU is also restricting athletes and teams from representing Russia at sporting events in the bloc, although individual Russian athletes will still be allowed to compete under neutral status.\nOfficial Russian symbols and the presence of Russian officials at sporting events will be prohibited. Russian financing of EU-based sporting and cultural associations will also be banned.\nAccountability and other measures\nThe package targets two entities involved in the theft of Ukrainian grain and nine individuals or entities involved in the forced transfer, abduction, assimilation, or indoctrination of Ukrainian children.\nAdditional measures target Russian commercial aviation, restrict EU nationals from serving on the governing bodies of Russian corporations, and strengthen protections for European businesses against Russian court rulings.\nThe EU is also bringing sanctions against Belarus further into line with those imposed on Russia, particularly in the energy, sports, and defense sectors.\n- Share:",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

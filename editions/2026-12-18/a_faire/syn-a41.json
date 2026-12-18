@@ -1,0 +1,64 @@
+{
+ "id": "syn-a41",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a41.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : Le Monde\nRubrique : France\nDate du flux : 17/12/2026\nAuteur : Le Monde avec AFP\nTitre d'origine : Le Parlement met fin au « devoir conjugal » et inscrit dans le code civil que le mariage n’implique aucune obligation d’avoir des relations sexuelles\n\nARTICLE :\nSOURCE 1 (Le Monde) :\nPrès de deux ans après une condamnation de la France par la Cour européenne des droits de l’homme (CEDH), le Parlement a définitivement adopté, jeudi 17 décembre, un texte visant à mettre fin au « devoir conjugal », en inscrivant dans le code civil que le mariage n’implique aucune obligation d’avoir des relations sexuelles.\nLe Sénat a approuvé cette proposition de loi transpartisane, portée par la députée (Les Ecologistes) Marie-Charlotte Garin et l’ancien député (Horizons) Paul Christophe, adoptée la semaine dernière à l’unanimité à l’Assemblée nationale.\nL’initiative entend mettre fin à une interprétation ancienne du code civil qui a conduit la jurisprudence à considérer la « communauté de vie » à laquelle s’engagent les époux comme impliquant une obligation d’entretenir des relations sexuelles. Des divorces pour faute ont ainsi pu être prononcés au motif du refus de relations sexuelles par l’un des époux.\nSaisie par une Française dont le divorce avait été prononcé à ses torts exclusifs pour ce motif, la CEDH avait condamné la France en janvier 2025, estimant que cette conception du mariage contrevenait à la liberté sexuelle et au droit de disposer de son corps.\nLa réforme prévoit de compléter l’article 215 du code civil, dont il est donné lecture lors des mariages civils, pour y inscrire explicitement l’absence d’obligation d’avoir des relations sexuelles. « Le devoir conjugal sort aujourd’hui du droit, il reste encore à le sortir des têtes et des lits », avait lancé Marie-Charlotte Garin la semaine dernière à l’Assemblée.\nUn débat sur la formulation du texte\nLa droite sénatoriale, qui s’était très largement abstenue en première lecture en avril, s’est cette fois ralliée au texte, dont la rédaction avait suscité de vifs débats. La commission des lois avait notamment tenté de substituer l’expression « relations intimes » à celle de « relations sexuelles », tandis que sa présidente LR, Muriel Jourda, contestait la nécessité de modifier le code civil après l’arrêt de la CEDH.\n« Le code civil n’est pas un tract du Planning familial. Nous ne travaillons pas pour une campagne de communication », avait-elle lancé en commission le 1er avril. « Parler de relations sexuelles dans un texte juridique, aussi vénérable que soit notre code civil, ce n’est pas y introduire des termes militants », a répondu jeudi la sénatrice (Parti socialiste) Corinne Narassiguin. « Appelons un chat un chat », a renchéri la sénatrice (Union des démocrates et indépendants) Dominique Vérien, soulignant la « vertu pédagogique » de la formulation retenue.\nAu-delà de ses implications en matière de divorce, la réforme se veut un outil de lutte contre les violences sexuelles au sein du couple, en réaffirmant que le mariage ne vaut pas consentement aux relations sexuelles.\nDéjà reconnu par le droit pénal français, le viol conjugal reste une réalité contre laquelle plusieurs parlementaires ont appelé, jeudi, à renforcer la lutte. Le Sénat doit examiner en janvier une proposition de loi plus vaste visant à apporter une réponse « intégrale » aux violences sexistes et sexuelles, adoptée à l’unanimité en octobre par les députés.\n\nSOURCE 2 (Sud Ouest) :\nLe Parlement finalise ce jeudi l’adoption de la proposition de loi visant à mettre fin au « devoir conjugal », avec un vote ultime du Sénat. Le texte précise explicitement que la « communauté de vie » entre époux « ne crée aucune obligation d’avoir des relations sexuelles »\nLe Parlement s’apprête jeudi à mettre fin au « devoir conjugal », en inscrivant dans le Code civil que le mariage n’implique aucune obligation d’avoir des relations sexuelles, près de deux ans après une condamnation de la France par la Cour européenne des droits de l’homme (CEDH).\nUn ultime vote au Sénat doit permettre l’adoption définitive de cette proposition de loi transpartisane, portée par la députée écologiste Marie-Charlotte Garin et l’ancien député Horizons Paul Christophe, approuvée la semaine dernière à l’unanimité à l’Assemblée nationale.\nL’initiative entend mettre fin à une interprétation ancienne du Code civil, qui a conduit la jurisprudence à considérer la « communauté de vie » à laquelle s’engagent les époux comme impliquant une obligation d’entretenir des relations sexuelles. Des divorces pour faute ont ainsi pu être prononcés au motif du refus de relations sexuelles par l’un des époux.\n« Le sortir des têtes et des lits »\nSaisie par une Française dont le divorce avait été prononcé à ses torts exclusifs pour ce motif, la CEDH avait condamné la France en janvier 2025, estimant que cette conception du mariage contrevenait à la liberté sexuelle et au droit de disposer de son corps.\nLa réforme prévoit de compléter l’article 215 du Code civil, dont il est donné lecture lors des mariages civils, pour y inscrire explicitement l’absence d’obligation d’avoir des relations sexuelles.\n« Le devoir conjugal sort aujourd’hui du droit, il reste encore à le sortir des têtes et des lits », avait lancé Marie-Charlotte Garin la semaine dernière à l’Assemblée.\nLe texte avait suscité des réticences au Sénat, où la quasi-totalité du groupe Les Républicains s’était abstenue en première lecture en avril, après une bataille sur sa rédaction.\nLa présidente LR de la commission des lois, Muriel Jourda, avait notamment jugé la réforme juridiquement inutile au regard de l’arrêt de la CEDH, contestant aussi sa visée pédagogique. « Le Code civil n’est pas un tract du Planning familial, nous ne travaillons pas pour une campagne de communication », avait-elle lancé en commission le 1er avril.\nDéputés et sénateurs se sont accordés fin novembre pour supprimer une disposition du texte initial, jugée redondante par le Sénat, qui excluait explicitement le refus de relations sexuelles des motifs de divorce pour faute.\nAu-delà de ses implications en matière de divorce, la réforme se veut un outil de lutte contre les violences sexuelles au sein du couple, en réaffirmant que le mariage ne vaut pas consentement aux relations sexuelles. Le viol conjugal est déjà puni par le droit pénal français.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

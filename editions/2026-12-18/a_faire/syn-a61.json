@@ -1,0 +1,64 @@
+{
+ "id": "syn-a61",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a61.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : Public Sénat\nRubrique : France\nDate du flux : 17/12/2026\nAuteur : Guillaume Jacquot\nTitre d'origine : Budget 2027 : les mesures que les sénateurs s’apprêtent à contester devant le Conseil constitutionnel\n\nARTICLE :\nEmmanuel Macron présidait, ce jeudi, la cérémonie nationale d'hommage à Ginette Kolinka, l'une des dernières rescapées des camps de la mort nazis décédée la semaine dernière, à laquelle participent des représentants du Rassemblement national en dépit de la volonté de la famille. Lors de son discours, le chef de l'État a dénoncé ceux qui ont voulu « réduire les chambres à gaz » à « un point de détail de l'histoire », comme l'affirmait Jean-Marie Le Pen, fondateur du Front national.\nBudget 2027 : les mesures que les sénateurs s’apprêtent à contester devant le Conseil constitutionnel\nLes parlementaires préparent le coup d’après. Particulièrement mécontente du contenu du budget, remanié par le gouvernement à l’Assemblée nationale au moyen du 49.3, la majorité sénatoriale entend contester devant le Conseil constitutionnel plusieurs dispositions du projet de loi de finances (PLF) qu’elle juge problématiques. Ce serait la première fois depuis décembre 2023 que la droite sénatoriale, avec l’appui de membres de l’Union centriste, saisirait les juges constitutionnels sur une loi de finances. Toujours selon nos informations, les sénateurs socialistes – en lien avec leurs homologues députés – songent également à faire de même.\nLe périmètre des recours ainsi que les argumentaires étaient toujours cet après-midi en cours d’élaboration. Les sénateurs sont toujours en train de passer à la loupe les plus de 200 modifications opérées par le gouvernement en nouvelle lecture cette semaine. Sachant que le sort définitif du projet de loi de finances devrait être scellé ce vendredi, avec l’examen des dernières motions de censures, déposées après l’engagement de la responsabilité du gouvernement en dernière lecture, le délai limite des saisines auprès du Conseil constitutionnel expirerait lundi.\nDroite et centre ciblent « tout ce qui est remis en cause de la parole de l’État »\nLa principale stratégie de la majorité sénatoriale se concentrera sur plusieurs réformes fiscales changeant brutalement les règles pour une série d’acteurs. « Tout ce qui est remise en cause de la parole de l’État et notamment remis en cause des droits acquis, on va attaquer là-dessus. Il y a quand même une jurisprudence du Conseil constitutionnel sur ces sujets-là », dévoile la rapporteure générale de la commission des finances, Christine Lavarde (LR).\nPlusieurs articles ayant fait du bruit ces derniers jours devraient être déférés au Conseil constitutionnel. Selon plusieurs sources au sein de la majorité sénatoriale, seraient concernés le plafonnement de l’exonération des indemnités pour rupture d’un contrat de travail, la réforme des locations meublées, ou encore la résiliation anticipée de certains contrats de soutien à la production d’électricité issue de panneaux photovoltaïques.\n« Le gouvernement décide de changer les règles après coup ! »\nHier, lors de la nouvelle lecture sur le PLF, la rapporteure générale avait ciblé plusieurs choix du gouvernements s’appliquant de façon rétroactive. « Imaginez la réaction des joueurs si l’arbitre change les règles alors que le match a commencé. Les joueurs aujourd’hui, ce sont les ménages, les entreprises, les agriculteurs, les investisseurs, qui s’engagent sur plusieurs années sur la foi de règles déjà en vigueur. Et à la hâte, sans concertation, l’arbitre, c’est-à-dire le gouvernement, décide de changer les règles après coup ! »\nConcernant l’imposition des indemnités de rupture de contrat (à partir de 48 060 euros), le Sénat s’était opposé en séance à ce que le nouveau régime ne s’applique aux sommes versées dès 2026. Pour les loueurs de meublé non professionnel (LMNP), le budget prévoit de réduire l’avantage fiscal du meublé pour encourager les propriétaires à revenir vers la location vide classique. Les sénateurs souhaitaient maintenir les anciennes règles pour les locations ayant débuté au plus tard le 1er octobre 2026. Cette clause du grand-père n’a pas été retenu par le gouvernement.\n« Une économie que le juge annule n’est pas une économie »\nIdem sur le front des contrats de soutien au photovoltaïque conclus entre 2006 et 2010, qui n’avaient jamais été jamais été notifiés à la Commission européenne. Les sénateurs se sont opposés à la résiliation proposée par le gouvernement, estimant essentiel de « préserver les conditions de financement des installations concernées ». De nombreux agriculteurs pourraient être affectés. Ce jeudi, Sébastien Lecornu a justifié l’écriture du gouvernement par un avis du Conseil d’État. La plus haute juridiction administrative estime que « dans la mesure où ils prévoient le versement d’une aide illégale, les contrats d’obligation d’achat en cause ne sauraient être regardés comme légalement conclus ». « Dès lors, les dispositions du projet d’amendement ne portent pas atteinte à des situations légalement acquises. » Rappelons toutefois que le Conseil constitutionnel en 2020 avait reconnu que les mêmes contrats en question étaient « légalement conclus ». Une brèche dans laquelle les parlementaires pourraient s’engouffrer.\nLa bataille n’est pas seulement juridique pour Christine Lavarde et ses collègues, elle est aussi budgétaire, comme le rappelait-elle hier en séance. « Le Conseil constitutionnel protège les situations légalement acquises sur le fondement de l’article 16 de la déclaration de 1789. Toutes ces mesures exposent l’État à des années de contentieux. Or, une économie que le juge annule n’est pas une économie. C’est une dette de plus quand on a un budget en déficit. »\nDes amendements qui contreviennent à la règle de l’entonnoir\nLes sénateurs LR et centristes veulent aussi attaquer un certain nombre d’articles qualifiés de « cavaliers », donc ne pouvant figurer dans le texte. Ce sont notamment des amendements qui n’ont « pas respecté la règle de l’entonnoir ». Comprendre : des amendements intégrés au projet de loi trop tardivement dans la procédure parlementaire. La règle étant que le champ de la discussion se réduit au fur et à mesure de la navette parlementaire. Certains amendements du gouvernement pourraient être mis à l’index de cette façon.\nÀ l’heure où nous écrivons ces lignes, les angles d’attaque de la gauche au Conseil constitutionnel ne sont pas connus. Une disposition figurant dans le budget de la Sécurité sociale a de bonnes chances d’être soulevée dans la saisine. Il s’agit de l’instauration du délai de carence d’un an pour l’accès aux prestations familiales des étrangers. « Un tel dispositif aurait des conséquences dramatiques sur le niveau de vie des personnes de nationalité étrangère et semble bafouer plusieurs droits constitutionnellement garantis par les alinéas 10 et 11 du préambule de 1946. Nous espérons sa prochaine censure par le Conseil constitutionnel », plaidait hier la sénatrice écologiste Ghislaine Senée.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

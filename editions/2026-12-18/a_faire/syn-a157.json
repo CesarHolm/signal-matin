@@ -1,0 +1,64 @@
+{
+ "id": "syn-a157",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a157.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : La patrie news\nRubrique : Anti-corruption\nDate du flux : 17/12/2026\nTitre d'origine : Affaire Vincent Bolloré : Le Parquet national financier réclame quatre ans de prison avec sursis et une interdiction de gérer\n\nARTICLE :\nSOURCE 1 (La patrie news) :\nAffaire Vincent Bolloré : Le Parquet national financier réclame quatre ans de prison avec sursis et une interdiction de gérer La patrie news\n\nSOURCE 2 (Stratégies) :\nÀ son procès pour corruption au Togo, le parquet national financier (PNF) a requis mercredi 16 décembre quatre ans de prison avec sursis contre Vincent Bolloré, ainsi que cinq ans d’interdiction de gérer, laissant planer la menace d’une éviction du milliardaire de la tête de son empire.\nS’il s’est présenté devant les juges comme « retiré », Vincent Bolloré est toujours PDG de la Compagnie de l’Odet, la holding familiale, structure cruciale dans le pilotage stratégique de l’empire Bolloré.\nPrononcée par le tribunal dans quelques mois, une telle mesure interdirait à l’homme d’affaires de 74 ans toute intervention dans son groupe, au risque de sanctions pénales. L’exécution provisoire réclamée rendrait cette mesure effective même en cas d’appel.\n« Les faits de corruption en cause sont exceptionnels en ce qu’ils concernent un très grand entrepreneur français, dont on peut attendre une certaine exemplarité, et un chef d’État en exercice », le Togolais Faure Gnassingbé, a déclaré la procureure de PNF Céline Guillet.\nPour le parquet, Vincent Bolloré, « le donneur d’ordres, le principal bénéficiaire économique », est coupable de corruption et de complicité d’abus de confiance, et il « a manqué à gérer dignement et honnêtement son groupe dans lequel il exerce toujours des mandats ». L’intéressé nie fermement les faits reprochés.\n« Salubrité sociale »\nLe PNF a requis contre le magnat conservateur l’amende maximale de 375 000 euros ainsi que la privation de ses droits civiques, dont le droit de vote, et de famille. Regrettant que l'« image » de la France se retrouve « ternie par (des) agissements indignes », l’accusation a présenté ces peines complémentaires comme des « mesures de salubrité sociale ».\nLa justice soupçonne Vincent Bolloré d’avoir obtenu, en 2009 et 2010, des concessions du port de Lomé en échange de la prise en charge, par sa filiale logistique, de 300 000 euros de prestations de communication politique fournies au président du Togo par une autre de ses sociétés. Lui est également reprochée l’embauche de complaisance d’un demi-frère du chef d’État africain.\n« Le groupe Bolloré, par des fausses factures, a financé des dépenses électorales du président Faure Gnassingbé et d’Alpha Condé, futur président de Guinée », même si les faits en Guinée sont prescrits, a lancé l’autre procureur du PNF, Jean-Christophe Michard.\nLa prise en charge des frais de communication lors de la campagne présidentielle de Faure Gnassingbé en 2010, a constitué pour l’accusation un « don personnel (…) dont le retour sur investissement » devait « être une décision favorable » sur des contrats portuaires.\nQuant au demi-frère de l’homme fort du Togo, recruté et conservé à la tête de Havas Media Togo avec un haut salaire malgré des résultats considérés comme faméliques par des cadres, il n’avait « aucune expérience dans la communication politique ou la publicité », relève M. Michard.\nLes parties civiles togolaises ont quant à elles dépeint un « pays éminemment corrompu » : « Faure Gnassingbé, il ne donne rien, il n’offre rien. C’est toujours en contrepartie de quelque chose », a estimé Me Alexis Ihou.\nDurant l’audience, Vincent Bolloré a nié toute « contrepartie » en échange de contrats portuaires et défendu la thèse d’une « concomitance » entre événements sans lien survenus au sein de son « conglomérat ».\n« Homme le plus puissant de France »\nLe milliardaire, aujourd’hui un personnage central du débat public en France en raison de l’influence des médias qu’il contrôle, a dit à plusieurs reprises se tenir « bien loin de la politique », suscitant les rires du public.\n« Vous jugez l’homme le plus puissant de France. Pas parce qu’il est le plus riche – il n’est que 15e – mais parce qu’il est celui qui détruit notre bien le plus précieux hérité des Lumières, l’État de droit, la République », a au contraire estimé devant le tribunal Me Jérôme Karsenti, avocat de partie civile. Pour le conseil de l’association AC !! Anti-corruption, l’empire médiatique actuel de Vincent Bolloré « n’a été possible que parce que cette corruption (en Afrique) a permis cela ».\nTrois ans de prison avec sursis ont été requis contre l’ex-directeur général du groupe, Gilles Alix, avec également cinq ans d’interdiction de gérer. Contre un cadre d’Euro RSCG, Jean-Philippe Dorent, le ministère public a demandé un an de prison avec sursis.\nMe Clémence Witt, avocate des associations anticorruption Sherpa et Anticor, a dénoncé à l’issue de l’audience le « côté hors-sol de ces trois prévenus qui ont à diverses reprises tenu un discours digne de la France post-coloniale, un discours faisant écho à la Françafrique ».\n\nSOURCE 3 (Le Monde.fr) :\nLa mâchoire serrée et le regard noir, Vincent Bolloré a encaissé, sans broncher, la charge du Parquet national financier (PNF). Au terme de son réquisitoire, ce dernier a réclamé, mercredi 16 décembre, quatre ans de prison avec sursis et 375 000 euros d’amende à l’encontre de l’homme d’affaires, jugé par la 32e chambre du tribunal correctionnel de Paris pour « corruption d’agent public étranger » et « complicité d’abus de confiance » au Togo et en Guinée, en contrepartie de concessions portuaires pour son groupe.\nLe ministère public a également requis contre le milliardaire, qui a transmis les rênes de son empire industriel et médiatique à ses enfants, mais est toujours le PDG de la holding familiale, une « confiscation de 470 000 euros » et « deux peines complémentaires assorties de l’exécution provisoire », effectives même en cas d’appel, dont une « interdiction de gérer et d’administrer [une entreprise] de cinq ans ». L’homme d’affaires pourrait donc perdre la direction de cette holding, la Compagnie de l’Odet. La représentante du PNF, Céline Guillet, a justifié « cette mesure de protection de l’ordre économique » à l’aune de la « gravité des faits » et des « agissements indignes » du magnat de 74 ans, « le donneur d’ordre » et « principal bénéficiaire » de ce dossier.\nIl vous reste 82.82% de cet article à lire. La suite est réservée aux abonnés.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

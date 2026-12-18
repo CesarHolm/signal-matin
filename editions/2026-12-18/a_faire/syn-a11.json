@@ -1,0 +1,64 @@
+{
+ "id": "syn-a11",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a11.json",
+ "limite_caracteres": 3220,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 3220 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : The Decoder\nRubrique : IA\nDate du flux : 17/12/2026\nAuteur : Maximilian Schreiner\nTitre d'origine : GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption\n\nARTICLE :\nSOURCE 1 (The Decoder) :\nGPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption\nMathematician Kaiyi Zhang says he used GPT-6.3 Astra to develop a theoretical attack on elliptic curve cryptography. The Tsinghua University researcher used OpenAI's new model in Codex to build a classical algorithm for solving the elliptic curve discrete logarithm problem.\nElliptic curve cryptography helps secure Bitcoin, web traffic, and some messaging apps, among other things. Zhang says the approach he describes in a preprint is still too slow for real-world attacks and doesn't outperform existing methods on 256-bit curves. He writes that AI generated most of the preprints and that no one has both checked and understood any part of them.\nChris Peikert of the University of Michigan told the Financial Times that the result was very strong in theory, but warned that AI could help optimize the approach for practical attacks. OpenAI and Anthropic had previously pointed to their models' mathematical abilities, prompting a warning from the US National Security Agency. OpenAI said the shift to post-quantum cryptography is becoming increasingly urgent. Zhang also recommends making the switch soon.\nTHE DECODER+\nAI News Without the Hype – Curated by Humans\n- Every Plus article and the full archive\n- No ad banners\n- Frontier Radar: 6 deep dives a year\nWhat is included\nAlready a subscriber? Sign in\n\nSOURCE 2 (Crypto Briefing) :\nA Tsinghua University researcher has reportedly used GPT-6.3 Astra to develop a theoretical attack on elliptic curve cryptography (ECC), which is integral to both web security and Bitcoin’s ECDSA signatures. The development has spurred calls to transition to post-quantum cryptography, reflecting ongoing concerns about the potential vulnerabilities of current cryptographic systems in the face of advancing AI and quantum computing capabilities. Although this theoretical attack does not indicate that Bitcoin’s cryptography has been breached, it underscores the growing pressure on digital infrastructure to prepare for future quantum threats.\nThe report has influenced market perceptions, particularly those concerning Bitcoin’s cryptographic security. The possibility of a quantum-driven compromise has contributed to speculation about the need for a timely upgrade to quantum-resistant cryptography. Market pricing suggests participants are increasingly attentive to developments in both cryptography research and advancements in AI and quantum computing, which could impact the security of digital assets like Bitcoin.\nThe market for Bitcoin’s cryptographic integrity, specifically the question of whether its cryptography will be broken by June 30, 2027, shows increased interest, with odds currently at 8.5% for a YES outcome. This appears consistent with the market’s perceived risk of a potential breakthrough in cryptographic attacks, although the attack remains theoretical at this stage.\nKey Takeaways\n- Market participants appear to be interpreting the theoretical attack development as consistent with increased speculation about Bitcoin’s cryptographic vulnerability.\n- The use of advanced AI tools in cryptography research suggests potential future risks, prompting calls for a transition to post-quantum cryptography.\n- Current market pricing implies a heightened awareness of the need for cryptographic migration to maintain the security of Bitcoin and other digital infrastructures.\nWhat to Watch\nObservers should monitor further developments in cryptography research and the responses from key actors in the crypto space, including Bitcoin Core developers and quantum-computing firms. Any concrete advances in quantum computing that demonstrate practical cryptographic threats could shift market expectations toward a YES outcome. Additionally, progress on Bitcoin’s quantum-resistant upgrade and the introduction of related proposals could influence market sentiment regarding the security of Bitcoin’s cryptographic framework.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

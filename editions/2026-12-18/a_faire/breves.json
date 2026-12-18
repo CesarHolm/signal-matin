@@ -1,0 +1,38 @@
+{
+ "id": "breves",
+ "modele": "haiku",
+ "sortie": "faits/breves.json",
+ "limite_caracteres": null,
+ "systeme": "Tu rédiges des brèves en français pour un journal personnel lu sur téléphone.\n\nPour chaque article fourni (identifiant, source, titre, résumé du flux, éventuellement en anglais) :\n- « titre » : en français, factuel, 90 caractères maximum ;\n- « texte » : 2 à 3 phrases en français, environ 400 caractères, UNIQUEMENT d'après le titre et le résumé fournis, sans aucune information extérieure ; plus court si le résumé est pauvre.\nIgnore un article dont le résumé est vide ou inexploitable.\n\nRéponds uniquement en JSON : {\"breves\": [{\"id\": \"a7\", \"titre\": \"…\", \"texte\": \"…\"}]}",
+ "contenu": "[{\"id\": \"a107\", \"source\": \"Al Jazeera\", \"titre\": \"Iran war live: Eight oil tankers hit in Hormuz in record single-day toll\", \"resume\": \"Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.\"}, {\"id\": \"a93\", \"source\": \"South China Morning Post\", \"titre\": \"US lawmakers vote to ban Chinese car imports, pending Trump’s signature\", \"resume\": \"The US House of Representatives on Thursday passed legislation to restrict Chinese-linked vehicles from the American market, completing congressional approval and leaving it to US President Donald Trump to decide whether to sign it into law. The House voted 405-7 to approve the bill, a day after the Senate passed it unanimously. The legislation, known as the Connected Vehicle Security Act of 2026, aims to block vehicles and connected technology linked to China and other US adversaries from...\"}, {\"id\": \"a122\", \"source\": \"NBER\", \"titre\": \"Rare Earth Supply Chains: Predatory Pricing for Strategic Dominance -- by Jaedo Choi, Nitya Pandalai-Nayar, Hiroshi Toma\", \"resume\": \"Rare earth elements are critical inputs for high-technology industries, yet their global supply chain, particularly in the refining stage, is dominated by China. We develop a quantitative multi-country general equilibrium model with three vertically linked sectors (mining, refining, and advanced manufacturing). In this model, an incumbent refining firm deters entry through strategic overproduction, which endogenously determines the market structure of the refining sector. Using confidential US microdata and an instrument based on China's 2011 export restriction, we estimate the demand elasticity of rare earths. Calibrating the model to match key moments in global rare earth trade and the estimated elasticity, we show that low input substitutability gives China strategic power. We use the m\"}, {\"id\": \"a119\", \"source\": \"NBER\", \"titre\": \"How Do Venture Capitalists Make Decisions? Ten Years Later -- by Paul Gompers, Will Gornall, Steven N. Kaplan, Ilya A. Strebulaev\", \"resume\": \"We survey 1,234 institutional venture capitalists (VCs) at 1,076 firms in 2026 and compare their answers to those of the 885 institutional VCs at 681 firms we surveyed in 2016. Using the framework in Kaplan and Strömberg (2001), we examine how VCs’ practices in pre-investment screening, structuring investments, and post-investment monitoring and advising have changed. Of the 61 comparable outcomes examined across the two surveys, 30 changed significantly, with some VC practices changing substantially since 2016. VCs close deals faster, perform less due diligence, target smaller ownership stakes, are more founder-friendly on control rights but less flexible on redemption rights, and engage less in post-investment value-add. Most of these changes also occur within the firms that answered bot\"}, {\"id\": \"a194\", \"source\": \"Sciences et Avenir\", \"titre\": \"Un nouvel épisode massif de blanchissement des coraux se profile, selon une étude\", \"resume\": \"Un nouvel épisode mondial de blanchissement massif des coraux pourrait se produire entre décembre 2026 et mai 2027, alertent des scientifiques. Selon leurs prévisions, près de 80 % des récifs seraient exposés à un blanchissement sévère.\"}, {\"id\": \"a192\", \"source\": \"Sciences et Avenir\", \"titre\": \"Tesla : son système de conduite assistée franchit une étape décisive en Europe\", \"resume\": \"Tesla franchit une nouvelle étape en Europe. Les 27 pays de l'Union européenne ont soutenu l'autorisation de son système de conduite assistée avancée, sous réserve de l'approbation finale de la Commission européenne. Mais le dispositif européen reste plus encadré que la version américaine.\"}]",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "breves": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string"
+      },
+      "titre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "id",
+      "titre",
+      "texte"
+     ]
+    }
+   }
+  },
+  "required": [
+   "breves"
+  ]
+ }
+}

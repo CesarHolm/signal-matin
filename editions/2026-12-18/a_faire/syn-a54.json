@@ -1,0 +1,64 @@
+{
+ "id": "syn-a54",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a54.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : franceinfo\nRubrique : France\nDate du flux : 17/12/2026\nAuteur : Clément Parrot\nTitre d'origine : A quoi faut-il s'attendre pour la journée de mobilisation du 19 décembre, jugée à \"haut risque\" par Laurent Nuñez ?\n\nARTICLE :\nA quoi faut-il s'attendre pour la journée de mobilisation du 19 décembre, jugée à \"haut risque\" par Laurent Nuñez ?\nLes autorités redoutent des pillages et des dégradations pour cette nouvelle journée de manifestations contre la vie chère. Les appels à se mobiliser sur les réseaux sociaux se sont multipliés et les gilets jaunes ainsi que certains syndicats appellent à se joindre aux différentes actions sur le territoire.\nLes autorités craignent une mobilisation massive et de possibles débordements. Samedi 19 décembre, au premier jour des vacances de Noël, une nouvelle journée de mobilisation est prévue dans de nombreuses villes françaises. Le mouvement des gilets jaunes, une partie des lycéens et des étudiants ainsi que certains syndicats appellent à la mobilisation. En face, 70 000 policiers et gendarmes seront déployés par le ministère de l'Intérieur. Voici à quoi il faut s'attendre.\nLes autorités redoutent des \"pillages\" et des \"dégradations\"\nLe gouvernement ne masque pas ses craintes. Dans un télégramme envoyé aux préfets mardi, et consulté par franceinfo, le ministre de l'Intérieur, Laurent Nuñez, a évoqué une journée \"à haut risque\". Il insiste notamment sur la \"volonté des groupes à risque d'agir de manière dispersée pour désorganiser les dispositifs des forces de l'ordre\".\n\"Je vous demande (...) d'être très réactifs.\"\nLaurent Nuñez, ministre de l'Intérieur\ndans un télégramme envoyée aux préfets\nLe ministre peut s'appuyer sur les services de renseignement, qui tablent sur une \"forte mobilisation des mouvements radicaux d’extrême gauche\" et un risque de trouble avec de possibles pillages et des actions violentes.\nEn conférence de presse jeudi, Laurent Nuñez a évoqué des appels sur les réseaux sociaux \"qui sont assez inquiétants\", avec des \"appels à l'insurrection, à la violence\", \"à s'en prendre aux forces de l'ordre et à effectuer des pillages\". \"Tout ça est pris très au sérieux\", ajoute-t-il. Dans son courrier aux préfets, il anticipe aussi un \"risque de blocages d'axes ferroviaires ou routiers\". Pour faire face, a annoncé un dispositif extrêmement conséquent, avec 70 000 policiers et gendarmes mobilisés.\nDes appels ont été lancés sur les réseaux sociaux\nLes messages publiés font appel à un \"nouveau 17 octobre\". Et comme cette précédente mobilisation, samedi marque le début des vacances scolaires et les appels à manifester sont partis des réseaux sociaux, où des vidéos sur ce thème cumulent des millions de vues, notamment sur TikTok. \"Peut-être que le 19 rentrera dans l'Histoire autant que la prise de la Bastille\", lance dans une vidéo relayée sur X le jeune créateur de contenus \"V2\", qui avait participé à l'émergence du 17 octobre.\nPour le moment, il n'est pas certain que cet engouement trouve un relais dans la rue, un jour de départ en vacances pour certaines familles. D'autant que les mobilisations sociales des dernières semaines \"ont connu un essoufflement en intensité comme en nombre de participants\", rappelle le télégramme du ministère de l'Intérieur. Mais les protestataires misent désormais sur cette nouvelle date pour redonner du souffle à la colère. \"Les manifestants, vous jouez à quoi ? Vous êtes de moins en moins motivés\", interpelle ainsi un certain @AlexJD95 fin novembre sur TikTok. \"Vous aimez bien Noël, vous aimez bien Paris, donc on va tous aller fêter Noël à Paris le 19\", se remotive le jeune homme.\nLes gilets jaunes s'organisent\n\"Le 17 [octobre], c’était l'échauffement, le 19 [décembre], le vrai match.\" Le message a été publié le 1er décembre dans une boucle Telegram associée aux gilets jaunes, rapporte Le Monde. Depuis, les différentes cartes participatives du mouvement prévoient plus de 1 500 actions pour samedi dans de nombreuses villes de France.\nLa coordination nationale des gilets jaunes, l'Interfac et des organisations lycéennes et étudiantes ont par ailleurs annoncé avoir déposé une déclaration de manifestation à la préfecture de police de Paris pour samedi, avec un parcours allant de la place de la République à la place de la Nation. Mais la préfecture de police a interdit ce parcours par crainte des dégradations, proposant à la place un rassemblement statique cours de Vincennes, dans le 12e arrondissement. Laurent Nuñez a d'ailleurs appelé à des mesures d'interdiction pour toutes les manifestations à proximité des centres-villes.\nLes syndicats se divisent\nDu côté des organisations de salariés, FO et CFDT ont déjà fait savoir qu'elles ne participeraient pas au mouvement. La principale organisation étudiante, la Fage, a de son côté appelé à l'arrêt de la mobilisation après l'annonce par Sébastien Lecornu de la création de 60 000 places dans l'enseignement supérieur.\nMais certains syndicats, comme Solidaires ou la CGT des agents de la fonction publique de l'Etat ont appelé à la mobilisation. \"Nous refusons que les personnels et les usager·es des services publics paient la facture des choix budgétaires du gouvernement\", explique la CGT, qui garde un œil sur les débats budgétaires au Parlement. \"A coups de 49.3, le gouvernement impose un budget 2027 qui pèse sur les plus modestes et favorise toujours les plus riches\", ajoute l'organisation Solidaires.\nLes commerçants se barricadent\nDeux mois après le 17 octobre et les dégradations de boutiques en marge des cortèges, les commerçants craignent un nouveau samedi noir à quelques jours des fêtes de fin d'année. Les boutiques situées en centre-ville sont particulièrement fébriles à l'approche de cette nouvelle mobilisation, qui tombe lors d'un pic de consommation habituel avec le dernier week-end avant Noël. \"Dès qu'il y a une manif, tout est bouclé, le quartier bouclé, le métro est fermé, les taxis ne peuvent pas venir, donc on ne bosse pas. Je ne sais pas si on peut continuer comme ça\", confie à franceinfo Léon, qui tient un magasin de vêtements vintage près de la place de la République, à Paris.\n\"On est inquiets évidemment, certains commerçants ont prévenu leur clientèle qu'ils seront fermés samedi après-midi\", témoigne Sandy Hébert, coprésidente de l'association Bordeaux Mon Commerce. Même son de cloche à Toulouse, où Sandrine Rossignol, directrice de la Fédération des commerçants et artisans de la ville, redoute le \"coup de grâce\". Pour le réseau des Chambres de commerce et d'industrie, qui souligne le chiffre des commerces dégradés (2 488 le 17 octobre), \"les samedis de décembre sont vitaux\". Cette période de l'année concentre les achats pour les fêtes, qu'ils soient alimentaires pour les repas ou non alimentaires pour les cadeaux. \"Novembre et décembre représentent jusqu'à 40% du chiffre d'affaires annuel des commerces de proximité, et les commerces de centre-ville (...) n'ont plus de marge\", insiste CCI France.\nMais certains commerçants estiment que les autorités ont tiré les leçons du 17 octobre concernant l'insuffisance des moyens déployés. \"On se sent en sécurité. On voit bien que les forces de l'ordre sont déployées. On n'a pas peur\", assure à France 3 Provence-Alpes-Côte d'Azur Marie-Pierre Cartier, présidente de l'association des commerces positifs, propriétaire d'un salon de coiffure dans le centre-ville de Marseille.\n- Les commerçants du 11e arrondissement de Paris confient leur \"soulagement\" après l'interdiction de la manifestation entre République et Nation\n- \n        \nvidéo \"Aucune manifestation en centre-ville ne sera tolérée\" samedi 19 décembre, 70 000 policiers et gendarmes mobilisés, annonce le ministre de l'Intérieur\n- \n        \nvidéo \"La police nous a prévenus que ça allait être (...) pire que le 17 octobre\" : à Marseille, les commerces se barricadent en attendant le 19 décembre\n- Mobilisation du 19 décembre : le parcours entre République et Nation interdit à Paris par la préfecture de police, un \"rassemblement statique\" proposé sur le cours de Vincennes\n- \n        \nvidéo Mobilisation du 19 décembre : les commerçants se préparent avant une journée à \"haut risque\", selon le ministère de l'Intérieur",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}
