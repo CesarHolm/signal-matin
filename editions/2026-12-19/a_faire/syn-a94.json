@@ -1,0 +1,64 @@
+{
+ "id": "syn-a94",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a94.json",
+ "limite_caracteres": 3236,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 3236 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : Le Grand Continent\nRubrique : Géopolitique\nDate du flux : 18/12/2026\nAuteur : Marin Saillofest\nTitre d'origine : Les sabotages d’infrastructures clefs se multiplient en Europe\n\nARTICLE :\nDu 12 au 18 décembre, l’Observatoire de la guerre politique en Europe a recensé 24 actions hostiles visant l’Europe. Dix sont attribuées à la Russie ou soupçonnées de l’être, et aucun auteur n’a encore été désigné pour les quatorze autres. On compte sept sabotages, dont deux cyberattaques, cinq incidents aériens, quatre affaires d’espionnage, trois opérations d’ingérence, un incendie criminel et quatre actions non classifiables, dont un brouillage GPS et une intrusion informatique.\n- La France est le pays qui a concentré le plus grand nombre d’actions et de potentielles opérations hostiles, 5 : une intrusion et une tentative d’intrusion sur des sites de fabricants de drones militaires, en Isère et près de Toulouse, des drones non identifiés au-dessus de la base navale de Toulon, la rumeur d’une symbolique satanique des vitraux de Notre-Dame, et une enquête du parquet de Paris contre l’ancienne directrice de RT France, Xenia Fedorova, pour une activité d’influence étrangère non déclarée.\n- La Finlande a également connu une hausse des incidents, avec 3 actions recensées : le service de renseignement finlandais a dénoncé des campagnes d’hameçonnage du renseignement russe visant des fonctionnaires et des dirigeants d’entreprises de défense, un vol transportant le ministre de l’Éducation a dû remettre les gaz après une perturbation GPS, et le capitaine russe d’un cargo a été condamné pour avoir endommagé deux câbles sous-marins reliant la Finlande à l’Estonie.\nLe continent a connu ou mis au jour une vague d’opérations de sabotage visant des infrastructures stratégiques, notamment dans le domaine de l’énergie.\n- Ainsi, les autorités roumaines ont déclaré jeudi 17 décembre avoir empêché ces derniers mois de « multiples tentatives de sabotage » contre des objectifs militaires, des infrastructures énergétiques et des entreprises civiles en Roumanie, et que ces « actions hostiles ont été coordonnées depuis la Fédération de Russie ».\n- Le même jour, le groupe pétrolier et énergétique polonais Orlen, dont l’État est le premier actionnaire, a été visé par une cyberattaque contre son infrastructure, qui a perturbé ses activités dans au moins trois pays : la Pologne, la Lituanie et la Tchéquie. Jeudi soir, le ministre polonais de l’Énergie, Miłosz Motyka, a indiqué qu’Orlen désignait « très probablement la Fédération de Russie » comme l’auteur de l’attaque 1.\n- Plus tôt dans la semaine, lundi 14, le gouvernement britannique a attribué au Centre 16 du FSB une cyberattaque menée en juin contre le secteur de l’énergie du Royaume-Uni, la première cyberattaque offensive connue de l’État russe contre le pays, selon Londres.\nDans son évaluation de fin d’année, publiée mercredi 16, le service de sécurité letton (SAB) estime que Moscou, faute d’atteindre ses objectifs, est prêt à des attaques encore plus agressives, susceptibles de causer des dégâts importants aux infrastructures, voire des victimes civiles.\n- Le SAB juge « presque certain » que le nombre et l’ampleur de ces attaques non conventionnelles continueront d’augmenter l’an prochain 2.\n- Selon lui, les services russes ont « différents plans de provocations en Europe », dont l’Ukraine serait aussi rendue responsable, pour semer la panique sur le continent.\n- Le service ajoute que les incidents cyber enregistrés en Lettonie ont été multipliés par six depuis 2022.\nLe 14 décembre, le chef d’état-major des armées britannique, Richard Knighton, a quant à lui déclaré que Vladimir Poutine allait « très probablement » accroître sa pression sur l’Ukraine en 2027 et « probablement mener une activité “sous le seuil” de plus en plus affirmée contre les États de l’OTAN », afin de « nous affaiblir et nous diviser » 3.\nSources\n- Czy Rosja stoi za atakiem na Orlen ? Minister energii reaguje », Onet Wiadomości, 17 décembre 2026.\n- Drošības situācijas vērtējums un prognozes. 2026. gada decembrī, Satversmes aizsardzības birojs (SAB), 16 décembre 2026.\n- CDS RUSI Lecture : Establishing reality and offering hope, Gouvernement britannique, 14 décembre 2026.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

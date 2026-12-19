@@ -1,0 +1,38 @@
+{
+ "id": "breves",
+ "modele": "haiku",
+ "sortie": "faits/breves.json",
+ "limite_caracteres": null,
+ "systeme": "Tu rédiges des brèves en français pour un journal personnel lu sur téléphone.\n\nPour chaque article fourni (identifiant, source, titre, résumé du flux, éventuellement en anglais) :\n- « titre » : en français, factuel, 90 caractères maximum ;\n- « texte » : 2 à 3 phrases en français, environ 400 caractères, UNIQUEMENT d'après le titre et le résumé fournis, sans aucune information extérieure ; plus court si le résumé est pauvre.\nIgnore un article dont le résumé est vide ou inexploitable.\n\nRéponds uniquement en JSON : {\"breves\": [{\"id\": \"a7\", \"titre\": \"…\", \"texte\": \"…\"}]}",
+ "contenu": "[{\"id\": \"a14\", \"source\": \"Le Monde\", \"titre\": \"Budget 2027 : le détail mesure par mesure des textes adoptés définitivement par le Parlement\", \"resume\": \"Abattement des retraités, arrêts de travail, donations, taxe lapins, prêt à taux zéro… Après l’adoption définitive du projet de loi de finances et du projet de loi de financement de la Sécurité sociale, Les Décodeurs vous résument les principaux changements qui interviendront en 2027.\"}, {\"id\": \"a45\", \"source\": \"Public Sénat\", \"titre\": \"La dette publique de la France explose à 119,6 % du PIB au troisième trimestre\", \"resume\": \"La dette publique française a atteint à 119,6 % du produit intérieur brut (PIB) à la fin du troisième trimestre, a annoncé l'Insee vendredi. La France est le troisième pays le plus endetté de l'UE en points de PIB, derrière la Grèce et l'Italie. Le gouvernement prévoit que la dette atteindra 121,7 % du PIB l'an prochain.\"}, {\"id\": \"a69\", \"source\": \"South China Morning Post\", \"titre\": \"From missile subs to Pacific defence: how Japan’s military overhaul could challenge China\", \"resume\": \"Japan has overhauled its security and defence strategies a year ahead of schedule in a shift set to further escalate tensions with China. The revision of the 2022 blueprint – not expected until the end of 2027 – pushes for more survivable strike capabilities, greater use of uncrewed systems and the ability to sustain a prolonged conflict. Approved by the cabinet on Friday, the National Security Strategy, National Defence Strategy and Defence Buildup Programme replace the versions adopted four...\"}, {\"id\": \"a72\", \"source\": \"South China Morning Post\", \"titre\": \"US defence bill stalls over Iran war, putting China chip curbs in jeopardy\", \"resume\": \"Washington’s 65-year streak that has seen bipartisan passage of the National Defense Authorization Act (NDAA) by year-end is on the brink of breaking amid heated opposition to funding the Iran war, raising concerns about chip export controls. On Wednesday, the Republican-controlled House voted 205-216 against the monstrous US$1.15 trillion bill, rejecting for the third time this month the 4,000-page NDAA legislation, following similar slapdowns on December 10 and 15. Only four Democrats voted...\"}, {\"id\": \"a65\", \"source\": \"Politico Europe\", \"titre\": \"German states approve step toward possible ban of far-right AfD\", \"resume\": \"The move has been hotly debated, and even some of the Alternative for Germany’s opponents fear efforts to ban the far-right party could backfire.\"}, {\"id\": \"a71\", \"source\": \"South China Morning Post\", \"titre\": \"US Congress passes bills to fast-track Taiwan arms sales, tighten Chinese land buys\", \"resume\": \"In the final days of its two-year tenure, the US Congress passed bipartisan legislation this week to speed up arms transfers to Taiwan and strengthen oversight of foreign purchases of American farmland, including by Chinese buyers, as part of a farm bill. The Providing Our Regional Companions Upgraded Protection in Nefarious Environments (PORCUPINE) Act, which streamlines arms transfers to Taiwan, was passed on Wednesday, and the five-year farm bill cleared the House and Senate on Friday. Both...\"}]",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "breves": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string"
+      },
+      "titre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "id",
+      "titre",
+      "texte"
+     ]
+    }
+   }
+  },
+  "required": [
+   "breves"
+  ]
+ }
+}

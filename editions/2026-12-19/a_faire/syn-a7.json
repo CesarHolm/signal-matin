@@ -1,0 +1,64 @@
+{
+ "id": "syn-a7",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a7.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : TechCrunch\nRubrique : IA\nDate du flux : 18/12/2026\nAuteur : Sarah Perez\nTitre d'origine : EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension\n\nARTICLE :\nSOURCE 1 (TechCrunch) :\nIn a $1 billion settlement with the U.S. Federal Trade Commission, Google this week said it will allow schools to disable AI features without losing their access to Google Search. Now, the Electronic Frontier Foundation (EFF), the digital rights nonprofit, is pushing the tech giant to let everyone else make that same decision for themselves. In the meantime, it’s offering a new extension that removes AI overviews from Search.\nOn Thursday, the EFF called Google’s push to integrate AI into Search an example of “self-preferencing from a monopolist,” meaning that it believes Google is leveraging its massive search engine to lock customers into its own ecosystem.\nWith AI, people can get answers directly from Google itself, without having to visit the websites its search engine links to, the EFF notes. (Google was doing this before AI, too, with Knowledge Panels that scraped snippets of information from the web to answer users’ questions directly on its own site.)\nWhile there are alternatives to Google Search on the market — DuckDuckGo and Brave Search let users disable AI features — Google doesn’t offer a similar option. So the EFF built one.\nThe organization has introduced Just the Links, a browser extension that lets users turn off AI summaries on both Google and Bing. It works across browsers, including Chrome, Safari, Firefox, Edge, and other Chrome-based browsers like Brave and Vivaldi. On mobile devices, it works on both Firefox and Safari.\nAccording to the EFF, the extension blocks the AI overviews entirely and does not collect or share user data. The group acknowledges, however, that this is only a stopgap. Only users frustrated enough with AI will seek out solutions, while built-in browser tools and settings would have much broader reach.\nGoogle previously said that AI and Search were so “deeply integrated” that it couldn’t disable AI while leaving Search accessible. But the EFF points out that the tech giant’s agreement with the FTC undermines that argument, since Google will now offer schools a setting that does exactly that.\n“As a trillion-dollar monopolist, Google must go further to ensure all users have control over AI tools,” the EFF’s blog post reads. The post suggests an implementation that offers granular control, requires no additional installs, and works without requiring users to be logged in. (Google recently updated Search to now require logins for accessing anything beyond page 3 of its search results, which is another matter.)\n\nSOURCE 2 (Electronic Frontier Foundation) :\nGoogle announced that as part of an FTC settlement, it will let schools choose a version of its search tools without AI features. This is a big win for the growing movement of parents and educators demanding more control over the use of AI in schools. But as a trillion-dollar monopolist Google must go further to ensure all users have control over AI tools.\nEFF has been clear: Google tying AI Overviews to search—pushing this often-unwanted feature on its billions of users without an off-switch—is clumsy self-preferencing from a monopolist. AI Overviews are part of the search engine’s long trail of enshittification by implementing features which discourage people from leaving the site where they can be surveilled and advertised to. With a topic as sensitive as AI in schools, you and your community should decide how to access knowledge online. That is why EFF recently launched Just The Links, a new extension that puts you back in control of search with a way to turn off AI overviews.\nIn a recent FTC settlement, the commission agreed, saying Google “deceptively and unfairly” integrated Gemini chatbot features into search without the ability to turn it off. As such, Google agreed to give schools control over AI in search.\nBut everyone, not just schools, deserves control over how they engage with AI. Tools like EFF’s Just the Links may help people in the know, but it would be better for Google to make this off switch built-in for everyone.\nHere’s how Google should do it.\n- No login: No one should have to trade their privacy for control, so AI Overview settings should be available and persistent without requiring users to be logged in.\n- No installs: Bing forces you to set up an extension to turn off AI Overview. As the service provider, this is an unnecessary technical barrier to put on users.\n- Granular control: Simply redirecting users to “web view”, a version of search which also removes non-AI features like a calculator or map preview, is not enough.\n- Delegable: There should be an easy way for developers to automate this control on behalf of users, like through unique URLs or other parameters.\nBefore Google insults its own engineers by arguing any of these are not feasible, we’d like to point out that user-respecting alternatives like DuckDuckGo* and Brave search already do this, and our extension shows that it is possible for Google right now.\nSo while Google gets its act together, and while schools reevaluate their contracts with Google entirely, EFF has their back with Just the Links. Administrators for schools, libraries, and other organizations can deploy it on managed devices.\nSwitching to a privacy- and autonomy-respecting alternative to Google is still worthwhile, but so long as Google has a monopoly in search it might not be so easy to make the switch. That’s why there is still a great need for strong antitrust enforcement and support for interoperability and delegability from policymakers. Google’s recent announcement is a welcome change for schools, but all users deserve more control over AI tools.\n*DuckDuckGo is an EFF donor. EFF donors do not influence our agenda or our positions.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

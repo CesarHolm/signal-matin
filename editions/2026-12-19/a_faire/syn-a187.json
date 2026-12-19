@@ -1,0 +1,64 @@
+{
+ "id": "syn-a187",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a187.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : ESA\nRubrique : Espace\nDate du flux : 18/12/2026\nTitre d'origine : Evidence stacks up: Webb details some of first stars to form\n\nARTICLE :\nAstronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang. Only later did these clouds collapse to form their own stars. For the first time, evidence from the NASA/ESA/CSA James Webb Space Telescope backs this theory up: Researchers found that Hebe, a pristine galaxy that existed when the Universe was only 440 million years old, contains a large fraction of stars like the first ones to form in the Universe.\nMedia modal\nMedia modal\nThe NASA/ESA/CSA James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the Universe – 'pristine' stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the Universe’s oldest stars, because what’s known to date about these 'Population III star' is based on theory and simulations.\n“When they exploded as supernovae, the first stars scattered heavier chemical elements that went on to be incorporated into later generations of stars,” said Hannah Übler, a lead author of one of the papers detailing the new findings and researcher at the Max Planck Institute for Extraterrestrial Physics in Garching, Germany.\nIt’s unlikely that the first stars and galaxies enriched all the pristine gas at the dawn of the Universe, however – like polite partygoers, these cosmic titans are thought to have left some tasty 'snacks' behind for the next guests.\nNow, Webb has provided compelling evidence of an 'after party' with its observations of Hebe, a primordial galaxy that existed when the cosmos was 440 million years old, named for the Greek goddess of youth. New research has shown that Hebe is likely brimming with these Population III stars. They are incredibly bright, massive, and made primarily of hydrogen and helium, with no heavier elements. And, like those first stars, Hebe’s stars also went on to enrich the space around them.\nThe researchers’ findings are described in three papers: the first in Astronomy & Astrophysics Letters by Hannah, the second in the Monthly Notices of the Royal Astronomical Society by Roberto Maiolino, a professor at the University of Cambridge in England, and the third in the Astrophysical Journal Letters by Elka Rusta, a PhD student at the University of Florence in Italy.\nMedia modal\n“Webb’s observations of Hebe offer the first direct evidence that Population III stars should be massive,” said Stefania Salvadori, a coauthor and associate professor at the University of Florence.\nIn fact, their analyses suggest that Hebe’s stars may exceed 100 times the mass of our Sun on average. These massive stars emit incredibly strong ultraviolet light, which would cause a lethal sunburn almost instantly if the Sun were swapped with one of Hebe’s stars.\nThe researchers also identified two star clusters in Hebe. Evidence suggests that both are made up of at least 50% of Population III stars. This led them to realise that observations of Hebe support another long-held theory: That the first stars also formed in clusters. “Most models predicted this, but we didn’t have direct evidence until now,”Maiolino said.\nThe new papers build on Roberto and Hannah's discovery of Hebe in 2024 research with Webb. With more details from Webb’s latest observations, the researchers now think that Hebe may orbit the more massive galaxy, GN-z11, much like how some local galaxies of similar mass, called ultra-faint dwarf galaxies, orbit our Milky Way galaxy.\nWhat set off Hebe’s star formation? The gravitational pull of massive galaxies like GN-z11 is thought to attract nearby gas – like Hebe’s – causing it to compress and produce new stars.\nHebe existed when the Universe was still cloaked in a dense fog during the Era of Reionisation [1], when the gas between stars and galaxies was mostly neutral, making it opaque when viewed in most types of light. Light that could pass through these conditions freely can now be observed from space as infrared light, Webb's specialty. “Webb has revolutionised our studies of the early Universe,” Roberto said. “Hebe was completely undetectable before Webb.”\nMedia modal\nMedia modal\nEliminating other explanations\nThe team explored several other causes for the bright emission they found in Hebe, but found all to be unsatisfactory. First to be crossed off the list: very hot and very luminous Wolf-Rayet stars [2]. These contenders would produce a different signature for helium, as well as other features, that are not seen in Webb’s data.\nWhat if Hebe has a very small black hole that is busy 'snacking' on surrounding material, making it bright? This also doesn’t match, since the helium and hydrogen detections are too bright.\nAnd if Hebe was lit up by the active supermassive black hole at the center of neighbouring galaxy GN-z11? This doesn’t match either. GN-z11 is too far away from Hebe to produce the observed helium emission.\nModels of Population III stars fit Webb’s data the best, making these stars the most likely explanation.\nMedia modal\nUnraveling Hebe’s stellar history\nAll stars are made up of hydrogen and helium, and relatively few metals. The amount of metals available when stars form is important, since metals influence how bright stars are, what colour they are, and how long they live.\nPopulation III stars contain the least amount of metals, lower than 0.0001%, and are thought to be the most massive, which means they may live for only a few million years. Many or all Population III stars are thought to have exploded long ago as supernovae, enriching the space around them with more complex elements fused in their cores, like oxygen or carbon, and allowing somewhat less massive stars, like Population II stars, to form.\nMetals provide actively forming stars an efficient way to cool down their gas – and for gas clouds to fragment, which leads to the formation of lower-mass stars. The fact that no metals were detected in Hebe’s star clusters is another reason why the researchers concluded that its stars are likely the heaviest of the heavyweights.\n“We care so much about the mass of these stars because we want to know what effects the stars ultimately had on everything around them,” said Elka. “The more massive they are initially, the more they can increase chemical enrichment in subsequent generations of stars.”\nThe team’s research used data from the JWST Advanced Deep Extragalactic Survey (JADES) and Webb’s Galaxy Assembly with NIRSpec IFS (GA-NIFS) survey.\nNotes\n[1] More than 13 billion years ago, during the Era of Reionisation, the Universe was a very different place. The gas between galaxies was largely opaque to energetic light, making it difficult to observe young galaxies. As stars and young galaxies continued to form and evolve, they began to change the gas around them. Over hundreds of millions of years, the gas converted from neutral, opaque gas to ionised, transparent gas.\n[2] Wolf-Rayet stars are a class of very hot, intensely luminous stars whose spectra show prominent broad emission lines of ionised helium and highly ionised nitrogen or carbon, depletion of hydrogen, and strong stellar winds. A typical Wolf-Rayet star is several times the diameter of the Sun, 10 or more times its mass, and thousands to hundreds of thousands of times more luminous. Such stars may end their days as type Ib and type Ic supernovae. Only a few hundred are known in the Milky Way. Named after French astronomers Charles Wolf (1827-1918) and Georges Rayet (1839-1906).\nMore information\nThe Hubble Space Telescope is a project of international cooperation between ESA and NASA.\nWebb is the largest, most powerful telescope ever launched into space. Under an international collaboration agreement, ESA provided the telescope’s launch service, using the Ariane 5 launch vehicle. Working with partners, ESA was responsible for the development and qualification of Ariane 5 adaptations for the Webb mission and for the procurement of the launch service by Arianespace. ESA also provided the workhorse spectrograph NIRSpec and 50% of the mid-infrared instrument MIRI, which was designed and built by a consortium of nationally funded European Institutes (The MIRI European Consortium) in partnership with JPL and the University of Arizona.\nWebb is an international partnership between NASA, ESA and the Canadian Space Agency (CSA).\nRelease on NASA website\nContact:\nESA Media relations\nmedia@esa.int\nstay updated\nSubscribe to our newsletter to receive the latest news, mission updates, and exclusive insights directly in your inbox. Be the first to know about our upcoming projects and breakthroughs.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

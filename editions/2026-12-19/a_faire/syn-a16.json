@@ -1,0 +1,64 @@
+{
+ "id": "syn-a16",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a16.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : Le Monde\nRubrique : France\nDate du flux : 18/12/2026\nAuteur : Le Monde avec AFP\nTitre d'origine : Manifestations du 19 décembre : la justice confirme l’interdiction du défilé entre République et Nation, à Paris, alors que les autorités craignent un samedi sous haute tension\n\nARTICLE :\nSOURCE 1 (Le Monde) :\nLe tribunal administratif de Paris a rejeté, vendredi 18 décembre, le recours des organisateurs contre l’interdiction d’une manifestation entre République et Nation prévue samedi à Paris dans le cadre d’une nouvelle journée de mobilisation contre la vie chère, dans une ordonnance consultée par l’Agence France-Presse (AFP).\nLa Préfecture de police avait interdit jeudi le parcours entre les places de la République et de la Nation déclaré par la coordination nationale des gilets jaunes, l’Interfac et des organisations lycéennes et étudiantes ainsi que le syndicat CGT-Paris. Elle avait proposé un rassemblement statique au cours de Vincennes, plus éloigné du centre de Paris.\n« Nous sommes privés de l’exercice de voies de recours, car peu de chances que le Conseil d’Etat puisse statuer en temps utile s’il était saisi avant le début de la manif demain. Une chose est sûre : le niveau d’atteinte porté aux libertés publiques atteint un record et la juridiction administrative renonce à jouer les contre-pouvoirs », a réagi Chirinne Ardakani, avocate de l’Unef sur X. « Le problème de cette interdiction-là, République-Nation, c’est que ça va de plus en plus amener les organisations à ne même plus déclarer » de manifestation, a poursuivi Me Ardakani auprès de l’AFP.\nLa coordination des gilets jaunes a appelé à « ne pas se rendre à cours de Vincennes à la nasse organisée par le pouvoir politique », dans un communiqué diffusé à la suite de l’ordonnance rendue par le juge des référés. « La participation à une manifestation spontanée et non déclarée est autorisée dans les secteurs géographiques qui ne sont pas interdits par un arrêté préfectoral », affirme la coordination, qui dit, de son côté, étudier « la possibilité d’un recours devant le Conseil d’État ».\nRisque de « climat insurrectionnel »\nLe parcours République-Nation est un itinéraire classique des manifestations parisiennes. Mais après le chaos survenu le 17 octobre dans la capitale, où les forces de l’ordre avaient perdu le contrôle de la situation, le préfet de police de Paris, Patrice Faure, avait imposé, un temps, des parcours en périphérie, sur les grands boulevards.\nL’exécutif redoute ce nouveau rendez-vous national de la colère sociale. Dans un télégramme daté de mardi, le ministre de l’intérieur, Laurent Nuñez, a demandé aux préfets et responsables de la sécurité d’être « très réactifs ».\n« Cette journée comportera le risque de voir de multiples cortèges non autorisés se constituer afin d’entretenir un climat insurrectionnel » ainsi que « la formation de groupes mobiles et organisés pour déstabiliser les dispositifs de sécurisation en recherchant l’affrontement avec les forces de l’ordre », a-t-il souligné. Le ministre a également évoqué « un risque de blocages d’axes ferroviaires ou routiers ».\nLa Préfecture de police avait fait valoir jeudi qu’il est « impératif que ne se réitèrent pas, à Paris, des déprédations aussi inédites que celles qui ont été commises lors des journées du samedi 17 et du dimanche 18 octobre », et souligne les nombreux appels sur les réseaux sociaux à « faire un 17 octobre bis », marqué par les dégradations et les pillages.\nUn dispositif de sécurité massif de 70 000 policiers et gendarmes sera déployé samedi dans l’ensemble du pays et les manifestations en centre-ville seront interdites partout, a également annoncé le ministre de l’intérieur, Laurent Nuñez.\n\nSOURCE 2 (CNews) :\nLe tribunal administratif de Paris a rejeté vendredi le recours des organisateurs contre l'interdiction d'une manifestation entre République et Nation prévue samedi à Paris dans le cadre d'une nouvelle journée de mobilisation contre la vie chère, dans une ordonnance consultée par l'AFP.\nLa préfecture de police avait interdit jeudi le parcours entre les places de la République et Nation déclaré par la coordination nationale des gilets jaunes, l'Interfac et des organisations lycéennes et étudiantes ainsi que le syndicat CGT-Paris, proposant un rassemblement statique au cours de Vincennes.\n\"Nous sommes privés de l'exercice de voies de recours car peu de chances que le Conseil d'État puisse statuer en temps utiles s'il était saisi avant le début de la manif demain. Une chose est sûre : le niveau d'atteinte porté aux libertés publiques atteint un record et la juridiction administrative renonce à jouer les contre-pouvoirs\", a réagi Chirinne Ardakani, avocate de l'Unef sur X.\nCe week-end, plusieurs mesures sont prises dans le #ValdeMarne pour maintenir l'ordre public. 1️⃣ À l'intérieur et autour des centres commerciaux suivants : 👉 Créteil Soleil à Créteil 👉 Belle Épine à Thiais 👉 La Vache Noire à Arcueil Du samedi 19 décembre 2026 à 22h00 jusqu'au dimanche 20 décembre à 6h00 et du dimanche 20 décembre à 22h00 jusqu'au lundi 21 décembre à 6h00, sont interdites la présence de personnes participant à des rassemblements non autorisés et la présence de mineurs non accompagnés par au moins un représentant légal. 2️⃣ Dans les gares RATP et SNCF du département et aux abords immédiats : Du samedi 19 décembre 2026 à 6h00 jusqu'au dimanche 20 décembre à 8h00, sont interdits le port et le transport ⤵️ - d'armes par nature, - de tout objet susceptible de constituer une arme, - d'artifices de divertissement, - d'articles pyrotechniques, - de substances ou mélanges dangereux tels que l'essence, le pétrole, le gaz, l'alcool à brûler, le méthanol, la térébenthine, les solvants - de tout équipement de protection individuelle destiné à mettre en échec le maintien de l'ordre. Les forces de police de la @prefpolice seront mobilisées sur tout le département pour faire respecter ces mesures et prévenir tout trouble à l'ordre public. L'État ne laissera passer aucun débordement.\n— Préfet du Val-de-Marne (@Prefet94) December 18, 2026\nSelon les premiers chiffres de la préfecture du Rhône, il y aurait plus de 15.000 manifestants attendus dans les rues de Lyon ce samedi.\n#Sécurité | 🔴Samedi 19 décembre, pour prévenir tout trouble à l'ordre public et garantir la sécurité de tous, le préfet du #Var a pris des mesures d’interdiction temporaires ⤵️ 📌Pour connaître le détail des arrêtés préfectoraux et les télécharger👉 https://t.co/V8voM1TcDG @PoliceNat83 @Gendarmerie_083 @Interieur_Gouv\n— Préfet du Var (@Prefet83) December 18, 2026\nUn arrêté préfectoral vient d'interdire plusieurs manifestations et rassemblements dans certains quartiers de Marseille\nLa préfecture de Gironde a annoncé qu'un couvre-feu était mis en place \"pour les mineurs non accompagnés de leur représentant légal\" vendredi, samedi et dimanche de 20h à 6h du matin dans certaines rues.\nUn conseil de défense et de sécurité nationale présidé par Emmanuel Macron se tient actuellement à l'Élysée en amont des mobilisations du 19 décembre.\nÀ Lyon, la préfecture du Rhône a interdit tout rassemblement de 05H00 à 22H00 dans une partie de la ville, mais les autorités anticipent jusqu'à 15.000 personnes mobilisées et, \"parmi elles, environ 500 individus (qui) appartiennent à la mouvance de l'ultragauche ou présentent des profils de pilleurs\".\nLes unités d'élite de la gendarmerie et de la police, comme le GIGN (Groupe d'intervention de la gendarmerie nationale), le RAID et la BRI (Brigade de recherche et d'intervention), sont également mobilisées ce week-end, où \"à peu près 70 villes\" sont concernées par des appels à la mobilisation.\nLe ministre de l'Intérieur, Laurent Nuñez, a évoqué des \"appels inquiétants\", à \"tonalité insurrectionnelle\", publiés sur les réseaux sociaux et face auxquels les forces de l'ordre seront \"intraitables\". Il a ajouté que le dispositif de sécurité serait maintenu le lendemain, en raison \"d'un certain nombre d'appels à rassemblement également dimanche\", une journée marquée notamment par l'ouverture de nombreux commerces à quelques jours des fêtes.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

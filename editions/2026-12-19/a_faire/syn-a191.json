@@ -1,0 +1,64 @@
+{
+ "id": "syn-a191",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a191.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : Inside Climate News\nRubrique : Climat\nDate du flux : 18/12/2026\nAuteur : Johnny Sturgeon; Derek Harrison\nTitre d'origine : Commercial Deep-Sea Mining Moves One Step Closer to Reality\n\nARTICLE :\nThe Trump administration has cleared a first-of-its-kind hurdle to scour the Pacific Ocean seabed for increasingly coveted, metal-rich rocks.\nThe National Oceanic and Atmospheric Administration certified a deep-sea mining exploration and recovery plan by The Metals Company USA this week, moving the application into environmental review. In 2025, President Donald Trump signed an executive order stating the U.S. has a “core national security and economic interest in maintaining leadership in deep-sea science and technology and seabed mineral resources.”\nThe proposal covers 25,000 square miles—an area roughly the size of West Virginia—of the Clarion-Clipperton Zone, a wide swath of ocean between Hawaii and Mexico. TMC estimates the patch holds over 600 million tons of potato-sized copper, nickel, cobalt and manganese rocks that each take millions of years to form.\nBecause these minerals are necessary to build “everything from defense systems and batteries to smartphones and medical devices,” NOAA argues that access to them is “a key factor in the resilience of U.S. supply chains.” NOAA declined to comment for this article.\nThough the certification does not yet authorize mining, it is the first commercial application seeking to recover deep-sea nodules to reach this stage under U.S. permitting rules. Before making a final decision on the license, NOAA will draft an environmental impact statement and open another round of public comments.\n“[This] is an irresponsible step towards allowing an unproven industry that could harm Pacific marine monuments and the ecosystems they protect,” said Sheila Sarhangi, founder and executive director of the Pacific Islands Heritage Coalition, in an email to Inside Climate News. “Deep-sea mining also risks disrupting migratory species, ocean food webs, and the fisheries they sustain.”\nNOAA’s decision, delayed by six weeks after over 1,600 public comments poured in, was welcomed by The Metals Company.\nChairman and CEO Gerard Barron highlighted the rigor of the assessment and praised President Trump’s recent Bipartisan American Affordability and Jobs Act, claiming it would make permits like these harder to reverse: “That durability is what America needs to break China’s decades-long grip” on these metals. The Metals Company did not respond to a request for comment.\nBut who actually owns the palm-sized mineral deposits is at the center of a legal and scientific debate.\nThough TMC has invested over $750 million in engineering and environmental studies and maintains that impacts of deep-sea mining can be minimized, extracting the ores will require large remotely operated harvesters to crawl across the seabed.\nFor Sol Kahoʻohalahala, a Native Hawaiian elder and knowledge holder, watching footage of test machines was devastating. Under “Kumulipo,” a sacred Hawaiian creation chant, life begins in the dark, primordial soup of the ocean floor.\n“Raking up the polymetallic nodules, sucking them up to the surface, filtering them out and then dumping the sediment back to the ocean—that whole process struck me to be so destructive,” said Kahoʻohalahala. “The machinery that they’re proposing to drop down miles beneath the surface is going to totally destroy the seabed,” he added.\nOpponents contend the process risks destroying an area of the Earth we know so little about. Earlier this year, scientists discovered 24 new deep-sea creatures and a new evolutionary branch of life in the CCZ.\nThe certification has also raised jurisdictional questions because the CCZ lies entirely in international waters.\nUnder the United Nations Convention on the Law of the Sea, this “area and its resources are the common heritage of mankind.” But the U.S. is one of just over a dozen U.N. member states that have neither signed nor ratified UNCLOS—alongside landlocked nations such as South Sudan, Tajikistan and Uzbekistan.\n“Certification under US domestic legislation cannot create international rights to exploit the international seabed,” said Duncan Currie, legal advisor to the Deep Sea Conservation Coalition, in a press release. He warned unilateral extraction “would seriously undermine the principle of the common heritage of humankind and set a deeply damaging precedent for international ocean governance.”\nForty-six countries, from Monaco to Mozambique, now support a moratorium, pause or ban on deep-sea mining, backed by more than 940 science and policy experts across more than 70 countries, according to the coalition.\nFor Kahoʻohalahala, however, disputes over territorial rights miss the bigger picture.\n“There is only one ocean of which we all live in and whatever we do to one part of this ocean is going to have an impact on all of us,” he said. “We’ve now created rules and regulations to make it possible for us to devastate and destroy resources we believe are free for the taking. That’s the wrong philosophy.”\nAbout This Story\nPerhaps you noticed: This story, like all the news we publish, is free to read. That’s because Inside Climate News is a 501c3 nonprofit organization. We do not charge a subscription fee, lock our news behind a paywall, or clutter our website with ads. We make our news on climate and the environment freely available to you and anyone who wants it.\nThat’s not all. We also share our news for free with scores of other media organizations around the country. Many of them can’t afford to do environmental journalism of their own. We’ve built bureaus from coast to coast to report local stories, collaborate with local newsrooms and co-publish articles so that this vital work is shared as widely as possible.\nTwo of us launched ICN in 2007. Six years later we earned a Pulitzer Prize for National Reporting, and now we run the oldest and largest dedicated climate newsroom in the nation. We tell the story in all its complexity. We hold polluters accountable. We expose environmental injustice. We debunk misinformation. We scrutinize solutions and inspire action.\nDonations from readers like you fund every aspect of what we do. If you don’t already, will you support our ongoing work, our reporting on the biggest crisis facing our planet, and help us reach even more readers in more places?\nPlease take a moment to make a tax-deductible donation. Every one of them makes a difference.\nThank you,",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

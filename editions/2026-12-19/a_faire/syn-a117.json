@@ -1,0 +1,64 @@
+{
+ "id": "syn-a117",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a117.json",
+ "limite_caracteres": 3201,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 3201 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : CNIL\nRubrique : RGPD\nDate du flux : 18/12/2026\nTitre d'origine : Actualité du CEPD : avis sur les données d’infractions pénales et approbation des critères de certification « sous-traitant » de la CNIL\n\nARTICLE :\nActualité du CEPD : avis sur les données d’infractions pénales et approbation des critères de certification « sous-traitant » de la CNIL\n18 décembre 2026\nLes 15 et 16 décembre 2026, le Comité européen de la protection des données (CEPD) a adopté un avis sur l’article 10 du RGPD à la suite d’une demande adressée au CEPD par l’autorité suédoise et a approuvé les critères de certification « » élaborés par la CNIL en tant que label européen de protection des données.\nLors de sa dernière session plénière, le CEPD a adopté un avis sur l’article 10 du RGPD à la suite d’une demande adressée au CEPD par l’autorité suédoise de protection des données en vertu de l’article 64(2) du RGPD. L’article 64(2) du RGPD dispose que toute autorité peut demander au CEPD d’émettre un avis sur des questions d’application générale ou produisant des effets dans plus d’un État membre.\nL'avis porte sur les situations où des responsables du traitement ou des traitent des données personnelles relatives à des comportements susceptibles de constituer une infraction pénale, mais n'ayant pas encore fait l'objet de poursuites. Le signalement d'une infraction potentielle aux autorités compétentes peut être l'un des principaux objectifs du traitement des données personnelles dans de telles situations, ou ce traitement peut intervenir de manière incidente dans le cadre des activités habituelles du responsable du traitement ou du sous-traitant. L'autorité suédoise de protection des données a soulevé la question de savoir si, et à quelles conditions, la protection renforcée prévue par l'article 10 du RGPD s'applique au traitement de ces données.\nAprès une analyse approfondie de l'article 10 du RGPD, le CEPD a conclu que l'article 10 du RGPD s'applique uniquement au traitement des données à caractère personnel relatives aux procédures pénales. Cela inclut, par exemple, les informations utilisées ou ayant été utilisées dans le cadre de ces procédures (telles que les preuves fournies aux autorités compétentes ou recueillies par elles au cours d'une procédure pénale) ou qui en découlent (telles qu'un jugement). Par ailleurs, la compétence pour déterminer si un comportement donné est susceptible d'avoir un caractère pénal relève des autorités compétentes, et non des responsables du traitement ou des sous-traitants. Étendre le champ d'application de l'article 10 du RGPD aux situations où aucune procédure pénale n'a encore été engagée créerait une insécurité juridique contraire à l'objectif d'harmonisation du RGPD et pourrait, dans certains cas, dissuader de communiquer des informations pertinentes aux autorités compétentes.\nEnfin, le CEPD souligne que les informations relatives à des allégations ou des soupçons de comportement potentiellement criminel peuvent présenter des risques élevés pour les personnes physiques, même lorsqu'elles ne concernent pas de procédure judiciaire pénale. Par conséquent, ces données doivent être traitées avec une attention particulière, et la conformité au RGPD exige de démontrer que toutes les autres exigences du RGPD sont respectées.\nCritères de certification « sous-traitant RGPD » en tant que label européen de protection des données\nLe CEPD a approuvé les critères de certification « sous-traitant RGPD » élaborés par la CNIL en tant que label européen de protection des données conformément à l’article 42(5) du RGPD. Cette certification permet aux organismes agissant en tant que sous-traitants en Europe de démontrer que les données personnelles sont traitées de manière responsable, sécurisée et conformément aux exigences du RGPD. La CNIL publiera bientôt cette liste de critères.\nLe label européen de protection des données est un mécanisme de certification RGPD reconnu dans toute l'Europe. Le label doit satisfaire à des critères spécifiques approuvés par le CEPD et doit être délivré par un organisme de certification accrédité en vertu de l’article 43 du RGPD (ou par l’autorité de contrôle compétente) pour prouver la conformité aux normes du RGPD.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

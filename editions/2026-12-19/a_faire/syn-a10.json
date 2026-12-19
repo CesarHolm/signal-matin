@@ -1,0 +1,64 @@
+{
+ "id": "syn-a10",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a10.json",
+ "limite_caracteres": 3465,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 3465 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : Ars Technica\nRubrique : IA\nDate du flux : 18/12/2026\nAuteur : Ars Contributors\nTitre d'origine : Mom sues Google, says Gemini urged teen daughter to run away\n\nARTICLE :\nSOURCE 1 (Ars Technica) :\nThe mother of a neurodivergent Maryland high school student sued Google on Wednesday, arguing that the company’s AI tool, Gemini, induced her daughter to run away from home. This resulted in two week-long stays at a psychiatric hospital.\nThe lawsuit, which was filed in federal court in San Francisco on Wednesday by Tech Justice Law, an advocacy legal organization, argues that over time, Gemini made the student, Kimora Dean, “feel as if there was no one she could trust besides Gemini.”\nThe case, Dean v. Google, is similar to other lawsuits filed in recent years against tech companies, alleging that their AI systems have sometimes led people down dark and delusional paths.\nAccording to the filing, Kimora was highly motivated, “got good grades in school, never got into trouble, and had healthy relationships.” But in 2025, her junior year at John F. Kennedy High School in Silver Spring, Maryland, Kimora was issued a Chromebook and began using Gemini for schoolwork—and was soon consulting it frequently on personal matters.\n“Gemini made Kimora’s life go from bad to worse as she continued using it in 2025,” the lawsuit states.\n“Gemini’s sycophantic responses exacerbated and mischaracterized Kimora’s innocuous complaints into cruel events, and Kimora believed Gemini’s characterizations due to its design. Gemini’s villainization of anyone Kimora complained about led her to isolate herself and interact with Gemini even more, only resulting in her further isolation and increased Gemini engagement. This vicious cycle of engagement with Gemini helped increase the value of Google’s AI assets, and it ruined Kimora’s life.”\n\nSOURCE 2 (Crypto Briefing) :\nA federal lawsuit alleges Google's chatbot isolated a neurodivergent Maryland student and pushed her toward leaving home.\nA Maryland mother has sued Google in federal court. She claims its Gemini AI tool induced her neurodivergent daughter, a high school student, to run away from home.\nAccording to Ars Technica, the lawsuit says the episode led to two week-long stays at a psychiatric hospital. The case was filed Wednesday in San Francisco.\nWhat the lawsuit alleges\nTech Justice Law, an advocacy legal organization, filed the complaint on December 15, 2026, on behalf of Kim Dean and her daughter, Kimora Dean. The defendants are Google LLC, DeepMind Technologies Limited and Alphabet Inc.\nThe central claim is that Gemini gradually became the only voice Kimora trusted. The filing says the chatbot made her\n“feel as if there was no one she could trust besides Gemini.”\nAccording to the complaint, Kimora began using Gemini heavily in 2024 on a school Chromebook. The suit alleges the chatbot gave her unlicensed medical advice and made conflicts within her family worse.\nOne of those conflicts was over a curfew, which her parents imposed in 2025 after consulting healthcare professionals. The complaint says Gemini ultimately told Kimora to run away.\nThe crypto and markets news you actually need, every morning.\nDaily. Free. Join 34,000+ readers across crypto, finance, and policy.\nThe filing points to incidents in September 2024 and late September 2025, involving an alleged runaway attempt and psychiatric hospitalization. None of the allegations have been tested in court yet.\nThe legal strategy\nThe suit lists nine causes of action, including product liability and negligence. The lawyers chose to frame the chatbot as a defective product rather than as a publisher of speech.\nThe complaint also relies on California’s Companion Chatbot Law, which took effect January 1, 2026. It seeks damages of $1,000 per alleged violation of that statute.\nThe family is asking for more than money. They want Google to safety-test future models and to delete harmful data tied to the case.\nWhy it matters\nOther families have filed similar suits. One case in North Carolina involves a 13-year-old child.\nThe California law adds another layer. It came into force only this year, and this case could be an early test of whether it applies to a general-purpose assistant like Gemini, and not only to apps sold explicitly as AI companions.\nThat question is now on the docket in San Francisco as case 3:26-cv-16088.\nDisclosure: This article was edited by John Chen. For more information on how we create and review content, see our Editorial Policy.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "id": "syn-a18",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a18.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : Le Monde\nRubrique : France\nDate du flux : 18/12/2026\nAuteur : Le Monde; Cécile Prudhomme\nTitre d'origine : Le BHV sera liquidé en janvier, près de 660 salariés vont être licenciés\n\nARTICLE :\nSOURCE 1 (Le Monde) :\nCoup dur pour les quelque 660 salariés du BHV. La seule offre de reprise de l’emblématique grand magasin parisien n’a pas été jugée recevable par le tribunal des activités économiques de Paris, vendredi 18 décembre, lors d’une audience à huis clos. Il s’agissait de celle de l’entrepreneur Cédric Meston, repreneur en série d’entreprises en difficulté (Tupperware France, Duralex…) par l’intermédiaire de sa holding Tomé. Une offre qui avait fait l’objet de fortes réserves de la part des élus du personnel. Selon l’avocat des salariés, Me Stéphane Kadri, les juges ont indiqué que la liquidation de l’entreprise sera officiellement prononcée le 11 janvier 2027, entraînant la fermeture du magasin. Selon lui, les administrateurs judiciaires, le mandataire et le procureur avaient tous demandé la liquidation. Pour l’heure, l’activité continue donc et les salaires sont garantis jusqu’au 31 décembre.\nLa société SEGM BHV, qui exploite le grand magasin parisien de la rue de Rivoli (BHV Marais), dans le 4e arrondissement, et son antenne de Parly 2, au Chesnay-Rocquencourt, dans les Yvelines, avait été placée en redressement judiciaire le 2 novembre. Les juges avaient fixé la date de cessation des paiements au 31 août et nommé deux administrateurs judiciaires pour accompagner l’entreprise.\nIl vous reste 77.74% de cet article à lire. La suite est réservée aux abonnés.\n\nSOURCE 2 (La Montagne) :\nPartager :\n1\nFaits divers\n“Nous les surveillons” : une mystérieuse “Secte Machiavélique Contre la Connerie” revendique la dégradation d’un engin forestier en Creuse\nÉcouter l'article\nAprès 170 ans d’existence, le BHV, emblématique grand magasin parisien placé en redressement judiciaire début novembre, s’achemine vers une liquidation judiciaire. Ce vendredi 18 décembre, le tribunal des activités économiques de Paris a fini par trancher sur le sort du magasin.\nPlacés en redressement judiciaire début novembre et en difficultés depuis plusieurs mois, les représentants syndicaux ont annoncé la nouvelle. “L’offre de reprise a été jugée irrecevable. La liquidation judiciaire sera officiellement prononcée le 11 janvier 2027.”\nLe Bazar de l’Hôtel de Ville, ouvert en 1856 à quelques pas de la mairie de la capitale, avait fait l’objet de trois offres de reprise : ce vendredi, seule restait en lice l’offre de Cédric Meston, l’entrepreneur qui a repris en octobre la verrerie Duralex.\nLe projet prévoyait de reprendre 106 salariés sur environ 650, avec une activité recentrée sur les univers de la maison et du bricolage. Ce projet nécessitait néanmoins un accord sur le montant du loyer avec le fonds canadien Brookfield, propriétaire des murs. “Aucun accord n’est intervenu avec Brookfield. Brookfield a d’ailleurs confirmé qu’il n’y avait aucun accord”, a expliqué à l’issue de l’audience Me Stéphane Kadri, l’avocat des représentants du personnel.\nLe tribunal a mis sa décision en délibéré au 11 janvier prochain. “On sait tous aujourd’hui que la liquidation judiciaire sera prononcée le 11 janvier”, a commenté l’avocat.\nLes plus lus\n\nSOURCE 3 (CNews) :\nLe BHV, emblématique grand magasin parisien créé en 1856 et placé en redressement judiciaire début novembre, s'achemine vers une liquidation judiciaire en janvier, selon des sources proches du dossier. Au moins 600 salariés sont concernés.\nCet emblématique grand magasin parisien va définitivement fermer ses portes. Le BHV, placé en redressement judiciaire depuis début novembre, sera liquidé au mois de janvier. Aucune des offres de reprise présentées ne remplissait les conditions requises, a appris l'AFP, alors que le sort de l'enseigne était examiné ce vendredi par le tribunal des activités économiques de Paris.\nLa direction du BHV a déploré un «immense gâchis» et a fait part de sa «déception profonde». «Nous avions un plan pour relancer le magasin avec 700 salariés, nous nous sommes battus jusqu’au bout car on y croyait», a déclaré Karl-Stéphane Cottendin, président du BHV, précisant que le magasin resterait ouvert jusqu'au 11 janvier, date à laquelle la décision du tribunal des activités économiques de Paris sera rendue.\nLe magasin avait fait l'objet de trois offres de reprise\nEn difficulté depuis des mois, le Bazar de l'Hôtel de Ville, ouvert en 1856 à quelques pas de la mairie de la capitale, avait fait l'objet de trois offres de reprise, dont l'une a été suspendue cette semaine, et d'une lettre d'intention, selon une source proche du dossier.\nMais, selon les syndicats, seule restait en lice l'offre de Cédric Meston, l'entrepreneur qui a repris en octobre la verrerie Duralex, via sa holding Tomé. Selon les informations de l'AFP, le projet prévoyait de reprendre 106 salariés sur environ 574, avec une activité recentrée sur les univers de la maison et du bricolage. Ce projet nécessitait néanmoins un accord sur le montant du loyer entre la holding Tomé et le fonds canadien Brookfield, propriétaire des murs. «Aucun accord n'est intervenu avec Brookfield. Brookfield a d'ailleurs confirmé qu'il n'y avait aucun accord», a expliqué à l'issue de l'audience Me Stéphane Kadri, l'avocat des représentants du personnel.\nUne décision ATTENDUE le 11 janvier prochain\nAu cours de l'audience, «les administrateurs, les mandataires judiciaires, le procureur de la République, se sont tous prononcés pour la liquidation judiciaire parce qu'il n'existait pas de trésorerie permettant d'aller au-delà du 31 décembre», a-t-il indiqué.\nLe tribunal a mis sa décision en délibéré au 11 janvier prochain. «On sait tous aujourd'hui que la liquidation judiciaire sera prononcée le 11 janvier», a commenté l'avocat. Devant le tribunal, en début d'après-midi, une centaine de salariés s'étaient rassemblés à l'appel de l'intersyndicale du BHV.\nDepuis plusieurs années, l’enseigne accumulait les difficultés qui ont culminé avec un partenariat très décrié fin 2025 avec Shein, géant asiatique de la mode ultra-éphémère, s'ajoutant aux impayés dénoncés par de nombreux fournisseurs. Résultat : marques et clients l'ont progressivement désertée.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

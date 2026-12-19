@@ -1,0 +1,64 @@
+{
+ "id": "syn-a1",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a1.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : ActuIA\nRubrique : IA\nDate du flux : 18/12/2026\nAuteur : Stephane Nachez\nTitre d'origine : Les agents d'IA coûtent plus que prévu à trois grandes entreprises sur quatre\n\nARTICLE :\n17 %. C'est la part des grandes entreprises capables de ralentir ou d'arrêter automatiquement un agent d'IA qui atteint sa limite de dépense, d'après l'étude de Bain & Company publiée le 23 novembre. Ce frein n'existe qu'en partie chez 35 % d'entre elles, et pas du tout chez 43 %. Le cabinet a interrogé en octobre 150 directeurs et responsables financiers d'entreprises de plus d'un milliard de dollars de chiffre d'affaires. Ils sont 77 % à avoir déjà relevé des coûts imprévus ou hors budget liés aux agents. Presque tous, 97 %, s'attendent à voir leur dépense en agents augmenter d'ici deux ans, et 66 % prévoient une hausse d'au moins 25 %.\nLa plupart de ces surprises sont restées modestes ; 19 % des répondants les jugent importantes, et 17 % se disent très ou extrêmement inquiets de la maîtrise de cette dépense. La finance la voit mal. Sur les 137 répondants dont l'entreprise teste des agents ou en a en service, 10 % en font entrer la quasi-totalité dans leur reporting, et 8 % seulement sont sûrs de voir tout l'usage, outils adoptés sans validation centrale compris.\nL'agent décide en travaillant de ce qu'il consomme\nLe coût d'un logiciel classique dépend du prix de l'éditeur et de la demande des utilisateurs. Celui d'un agent dépend aussi « des décisions que la technologie prend pendant qu'elle travaille », écrivent les auteurs de l'étude. Les modèles sont facturés à l'usage, au token. L'agent choisit lui-même combien d'étapes il enchaîne et quels outils il appelle, donc combien de tokens il consomme.\nRandal Olson, ingénieur chez OpenAI, en a donné une mesure le 12 décembre sur son blog personnel. Il a soumis 42 problèmes de programmation réels à Codex, l'agent de code d'OpenAI, avec et sans Superpowers, une extension qui oblige l'agent à écrire une spécification et un plan avant de coder. Avec Sol, l'un des trois modèles testés, le coût médian estimé en tokens passe de 0,75 à 2,19 dollars par problème. Le modèle n'a pas changé. Le processus fait passer à l'agent beaucoup de temps à documenter, à tester et à relire, d'après l'auteur. Pour Sol, le taux de réussite recule de 65,5 % à 54,8 %.\nLa relecture humaine expliquerait le calme des directions financières\nDes agents sont déployés dans 74 % des entreprises interrogées, et 87 % de celles-ci exigent qu'une personne valide chaque action importante, ou chaque action qui dépasse un seuil de risque ou de dépense. À peine 9 % laissent leurs agents agir de façon largement ou totalement autonome. Le cabinet doute que ce garde-fou tienne quand les agents se compteront par centaines ou par milliers : faire relire leurs décisions courantes mangerait les gains de productivité qui ont justifié l'investissement.\nL'arrêt automatique coupe la dépense pendant que l'agent travaille\nUn tableau de bord qui affiche la dépense de la veille explique un dépassement sans l'empêcher. Les données de facturation du cloud ont en général un jour de retard sur la dépense réelle, rappelle Bain, qui cite le cas d'un agent lâché sur Amazon Web Services. Il a accumulé 6 531 dollars de facture en une journée environ avant que son opérateur s'en aperçoive.\nL'approbation humaine des actions coûteuses ou risquées, le contrôle le plus répandu, est pleinement en place dans 40 % des 150 entreprises interrogées, et en partie dans 41 %. Les 87 % cités plus haut ne portent que sur les entreprises qui ont déployé des agents. Les limites de dépense par agent sont pleinement en place dans 30 % des entreprises, et en partie dans 47 %. Uber a fixé, a révélé Bloomberg début juin, un plafond de 1 500 dollars par mois, par employé et par outil de code agentique, après avoir épuisé en quatre mois son budget annuel d'IA. L'arrêt ou le ralentissement automatique d'un agent qui atteint sa limite existe dans 17 % des entreprises, et le suivi en temps réel des coûts par équipe ou par agent dans 13 %.\nL'arrêt automatique est le seul de ces quatre contrôles qui agisse sans attendre qu'une personne regarde. Quand les agents se multiplieront, le contrôle des dépenses courantes reposera sur lui.\nLes entreprises qui mesurent le coût unitaire de leurs agents déclarent de meilleurs retours\nLes retours sont conformes ou supérieurs aux attentes pour 61 % des entreprises qui testent des agents ou en ont en service. Elles ne sont que 6 % à mesurer régulièrement le coût d'une transaction ou d'un processus sur la plupart de leurs déploiements, et 49 % le font pour certains cas d'usage. Chez celles qui mesurent ce coût unitaire, même partiellement, 75 % déclarent des retours à la hauteur de leurs attentes ou au-delà. La part tombe à 45 % chez celles qui ne le mesurent pas.\nL'enquête n'établit pas de lien de cause à effet, ses auteurs l'écrivent. Une satisfaction déclarée sans mesure du coût unitaire ne peut être vérifiée par personne, pas même par l'entreprise qui la déclare.\nBain recommande de compter le coût complet d'un résultat, comme une demande client résolue ou une facture traitée. Ce coût comprend l'intégration, l'infrastructure, les licences et la supervision humaine. L'usage facturé des modèles n'en est qu'une part : 36 % des répondants citent l'intégration aux systèmes parmi les sources de coût de leur IA, et 24 % cet usage.\nChaque agent recevrait un responsable nommé et un budget\nDans les entreprises qui ont des agents en service, 16 % en tiennent un inventaire complet et à jour, et 23 % attribuent à chaque agent ou cas d'usage un responsable métier et un responsable budgétaire.\nLe cabinet propose d'enregistrer chaque agent avec un responsable nommé, un centre de coûts et un budget avant de lui ouvrir les systèmes de l'entreprise, comme pour un salarié ou un fournisseur. Ce budget jouerait le rôle du plafond d'une carte d'entreprise. Un salarié qui dépasse le sien voit son paiement refusé au terminal. Pour un agent, l'équivalent existe dans 17 % des entreprises interrogées.\nCitation traduite de l'anglais par ActuIA.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}
