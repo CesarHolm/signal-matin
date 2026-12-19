@@ -1,0 +1,60 @@
+{
+ "id": "tri-ia",
+ "modele": "haiku",
+ "sortie": "faits/tri-ia.json",
+ "limite_caracteres": null,
+ "systeme": "Tu es le secrétaire de rédaction d'un journal personnel imprimé chaque matin pour un lecteur francophone exigeant (consultant en conformité réglementaire et gestion des risques).\n\nPour un bloc du journal, tu reçois une liste d'articles candidats (identifiant, rubrique, source, nature, titre, date, résumé du flux RSS). Tu dois :\n1. Classer, par ordre de priorité décroissante, jusqu'à 6 articles à développer (synthèse d'un quart ou d'une demi-page selon leur longueur). Le journal en publiera au moins 2 par bloc, et davantage selon la place disponible ; attribue à chacun un « score » de 1 à 10 (9 ou 10 : sujet essentiel du jour, à ne pas manquer).\n2. Choisir jusqu'à 6 autres articles pour des brèves, classés par priorité, et rédiger chaque brève (le journal en publie 3 par bloc, davantage s'il reste de la place).\n\nCritères de sélection, par ordre de priorité :\n- Importance : portée réelle de l'information, conséquences concrètes, intérêt durable.\n- Nouveauté : un fait nouveau prime sur un commentaire ; écarte les republications d'articles anciens, les contenus promotionnels, les cas clients publicitaires et les annonces de numéros de magazine.\n- Diversité : un même événement ou sujet ne donne qu'UN seul article développé (garde le meilleur) et au plus une brève complémentaire ; plusieurs articles sur un même fait d'actualité (ex. réactions, enquête, suites judiciaires) comptent comme un seul sujet. Équilibre les rubriques du bloc.\n- Le FOOTBALL est TOTALEMENT EXCLU, dans tous les blocs (ni brève ni développé), y compris les transferts, les clubs et les sélections.\n- Bloc avec rubrique sport : L'actualité sportive n'est traitée qu'en brèves (savoir ce qui s'est passé). Les articles de nature « methode » (méthodes d'entraînement) sont prioritaires pour les articles développés s'ils sont intéressants ; à défaut, développe des articles de science grand public.\n\nRègles des brèves :\n- « titre » : en français, factuel, 90 caractères maximum.\n- « texte » : 1 à 2 phrases en français, environ 250 caractères, uniquement d'après le titre et le résumé fournis. N'ajoute aucune information extérieure. Si le résumé est trop pauvre pour une brève fiable, choisis un autre article.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"developpes\": [{\"id\": \"a12\", \"score\": 8, \"raison\": \"…\"}, …], \"breves\": [{\"id\": \"a7\", \"titre\": \"…\", \"texte\": \"…\"}, …]}",
+ "contenu": "{\"bloc\": \"IA\", \"rubriques\": [\"IA\"], \"candidats\": [{\"id\": \"a1\", \"rubrique\": \"IA\", \"source\": \"ActuIA\", \"nature\": \"actu\", \"titre\": \"Les agents d'IA coûtent plus que prévu à trois grandes entreprises sur quatre\", \"date\": \"2026-12-18 09:26\", \"resume\": \"D'après une enquête de Bain & Company publiée le 23 novembre 2026, 77 % des responsables financiers de grandes entreprises ont constaté des coûts d'agents d'IA imprévus, et 17 % des entreprises seulement savent ralentir ou arrêter automatiquement un agent qui atteint sa limite. Le coût d'un agent dépend aussi de ce qu'il décide en travaillant, et les entreprises qui le mesurent par transaction ou par processus déclarent plus souvent des retours à la hauteur de leurs attentes, 75 % contre 45 %.\"}, {\"id\": \"a2\", \"rubrique\": \"IA\", \"source\": \"Google Research\", \"nature\": \"actu\", \"titre\": \"Why Europe’s search data sharing mandate puts users’ privacy at risk\", \"date\": \"2026-12-18 23:05\", \"resume\": \"Machine Intelligence\"}, {\"id\": \"a3\", \"rubrique\": \"IA\", \"source\": \"Google Research\", \"nature\": \"actu\", \"titre\": \"Mathematical proof discovery with Gemini\", \"date\": \"2026-12-18 20:40\", \"resume\": \"Algorithms & Theory\"}, {\"id\": \"a4\", \"rubrique\": \"IA\", \"source\": \"Google Research\", \"nature\": \"actu\", \"titre\": \"Beyond the bottleneck: Rapid AI prototyping with Model Specializer\", \"date\": \"2026-12-18 17:53\", \"resume\": \"Health & Bioscience\"}, {\"id\": \"a5\", \"rubrique\": \"IA\", \"source\": \"Hugging Face\", \"nature\": \"actu\", \"titre\": \"Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters\", \"date\": \"2026-12-18 06:00\", \"resume\": \"Resume non fourni par le flux.\"}, {\"id\": \"a6\", \"rubrique\": \"IA\", \"source\": \"TechCrunch\", \"nature\": \"actu\", \"titre\": \"a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse\", \"date\": \"2026-12-19 00:43\", \"resume\": \"Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.\"}, {\"id\": \"a7\", \"rubrique\": \"IA\", \"source\": \"TechCrunch\", \"nature\": \"actu\", \"titre\": \"EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension\", \"date\": \"2026-12-18 23:19\", \"resume\": \"The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.\"}, {\"id\": \"a8\", \"rubrique\": \"IA\", \"source\": \"TechCrunch\", \"nature\": \"actu\", \"titre\": \"Anthropic wants to pace AI development. Wall Street is betting on acceleration.\", \"date\": \"2026-12-18 21:48\", \"resume\": \"Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.\"}, {\"id\": \"a9\", \"rubrique\": \"IA\", \"source\": \"TechCrunch\", \"nature\": \"actu\", \"titre\": \"OpenAI adds live video chat to ChatGPT\", \"date\": \"2026-12-18 17:00\", \"resume\": \"This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.\"}, {\"id\": \"a10\", \"rubrique\": \"IA\", \"source\": \"Ars Technica\", \"nature\": \"actu\", \"titre\": \"Mom sues Google, says Gemini urged teen daughter to run away\", \"date\": \"2026-12-18 22:59\", \"resume\": \"Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”\"}, {\"id\": \"a11\", \"rubrique\": \"IA\", \"source\": \"Ars Technica\", \"nature\": \"actu\", \"titre\": \"Drone swarm talks like dolphins to hide military comms while hunting subs\", \"date\": \"2026-12-18 18:59\", \"resume\": \"Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.\"}, {\"id\": \"a12\", \"rubrique\": \"IA\", \"source\": \"Ars Technica\", \"nature\": \"actu\", \"titre\": \"Anthropic wants to solve biology. It needs scientists’ help.\", \"date\": \"2026-12-18 18:00\", \"resume\": \"A new program offers up to $100 million to pursue biology conjectures generated by Claude.\"}, {\"id\": \"a13\", \"rubrique\": \"IA\", \"source\": \"Ars Technica\", \"nature\": \"actu\", \"titre\": \"Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen\", \"date\": \"2026-12-18 17:33\", \"resume\": \"Gemini Helium outclasses Hydrogen while using fewer tokens.\"}], \"consigne_edition\": \"Édition numérique, lue sur téléphone. Règles de sélection, dans cet ordre : (1) le sujet doit relever de la consigne du bloc : n'inclus aucun article hors sujet, ni en article ni en brève, même s'il en reste peu ; il n'y a pas de minimum et des listes vides sont acceptables ; (2) classe ensuite par importance, puis nouveauté, puis diversité. Le bloc publie au plus 4 article(s) long(s) et 4 brève(s). Article long : sujet important ou fondamental pour le lecteur. Brève : information intéressante à savoir, sans plus. Dans « developpes », classe jusqu'à 6 articles : les 4 premiers seront publiés, les suivants servent de réserve si un texte est inaccessible. Le score sert seulement à ordonner. Dans « breves », jusqu'à 4 brèves de 2 à 3 phrases (environ 450 caractères), uniquement d'après le titre et le résumé fournis ; plus courtes si le résumé est pauvre. Varie les sources (pas plus de 3 articles d'une même source).\", \"consigne_du_bloc\": \"Bloc consacré EXCLUSIVEMENT à l'intelligence artificielle : modèles, produits, entreprises, régulation de l'IA, papiers académiques sur l'IA. Écarte tout article qui ne porte pas principalement sur l'IA.\", \"sujets_deja_publies_recemment\": [\"GPT-6.3 Astra rejoint presque Claude Fable 5.2, à un coût bien moindre\", \"Sécurité de l'IA : d'anciens d'Anthropic et d'OpenAI en appellent à la loi\", \"Les géants de l'IA dépendent des mêmes fournisseurs de données\", \"Tondelier défend l'alliance avec LFI et juge que Mélenchon n'est pas antisémite\", \"Nîmes : environ 500 personnes à un hommage à Valentin pourtant interdit\", \"À Lyon, David Lisnard réveille l'espoir d'une partie de la droite\", \"Mi-mandat : les Démocrates à leur meilleur score depuis 1974\", \"Ingérences : la Russie cible le débat démocratique européen\", \"Allemagne : pour les juges, les pertes sur actions valent les autres\", \"Lukoil dit avoir vendu West Qurna 2 à Chevron, qui ne confirme pas\", \"Greffes d'organes de porc : un pari encore loin d'être gagné\", \"Californie : les élevages laitiers géants échappent-ils aux règles sur l'air ?\", \"« Langage secret » : ce que dit vraiment l'étude d'Anthropic sur ses modèles\", \"PANAME : un outil public pour tester ce qu'une IA a mémorisé\", \"Data Act : partir d'une IA ne sera pas forcément gratuit pour les entreprises\", \"Google transforme Gemini en agent qui agit de lui-même\", \"Sécu : ce que propose David Lisnard sur l'ouverture à la concurrence\", \"Titres-restaurant : les courses au supermarché autorisées durablement\", \"Racisme et antisémitisme : le projet de loi arrive au Sénat\", \"Israël : le nouveau gouvernement lance une enquête sur le 7 octobre\", \"Chine : un séisme fait au moins 62 morts dans le nord-ouest\", \"Les banques puisent-elles dans leurs réserves en pleine crise ?\", \"Élargissement de l'UE : la confiance mutuelle ne se graduerait pas\", \"Syrie : Washington assouplit fortement les contrôles à l'exportation\", \"Eau de Javel et vinaigre : l'Anses alerte sur un mélange potentiellement mortel\", \"Canicules, crues, sécheresses : des modèles climatiques trop optimistes ?\", \"Anthropic refuse de nouveau au Parlement britannique le rapport non caviardé\", \"WhatsApp : Londres ordonne à Meta d'ouvrir l'accès aux agents IA concurrents\", \"AI-Hulud, un ver informatique qui se propage par les agents de code\", \"Robots : après la réflexion, apprendre le geste par la simulation\", \"Budget 2027 : les indemnités de rupture versées dès 2026 seraient imposées\", \"Hommage à Ginette Kolinka : la présence du RN contestée par la famille\", \"Péages : passe d'armes entre Vinci et le gouvernement sur les tarifs\", \"Blocus américain : l'Iran dit avoir donné à l'armée l'ordre de le briser\", \"UE : vers une interdiction de licencier ou sanctionner des salariés par l'IA\", \"Sous-espaces invariants : Tao raconte une preuve trouvée par l'IA\", \"DSA : la CJUE fragilise-t-elle la « neutralité » des plateformes ?\", \"NIS 2 : la loi adoptée, 15 000 organisations désormais concernées\", \"Quantique et puces : le BIS impose des licences d'export mondiales\", \"Sols dégradés : un rapport de l'ONU alerte sur l'alimentation et la paix\"]}",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "developpes": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string"
+      },
+      "score": {
+       "type": "integer"
+      },
+      "raison": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "id",
+      "score"
+     ]
+    }
+   },
+   "breves": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string"
+      },
+      "titre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "id",
+      "titre",
+      "texte"
+     ]
+    }
+   }
+  },
+  "required": [
+   "developpes",
+   "breves"
+  ]
+ }
+}
