@@ -1,0 +1,38 @@
+{
+ "id": "breves",
+ "modele": "haiku",
+ "sortie": "faits/breves.json",
+ "limite_caracteres": null,
+ "systeme": "Tu rédiges des brèves en français pour un journal personnel lu sur téléphone.\n\nPour chaque article fourni (identifiant, source, titre, résumé du flux, éventuellement en anglais) :\n- « titre » : en français, factuel, 90 caractères maximum ;\n- « texte » : 2 à 3 phrases en français, environ 400 caractères, UNIQUEMENT d'après le titre et le résumé fournis, sans aucune information extérieure ; plus court si le résumé est pauvre.\nIgnore un article dont le résumé est vide ou inexploitable.\n\nRéponds uniquement en JSON : {\"breves\": [{\"id\": \"a7\", \"titre\": \"…\", \"texte\": \"…\"}]}",
+ "contenu": "[{\"id\": \"a4\", \"source\": \"The Decoder\", \"titre\": \"OpenAI shows the AI self-optimization potential Anthropic warned about\", \"resume\": \"In 28 hours, OpenAI's models wrote inference code for Etched chips whose architecture wasn't in their training data. For a single operation, the code reached 97 percent of the estimated performance ceiling. With Deepseek-V3.1, output generation sped up by as much as 116 percent. The results illustrate the AI feedback loop Anthropic warns about. The article OpenAI shows the AI self-optimization potential Anthropic warned about appeared first on The Decoder .\"}, {\"id\": \"a3\", \"source\": \"The Decoder\", \"titre\": \"Tech companies are using terms of service to block independent AI tests\", \"resume\": \"Stanford researchers analyzed more than 30,000 sets of terms of service and licensing agreements from tech companies and other providers. The share of product agreements that restrict testing rose roughly 70 percent between 2019 and 2026, and the restrictions were especially common among software companies with more than $1 billion in annual revenue. They can make it harder for independent researchers to evaluate the safety and quality of AI systems. The article Tech companies are using terms of service to block independent AI tests appeared first on The Decoder .\"}, {\"id\": \"a82\", \"source\": \"Al Jazeera\", \"titre\": \"Iran war live: Araghchi says Iranians will not kneel despite US sanctions\", \"resume\": \"Top diplomat's comments come as Iranian forces said two more tankers had hit mines and caught fire in Hormuz Strait.\"}, {\"id\": \"a59\", \"source\": \"Politico Europe\", \"titre\": \"4 dead and dozens injured following Russian strikes on Ukrainian city\", \"resume\": \"News of the attacks came as Moscow once again accused Kyiv of hitting the strategically important Kerch Bridge in Crimea.\"}, {\"id\": \"a87\", \"source\": \"Al Jazeera\", \"titre\": \"What will the end of the UN mission in Lebanon mean?\", \"resume\": \"United Nations peacekeepers are to leave Lebanon in a phased withdrawal, but the UN mission in Syria has been extended.\"}, {\"id\": \"a92\", \"source\": \"NBER\", \"titre\": \"Optimal Dose Stretching Under Vaccine Supply Constraints -- by Michael Kremer, Christopher M. Snyder, Witold Więcek\", \"resume\": \"The urgency to quell an epidemic by vaccinating a large population as quickly as possible can lead to shortages, which can be alleviated with fractional doses. Using a tractable model capturing the essence of more complex epidemiological studies, we show how the optimal dose varies with the scarcity of supplies, shape of the dose-response function, and extent of side effects and other vaccination costs. Quantitative results from a dynamic epidemiological model, allowing mortality and disease transmission to vary by age, calibrated to Covid-19 parameters, suggests fractional dosing can reduce mortality under full doses by as much as 28%.\"}, {\"id\": \"a94\", \"source\": \"NBER\", \"titre\": \"Public Paid Leave and Private Benefits: Evidence on Crowd-Out and Welfare -- by Johanna Catherine Maclean, Stefan Pichler, Nicolas R. Ziebarth\", \"resume\": \"The United States is one of the few high-income countries without a national paid leave program. Since 2017, ten U.S. states and the District of Columbia have enacted paid family and medical leave (PFML) programs, financed through payroll taxes. Do firms adjust their fringe benefits when such social insurance is introduced? We use restricted-use, representative firm-job-level data from the National Compensation Survey for 2009-2023 and estimate staggered difference-in-differences models that exploit the start of PFML benefits in D.C., Washington, Massachusetts, and Connecticut between 2020 and 2022. We find substantial crowd-out. The share of jobs with employer-provided paid family leave falls by 4.7 percentage points, or 30% of its pre-reform level of 15.6%. Paid personal leave and paid v\"}, {\"id\": \"a124\", \"source\": \"INSIGHT EU MONITORING\", \"titre\": \"AMLA consults on unified EU guidelines for risk factors and suspicious activity\", \"resume\": \"AMLA consults on unified EU guidelines for risk factors and suspicious activity INSIGHT EU MONITORING\"}, {\"id\": \"a133\", \"source\": \"Sciences et Avenir\", \"titre\": \"Un dégazage volcanique d'une ampleur inédite\", \"resume\": \"En Éthiopie, le volcan Fentale a relâché plus de 38.000 tonnes de méthane en quelques semaines, sans entrer en éruption. Une découverte inédite qui révèle un mécanisme souterrain jusqu’ici inconnu.\"}, {\"id\": \"a131\", \"source\": \"Sciences et Avenir\", \"titre\": \"Les visages enfouis d’une cité maya\", \"resume\": \"L’une des plus importantes cités-États précolombiennes, El Mirador, a livré un ensemble exceptionnel de têtes sculptées.\"}]",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "breves": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string"
+      },
+      "titre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "id",
+      "titre",
+      "texte"
+     ]
+    }
+   }
+  },
+  "required": [
+   "breves"
+  ]
+ }
+}

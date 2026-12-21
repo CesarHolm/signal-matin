@@ -1,0 +1,64 @@
+{
+ "id": "syn-a28",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a28.json",
+ "limite_caracteres": 4405,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4405 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : Le Monde\nRubrique : France\nDate du flux : 21/12/2026\nAuteur : Le Monde avec AFP\nTitre d'origine : Neuf personnes mises en examen après la cyberattaque au Crédit mutuel Arkéa, pour un préjudice estimé à « une centaine de millions d’euros »\n\nARTICLE :\nSOURCE 1 (Le Monde) :\nLe préjudice est estimé à « une centaine de millions d’euros » par l’établissement. Neuf personnes ont été mises en examen pour leur participation présumée à la cyberattaque ayant visé, début novembre, Crédit mutuel Arkéa, a déclaré le parquet de Paris, samedi 19 décembre, à l’Agence France-Presse (AFP).\nUne information judiciaire a été ouverte, vendredi, pour diverses infractions liées au piratage, mais aussi vol en bande organisée et association de malfaiteurs, ainsi que blanchiment, a précisé le parquet. « Le même jour, neuf personnes ont été présentées à un juge d’instruction », a-t-il ajouté. Cinq d’entre elles ont été placées en détention provisoire, tandis que les autres sont sous contrôle judiciaire.\nLe piratage des systèmes informatiques, le vol et les opérations de blanchiment ont été commis entre le 1er juillet et le 15 décembre, a précisé le parquet. Après le piratage, le président de Crédit mutuel Arkéa, Julien Carmona, a décrit, dans un entretien à l’AFP, une attaque « inédite en termes de sophistication » et de « technicité ».\n« Casse d’un genre nouveau »\nPrécisant avoir le « douteux honneur d’être la première banque française, et je crois européenne, à faire l’objet d’une attaque frauduleuse (…) réussie », le président de la banque, dont le siège est situé près de Brest, avait alors affirmé que les conséquences financières avoisinaient « une centaine de millions d’euros ». Ce qui correspond à « 1 % des fonds propres » de l’entreprise, ou « l’équivalent d’un trimestre de résultats », « donc la solidité de l’établissement n’est absolument pas affectée », avait-il assuré.\nJulien Carmona avait par ailleurs affirmé ne pas avoir « d’informations », ni de « revendications » de la part des attaquants. « On peut parler, en l’état de nos informations (…), d’un groupe criminel très bien organisé, très bien équipé, très bien outillé », qui a réalisé un « casse ou un braquage d’un genre nouveau ».\nUn préjudice de 220 millions d’euros avait été évoqué, samedi, mais le parquet, après avoir reçu de nouvelles informations, a expliqué que ce montant n’était « pas certain à ce stade », et que le préjudice définitif ne pouvait pas être déterminé « en l’état ».\n\nSOURCE 2 (Zoom Invest) :\nLe préjudice lié à la cyberattaque contre Crédit Mutuel Arkéa atteint désormais environ 220 millions d’euros, selon le parquet de Paris. Ce montant représente plus du double de l’estimation initiale, qui avoisinait une centaine de millions d’euros.\nNeuf personnes ont été mises en examen pour leur participation présumée aux faits. Cinq ont été placées en détention provisoire et quatre sous contrôle judiciaire. Une information judiciaire a été ouverte pour plusieurs infractions informatiques, ainsi que pour vol en bande organisée, association de malfaiteurs et blanchiment.\nD’après le parquet, le piratage, le vol et les opérations de blanchiment concernés se seraient déroulés entre le 1er juillet et le 15 décembre 2026.\nAprès la révélation de l’attaque début novembre, Julien Carmona, président d’Arkéa, avait souligné son niveau exceptionnel de sophistication et de technicité. Il évoquait un groupe criminel particulièrement organisé et équipé, sans disposer alors de revendication des auteurs. Le dirigeant avait également affirmé que la solidité de l’établissement n’était pas affectée.\nCette appréciation reposait toutefois sur la première estimation des pertes, qu’il comparait à environ 1 % des fonds propres ou à un trimestre de résultats.\n\nSOURCE 3 (Ouest-France) :\nSans que l’on connaisse encore leur profil, neuf personnes ont donc été mises en examen pour leur participation présumée à la cyberattaque début novembre contre le Crédit Mutuel Arkéa, dont le préjudice est désormais évalué à quelque 220 millions d’euros, a déclaré samedi 19 décembre 2026 le parquet de Paris à l’AFP, confirmant une information du Parisien. Une information judiciaire a été ouverte vendredi pour diverses infractions liées au piratage, mais aussi vol en bande organisée et association de malfaiteurs, ainsi que blanchiment, a précisé le parquet.\n« Le même jour, neuf personnes ont été présentées à un juge d’instruction », a-t-il précisé. Cinq d’entre elles ont été placées en détention provisoire, les autres sous contrôle judiciaire. « Le piratage des systèmes informatiques, le vol consécutif d’environ 220 millions d’euros, et des opérations de blanchiment avaient été commis entre le 1er juillet 2026 et le 15 décembre 2026 », a précisé le parquet.\n« Un braquage d’un genre nouveau »\nAprès le piratage, le président de Crédit Mutuel Arkéa, Julien Carmona avait décrit dans un entretien à l’AFP une attaque « inédite en termes de sophistication » et de « technicité ». Précisant avoir le « douteux honneur d’être la première banque française, et je crois européenne, à faire l’objet d’une attaque frauduleuse […] réussie », le président de la banque basée près de Brest affirmait alors que les conséquences financières avoisinaient « une centaine de millions d’euros ».\nSoit « 1 % des fonds propres » de l’entreprise, ou « l’équivalent d’un trimestre de résultats », « donc la solidité de l’établissement n’est absolument pas affectée », assurait-il. Le président d’Arkéa indiquait ne pas avoir « d’informations », ni de « revendications » de la part des attaquants. « On peut parler, en l’état de nos informations […] d’un groupe criminel très bien organisé, très bien équipé, très bien outillé », qui a réalisé un « casse ou un braquage d’un genre nouveau ».",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

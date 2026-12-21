@@ -1,0 +1,64 @@
+{
+ "id": "syn-a88",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a88.json",
+ "limite_caracteres": 3431,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 3431 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : Le Grand Continent\nRubrique : Géopolitique\nDate du flux : 20/12/2026\nAuteur : Ramona Bloj\nTitre d'origine : En Serbie, la guerre politique de Poutine change d’échelle\n\nARTICLE :\nHier, 19 décembre, le New York Times a révélé que la communauté du renseignement américaine attribue au GRU, le service de renseignement militaire russe, d’un sabotage qui a détruit l’usine d’explosifs Prva Iskra 1.\n- Le 12 décembre vers 3h30 du matin, une série d’explosions avait ravagé l’ensemble du site, à une vingtaine de kilomètres au sud-ouest de la capitale serbe.\n- Le bilan s’élève à seize morts et plus de 1 700 blessés. Plus de 6 000 personnes ont été déplacées, car leurs habitations ont été soufflées et l’eau potable est contaminée.\nComme le note le New York Times, un sabotage de cette ampleur serait sans précédent en Europe, en dehors du théâtre ukrainien.\n- Ni la CIA, ni le Bureau du directeur du renseignement national, ni le Kremlin ni les autorités serbes n’ont répondu aux sollicitations du journal.\nL’usine occupait une place importante dans les chaînes de valeur soutenant l’effort de guerre en Ukraine.\n- Majoritairement détenue par l’État serbe, Prva Iskra, qui signifie « première étincelle » en serbe, produisait du TNT et d’autres matériaux explosifs depuis 1938.\n- Sa destruction laisse l’usine polonaise Nitro-Chem de Bydgoszcz comme seul grand producteur de TNT en Europe hors de Russie.\n- Selon un document gouvernemental serbe obtenu par The Times, l’usine devait expédier seize tonnes d’explosifs deux jours après la catastrophe par l’intermédiaire de la division transport du groupe tchèque STV, fournisseur de munitions de l’Ukraine 2.\nUne attaque de cette nature pourrait être considérée comme un acte de guerre contre un pays réputé aligné sur Moscou, qui n’applique pas de sanctions contre la Russie et a accueilli des dizaines de milliers de ses ressortissants depuis 2022.\n- L’ancien homme fort serbe, Aleksandar Vučić, menait depuis quatre ans une sorte de double jeu en vendant du matériel militaire à l’Ukraine via des intermédiaires turcs et tchèques. Un audit ukrainien obtenu par le New York Times documente l’achat, en 2024, de 13 millions de dollars d’artillerie à roquettes serbe par sociétés interposées 3.\n- Depuis la victoire de la Liste étudiante en octobre, la Serbie attend la formation d’un gouvernement, et une élection présidentielle doit se tenir dimanche prochain. L’enquête sur la responsabilité russe se déroule dans un interrègne, et elle est entre les mains de responsables sécuritaires issus de l’ancien régime.\nAu-delà du contexte serbe, cette opération de sabotage s’inscrit dans le cadre d’une campagne plus large visant l’ensemble de l’Europe.\n- Du 12 au 18 décembre, notre Observatoire de la guerre politique en Europe a recensé 24 actions hostiles, dont dix attribuées à la Russie ou soupçonnées de l’être. On dénombre sept sabotages, cinq incidents aériens, quatre affaires d’espionnage et trois opérations d’ingérence.\n- Le 17 décembre, les autorités roumaines ont déclaré avoir déjoué « de multiples tentatives de sabotage » contre des objectifs militaires et des infrastructures énergétiques, « coordonnées depuis la Fédération de Russie ». Le même jour, le groupe pétrolier polonais Orlen était visé par une cyberattaque perturbant ses activités en Pologne, en Lituanie et en Tchéquie.\n- Le 16 décembre, le service de sécurité letton jugeait « presque certain » que ces attaques non conventionnelles continueraient d’augmenter en 2027, et estimait Moscou prêt à des actions susceptibles de causer « des dégâts importants aux infrastructures, voire des victimes civiles ».\n- Trois navires marchands ont été frappés vendredi 18 décembre par des drones en mer Noire, à proximité des côtes roumaines, et les forces aériennes du pays ont abattu un drone le 19 décembre dans son espace aérien.\nCe changement qualitatif est déjà reconnu par une majorité de l’opinion publique.\n- Selon notre enquête Eurobazooka conduite par Cluster17 dans les 27 États membres auprès de 6 141 personnes en novembre, 58 % des Européens estiment que la Russie est déjà en guerre contre l’Europe.\nSources\n- U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions », The New York Times, 19 décembre 2026.\n- Serbian plant exploded days before export to firm arming Ukraine, The Times, 15 décembre 2026.\n- U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions », The New York Times, 19 décembre 2026.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

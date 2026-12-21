@@ -1,0 +1,64 @@
+{
+ "id": "syn-a109",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a109.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : Crowdfund Insider\nRubrique : Sanctions et export\nDate du flux : 20/12/2026\nAuteur : Omar Faridi\nTitre d'origine : EU 22nd Sanctions Package Targets Russian Crypto Infrastructure And Seven Mining Firms\n\nARTICLE :\nSOURCE 1 (Crowdfund Insider) :\nEuropean regulators have significantly escalated their financial restrictions against Moscow by prohibiting direct and indirect transactions with seven Russia-based digital asset companies.\nTaking effect on December 18, 2026, the enforcement action arrives as part of the European Union‘s 22nd sanctions package against Russia, which was formally adopted by the Council of the European Union a day earlier.\nBeyond simply blacklisting specific exchanges or payment processors, the latest sweep marks a strategic shift in Brussels by targeting the foundational technology, data centers, and industrial computing operations that allow Russia’s digital asset ecosystem to function.\nUnder the amended framework of Council Regulation (EU) 2026/2846—specifically expanding Article 5ad of the bloc’s existing Russia sanctions law—European authorities now possess broader legal grounds to penalize organizations that construct, manage, or sustain digital asset infrastructure inside Russia.\nThe seven domestic firms added to the prohibited transaction list are Bitcluster, GIS Mining, Intellion Data Systems, Sibmain, Promminer, Tokeon, and Sistema Crypto LLC.\nIndustry profiles indicate that several of these enterprises operate at the core of the country’s computational network; Bitcluster specializes in hardware and solutions for digital currency mining, while GIS Mining runs large-scale data center facilities dedicated to housing energy-intensive mining equipment.\nAll individuals and corporate entities bound by EU jurisdiction are now legally barred from conducting business with these seven organizations.\nThe expansion directly responds to policy shifts enacted by the Kremlin over the past two years.\nIn its official legal reasoning, the Council pointed out that Moscow formally authorized the use of digital assets for cross-border trade settlements and established regulatory frameworks legalizing domestic mining.\nEuropean policymakers view these legislative moves as a deliberate state strategy to bypass Western banking blockades and construct resilient, alternative international payment rails.\nWith Russia‘s mining sector attracting large corporate investment and tapping into private energy generation, officials in Brussels moved to choke off European access to the hardware providers and data center operators underpinning that growth.\nTo prevent abrupt market disruptions for compliant European businesses attempting to sever ties, the EU included a strictly limited wind-down period.\nAffected parties have until January 7, 2027, to execute transactions strictly required to terminate existing contractual relationships or disconnect specialized financial messaging services linked to the designated companies.\nLegal guidance surrounding the package emphasizes that routine trading, commercial transfers, or ongoing business operations are explicitly excluded from this temporary exemption.\nAny asset withdrawals or transfers made during this window must directly facilitate the permanent closure of accounts or agreements.\nThe crackdown on the seven Russian infrastructure firms sits alongside a much wider set of financial restrictions embedded within the 22nd sanctions package.\nNotably, the bloc also extended its overarching sectoral economic sanctions against Russia by three years, pushing the expiration date from July 2027 out to December 19, 2029.\nIn the realm of cross-border financial evasion, regulators activated their digital asset anti-circumvention mechanism against an entire foreign jurisdiction for the first time.\nEffective January 7, 2027, entities subject to EU law will be banned from transacting with digital asset service providers and exchange platforms established in Kyrgyzstan, regardless of whether those platforms are individually named on a sanctions list.\nBrussels justified the sweeping countrywide measure by citing persistent failures by Kyrgyz authorities to curb sanctions evasion networks operating within their borders.\nTogether, these measures illustrate how European enforcement has evolved from reactive account freezes to systemic infrastructure disruption.\nBy simultaneously locking out Russian data center operators, extending the core sanctions horizon to 2029, and cutting off third-country intermediaries, the EU aims to narrow Moscow‘s remaining avenues for moving capital outside the traditional global banking system.\n\nSOURCE 2 (Digital Watch Observatory) :\nEU adopts 22nd sanctions package targeting Russian crypto and financial networks\nThe EU’s latest sanctions package expands restrictions on Russian banks, cryptocurrency operators, energy infrastructure, and military-industrial entities while strengthening enforcement.\nThe Council of the European Union has adopted its 22nd sanctions package against Russia, introducing further restrictions on the country’s financial, energy, and military sectors while extending the validity of existing economic sanctions until the end of December 2029. The package also adds 163 listings and strengthens measures intended to prevent sanctions circumvention.\nThe new measures target Russia’s financial infrastructure, including six additional Russian banks subject to asset freezes and 63 financial institutions facing transaction bans. The EU is also expanding restrictions on cryptocurrency operators, platforms, and wallets linked primarily to the A7 payment network, targeting entities across several countries, including Serbia, the UAE, Vietnam, and others.\nFor the first time, the European Union will activate its crypto anti-circumvention tool in relation to Kyrgyzstan, citing reports that the country has become an international hub for circumventing EU restrictive measures through crypto-assets. A new listing criterion will also enable the EU to target entities supporting Russia’s crypto-asset infrastructure.\nThe package further targets Russia’s energy revenues and military-industrial capacity. It adds 74 vessels to the shadow fleet list, bringing the total to 735, and imposes asset freezes on 12 shadow fleet enablers, including shipping companies, captains, and insurers. Additional restrictions cover energy infrastructure services, oil and gas shipping, sensitive dual-use goods, and advanced technologies. The EU has also designated 115 actors linked to the Russian and Belarusian military-industrial complexes.\nOther measures restrict Russian participation in EU sports and cultural events, introduce short-stay visa bans for current and former Russian combatants who directly contributed to the war through combat operations, and target entities involved in the theft of Ukrainian grain and the forced transfer, abduction, assimilation, or indoctrination of Ukrainian children. The package also aligns additional restrictions on Belarus with those imposed on Russia.\nWhy does it matter?\nThe measures point to the growing importance of alternative financial infrastructure in an international economy where access to payment systems, financial networks, and cross-border transactions has become closely intertwined with geopolitical relations. The targeting of cryptocurrency operators and entities in third countries illustrates how financial interdependence can create both alternative channels for economic activity and new points of regulatory intervention. More broadly, the development raises questions about the relationship between financial sovereignty, the decentralisation of payment infrastructure, and the capacity of states to exercise economic influence beyond their national borders.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "id": "syn-a118",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a118.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : Reuters\nRubrique : Sanctions et export\nDate du flux : 21/12/2026\nTitre d'origine : US Senate passes export-control legislation amid Nvidia concerns\n\nARTICLE :\nSOURCE 1 (Reuters) :\nUS Senate passes export-control legislation amid Nvidia concerns Reuters\n\nSOURCE 2 (Al Jazeera) :\nThe United States Senate has approved export control legislation to stem the flow of advanced artificial intelligence chips to foreign adversaries amid mounting pressure to curb China’s access to sensitive US technology amid the Nvidia scandal.\nThe trio of bills had wide bipartisan support and passed without objection early Sunday during an overnight session, as senators wrapped up their work for the year. The House of Representatives is expected to approve similar legislation on Monday.\n“Passing these bills is a critical step forward to ensure advanced American technology does not end up in the hands of China or other countries of concern,” said Senator Elizabeth Warren, the top Democrat on the Senate Banking Committee.\nLawmakers had hoped to include the export controls in a sweeping defence policy bill. When that legislation faltered, they acted quickly to pass them on their own.\nThe legislation comes amid a widening congressional investigation into President Donald Trump’s administration’s handling of exports as Nvidia’s most advanced AI chips reached China despite US restrictions.\nSenate Democratic Leader Chuck Schumer said the legislation was aimed in particular at US chipmaker Nvidia.\n‘Countering Communist China’\nOne of the three bills passed on Sunday, the Chip Security Act, would require exported chips to include location verification technologies or other ways to track the products and ensure they are not being improperly diverted.\nThe AI Overwatch Act would tighten restrictions on exports of advanced AI chips to China and certain other countries.\nA third bill, the MATCH Act, would require federal agencies to work more closely with US allies to ensure semiconductor manufacturing equipment and other hardware are not being exported to countries of concern.\n“A world where Communist China leads in AI is bad for America and the rest of the world. The Senate took an important step towards protecting America’s leadership and countering Communist China,” said Republican Senator Pete Ricketts, who co-sponsored the MATCH Act, in a post on X.\n“We cannot afford further delays in the global tech race against Communist China. Our national security depends on it. I urge the House to pass this package as soon as possible,” he added.\nNvidia in the crosshairs\nNvidia CEO Jensen Huang was grilled in multiple congressional hearings this month, during which he admitted to a romantic affair with former Megaspeed executive Alice Huang, whose company acquired billions of dollars in advanced Nvidia AI chips and who is suspected of having links to Chinese intelligence.\nLast week, senators grilled Commerce Secretary Howard Lutnick, who refused to take responsibility for the flow of US chips overseas. He shifted blame for any potential smuggling of chips and its oversight to other federal agencies.\nRepublican and Democratic lawmakers have shown rare bipartisan agreement about the need to better control the US-made technology, which is central to the AI race.\n“This is why export controls matter,” Senator Ruben Gallego said on Fox News on Sunday. “And I think our biggest concern, Democrats and Republicans, is that we don’t believe Howard Lutnick was actually properly exerting export controls.”\n\nSOURCE 3 (Al Jazeera) :\nThe United States Senate has approved export control legislation to stem the flow of advanced artificial intelligence chips to foreign adversaries amid mounting pressure to curb China’s access to sensitive US technology amid the Nvidia scandal.\nThe trio of bills had wide bipartisan support and passed without objection early Sunday during an overnight session, as senators wrapped up their work for the year. The House of Representatives is expected to approve similar legislation on Monday.\n“Passing these bills is a critical step forward to ensure advanced American technology does not end up in the hands of China or other countries of concern,” said Senator Elizabeth Warren, the top Democrat on the Senate Banking Committee.\nLawmakers had hoped to include the export controls in a sweeping defence policy bill. When that legislation faltered, they acted quickly to pass them on their own.\nThe legislation comes amid a widening congressional investigation into President Donald Trump’s administration’s handling of exports as Nvidia’s most advanced AI chips reached China despite US restrictions.\nSenate Democratic Leader Chuck Schumer said the legislation was aimed in particular at US chipmaker Nvidia.\n‘Countering Communist China’\nOne of the three bills passed on Sunday, the Chip Security Act, would require exported chips to include location verification technologies or other ways to track the products and ensure they are not being improperly diverted.\nThe AI Overwatch Act would tighten restrictions on exports of advanced AI chips to China and certain other countries.\nA third bill, the MATCH Act, would require federal agencies to work more closely with US allies to ensure semiconductor manufacturing equipment and other hardware are not being exported to countries of concern.\n“A world where Communist China leads in AI is bad for America and the rest of the world. The Senate took an important step towards protecting America’s leadership and countering Communist China,” said Republican Senator Pete Ricketts, who co-sponsored the MATCH Act, in a post on X.\n“We cannot afford further delays in the global tech race against Communist China. Our national security depends on it. I urge the House to pass this package as soon as possible,” he added.\nNvidia in the crosshairs\nNvidia CEO Jensen Huang was grilled in multiple congressional hearings this month, during which he admitted to a romantic affair with former Megaspeed executive Alice Huang, whose company acquired billions of dollars in advanced Nvidia AI chips and who is suspected of having links to Chinese intelligence.\nLast week, senators grilled Commerce Secretary Howard Lutnick, who refused to take responsibility for the flow of US chips overseas. He shifted blame for any potential smuggling of chips and its oversight to other federal agencies.\nRepublican and Democratic lawmakers have shown rare bipartisan agreement about the need to better control the US-made technology, which is central to the AI race.\n“This is why export controls matter,” Senator Ruben Gallego said on Fox News on Sunday. “And I think our biggest concern, Democrats and Republicans, is that we don’t believe Howard Lutnick was actually properly exerting export controls.”",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

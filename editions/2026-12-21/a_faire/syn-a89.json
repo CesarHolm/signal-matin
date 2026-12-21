@@ -1,0 +1,64 @@
+{
+ "id": "syn-a89",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a89.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : Le Grand Continent\nRubrique : Géopolitique\nDate du flux : 19/12/2026\nAuteur : Ramona Bloj\nTitre d'origine : Sous Xi, la recomposition des élites chinoises fragilise le régime\n\nARTICLE :\nLes changements politiques déclenchés en Chine au début de l’année avec la mise à l’écart de deux des plus hauts gradés de l’armée ne cessent de s’amplifier, avec, le 24 novembre, l’annonce officielle de la chute de Chen Jining, secrétaire du Parti communiste chinois (PCC) à Shanghai 1.\nÀ moins d’un an du XXIe Congrès du Parti, qui devrait marquer une reconfiguration du pouvoir, la mise à l’écart de ce membre du Politburo – considéré par beaucoup comme un potentiel Premier ministre, voire comme un possible successeur de Xi Jinping – a de quoi surprendre.\n- En effet, aucun signe ne laissait présager la chute de Chen.\n- Chen aurait été convoqué par le Bureau général du Comité central le 29 octobre, jour de clôture du cinquième plénum du XXe Comité central du PCC, consacré au renforcement de la discipline au sein du Parti. Il serait rentré à Shanghai dès le lendemain, et était apparu en public quelques jours avant l’annonce de sa destitution. Son poste est ensuite resté vacant pendant près de deux semaines.\n- Le 7 décembre, Xi Jinping a fini par choisir Zhang Guoqing, l’un des quatre vice-Premiers ministres, pour remplacer Chen Jining à Shanghai, ville ayant une importance primordiale pour la stabilité économique et politique du pays.\nLes raisons de la chute de Chen restent floues. Le communiqué officiel se contente d’une formule désormais classique : « soupçonné de graves violations de la discipline et de la loi ». Celle-ci renvoie généralement à deux types d’accusations : la corruption, et les activités factionnelles, à savoir le non-respect des principes d’organisation du Parti, qui peut désigner un défaut de loyauté envers Xi Jinping.\n- Dans le contexte actuel, après de nombreuses destitutions pour des motifs similaires, à l’approche du XXIe Congrès, la seconde hypothèse paraît moins convaincante, car Chen devait rester très prudent et ne manquait pas d’occasions de manifester son respect envers Xi et sa ligne politique.\nLa corruption semble plus probable, bien que les faits n’aient pas encore été révélés. Selon des rumeurs relayées notamment par le quotidien taïwanais Lianhe Bao, l’épouse de Chen, Hu Qing, aurait fait partie d’un cercle animé par l’épouse de Ma Xingrui, un autre membre du Politburo et figure prometteuse, grand spécialiste de l’aérospatiale, visé par une enquête début avril puis exclu du Parti 2.\n- Les autorités accusent notamment Ma Xingrui d’avoir monnayé sa position contre des faveurs sexuelles et d’avoir aidé des proches à acquérir des logements à prix réduit. La femme de Chen est rattachée depuis plusieurs années à l’université du Sud de la science et de la technologie, à Shenzhen, dans le Guangdong, dont Ma a présidé pendant une période le gouvernement provincial.\nProduit d’une période de réforme et de modernisation, Chen Jining incarne le passage du monde universitaire et de l’expertise à la sphère politique. Diplômé de Tsinghua, l’une des meilleures universités chinoises, il a mené dix ans d’études et de recherches en sciences de l’environnement à Londres, notamment à l’Imperial College, jusqu’en 1998. De retour à Tsinghua, il en devient le président en 2012. L’université, réputée pour son excellence scientifique et technique, est aussi devenue un vivier de dirigeants du régime, et compte notamment Zhu Rongji, Hu Jintao et Xi Jinping parmi ses anciens élèves.\n- La carrière de Chen Jining à Tsinghua a croisé celle de Chen Xi, alors responsable du Parti au sein de l’établissement, qui avait partagé une chambre d’étudiant avec Xi Jinping du temps de leurs études.\n- Chen Xi est devenu l’un des collaborateurs les plus proches de Xi Jinping, notamment à la tête du département de l’Organisation du Comité central, chargé de la sélection et de la promotion des hauts cadres.\n- Il a favorisé l’ascension de plusieurs personnalités issues de Tsinghua, et c’est ainsi qu’a émergé ce que l’on désigne aujourd’hui comme la « faction de Tsinghua », dont Chen Jining fait partie.\nPromu ministre de l’Environnement en 2015, puis maire de Pékin – un poste stratégique –, Chen Jining est transféré à Shanghai en 2022 en remplacement de Li Qiang, appelé à devenir Premier ministre. Son parcours à la tête des deux villes majeures du pays faisait de lui, selon les pratiques du Parti, un homme politique promis à un brillant avenir, à un pas du sommet du pouvoir.\nLa chute de Chen Jining, de Ma Xingrui et de Zhang Youxia marque à présent un tournant politique : la décomposition de l’ancienne sphère politique.\n- Des sept membres de la très puissante Commission militaire centrale formée par Xi Jinping quatre ans auparavant, il ne reste, après les purges, que lui-même et un autre fidèle.\nPour éliminer toute menace potentielle et préserver son pouvoir, Xi écarte systématiquement les personnalités susceptibles de le concurrencer et de modifier son agenda politique, en particulier en ce qui concerne la succession. Il entretient ainsi une campagne anticorruption permanente, un outil très efficace pour exercer son contrôle sur le Parti, mais qui peut parfois lui échapper et devenir un instrument de lutte entre les différents prétendants au pouvoir, chacun pouvant l’utiliser pour dénoncer ses adversaires.\n- La dynamique est particulièrement risquée à l’approche du XXIe Congrès. Pour Xi, qui privilégie l’idéologie et la loyauté comme critères absolus de sélection, l’expertise, les compétences et les diplômes obtenus dans les meilleures universités chinoises ou occidentales ne sont plus des atouts pour les ambitieux de la politique.\n- En détruisant peu à peu les règles de succession et de limitation des mandats établies par ses prédécesseurs, Xi a concentré entre ses mains un pouvoir quasi total, mais a également créé un dangereux vide politique qui pourrait menacer l’avenir du régime.\nSur les 24 membres du Politburo élus lors du précédent Congrès, quatre ont déjà été écartés en un peu plus d’un an. Destinée à renforcer son pouvoir et la légitimité du Parti, cette purge pourrait aussi avoir l’effet inverse et réduire sa propre légitimité et celle de sa politique phare de lutte anticorruption : ces personnes déchues ont été promues à leurs postes par Xi lui-même, après le lancement de la campagne anticorruption. Il en est donc seul responsable, et ne peut en imputer la faute à ses prédécesseurs.\n- À présent, l’émergence de successeurs potentiels, capables de construire progressivement une légitimité au sein du régime, devient plus aléatoire que jamais. Pour comprendre la situation chinoise cette année, et plus particulièrement l’an prochain, tant sur le plan politique qu’économique, il est indispensable de prendre en compte la perspective du XXIe Congrès du Parti et les éventuelles luttes et recompositions du pouvoir qui pourraient en découler.\n- Xi peut continuer d’afficher une image de sérénité politique, comme lors de sa nouvelle rencontre avec son homologue américain à l’occasion du G20, mais tant que cette fragilité structurelle ne sera pas surmontée, l’avenir politique de la Chine restera incertain.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

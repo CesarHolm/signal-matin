@@ -1,0 +1,64 @@
+{
+ "id": "syn-a16",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a16.json",
+ "limite_caracteres": 4363,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4363 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : TechCrunch\nRubrique : IA\nDate du flux : 19/12/2026\nAuteur : Anthony Ha\nTitre d'origine : FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’\n\nARTICLE :\nSOURCE 1 (TechCrunch) :\nAn air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”\nThe criticism comes from Michael Rejent, who recently made his complaints public in a whistleblower disclosure to Congress. The disclosure describes multiple incidents this fall where the SMART recommendations supposedly contradicted the recommendations of local experts, leading to the aforementioned confusion and frustration.\nRejent’s lawyers wrote that while he does not dispute the SMART system could be “potentially beneficial,” he alleges it has been “hastily implemented in a manner that is causing greater confusion and additional work for air traffic controllers in the field, which increases risk to the flying public.”\nMeanwhile, The New York Times reports that FAA Administrator Bryan Bedford has been pushing for a system where AI could assume some air traffic control duties, including the supervision of aircraft at high altitudes.\nLast month, the FAA imposed a nationwide ground stop, canceling and delaying thousands of flights. Officials blamed routine maintenance and Bedford said there was “zero evidence of anything nefarious and zero evidence of anything AI-related.”\n\nSOURCE 2 (CXOToday.com) :\nIf recent reports in the media are to be believed, there is a battle of attrition brewing between the US Federal Aviation Administration top brass and the air traffic controllers. And the vexed issue relates to what has been described by a whistleblower as a “hasty integration” of an AI tool into the latter’s’ lives causing them to be “confused and frustrated.”\nThis criticism was made via public complaints from a whistleblower that were disclosed to the US Congress recently. On the other side of this spectrum comes via a report in the New York Times that claims FAA Administrator Bryan Bedford was pushing for a system where AI could assume some ATC duties, including supervision of aircraft at high altitudes.\nThe allegations were published by NPR.org and later appeared on the Whistleblower.org website. Michael Rejent, who worked at an ATC for over a decade, has sent a detailed disclosure of his concerns to Congressional leaders via his lawyers as part of the Government Accountability Project. (You can download the submission to the Congress here).\nThese disclosures describe several incidents that were reported where the recommendations of the tool called SMART actually contradicted those of local experts, which is what led to the confusion and frustration that the whistleblower mentioned.\nIn fact, the lawyers representing Rejent note that their cliend does not dispute that SMART could be potentially beneficial in the future. However, the issue is that it has been “hastily implemented in a manner that is causing greater confusion and additional work for ATCs in the field, which increases the risk to the flying public.”\nWhich is why the report in the NYT is raising a few hackles. The report says an official of FAA’s traffic division told its personnel at a meeting last month that the agency would move beyond the initial experimentation stage and start using AI to direct aircraft at high altitudes with humans only performing the “control by exception” function.\nQuestions have already been raised around the transparency issues of including AI into the daily air traffic control operations. Now, Rick Larsen (Dem) from Washing and the incoming chair of the House Transportation and Infrastructure committee said FAA has routinely informed Congress of its plans around an AI program only when a next phase is imminent.\nHowever, the FAA has denied any wrongdoing. In a statement, FAA spokesperson Hannah Walden said they viewed AI tools as a potential asset to help controllers in their work and plans to expand usage would be pursued only if deemed safe. “Any suggestion that the F.A.A. is planning to replace air traffic controllers with A.I. is false, she said.\nThe issue is causing concern following last month’s nationwide ground stop of all airlines in the US that led to cancellations or delays in thousands of flights. This was blamed on some routine maintenance work with Bedford noting that there was “zero evidence of anything nefarious and zero evidence of anything AI-related.\nHowever, the issue of air traffic controller shortage isn’t a new one as the US has been in the throes of it since 1981 when President Ronald Reagan had fired thousands of workers who had struck work. Since then, attrition and a mandatory retirement of 56 year olds contributed to the staffing problems with controllers sometimes working six days a week.\nThe Trump administration had suggested the rollout of SMART this winter as part of the regime’s efforts to upgrade an aging air traffic control system. The FAA, on its part, expedited the rollout and even cut short a 90-day trial run in the Washington DC airspace that began on September 21 with the actual rollout happening 50 days later.\nAccording to the NYT, the pace has troubled a number of seasoned air traffic officials, who say the system is taxing, not helping, already-overworked controllers. Some of us old hags are reminded of a similar concern among flyers around the Y2K story at the turn of the millennium. That turned out to be somewhat of a hoax though ATC staffers insist that this one could prove calamitous if not sought out and fixed.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}
