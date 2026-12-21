@@ -1,0 +1,2760 @@
+{
+ "edition": {
+  "date": "2026-12-21",
+  "numero": 47,
+  "secours": false,
+  "numerique": true,
+  "meteo": null,
+  "nouveaux_mots": [
+   {
+    "mot": "Velléité",
+    "nature": "n. f.",
+    "niveau": "facile",
+    "domaine": "soutenu",
+    "definition": "Intention faible, qui ne se concrétise pas.",
+    "exemple": "Des velléités de réforme vite abandonnées."
+   },
+   {
+    "mot": "Cotisation",
+    "nature": "n. f.",
+    "niveau": "facile",
+    "domaine": "pro",
+    "definition": "Somme versée périodiquement à un organisme, une assurance ou une association.",
+    "exemple": "Le montant de la cotisation a été revu à la hausse."
+   },
+   {
+    "mot": "Éclectique",
+    "nature": "adj.",
+    "niveau": "intermediaire",
+    "domaine": "soutenu",
+    "definition": "Qui puise ses goûts, ses références ou ses méthodes dans des sources très variées.",
+    "exemple": "Son répertoire éclectique mêle jazz, chanson et musique baroque."
+   },
+   {
+    "mot": "Pérorer",
+    "nature": "v. intr.",
+    "niveau": "difficile",
+    "domaine": "soutenu",
+    "definition": "Parler longuement et avec emphase, souvent de manière pompeuse et sans écouter.",
+    "exemple": "Le ministre pérorait devant des journalistes amusés."
+   },
+   {
+    "mot": "Hermétique",
+    "nature": "adj.",
+    "niveau": "difficile",
+    "domaine": "soutenu",
+    "definition": "Impénétrable, difficile à comprendre; qui ne laisse rien passer.",
+    "exemple": "Le texte demeurait hermétique aux lecteurs non initiés à la philosophie."
+   }
+  ],
+  "revisions": [
+   {
+    "mot": "Incoercible"
+   },
+   {
+    "mot": "Pallier"
+   },
+   {
+    "mot": "Équivoque"
+   },
+   {
+    "mot": "Sybarite"
+   },
+   {
+    "mot": "Coruscant"
+   }
+  ],
+  "sport": {
+   "resultats": [
+    {
+     "sport": "Handball",
+     "affiche": "France – Allemagne",
+     "score": "28-18",
+     "competition": "Championnat d'Europe féminin de handball, finale",
+     "source": "RMC Sport",
+     "url": "https://rmcsport.bfmtv.com/handball/feminin/direct-france-allemagne-suivez-la-finale-de-l-euro-feminin-de-handball-en-live_LS-202612200027.html"
+    },
+    {
+     "sport": "Volley-ball",
+     "affiche": "Pérouse – Zawiercie",
+     "score": "3-0",
+     "competition": "Mondial des clubs de volley-ball",
+     "source": "L'Équipe",
+     "url": "https://www.lequipe.fr/Volley-ball/Actualites/Perouse-et-mathis-henno-remportent-le-mondial-des-clubs/1752401#at_medium=RSS_feeds"
+    },
+    {
+     "sport": "Rugby",
+     "affiche": "Stade français – Toulouse",
+     "score": "32-28",
+     "competition": "Top 14 (championnat de France de rugby), 12e journée",
+     "source": "ESPN",
+     "url": "https://www.espn.com/rugby/match/_/gameId/604443/league/270559"
+    },
+    {
+     "sport": "Rugby",
+     "affiche": "Bordeaux-Bègles – Pau",
+     "score": "7-30",
+     "competition": "Top 14 (championnat de France de rugby), 12e journée",
+     "source": "ESPN",
+     "url": "https://www.espn.com/rugby/match/_/gameId/604439/league/270559"
+    },
+    {
+     "sport": "Football",
+     "affiche": "Arsenal – Manchester United",
+     "score": "3-2",
+     "competition": "Premier League (championnat d'Angleterre), 16e journée",
+     "source": "ESPN",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401879204/manchester-united-arsenal"
+    }
+   ],
+   "a_suivre": [],
+   "periode": [
+    "2026-12-19",
+    "2026-12-20"
+   ]
+  },
+  "reponses_hier": [
+   {
+    "mot": "Lénifiant",
+    "definition": "Qui apaise, mais endort la vigilance."
+   },
+   {
+    "mot": "Gracile",
+    "definition": "Mince, délicat, d'une finesse élancée et sans lourdeur."
+   },
+   {
+    "mot": "Vindicatif",
+    "definition": "Porté à la vengeance."
+   },
+   {
+    "mot": "Mandataire",
+    "definition": "Personne chargée d'agir au nom et pour le compte d'une autre, en vertu d'un mandat."
+   },
+   {
+    "mot": "Fuligineux",
+    "definition": "Qui a la couleur ou l'aspect de la suie ; au figuré, obscur, confus."
+   }
+  ],
+  "blocs": [
+   {
+    "id": "ia",
+    "titre": "IA",
+    "developpes": [
+     {
+      "rubrique": "IA",
+      "source": "The Decoder",
+      "date": "2026-12-20",
+      "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
+      "auteur": "Matthias Bastian",
+      "titre": "OpenAI affirme avoir résolu la conjecture de Birch et Swinnerton-Dyer",
+      "chapo": "L'entreprise dit que l'un de ses modèles internes a démontré une conjecture vieille de soixante ans, l'un des sept problèmes du millénaire, mais la preuve n'est pas encore vérifiée.",
+      "sections": [
+       {
+        "intertitre": "Ce qu'annonce OpenAI",
+        "texte": "Selon The Decoder, OpenAI affirme avoir résolu un nouveau problème du prix du millénaire : l'un de ses modèles d'IA internes aurait proposé une solution à la conjecture de Birch et Swinnerton-Dyer, l'un des sept problèmes dotés chacun d'un million de dollars par le Clay Mathematics Institute. Cette conjecture, qui porte sur les solutions d'équations décrivant des courbes elliptiques, résiste depuis plus de soixante ans. L'entreprise a publié sur GitHub deux versions de la preuve : une formalisation en Lean et une démonstration en langage naturel, non encore relue par des pairs. Toutes deux portent sur la forme faible de la conjecture, celle que couvre effectivement le prix."
+       },
+       {
+        "intertitre": "Une annonce discrète",
+        "texte": "D'après The Verge, l'annonce est passée par un message sur X, rédigé sur un ton décontracté, du scientifique d'OpenAI Dan Roberts, qui parle d'une « mise à jour millénaire » du dépôt en ligne de résultats mathématiques de l'entreprise. Elle comprend un manuscrit de 900 pages, qui attribue le résultat à un modèle interne non nommé, ainsi qu'une preuve informatique en Lean, qui permet de vérifier un résultat sans suivre le raisonnement mathématique sous-jacent. Aucun communiqué ni exposé détaillé n'accompagne l'annonce, ce qui laisse les mathématiciens en digérer seuls les résultats, à la différence du retentissement, et de la controverse, qui avaient entouré la précédente annonce d'OpenAI sur un problème du millénaire."
+       },
+       {
+        "intertitre": "Une vérification encore à faire",
+        "texte": "Rien ne dit encore que la preuve résistera à un examen indépendant. Début décembre, le Clay Mathematics Institute a publié une déclaration générale sur les preuves assistées par l'IA, soulignant la difficulté de passer de la vérification formelle à une « compréhension humaine rigoureuse ». Les critères restent inchangés : la preuve doit être correcte et recueillir une large adhésion fondée sur sa compréhension, ce qui exige une relecture approfondie qui ne peut être précipitée. Selon The Verge, le règlement de l'institut impose qu'une solution soit publiée puis résiste au moins deux ans à l'examen, en ayant « reçu l'acceptation générale de la communauté mathématique mondiale », avant d'être éligible au prix."
+       },
+       {
+        "intertitre": "Après Navier-Stokes et Riemann",
+        "texte": "Ce pourrait être le troisième problème du millénaire à tomber en trois mois environ avec l'aide d'un modèle d'IA de pointe non publié. En septembre, OpenAI a dit avoir résolu le problème de Navier-Stokes, sur l'écoulement des fluides. En novembre, le mathématicien d'Anthropic Levent Alpöge a affirmé avoir résolu l'hypothèse de Riemann, formulée en 1859, avec l'aide de Claude. D'après l'auteur de The Verge, le consensus des mathématiciens consultés est que ces résultats antérieurs semblent tenir. En un quart de siècle, un seul de ces problèmes a été officiellement résolu, la conjecture de Poincaré, par Grigori Perelman, qui avait refusé le million de dollars."
+       },
+       {
+        "intertitre": "Les interrogations qui demeurent",
+        "texte": "Le président du Clay Institute, Martin Bridson, a dit à la BBC qu'il n'était pas certain que des mathématiciens ayant utilisé l'IA puissent prétendre au prix, les règles ayant été « rédigées à une époque pré-IA ». Scott Aaronson, spécialiste de la complexité et ancien d'OpenAI, estime que de telles preuves n'auront probablement pas d'impact immédiat : ce sont les idées qui en émergent, et l'existence d'une IA capable de les obtenir, qui pourraient compter. Des mathématiciens et d'autres scientifiques critiquent par ailleurs le flot de recherches produites par des laboratoires d'IA, qu'ils jugent bâclées, et le manque de transparence sur leur fabrication, le crédit accordé aux autres chercheurs et leur coût."
+       }
+      ],
+      "synthese": "OpenAI revendique la résolution d'un problème du millénaire, mais la preuve, longue de 900 pages, doit encore être examinée par la communauté mathématique, pendant au moins deux ans selon le règlement du prix. Reste aussi à savoir si une solution obtenue avec l'IA peut être primée.",
+      "republication": "",
+      "reference": "",
+      "sources_complementaires": [
+       {
+        "source": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+       }
+      ],
+      "format": "long",
+      "id": "a8"
+     },
+     {
+      "rubrique": "IA",
+      "source": "TechCrunch",
+      "date": "2026-12-19",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "auteur": "Anthony Ha",
+      "titre": "FAA : un lanceur d'alerte dénonce le déploiement hâtif de l'outil d'IA SMART",
+      "chapo": "Un contrôleur aérien de la FAA affirme que l'intégration précipitée de l'outil d'IA SMART laisse ses collègues « perplexes et frustrés », ce que l'agence conteste en partie.",
+      "sections": [
+       {
+        "intertitre": "L'alerte",
+        "texte": "Selon TechCrunch, Michael Rejent, contrôleur aérien de la Federal Aviation Administration (FAA), juge que l'« intégration hâtive » d'un outil d'IA appelé SMART a laissé ses collègues « perplexes et frustrés ». CXOToday précise qu'il a plus de dix ans d'expérience et qu'il a transmis, par l'intermédiaire de ses avocats et du Government Accountability Project, un dossier détaillé à des responsables du Congrès ; les allégations ont été publiées par NPR, puis reprises sur le site Whistleblower.org. Le document décrit plusieurs incidents signalés survenus cet automne où les recommandations de SMART auraient contredit celles des experts locaux. Ses avocats écrivent que Michael Rejent ne conteste pas que le système puisse être « potentiellement bénéfique », mais qu'il aurait été mis en œuvre « à la hâte », ce qui crée plus de confusion et de travail supplémentaire pour les contrôleurs sur le terrain et « augmente le risque pour le public voyageur »."
+       },
+       {
+        "intertitre": "Le calendrier du déploiement",
+        "texte": "D'après CXOToday, l'administration Trump avait proposé de déployer SMART cet hiver dans le cadre de la modernisation d'un système de contrôle aérien vieillissant. La FAA a accéléré le calendrier : elle a écourté un essai de 90 jours dans l'espace aérien de Washington, commencé le 21 septembre, et le déploiement effectif est intervenu 50 jours plus tard, sans que l'essai n'aille à son terme. Selon CXOToday, l'agence a donc raccourci la phase d'essai prévue avant la mise en service, alors que SMART avait été suggéré par l'administration pour cet hiver. Selon le New York Times, cité par la même source, ce rythme inquiète plusieurs responsables chevronnés, qui estiment que le système pèse sur des contrôleurs déjà surchargés au lieu de les aider."
+       },
+       {
+        "intertitre": "Les ambitions de la FAA et la réponse de l'agence",
+        "texte": "Ces informations suscitent des remous. Toujours d'après le New York Times, l'administrateur de la FAA, Bryan Bedford, pousse à un système où l'IA pourrait assumer certaines tâches de contrôle, dont la supervision des avions en haute altitude. Un responsable de la division du trafic de la FAA aurait annoncé à son personnel, lors d'une réunion le mois dernier, que l'agence dépasserait le stade de l'expérimentation pour diriger des appareils en altitude grâce à l'IA, les humains n'intervenant que par « contrôle par exception ». Des questions se posent déjà sur la transparence de l'intégration de l'IA dans le contrôle aérien quotidien. Rick Larsen, démocrate de l'État de Washington et futur président de la commission des transports de la Chambre, affirme que la FAA n'informe habituellement le Congrès de ses projets d'IA que lorsque la phase suivante est imminente. La porte-parole de la FAA, Hannah Walden, répond que l'agence voit dans l'IA un atout potentiel pour aider les contrôleurs, que toute extension ne serait poursuivie que si elle est jugée sûre, et que toute idée d'un remplacement des contrôleurs par l'IA est « fausse »."
+       },
+       {
+        "intertitre": "Un contexte déjà tendu",
+        "texte": "L'affaire inquiète d'autant plus que, le mois dernier, la FAA a imposé un arrêt au sol national, qui a entraîné l'annulation ou le retard de milliers de vols. Les responsables ont invoqué une maintenance de routine ; Bryan Bedford a assuré qu'il n'y avait « aucune preuve de quoi que ce soit de malveillant » ni « aucune preuve d'un lien avec l'IA ». CXOToday rappelle que le manque de contrôleurs n'est pas nouveau : il remonte à 1981 et au licenciement de milliers de grévistes par Ronald Reagan, puis s'est aggravé avec l'attrition et la retraite obligatoire à 56 ans, certains contrôleurs travaillant parfois six jours par semaine."
+       }
+      ],
+      "synthese": "Deux lectures s'opposent : un contrôleur y voit un déploiement bâclé qui accroît le risque, tandis que la FAA présente l'IA comme une aide et nie tout projet de remplacement des contrôleurs. Le débat se double d'une question de transparence envers le Congrès.",
+      "republication": "",
+      "reference": "",
+      "sources_complementaires": [
+       {
+        "source": "CXOToday.com",
+        "url": "https://cxotoday.com/ai/us-whistleblower-warns-that-ai-rollout-is-leaving-air-traffic-controllers-confused/"
+       }
+      ],
+      "format": "long",
+      "id": "a16"
+     }
+    ],
+    "breves": [
+     {
+      "rubrique": "IA",
+      "source": "The Decoder",
+      "date": "2026-12-20",
+      "url": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/",
+      "auteur": "Manuel Uth",
+      "id": "a3",
+      "titre": "Les conditions d'utilisation servent à bloquer les tests indépendants d'IA",
+      "texte": "Des chercheurs de Stanford ont analysé plus de 30 000 conditions d'utilisation et contrats de licence d'entreprises technologiques et d'autres fournisseurs. La part des contrats de produits limitant les tests a progressé d'environ 70 % entre 2019 et 2026, surtout chez les éditeurs de logiciels dont le chiffre d'affaires annuel dépasse 1 milliard de dollars. Ces restrictions peuvent compliquer l'évaluation indépendante de la sécurité et de la qualité des systèmes d'IA."
+     },
+     {
+      "rubrique": "IA",
+      "source": "The Decoder",
+      "date": "2026-12-20",
+      "url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
+      "auteur": "Matthias Bastian",
+      "id": "a4",
+      "titre": "OpenAI montre le potentiel d'auto-optimisation de l'IA qu'Anthropic avait signalé",
+      "texte": "En 28 heures, les modèles d'OpenAI ont écrit du code d'inférence pour des puces Etched, dont l'architecture ne figurait pas dans leurs données d'entraînement. Pour une opération, ce code a atteint 97 % du plafond de performance estimé. Avec Deepseek-V3.1, la génération de sortie a été accélérée jusqu'à 116 %. Ces résultats illustrent la boucle de rétroaction de l'IA dont met en garde Anthropic."
+     }
+    ]
+   },
+   {
+    "id": "france",
+    "titre": "Actualité France",
+    "developpes": [
+     {
+      "rubrique": "France",
+      "source": "Le Monde",
+      "date": "2026-12-20",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/20/deux-adolescents-ecroues-pour-avoir-elabore-un-projet-d-attaque-terroriste-visant-notamment-le-siege-de-la-france-insoumise_6823737_3224.html",
+      "auteur": "",
+      "titre": "Deux adolescents écroués pour un projet d'attaque terroriste visant LFI",
+      "chapo": "Un mineur de 17 ans et un jeune homme de 18 ans, mis en examen et placés en détention provisoire, sont soupçonnés d'avoir préparé ensemble une action violente contre plusieurs cibles.",
+      "sections": [
+       {
+        "intertitre": "Ce qui leur est reproché",
+        "texte": "Selon Le Monde, confirmé de source judiciaire, un mineur de 17 ans et un jeune homme de 18 ans ont été mis en examen pour « association de malfaiteurs terroriste en vue de la préparation de crimes d'atteintes aux personnes », puis placés en détention provisoire. Il leur est reproché « l'élaboration commune d'un projet d'action violente », avec plusieurs cibles envisagées, dont le siège de La France insoumise (LFI), à Paris. Le mineur est aussi mis en examen pour « violence avec usage ou menace d'une arme sans incapacité en relation avec une entreprise terroriste ». Tous deux contestent les faits ; les investigations ont été confiées à la DGSI. Les sources divergent sur la date : Le Monde indique une mise en examen le 21 novembre, tandis qu'une source judiciaire citée par ici.fr évoque une garde à vue le 18 novembre et une mise en examen deux jours plus tard."
+       },
+       {
+        "intertitre": "Le point de départ de l'enquête",
+        "texte": "Une enquête préliminaire a été ouverte le 10 septembre, d'après cette source judiciaire. Au départ, selon Le Monde, un renseignement étranger parvient à la DGSI : un Français, sous pseudonyme, cherche de l'aide pour fabriquer un détonateur avec un téléphone portable, en vue d'une attaque explosive. Il est identifié comme un adolescent de 17 ans vivant dans les Bouches-du-Rhône, décrit comme désocialisé et partisan de l'idéologie néonazie. Il tient des propos ouvertement racistes, semble fasciné par les armes à feu et les tueries de masse, et crée des sites Internet qui relèvent, selon les enquêteurs, de « l'inspiration d'ultradroite »."
+       },
+       {
+        "intertitre": "Les cibles et les objets saisis",
+        "texte": "Interrogé sur France Inter le dimanche 20 décembre, le ministre de l'Intérieur, Laurent Nuñez, a indiqué que les « cibles étaient diverses » : des médias plutôt proches de l'extrême droite, des personnalités de La France insoumise et des personnalités politiques de tout bord. Selon une source proche de l'enquête citée par franceinfo, de la poudre de ricine, une substance toxique, et une imprimante 3D ont été découvertes lors de perquisitions. Le ministre a ajouté que les auteurs ont été « mis hors d'état de nuire » et qu'une procédure judiciaire est en cours."
+       },
+       {
+        "intertitre": "Un profil de la nouvelle menace",
+        "texte": "Pour Le Monde, l'affaire illustre des projets terroristes observés depuis environ trois ans : des protagonistes adolescents ou tout juste majeurs, happés par une radicalisation exclusivement numérique, dans des courants idéologiques fluctuants, voire contradictoires, sur fond de fascination pour l'ultraviolence. Laurent Nuñez parle de « nouvelle forme de terrorisme » : des jeunes qui s'isolent et communiquent entre eux sur les réseaux sociaux, sans forcément de contact physique, puis décident de passer à l'action. Il les rattache au « nihilisme violent ». L'un d'eux se réfère à l'ultradroite, voire au néonazisme, et en même temps à l'État islamique, ce qui « peut paraître contradictoire »."
+       },
+       {
+        "intertitre": "Les réactions politiques",
+        "texte": "Manuel Bompard, coordinateur national de LFI, a jugé « stupéfiant de ne pas avoir été directement informé » du projet, regrettant de n'avoir pu prendre les mesures de sécurité nécessaires pour protéger les salariés et les bénévoles du parti. Le ministre lui a répondu qu'on « n'a pas à prévenir toutes les personnes qui peuvent être concernées », très nombreuses en l'occurrence, et que des dispositifs de protection permanente sont en place, les services de renseignement travaillant en continu : on protège des meetings et des personnalités lorsque des menaces caractérisées les concernent. Jean-Luc Mélenchon a remercié le FBI et le renseignement français, tout en dénonçant une police « dérisoire » à Paris et à Marseille, qui persécutait selon lui Rima Hassan et Sébastien Delogu, avant de conclure que « la macronie est un naufrage »."
+       }
+      ],
+      "synthese": "Deux jeunes de 17 et 18 ans sont en détention provisoire pour un projet d'attaque aux cibles multiples, dont LFI, qu'ils contestent. Le ministre de l'Intérieur y voit une forme nouvelle de terrorisme, nourrie par l'isolement en ligne et l'ultraviolence.",
+      "republication": "",
+      "reference": "",
+      "sources_complementaires": [
+       {
+        "source": "Radio France",
+        "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/projet-attentat-terroriste-6179202"
+       },
+       {
+        "source": "ici.fr",
+        "url": "https://www.ici.fr/ile-de-france/paris-75/paris/deux-adolescents-mis-en-examen-soupconnes-d-avoir-elabore-une-attaque-terroriste-visant-des-partis-politiques-dont-lfi-4751941"
+       }
+      ],
+      "format": "long",
+      "id": "a21"
+     },
+     {
+      "rubrique": "France",
+      "source": "Le Monde",
+      "date": "2026-12-21",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/21/neuf-personnes-mises-en-examen-apres-la-cyberattaque-au-credit-mutuel-arkea-pour-un-prejudice-estime-a-une-centaine-de-millions-d-euros_6823843_3224.html",
+      "auteur": "",
+      "titre": "Cyberattaque contre Arkéa : neuf mises en examen, préjudice encore incertain",
+      "chapo": "Neuf personnes ont été mises en examen après le piratage de Crédit mutuel Arkéa début novembre, dont le coût est chiffré à 100 ou 220 millions d'euros selon les sources.",
+      "sections": [
+       {
+        "intertitre": "Les mises en examen",
+        "texte": "Le parquet de Paris a déclaré à l'AFP, samedi 19 décembre, que neuf personnes avaient été mises en examen pour leur participation présumée à la cyberattaque qui a visé Crédit mutuel Arkéa début novembre. Une information judiciaire a été ouverte vendredi pour diverses infractions liées au piratage, mais aussi pour vol en bande organisée, association de malfaiteurs et blanchiment. Le même jour, les neuf personnes ont été présentées à un juge d'instruction : cinq ont été placées en détention provisoire, les quatre autres sous contrôle judiciaire. Ouest-France précise que leur profil n'est pas encore connu, et que l'information a d'abord été donnée par Le Parisien."
+       },
+       {
+        "intertitre": "La période des faits",
+        "texte": "Selon le parquet de Paris, le piratage des systèmes informatiques, le vol consécutif et les opérations de blanchiment ont été commis entre le 1er juillet et le 15 décembre 2026. L'attaque a été révélée début novembre : elle visait Crédit mutuel Arkéa, dont le siège est situé près de Brest. Zoom Invest résume ainsi l'ensemble des infractions retenues : des infractions informatiques, du vol en bande organisée, de l'association de malfaiteurs et du blanchiment, le parquet parlant plus largement de « diverses infractions liées au piratage »."
+       },
+       {
+        "intertitre": "Le préjudice : 100 ou 220 millions d'euros",
+        "texte": "Les sources ne s'accordent pas sur le montant. Le Monde rappelle que le président de la banque, Julien Carmona, évoquait dès l'attaque « une centaine de millions d'euros », soit « 1 % des fonds propres » ou « l'équivalent d'un trimestre de résultats », ce qui, selon lui, laissait la solidité de l'établissement « absolument pas affectée ». Un préjudice de 220 millions d'euros avait été évoqué samedi, mais d'après Le Monde, le parquet, après avoir reçu de nouvelles informations, a jugé ce montant « pas certain à ce stade » et estimé que le préjudice définitif ne pouvait être déterminé « en l'état ». À l'inverse, Zoom Invest écrit que le préjudice atteint désormais environ 220 millions d'euros, plus du double de l'estimation initiale, et Ouest-France cite le parquet évoquant « le vol consécutif d'environ 220 millions d'euros »."
+       },
+       {
+        "intertitre": "Une attaque jugée inédite",
+        "texte": "Dans un entretien à l'AFP après le piratage, Julien Carmona avait décrit une attaque « inédite en termes de sophistication » et de « technicité ». Il disait avoir le « douteux honneur d'être la première banque française, et je crois européenne, à faire l'objet d'une attaque frauduleuse (…) réussie ». Il parlait d'un « groupe criminel très bien organisé, très bien équipé, très bien outillé », auteur d'un « casse ou d'un braquage d'un genre nouveau », et affirmait n'avoir alors ni « informations » ni « revendications » de la part des attaquants. Zoom Invest souligne que son jugement sur la solidité de la banque reposait sur la première estimation des pertes, comparée à environ 1 % des fonds propres ou à un trimestre de résultats. Le Monde et Ouest-France reprennent la même formule du « braquage d'un genre nouveau » pour qualifier l'opération."
+       },
+       {
+        "intertitre": "Ce qui reste à établir",
+        "texte": "Plusieurs éléments restent donc ouverts. Le profil des neuf personnes mises en examen n'est pas connu, d'après Ouest-France. Le préjudice définitif ne peut pas être fixé « en l'état », selon le parquet cité par Le Monde. Quant aux auteurs, Julien Carmona indiquait lors de son entretien ne pas disposer de revendication de leur part, tout en estimant que l'établissement ne subissait aucune atteinte à sa solidité sur la base de la première estimation, celle d'une centaine de millions d'euros que Le Monde reprend dans son titre."
+       }
+      ],
+      "synthese": "Neuf personnes, dont cinq en détention provisoire, sont mises en examen pour une attaque menée selon le parquet entre le 1er juillet et le 15 décembre. Le montant du préjudice reste incertain : environ cent millions d'euros selon la banque, 220 selon deux sources, que Le Monde dit non confirmés par le parquet.",
+      "republication": "",
+      "reference": "",
+      "sources_complementaires": [
+       {
+        "source": "Zoom Invest",
+        "url": "https://zoominvest.fr/actualites/cyberattaque-contre-arkea-le-prejudice-reevalue-a-220-millions-deuros/tdaudyii434d1oosgcsyqcrf"
+       },
+       {
+        "source": "Ouest-France",
+        "url": "https://www.ouest-france.fr/societe/cyberattaque/cyberattaque-visant-le-credit-mutuel-arkea-neuf-mises-en-examen-le-prejudice-revu-a-220-millions-deuros-956ea9d4-fc79-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+       }
+      ],
+      "format": "long",
+      "id": "a28"
+     },
+     {
+      "rubrique": "France",
+      "source": "franceinfo",
+      "date": "2026-12-20",
+      "url": "https://www.franceinfo.fr/faits-divers/rassemblement-interdit-route-bloquee-nouveaux-incidents-en-bretagne-apres-le-placement-d-un-enfant-de-la-communaute-des-gens-du-voyage_8337846.html#xtor=RSS-3-[lestitres]",
+      "auteur": "",
+      "titre": "Morbihan : nouveaux incidents après le placement d'un enfant des gens du voyage",
+      "chapo": "Depuis jeudi soir, des membres de la communauté des gens du voyage protestent, parfois violemment, contre le placement judiciaire d'un enfant qui dénonce des violences intrafamiliales.",
+      "sections": [
+       {
+        "intertitre": "Les incidents de dimanche à Pontivy",
+        "texte": "De nouvelles violences se sont produites dimanche 20 décembre dans l'après-midi en périphérie de Pontivy, selon la préfecture du Morbihan. Un rassemblement souhaité par des gens du voyage devant la sous-préfecture, à 14 heures, avait été interdit par la préfecture. Malgré cela, environ 200 personnes se sont réunies, rapporte France 3 Bretagne, et quatre escadrons de gendarmerie mobile ont été déployés. Lors d'une conférence de presse à Pontivy, le préfet du Morbihan, Michaël Galy, a évoqué des troubles « de type violences urbaines » en périphérie de la commune, tandis que d'autres forces étaient « en train de converger dans le Morbihan ». La préfecture qualifie ces événements de nouvelles violences, après plusieurs jours de tensions dans le département, où les gens du voyage protestent contre le placement de l'un des leurs."
+       },
+       {
+        "intertitre": "Une route bloquée à Vannes",
+        "texte": "Samedi, vers 22 heures, « un groupe de 70 individus a bloqué la RN 165 dans les deux sens de circulation » sur la commune de Vannes, « en procédant à l'incendie de palettes », a précisé la préfecture dans un communiqué. Selon la même source, six automobilistes ont été pris à partie par des membres de la communauté. Des gendarmes et des policiers sont intervenus pour disperser le groupe, après quoi les pompiers ont pu éteindre l'incendie. Ces faits s'ajoutent à ceux des jours précédents, rappelés par la préfecture : jeudi, des gens du voyage avaient pris pour cible la brigade de gendarmerie de Baud, puis bloqué pendant plus de cinq heures la route nationale Rennes-Lorient ; vendredi, un « véritable raid, violent et organisé » avait touché plusieurs villes du centre-Bretagne, d'après la préfecture."
+       },
+       {
+        "intertitre": "L'origine : un enfant placé",
+        "texte": "Ces incidents font suite à la mise en protection urgente par la justice d'un enfant de la communauté. Le 14 décembre, le parquet de Lorient a reçu le signalement d'un établissement scolaire concernant un enfant né en 2017 qui se plaignait de violences intrafamiliales, a expliqué dimanche la procureure de la République de Lorient, Laëtitia Mirande, d'après ICI Armorique. Selon elle, la brigade de Baud a pris la procédure immédiatement en main, avant l'audition de l'enfant. Lors de son audition, l'enfant a dénoncé des violences physiques, mais aussi des agressions sexuelles « dans le milieu intrafamilial »."
+       },
+       {
+        "intertitre": "La décision de justice",
+        "texte": "Selon la magistrate, compte tenu de ces dénonciations, et parce que l'enfant avait demandé de l'aide à plusieurs reprises et craignait pour son intégrité physique, le parquet a pris une ordonnance de placement provisoire afin d'assurer sa sécurité, dans le cadre d'une mise en protection urgente décidée par la justice. Le lieu de placement est tenu secret pour « d'évidentes raisons de sécurité ». Par ailleurs, selon la même source, une enquête en flagrance a été ouverte des chefs de violences sur personnes de l'autorité publique, de menaces de mort, de dégradations et de tentatives de cambriolage."
+       },
+       {
+        "intertitre": "La réponse des autorités",
+        "texte": "Face à ces troubles qui touchent le département depuis jeudi soir, le préfet a jugé « inacceptables » et « incompréhensibles » les exactions, les troubles à l'ordre public et les « raids punitifs » constatés. Il a assuré que l'État poursuivait le dialogue avec la communauté, mais que sa réponse serait « ferme » et « intraitable », et que les forces de sécurité intérieure seraient déployées « tant que nécessaire » pour mettre un terme à ces troubles à l'ordre public. Le préfet a tenu ces propos dans l'après-midi du dimanche, alors que les incidents étaient encore en cours en périphérie de Pontivy."
+       }
+      ],
+      "synthese": "Depuis jeudi, des gens du voyage manifestent, parfois violemment, dans le Morbihan contre le placement d'un enfant qui dénonce des violences physiques et sexuelles dans son entourage familial. La préfecture promet une réponse ferme, tout en maintenant le dialogue avec la communauté.",
+      "republication": "",
+      "reference": "",
+      "sources_complementaires": [
+       {
+        "source": "Franceinfo",
+        "url": "https://www.franceinfo.fr/faits-divers/rassemblement-interdit-route-bloquee-nouveaux-incidents-en-bretagne-apres-le-placement-d-un-enfant-de-la-communaute-des-gens-du-voyage_8337846.html"
+       }
+      ],
+      "format": "long",
+      "id": "a37"
+     }
+    ],
+    "breves": [
+     {
+      "rubrique": "France",
+      "source": "Le Monde",
+      "date": "2026-12-20",
+      "url": "https://www.lemonde.fr/politique/video/2026/12/20/l-exercice-du-pouvoir-selon-emmanuel-macron-le-documentaire-du-monde-dans-les-coulisses-de-l-elysee_6823683_823448.html",
+      "auteur": "",
+      "id": "a18",
+      "titre": "Macron : le « Monde » raconte dix ans de pouvoir à l'Élysée",
+      "texte": "Le Monde consacre un documentaire inédit aux coulisses de l'Élysée depuis 2017. Le quotidien décrit une verticalisation du rapport entre la présidence et le reste du pays, loin de la promesse d'une ascension de la société civile."
+     },
+     {
+      "rubrique": "France",
+      "source": "franceinfo",
+      "date": "2026-12-20",
+      "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/en-images-vagues-hautes-de-20-m-rafales-de-vent-depassant-110-km-h-la-tempete-diane-a-balaye-le-littoral-atlantique_8337324.html#xtor=RSS-3-[lestitres]",
+      "auteur": "",
+      "id": "a32",
+      "titre": "Tempête Diane : vagues de 20 m et rafales au-delà de 110 km/h",
+      "texte": "La tempête Diane a balayé le littoral atlantique, avec des vagues hautes de 20 m et des rafales dépassant 110 km/h. Neuf départements français restaient en vigilance jaune dimanche."
+     },
+     {
+      "rubrique": "France",
+      "source": "franceinfo",
+      "date": "2026-12-20",
+      "url": "https://www.franceinfo.fr/faits-divers/terrorisme/ce-que-l-on-sait-du-projet-d-attentat-de-deux-jeunes-soupconnes-d-appartenir-a-la-mouvance-du-nihilisme-violent-et-qui-voulaient-s-en-prendre-a-des-politiques-et-des-medias_8337537.html#xtor=RSS-3-[lestitres]",
+      "auteur": "",
+      "id": "a30",
+      "titre": "Projet d'attentat : ce que l'on sait des deux suspects",
+      "texte": "Les deux suspects, âgés de 17 et 18 ans, ont été mis en examen pour association de malfaiteurs terroriste criminelle. Ils sont soupçonnés d'appartenir à la « mouvance du nihilisme violent » et voulaient s'en prendre à des responsables politiques et à des médias."
+     }
+    ]
+   },
+   {
+    "id": "monde",
+    "titre": "Actualité Monde",
+    "developpes": [
+     {
+      "rubrique": "Géopolitique",
+      "source": "Le Grand Continent",
+      "date": "2026-12-19",
+      "url": "https://legrandcontinent.eu/fr/2026/12/19/sous-xi-la-recomposition-des-elites-chinoises-fragilise-le-regime/",
+      "auteur": "Ramona Bloj",
+      "titre": "Chine : la chute de Chen Jining révèle la fragilité des élites de Xi Jinping",
+      "chapo": "L'éviction du secrétaire du Parti à Shanghai, Chen Jining, prolonge les purges et pose la question de la succession de Xi Jinping à l'approche du XXIe Congrès.",
+      "sections": [
+       {
+        "intertitre": "Le déclencheur",
+        "texte": "Les changements politiques déclenchés en Chine au début de l'année avec la mise à l'écart de deux des plus hauts gradés de l'armée ne cessent de s'amplifier. Le 24 novembre, la chute de Chen Jining, secrétaire du Parti communiste chinois (PCC) à Shanghai et membre du Politburo, a été officiellement annoncée. Considéré par beaucoup comme un potentiel Premier ministre, voire un possible successeur de Xi Jinping, il n'avait donné aucun signe avant-coureur de disgrâce. Il aurait été convoqué par le Bureau général du Comité central le 29 octobre, jour de clôture du cinquième plénum du XXe Comité central, consacré au renforcement de la discipline. Il serait rentré à Shanghai le lendemain, puis serait apparu en public peu avant l'annonce. Le 7 décembre, Xi Jinping a désigné pour lui succéder Zhang Guoqing, l'un des quatre vice-Premiers ministres."
+       },
+       {
+        "intertitre": "Les raisons possibles",
+        "texte": "Le communiqué officiel se borne à évoquer des « graves violations de la discipline et de la loi », formule qui renvoie généralement à la corruption ou aux activités factionnelles, c'est-à-dire à un défaut de loyauté envers Xi. L'article juge la seconde hypothèse moins convaincante, Chen devant rester très prudent et multipliant les marques de respect envers Xi et sa ligne. La corruption lui paraît plus probable, même si les faits n'ont pas été révélés. Selon des rumeurs relayées notamment par le quotidien taïwanais Lianhe Bao, l'épouse de Chen, Hu Qing, aurait fait partie d'un cercle animé par l'épouse de Ma Xingrui, autre membre du Politburo, visé par une enquête début avril puis exclu du Parti. Les autorités accusent Ma d'avoir monnayé sa position contre des faveurs sexuelles et d'avoir aidé des proches à acquérir des logements à prix réduit."
+       },
+       {
+        "intertitre": "Un parcours issu de Tsinghua",
+        "texte": "Chen Jining incarne le passage du monde universitaire et de l'expertise à la politique. Diplômé de Tsinghua, il a mené dix ans d'études et de recherches en sciences de l'environnement à Londres, notamment à l'Imperial College, jusqu'en 1998, puis il est devenu président de Tsinghua en 2012. Cette université, qui compte Zhu Rongji, Hu Jintao et Xi Jinping parmi ses anciens élèves, est un vivier de dirigeants. Sa carrière y a croisé celle de Chen Xi, alors responsable du Parti dans l'établissement et ancien colocataire de Xi Jinping, devenu l'un de ses plus proches collaborateurs à la tête du département de l'Organisation du Comité central. Chen Xi a favorisé plusieurs personnalités issues de Tsinghua, d'où la « faction de Tsinghua ». Ministre de l'Environnement en 2015, puis maire de Pékin, Chen Jining avait été transféré à Shanghai en 2022 en remplacement de Li Qiang, appelé à devenir Premier ministre."
+       },
+       {
+        "intertitre": "Une purge qui peut se retourner contre Xi",
+        "texte": "La chute de Chen Jining, de Ma Xingrui et de Zhang Youxia marque la décomposition de l'ancienne sphère politique. Des sept membres de la Commission militaire centrale formée par Xi quatre ans auparavant, il ne reste que lui-même et un autre fidèle. Sur les 24 membres du Politburo élus lors du précédent Congrès, quatre ont été écartés en un peu plus d'un an. Xi écarte les rivaux potentiels et entretient une campagne anticorruption permanente, outil de contrôle très efficace mais qui peut lui échapper et devenir une arme entre prétendants. Comme il privilégie l'idéologie et la loyauté, l'expertise et les diplômes ne sont plus des atouts. En détruisant les règles de succession et de limitation des mandats, il a concentré un pouvoir quasi total, mais créé un vide politique dangereux. Les purgés ayant été promus par Xi lui-même, il ne peut en imputer la faute à ses prédécesseurs, ce qui peut réduire la légitimité du Parti et de sa campagne anticorruption."
+       }
+      ],
+      "synthese": "À moins d'un an du XXIe Congrès, les purges ont écarté des figures majeures, dont certaines promues par Xi lui-même. Malgré l'image de sérénité qu'il affiche, par exemple lors de sa rencontre avec son homologue américain au G20, cette fragilité structurelle rend l'avenir politique de la Chine incertain.",
+      "republication": "",
+      "reference": "",
+      "sources_complementaires": [],
+      "format": "long",
+      "id": "a89"
+     },
+     {
+      "rubrique": "Géopolitique",
+      "source": "Le Grand Continent",
+      "date": "2026-12-20",
+      "url": "https://legrandcontinent.eu/fr/2026/12/20/avec-le-sabotage-en-serbie-la-guerre-politique-de-poutine-contre-leurope-change-dechelle/",
+      "auteur": "Ramona Bloj",
+      "titre": "Serbie : Washington attribue au GRU l'explosion de l'usine Prva Iskra",
+      "chapo": "Selon le New York Times, le renseignement américain impute au GRU russe le sabotage de l'usine d'explosifs serbe Prva Iskra, qui a fait seize morts le 12 décembre.",
+      "sections": [
+       {
+        "intertitre": "Ce qui est annoncé",
+        "texte": "Le 19 décembre, le New York Times a révélé que la communauté du renseignement américaine attribue au GRU, le service de renseignement militaire russe, le sabotage qui a détruit l'usine d'explosifs Prva Iskra. Le 12 décembre vers 3 h 30, une série d'explosions a ravagé l'ensemble du site, à une vingtaine de kilomètres au sud-ouest de la capitale serbe. Le bilan s'élève à seize morts et à plus de 1 700 blessés. Plus de 6 000 personnes ont été déplacées, leurs habitations ayant été soufflées et l'eau potable contaminée. Selon le quotidien, un sabotage de cette ampleur serait sans précédent en Europe hors du théâtre ukrainien. Ni la CIA, ni le Kremlin, ni les autorités serbes n'ont répondu à ses sollicitations."
+       },
+       {
+        "intertitre": "Une usine liée à l'effort de guerre",
+        "texte": "L'usine occupait une place importante dans les chaînes de valeur soutenant l'effort de guerre en Ukraine. Majoritairement détenue par l'État serbe, Prva Iskra, « première étincelle » en serbe, produisait du TNT et d'autres matériaux explosifs depuis 1938. Sa destruction laisse l'usine polonaise Nitro-Chem de Bydgoszcz comme seul grand producteur de TNT en Europe hors de Russie. D'après un document gouvernemental serbe obtenu par The Times, le site devait expédier seize tonnes d'explosifs deux jours après la catastrophe, par la division transport du groupe tchèque STV, fournisseur de munitions de l'Ukraine."
+       },
+       {
+        "intertitre": "Un pays officiellement aligné sur Moscou",
+        "texte": "Une telle attaque pourrait être considérée comme un acte de guerre contre un pays réputé aligné sur Moscou, qui n'applique pas de sanctions contre la Russie et a accueilli des dizaines de milliers de ses ressortissants depuis 2022. L'ancien homme fort serbe, Aleksandar Vučić, menait pourtant depuis quatre ans une sorte de double jeu : il vendait du matériel militaire à l'Ukraine via des intermédiaires turcs et tchèques. Un audit ukrainien obtenu par le New York Times documente l'achat, en 2024, de 13 millions de dollars d'artillerie à roquettes serbe par sociétés interposées. Depuis la victoire de la Liste étudiante en octobre, la Serbie attend la formation d'un gouvernement, et une élection présidentielle doit se tenir dimanche prochain. L'enquête sur la responsabilité russe se déroule dans cet interrègne, entre les mains de responsables sécuritaires issus de l'ancien régime."
+       },
+       {
+        "intertitre": "Une campagne plus large en Europe",
+        "texte": "Du 12 au 18 décembre, l'Observatoire de la guerre politique en Europe du Grand Continent a recensé 24 actions hostiles, dont dix attribuées à la Russie ou soupçonnées de l'être : sept sabotages, cinq incidents aériens, quatre affaires d'espionnage et trois opérations d'ingérence. Le 17 décembre, la Roumanie a déclaré avoir déjoué « de multiples tentatives de sabotage », coordonnées depuis la Fédération de Russie, et le groupe polonais Orlen a subi une cyberattaque. Selon l'enquête Eurobazooka de Cluster17, menée auprès de 6 141 personnes en novembre, 58 % des Européens estiment que la Russie est déjà en guerre contre l'Europe."
+       }
+      ],
+      "synthese": "Washington impute au GRU la destruction d'une usine de TNT serbe, qui a fait seize morts et plus de 1 700 blessés. Cet acte s'inscrit dans une campagne de sabotage visant l'Europe, alors que la Serbie attend la formation d'un gouvernement.",
+      "republication": "",
+      "reference": "",
+      "sources_complementaires": [],
+      "format": "long",
+      "id": "a88"
+     }
+    ],
+    "breves": [
+     {
+      "rubrique": "Monde",
+      "source": "Al Jazeera",
+      "date": "2026-12-20",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
+      "auteur": "",
+      "id": "a87",
+      "titre": "Que signifie la fin de la mission de l'ONU au Liban ?",
+      "texte": "Les Casques bleus de l'ONU doivent quitter le Liban dans le cadre d'un retrait échelonné. Dans le même temps, la mission de l'ONU en Syrie a été prolongée."
+     },
+     {
+      "rubrique": "Europe",
+      "source": "Politico Europe",
+      "date": "2026-12-20",
+      "url": "https://www.politico.eu/article/4-dead-dozens-injured-following-russian-strikes-ukrainian-city/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "auteur": "Victor Goury-Laffont",
+      "id": "a59",
+      "titre": "Quatre morts et des dizaines de blessés après des frappes russes sur une ville ukrainienne",
+      "texte": "Les frappes russes sur une ville ukrainienne ont fait quatre morts et des dizaines de blessés. Ces attaques surviennent alors que Moscou accuse à nouveau Kiev d'avoir frappé le pont de Kertch, en Crimée, stratégiquement important."
+     },
+     {
+      "rubrique": "Monde",
+      "source": "Al Jazeera",
+      "date": "2026-12-21",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+      "auteur": "Enes Abuomer; Kristina Harazim",
+      "id": "a82",
+      "titre": "Araghchi : les Iraniens ne plieront pas malgré les sanctions américaines",
+      "texte": "Le chef de la diplomatie iranienne tient ces propos alors que, selon les forces iraniennes, deux autres pétroliers ont heurté des mines et pris feu dans le détroit d'Ormuz."
+     }
+    ]
+   },
+   {
+    "id": "recherche",
+    "titre": "Recherche & travaux d'experts",
+    "developpes": [
+     {
+      "rubrique": "Droit",
+      "source": "Verfassungsblog",
+      "date": "2026-12-19",
+      "url": "https://verfassungsblog.de/climate-change-and-computing-in-courts/",
+      "auteur": "Nick Scott; Heng Wang",
+      "titre": "IA et climat : les recours contre les data centres montrent leurs limites",
+      "chapo": "Nick Scott et Heng Wang examinent comment les tribunaux sont saisis des effets climatiques des centres de données liés à l'IA, et pourquoi ces recours ne suffisent pas.",
+      "sections": [
+       {
+        "intertitre": "La question",
+        "texte": "Alors que gouvernements, entreprises et investisseurs cherchent les gains économiques promis par l'intelligence artificielle (IA), les inquiétudes sur son impact environnemental grandissent. Les data centres, de plus en plus vastes et souvent regroupés, consomment beaucoup d'électricité : environ 1,5 % de la consommation mondiale en 2024, mais près d'un quart de la demande en Irlande et en Virginie. L'IA aggrave aussi le climat par ses usages, notamment en rendant l'extraction fossile moins chère et plus efficace. Face à une opinion américaine et britannique de plus en plus sceptique, des communautés et associations contestent ces projets en justice. Les auteurs se demandent ce que ces recours permettent vraiment, au regard de régimes juridiques mal accordés entre eux."
+       },
+       {
+        "intertitre": "Les conclusions",
+        "texte": "Les recours contre les data centres visent surtout des décisions publiques d'autorisation. Dans Center for Biological Diversity v City of Pittsburg, en Californie, une transaction a imposé des mesures d'atténuation et un financement de projets climatiques. En janvier 2026, le gouvernement britannique a cédé devant la High Court et accepté d'évaluer les émissions d'un centre hyperscale. Aux États-Unis, NAACP v X.AI Corp. vise, au titre du Clean Air Act, des turbines au méthane non autorisées, ce qui touche indirectement le climat. En Irlande, Friends of the Irish Environment invoque les objectifs climatiques nationaux. Mais ces actions restent limitées : elles portent sur un projet et peuvent être contournées par un déplacement ou une réduction de taille ; elles exigent une législation climatique que certains pays, comme les États-Unis au niveau fédéral, n'ont pas ; et elles saisissent mal les émissions liées aux usages de l'IA dans les secteurs polluants."
+       },
+       {
+        "intertitre": "La méthode",
+        "texte": "Le texte est une analyse juridique. Les auteurs mettent en regard les cadres du droit de l'environnement et ceux du droit de l'IA, comme le règlement européen 2024/1689, puis passent en revue plusieurs affaires récentes, aux États-Unis, au Royaume-Uni et en Irlande, pour voir comment le climat y est invoqué. Ils s'appuient aussi sur des sondages d'opinion et sur des décisions de justice antérieures, par exemple R (Finch) v Surrey County Council, pour évaluer les émissions indirectes."
+       },
+       {
+        "intertitre": "Ce que ça implique",
+        "texte": "Les auteurs plaident pour des « passerelles » entre monde numérique et monde physique. Des objectifs d'énergie renouvelable pour les data centres existent déjà en Allemagne, en Espagne et à New York, et la Chine a affiché une stratégie d'implantation, « Eastern Data and Western Computing ». Les lois sur l'IA pourraient tenir compte du climat : les catégories de systèmes « à haut risque » dans l'UE et « à fort impact » en Corée du Sud pourraient viser les activités qui alimentent les risques climatiques. Les entreprises pourraient aussi être visées : en décembre 2026, ClientEarth et Leitmotiv ont déposé une plainte contre OpenAI devant le Conseil des droits de l'homme de l'ONU, dénonçant des émissions opaques et mal alignées sur la neutralité carbone. Les recours contre les data centres resteront un levier majeur, mais un élément parmi d'autres."
+       },
+       {
+        "intertitre": "Les limites",
+        "texte": "Les auteurs soulignent que ces recours s'attaquent aux projets plutôt qu'au système : les développeurs peuvent changer de juridiction ou réduire la taille des sites pour échapper aux seuils. Ils exigent une base législative climatique parfois absente. Enfin, les émissions indirectes de l'IA, dites de « scope 3 », sont difficiles à établir à l'échelle d'un data centre, la chaîne de causalité étant plus complexe et moins directe que pour l'extraction fossile. Chaque mesure proposée se heurtera aussi à des difficultés de mise en œuvre et aux forces politiques et économiques qui poussent l'IA."
+       }
+      ],
+      "synthese": "Les recours contre les data centres révèlent l'impact climatique de l'IA, mais ils restent locaux et dépendent des législations en vigueur. Les auteurs estiment qu'ils doivent s'inscrire dans des efforts plus larges, transfrontaliers et couvrant plusieurs régimes juridiques.",
+      "republication": "",
+      "reference": "Nick Scott et Heng Wang, Verfassungsblog, 19 décembre 2026, billet de blog de chercheurs (« Climate Change and Computing in Courts ») ; institutions non précisées dans le texte fourni.",
+      "sources_complementaires": [],
+      "format": "long",
+      "id": "a98"
+     }
+    ],
+    "breves": [
+     {
+      "rubrique": "Économie et social",
+      "source": "NBER",
+      "date": null,
+      "url": "https://www.nber.org/papers/w36115#fromrss",
+      "auteur": "Johanna Catherine Maclean; Stefan Pichler; Nicolas R Ziebarth",
+      "id": "a94",
+      "titre": "Congé payé public et avantages privés : un effet d'éviction aux États-Unis",
+      "texte": "Depuis 2017, dix États américains et le District de Columbia ont mis en place un congé familial et médical payé, financé par des cotisations sur les salaires. À partir de données de la National Compensation Survey (2009-2023), les auteurs constatent un effet d'éviction substantiel : la part d'emplois proposant un congé familial payé par l'employeur recule de 4,7 points, soit 30 % de son niveau antérieur de 15,6 %."
+     },
+     {
+      "rubrique": "Économie et social",
+      "source": "NBER",
+      "date": null,
+      "url": "https://www.nber.org/papers/w36111#fromrss",
+      "auteur": "Michael Kremer; Christopher M Snyder; Witold Więcek",
+      "id": "a92",
+      "titre": "Dosage optimal des vaccins face à la pénurie : étude de Kremer, Snyder et Więcek",
+      "texte": "L'urgence de maîtriser une épidémie par une vaccination rapide d'une large population peut créer des pénuries, que des doses fractionnées peuvent atténuer. Un modèle simplifié montre comment la dose optimale varie selon la rareté des approvisionnements, la forme de la relation dose-réponse et l'ampleur des effets secondaires et autres coûts. Dans un modèle épidémiologique calibré sur le Covid-19, le dosage fractionné réduirait la mortalité jusqu'à 28 % par rapport aux doses pleines."
+     },
+     {
+      "rubrique": "Économie et social",
+      "source": "NBER",
+      "date": null,
+      "url": "https://www.nber.org/papers/w36105#fromrss",
+      "auteur": "",
+      "id": "a91",
+      "titre": "Centre de l'économie mondiale : la frontière russo-kazakhe",
+      "texte": "Selon un document de travail du NBER signé Jeffrey Sachs, le centre médian de l'économie mondiale se situe en 2026 sur la frontière russo-kazakhe, entre Troïsk et Kostanaï. Il s'agit d'un vaste plateau plutôt que d'un point précis."
+     },
+     {
+      "rubrique": "Économie et social",
+      "source": "NBER",
+      "date": null,
+      "url": "https://www.nber.org/papers/w36120#fromrss",
+      "auteur": "",
+      "id": "a96",
+      "titre": "Travail via plateforme : une définition encore absente",
+      "texte": "Il n'existe pas de définition largement admise du travail via plateforme numérique, ce qui fait varier fortement les estimations de sa taille d'une étude à l'autre. Anne Polivka examine ces questions de mesure dans un document de travail du NBER."
+     }
+    ]
+   },
+   {
+    "id": "veille",
+    "titre": "Veille réglementaire",
+    "developpes": [
+     {
+      "rubrique": "Sanctions et export",
+      "source": "Crowdfund Insider",
+      "date": "2026-12-20",
+      "url": "https://www.crowdfundinsider.com/2026/12/331231-eu-22nd-sanctions-package-targets-russian-crypto-infrastructure-and-seven-mining-firms/",
+      "auteur": "Omar Faridi",
+      "titre": "Sanctions européennes : sept sociétés russes de cryptomonnaies visées",
+      "chapo": "Le 22e paquet de sanctions de l'UE contre la Russie interdit toute transaction avec sept entreprises russes d'actifs numériques et vise pour la première fois un pays entier, le Kirghizistan.",
+      "sections": [
+       {
+        "intertitre": "Ce qui est annoncé",
+        "texte": "Selon Crowdfund Insider, les autorités européennes ont interdit les transactions, directes ou indirectes, avec sept entreprises russes d'actifs numériques : Bitcluster, GIS Mining, Intellion Data Systems, Sibmain, Promminer, Tokeon et Sistema Crypto LLC. La mesure s'applique depuis le 18 décembre 2026, dans le cadre du 22e paquet de sanctions contre la Russie, que le Conseil de l'Union européenne a formellement adopté la veille. Aucune personne ni société relevant de l'UE ne peut plus commercer avec elles. Le règlement (UE) 2026/2846 élargit l'article 5ad de la législation existante, ce qui donne aux autorités de plus larges motifs juridiques pour sanctionner ceux qui construisent, gèrent ou font fonctionner une infrastructure d'actifs numériques en Russie."
+       },
+       {
+        "intertitre": "Le contexte",
+        "texte": "D'après Crowdfund Insider, l'extension répond à des décisions prises par le Kremlin ces deux dernières années. Dans son argumentaire juridique, le Conseil rappelle que Moscou a autorisé l'usage des actifs numériques pour le règlement des échanges transfrontaliers et mis en place des cadres légalisant le minage sur son territoire. Les responsables européens y voient une stratégie délibérée de l'État pour contourner le blocus bancaire occidental et bâtir des circuits de paiement internationaux alternatifs et résilients. Le minage russe attirant de gros investissements, Bruxelles a voulu couper l'accès européen aux fournisseurs de matériel et aux exploitants de centres de données qui le soutiennent. Selon la même source, Bitcluster est spécialisée dans le matériel et les solutions de minage, tandis que GIS Mining exploite de grands centres de données qui hébergent des équipements très gourmands en énergie."
+       },
+       {
+        "intertitre": "Ce que ça change",
+        "texte": "Pour éviter des perturbations brutales chez les entreprises européennes de bonne foi qui doivent rompre leurs liens, l'UE a prévu un délai de liquidation très limité. Jusqu'au 7 janvier 2027, les opérateurs concernés peuvent effectuer les seules transactions strictement nécessaires pour mettre fin aux relations contractuelles existantes ou pour déconnecter les services de messagerie financière spécialisée liés aux sociétés désignées. Selon Crowdfund Insider, les échanges courants, les transferts commerciaux et la poursuite normale des activités sont expressément exclus de cette dérogation, et tout retrait ou transfert d'actifs durant cette période doit servir directement à la fermeture définitive de comptes ou de contrats."
+       },
+       {
+        "intertitre": "Un paquet bien plus large",
+        "texte": "Le paquet dépasse largement le secteur des cryptomonnaies. Les deux sources indiquent que les sanctions économiques sectorielles sont prolongées jusqu'à la fin de décembre 2029 (le 19 décembre 2029 selon Crowdfund Insider, contre juillet 2027 auparavant). Digital Watch Observatory compte 163 inscriptions supplémentaires, dont six banques russes soumises à un gel des avoirs et 63 établissements financiers frappés d'une interdiction de transaction. Les restrictions sur les opérateurs, plateformes et portefeuilles de cryptoactifs, liés surtout au réseau de paiement A7, touchent des entités de plusieurs pays, dont la Serbie, les Émirats arabes unis et le Vietnam. Le texte ajoute 74 navires à la liste de la flotte fantôme, qui en compte désormais 735, et gèle les avoirs de 12 facilitateurs de cette flotte."
+       },
+       {
+        "intertitre": "Le cas du Kirghizistan",
+        "texte": "Pour la première fois, l'UE active son mécanisme anti-contournement pour les cryptoactifs à l'égard d'un pays entier. À partir du 7 janvier 2027, les entités soumises au droit européen ne pourront plus traiter avec les prestataires de services et plateformes d'échange d'actifs numériques établis au Kirghizistan, qu'ils figurent ou non individuellement sur une liste de sanctions. Bruxelles invoque l'échec persistante des autorités kirghizes à freiner les réseaux de contournement sur leur sol."
+       }
+      ],
+      "synthese": "L'Union européenne passe de gels de comptes ponctuels à une action sur l'infrastructure même des cryptoactifs russes et sur leurs intermédiaires dans des pays tiers. Elle cherche ainsi à réduire les voies par lesquelles Moscou peut déplacer des capitaux hors du système bancaire mondial traditionnel.",
+      "republication": "",
+      "reference": "",
+      "sources_complementaires": [
+       {
+        "source": "Digital Watch Observatory",
+        "url": "https://dig.watch/updates/eu-sanctions-russian-crypto-financial-networks"
+       }
+      ],
+      "format": "long",
+      "id": "a109"
+     },
+     {
+      "rubrique": "Sanctions et export",
+      "source": "Reuters",
+      "date": "2026-12-21",
+      "url": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/",
+      "auteur": "",
+      "titre": "Le Sénat américain adopte trois lois sur les exportations de puces d'IA",
+      "chapo": "Le Sénat des États-Unis a adopté dimanche trois textes pour freiner l'accès de la Chine aux puces d'IA avancées, dans le sillage des critiques visant Nvidia.",
+      "sections": [
+       {
+        "intertitre": "Ce qui a été adopté",
+        "texte": "Selon Reuters, dont seul le titre figure dans la matière disponible, le Sénat américain a adopté une législation de contrôle des exportations, sur fond d'inquiétudes concernant Nvidia. Les précisions qui suivent proviennent d'Al Jazeera, seule source détaillée. Ces textes visent à limiter le flux de puces d'intelligence artificielle avancées vers des adversaires étrangers, alors que la pression monte pour restreindre l'accès de la Chine à des technologies américaines sensibles, dans le contexte du scandale Nvidia. Les trois projets de loi, soutenus par un large consensus entre républicains et démocrates, ont été adoptés sans objection tôt dimanche, lors d'une séance de nuit, au moment où les sénateurs terminaient leurs travaux de l'année."
+       },
+       {
+        "intertitre": "Les trois textes",
+        "texte": "D'après Al Jazeera, le Chip Security Act exigerait que les puces exportées comportent des technologies de vérification de leur localisation, ou d'autres moyens de les suivre, afin de s'assurer qu'elles ne sont pas détournées de manière illicite. L'AI Overwatch Act durcirait les restrictions applicables aux exportations de puces d'IA avancées vers la Chine et certains autres pays. Enfin, le MATCH Act demanderait aux agences fédérales de travailler plus étroitement avec les alliés des États-Unis, pour que les équipements de fabrication de semi-conducteurs et d'autres matériels ne soient pas exportés vers des pays jugés préoccupants."
+       },
+       {
+        "intertitre": "Le contexte : Nvidia et l'enquête du Congrès",
+        "texte": "Al Jazeera explique que les parlementaires espéraient inclure ces contrôles à l'export dans un vaste projet de loi sur la politique de défense. Lorsque celui-ci a échoué, ils ont agi rapidement pour faire adopter les mesures séparément. Cette législation intervient alors que le Congrès élargit son enquête sur la manière dont l'administration du président Donald Trump gère les exportations, les puces d'IA les plus avancées de Nvidia étant parvenues en Chine malgré les restrictions américaines. Le chef de file des démocrates au Sénat, Chuck Schumer, a déclaré que le texte visait en particulier le fabricant américain de puces Nvidia."
+       },
+       {
+        "intertitre": "Les auditions et les réactions",
+        "texte": "Toujours selon Al Jazeera, le directeur général de Nvidia, Jensen Huang, a été longuement interrogé lors de plusieurs auditions au Congrès ce mois-ci. Il y a reconnu une liaison amoureuse avec Alice Huang, ancienne dirigeante de Megaspeed, dont l'entreprise a acquis pour des milliards de dollars de puces d'IA avancées de Nvidia et qui est soupçonnée d'avoir des liens avec le renseignement chinois. La semaine dernière, des sénateurs ont aussi questionné le secrétaire au Commerce, Howard Lutnick, qui a refusé d'assumer la responsabilité de la circulation des puces américaines à l'étranger et a rejeté sur d'autres agences fédérales la faute d'éventuels trafics et leur surveillance. Le sénateur démocrate Ruben Gallego a déclaré dimanche sur Fox News que les démocrates comme les républicains ne pensent pas que Howard Lutnick exerçait correctement les contrôles à l'export."
+       },
+       {
+        "intertitre": "Les déclarations et la suite",
+        "texte": "La sénatrice Elizabeth Warren, première démocrate de la commission bancaire du Sénat, a jugé que l'adoption de ces textes est une étape essentielle pour que la technologie américaine avancée ne tombe pas entre les mains de la Chine ou d'autres pays préoccupants. Le républicain Pete Ricketts, cosignataire du MATCH Act, a écrit sur X qu'un monde où la Chine communiste dominerait l'IA serait mauvais pour l'Amérique et pour le reste du monde, et il a appelé la Chambre des représentants à adopter le paquet au plus vite. La Chambre doit, selon Al Jazeera, approuver une législation similaire lundi. Al Jazeera relève que républicains et démocrates montrent un rare accord sur la nécessité de mieux contrôler cette technologie, centrale dans la course à l'IA."
+       }
+      ],
+      "synthese": "Le Sénat américain a adopté sans objection trois textes sur les exportations de puces d'IA, après l'échec de leur intégration à la loi sur la défense. La Chambre des représentants doit se prononcer sur une législation similaire lundi, tandis que l'enquête du Congrès sur Nvidia et l'administration se poursuit.",
+      "republication": "",
+      "reference": "",
+      "sources_complementaires": [
+       {
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss"
+       },
+       {
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal"
+       }
+      ],
+      "format": "long",
+      "id": "a118"
+     }
+    ],
+    "breves": [
+     {
+      "rubrique": "Sanctions et export",
+      "source": "Briefs Finance",
+      "date": "2026-12-20",
+      "url": "https://www.briefs.co/news/binance-restricts-kucoin-transactions-after-eu-sanctions/",
+      "auteur": "",
+      "id": "a111",
+      "titre": "Binance restreint les transactions liées à KuCoin après des sanctions de l'UE",
+      "texte": "Binance restreint les transactions liées à KuCoin après l'adoption de sanctions européennes, selon Briefs Finance."
+     },
+     {
+      "rubrique": "CSRD et CSDDD",
+      "source": "Économie Matin",
+      "date": "2026-12-19",
+      "url": "https://www.economiematin.fr/bce-garanties-csrd-criteres-eligibilite-decision-decembre-2026",
+      "auteur": "",
+      "id": "a129",
+      "titre": "La BCE renonce à exiger le reporting de durabilité pour certaines garanties",
+      "texte": "La Banque centrale européenne ne fait plus du reporting de durabilité un critère d'éligibilité de certaines garanties, selon Économie Matin."
+     }
+    ]
+   },
+   {
+    "id": "curiosites",
+    "titre": "Curiosités",
+    "developpes": [
+     {
+      "rubrique": "Idées",
+      "source": "The Conversation",
+      "date": "2026-12-19",
+      "url": "https://theconversation.com/pourquoi-noel-est-il-celebre-le-25-decembre-299408",
+      "auteur": "Aaron Gale",
+      "titre": "Pourquoi Noël est-il célébré le 25 décembre ? Deux hypothèses",
+      "chapo": "Aucun Évangile ne date la naissance de Jésus ; la fête du 25 décembre n'apparaît qu'au IVe siècle, et son origine reste débattue entre fêtes païennes et calculs chrétiens.",
+      "sections": [
+       {
+        "intertitre": "Une date que la Bible ne donne pas",
+        "texte": "Beaucoup de chrétiens célèbrent Noël le 25 décembre, alors que la Bible ne dit pas que Jésus est né ce jour-là et que certaines confessions fêtent Noël en janvier. Seuls deux des quatre Évangiles mentionnent d'ailleurs la naissance de Jésus. Selon Aaron Gale, qui étudie le judaïsme ancien jusqu'à l'époque de Jésus et le développement du christianisme primitif, certains savants soutiennent depuis le XIIe siècle que les premiers chrétiens ont adopté cette date pour concurrencer, ou plus vraisemblablement remplacer, deux fêtes païennes. Les chercheurs contemporains continuent d'explorer ces liens."
+       },
+       {
+        "intertitre": "Les Saturnales et le Soleil invaincu",
+        "texte": "La première fête, les Saturnales, honorait le dieu romain de l'agriculture et durait plusieurs jours, probablement autour du 17 décembre plutôt que le 25, à un moment où les agriculteurs avaient fini leurs semailles d'hiver, comme l'atteste Columelle. Antérieures au christianisme, elles sont attestées au moins depuis 217 avant notre ère, d'après Tite-Live. Tertullien, qui vécut moins de deux siècles après Jésus, critiquait déjà les chrétiens qui y participaient, ce qui suggère que certains cherchaient à les remplacer. La seconde, Sol Invictus, « le Soleil invaincu », célébrait l'anniversaire du dieu Soleil romain, « lumière » du monde selon Arnobe, et se tenait peut-être le 25 décembre. Selon certains chercheurs, l'empereur Aurélien l'a instituée vers 274 ; la naissance de Jésus a pu être pensée comme un « renouveau », Jésus étant, selon l'Évangile de Jean, la nouvelle lumière du monde. Au IVe siècle, Ambroise soutenait que Jésus avait remplacé le dieu Soleil et était la véritable lumière du monde, ce qui irait dans le sens d'un christianisme supplantant cette fête."
+       },
+       {
+        "intertitre": "L'hypothèse de la conception",
+        "texte": "L'autre hypothèse, défendue par de nombreux chercheurs actuels, relie le 25 décembre à des calculs des premiers chrétiens sur la date de la conception de Jésus. L'Église primitive semblait même déconseiller de fêter les anniversaires : Origène, au IIIe siècle, écrit n'en trouver aucun célébré par un homme juste dans les Écritures. Quelques auteurs, dont Tertullien, situent la conception au 25 mars, date de la Pâque juive et de la Passion. Tertullien y arrive en conciliant calendriers solaire romain et lunaire juif ; il part de l'Évangile selon Jean, qui place la mort de Jésus le 14 nissan, soit le 25 mars actuel. Comme on croyait alors que les grandes figures étaient conçues et mouraient le même jour, neuf mois plus tard donnent le 25 décembre. Hippolyte, auteur de la fin du IIe au début du IIIe siècle, évoque aussi cette date, mais ces calculs sont rares. Clément d'Alexandrie proposait de multiples dates, dont le 20 mai ou peut-être le 18 novembre."
+       },
+       {
+        "intertitre": "La première trace et l'adoption",
+        "texte": "Pendant deux à trois siècles au moins, la majorité des chrétiens n'ont pas jugé qu'il existât une date fixe. Vers le milieu du IVe siècle, le calendrier de Philocalus, compilé en 354, donne la plus ancienne mention de la naissance de Jésus comme jour de fête, le 25 décembre (« natus Christus in Betleem Iudeae »), le même jour que Sol Invictus. Rien ne prouve qu'on allait alors à l'église pour l'occasion ; cette pratique est venue plus tard. Augustin d'Hippone jugeait logique que Jésus naisse vers le jour le plus court, quand la lumière commence à croître. En 386, Jean Chrysostome indique que les chrétiens d'Antioche fêtaient Noël le 25 décembre depuis une dizaine d'années, et laisse penser que d'autres le faisaient depuis bien plus longtemps. Au Moyen Âge, la date s'est étendue, mais elle n'est pas universelle : l'Église apostolique arménienne et de nombreuses Églises orthodoxes fêtent Noël les 6 ou 7 janvier."
+       }
+      ],
+      "synthese": "L'origine païenne ou chrétienne de la date reste débattue, mais Noël, lui, n'est pas contesté : le 25 décembre est l'une des dates les plus fortes du calendrier chrétien. L'importance de la naissance de Jésus ne se discute pas pour ses fidèles, plus de 2 milliards environ.",
+      "republication": "",
+      "reference": "",
+      "sources_complementaires": [],
+      "format": "long",
+      "id": "a137"
+     }
+    ],
+    "breves": [
+     {
+      "rubrique": "Science",
+      "source": "Sciences et Avenir",
+      "date": "2026-12-20",
+      "url": "https://www.sciencesetavenir.fr/archeo-paleo/au-guatemala-une-trentaine-de-visages-sculptes-refont-surface-dans-une-cite-maya_196830?xtor=RSS-4",
+      "auteur": "",
+      "id": "a131",
+      "titre": "Des têtes sculptées exceptionnelles mises au jour dans la cité maya d'El Mirador",
+      "texte": "El Mirador, l'une des plus importantes cités-États précolombiennes, a livré un ensemble exceptionnel de têtes sculptées."
+     },
+     {
+      "rubrique": "Science",
+      "source": "Sciences et Avenir",
+      "date": "2026-12-19",
+      "url": "https://www.sciencesetavenir.fr/fondamental/le-secret-du-volcan-cracheur-de-methane_196828?xtor=RSS-10",
+      "auteur": "",
+      "id": "a133",
+      "titre": "Le volcan Fentale a rejeté du méthane en quantité inédite, sans éruption",
+      "texte": "En Éthiopie, le volcan Fentale a relâché plus de 38 000 tonnes de méthane en quelques semaines, sans entrer en éruption. Cette découverte révèle un mécanisme souterrain jusqu'ici inconnu."
+     },
+     {
+      "rubrique": "Climat",
+      "source": "Inside Climate News",
+      "date": "2026-12-20",
+      "url": "https://insideclimatenews.org/news/20122026/texas-unpermitted-air-pollution-decline/",
+      "auteur": "",
+      "id": "a145",
+      "titre": "Texas : nette baisse des rejets de pollution non autorisés",
+      "texte": "Les industriels du Texas, dont les exploitants pétroliers et gaziers, ont déclaré nettement moins d'émissions polluantes non autorisées liées à des pannes d'équipements, entre l'exercice 2023 et 2025. Le constat figure dans un rapport publié ce mois-ci par l'association Environment Texas."
+     },
+     {
+      "rubrique": "Science",
+      "source": "Sciences et Avenir",
+      "date": "2026-12-19",
+      "url": "https://www.sciencesetavenir.fr/sante/depression-pendant-la-grossesse-soigner-la-mere-pour-proteger-le-cerveau-du-bebe_196829?xtor=RSS-16",
+      "auteur": "",
+      "id": "a132",
+      "titre": "Psychothérapie prénatale : un bénéfice pour le cerveau du bébé ?",
+      "texte": "Traiter la dépression maternelle pendant la grossesse pourrait favoriser le bon développement cérébral du bébé, selon une étude américaine."
+     }
+    ]
+   }
+  ],
+  "titres_blocs": {
+   "ia": "IA",
+   "france": "Actualité France",
+   "monde": "Actualité Monde",
+   "recherche": "Recherche & travaux d'experts",
+   "veille": "Veille réglementaire",
+   "curiosites": "Curiosités"
+  },
+  "pages": 0,
+  "sequence": [
+   {
+    "type": "article",
+    "bloc": "ia",
+    "taille": 2,
+    "article": {
+     "rubrique": "IA",
+     "source": "The Decoder",
+     "date": "2026-12-20",
+     "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
+     "auteur": "Matthias Bastian",
+     "titre": "OpenAI affirme avoir résolu la conjecture de Birch et Swinnerton-Dyer",
+     "chapo": "L'entreprise dit que l'un de ses modèles internes a démontré une conjecture vieille de soixante ans, l'un des sept problèmes du millénaire, mais la preuve n'est pas encore vérifiée.",
+     "sections": [
+      {
+       "intertitre": "Ce qu'annonce OpenAI",
+       "texte": "Selon The Decoder, OpenAI affirme avoir résolu un nouveau problème du prix du millénaire : l'un de ses modèles d'IA internes aurait proposé une solution à la conjecture de Birch et Swinnerton-Dyer, l'un des sept problèmes dotés chacun d'un million de dollars par le Clay Mathematics Institute. Cette conjecture, qui porte sur les solutions d'équations décrivant des courbes elliptiques, résiste depuis plus de soixante ans. L'entreprise a publié sur GitHub deux versions de la preuve : une formalisation en Lean et une démonstration en langage naturel, non encore relue par des pairs. Toutes deux portent sur la forme faible de la conjecture, celle que couvre effectivement le prix."
+      },
+      {
+       "intertitre": "Une annonce discrète",
+       "texte": "D'après The Verge, l'annonce est passée par un message sur X, rédigé sur un ton décontracté, du scientifique d'OpenAI Dan Roberts, qui parle d'une « mise à jour millénaire » du dépôt en ligne de résultats mathématiques de l'entreprise. Elle comprend un manuscrit de 900 pages, qui attribue le résultat à un modèle interne non nommé, ainsi qu'une preuve informatique en Lean, qui permet de vérifier un résultat sans suivre le raisonnement mathématique sous-jacent. Aucun communiqué ni exposé détaillé n'accompagne l'annonce, ce qui laisse les mathématiciens en digérer seuls les résultats, à la différence du retentissement, et de la controverse, qui avaient entouré la précédente annonce d'OpenAI sur un problème du millénaire."
+      },
+      {
+       "intertitre": "Une vérification encore à faire",
+       "texte": "Rien ne dit encore que la preuve résistera à un examen indépendant. Début décembre, le Clay Mathematics Institute a publié une déclaration générale sur les preuves assistées par l'IA, soulignant la difficulté de passer de la vérification formelle à une « compréhension humaine rigoureuse ». Les critères restent inchangés : la preuve doit être correcte et recueillir une large adhésion fondée sur sa compréhension, ce qui exige une relecture approfondie qui ne peut être précipitée. Selon The Verge, le règlement de l'institut impose qu'une solution soit publiée puis résiste au moins deux ans à l'examen, en ayant « reçu l'acceptation générale de la communauté mathématique mondiale », avant d'être éligible au prix."
+      },
+      {
+       "intertitre": "Après Navier-Stokes et Riemann",
+       "texte": "Ce pourrait être le troisième problème du millénaire à tomber en trois mois environ avec l'aide d'un modèle d'IA de pointe non publié. En septembre, OpenAI a dit avoir résolu le problème de Navier-Stokes, sur l'écoulement des fluides. En novembre, le mathématicien d'Anthropic Levent Alpöge a affirmé avoir résolu l'hypothèse de Riemann, formulée en 1859, avec l'aide de Claude. D'après l'auteur de The Verge, le consensus des mathématiciens consultés est que ces résultats antérieurs semblent tenir. En un quart de siècle, un seul de ces problèmes a été officiellement résolu, la conjecture de Poincaré, par Grigori Perelman, qui avait refusé le million de dollars."
+      },
+      {
+       "intertitre": "Les interrogations qui demeurent",
+       "texte": "Le président du Clay Institute, Martin Bridson, a dit à la BBC qu'il n'était pas certain que des mathématiciens ayant utilisé l'IA puissent prétendre au prix, les règles ayant été « rédigées à une époque pré-IA ». Scott Aaronson, spécialiste de la complexité et ancien d'OpenAI, estime que de telles preuves n'auront probablement pas d'impact immédiat : ce sont les idées qui en émergent, et l'existence d'une IA capable de les obtenir, qui pourraient compter. Des mathématiciens et d'autres scientifiques critiquent par ailleurs le flot de recherches produites par des laboratoires d'IA, qu'ils jugent bâclées, et le manque de transparence sur leur fabrication, le crédit accordé aux autres chercheurs et leur coût."
+      }
+     ],
+     "synthese": "OpenAI revendique la résolution d'un problème du millénaire, mais la preuve, longue de 900 pages, doit encore être examinée par la communauté mathématique, pendant au moins deux ans selon le règlement du prix. Reste aussi à savoir si une solution obtenue avec l'IA peut être primée.",
+     "republication": "",
+     "reference": "",
+     "sources_complementaires": [
+      {
+       "source": "The Verge",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+      }
+     ],
+     "format": "long",
+     "id": "a8"
+    }
+   },
+   {
+    "type": "article",
+    "bloc": "ia",
+    "taille": 2,
+    "article": {
+     "rubrique": "IA",
+     "source": "TechCrunch",
+     "date": "2026-12-19",
+     "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+     "auteur": "Anthony Ha",
+     "titre": "FAA : un lanceur d'alerte dénonce le déploiement hâtif de l'outil d'IA SMART",
+     "chapo": "Un contrôleur aérien de la FAA affirme que l'intégration précipitée de l'outil d'IA SMART laisse ses collègues « perplexes et frustrés », ce que l'agence conteste en partie.",
+     "sections": [
+      {
+       "intertitre": "L'alerte",
+       "texte": "Selon TechCrunch, Michael Rejent, contrôleur aérien de la Federal Aviation Administration (FAA), juge que l'« intégration hâtive » d'un outil d'IA appelé SMART a laissé ses collègues « perplexes et frustrés ». CXOToday précise qu'il a plus de dix ans d'expérience et qu'il a transmis, par l'intermédiaire de ses avocats et du Government Accountability Project, un dossier détaillé à des responsables du Congrès ; les allégations ont été publiées par NPR, puis reprises sur le site Whistleblower.org. Le document décrit plusieurs incidents signalés survenus cet automne où les recommandations de SMART auraient contredit celles des experts locaux. Ses avocats écrivent que Michael Rejent ne conteste pas que le système puisse être « potentiellement bénéfique », mais qu'il aurait été mis en œuvre « à la hâte », ce qui crée plus de confusion et de travail supplémentaire pour les contrôleurs sur le terrain et « augmente le risque pour le public voyageur »."
+      },
+      {
+       "intertitre": "Le calendrier du déploiement",
+       "texte": "D'après CXOToday, l'administration Trump avait proposé de déployer SMART cet hiver dans le cadre de la modernisation d'un système de contrôle aérien vieillissant. La FAA a accéléré le calendrier : elle a écourté un essai de 90 jours dans l'espace aérien de Washington, commencé le 21 septembre, et le déploiement effectif est intervenu 50 jours plus tard, sans que l'essai n'aille à son terme. Selon CXOToday, l'agence a donc raccourci la phase d'essai prévue avant la mise en service, alors que SMART avait été suggéré par l'administration pour cet hiver. Selon le New York Times, cité par la même source, ce rythme inquiète plusieurs responsables chevronnés, qui estiment que le système pèse sur des contrôleurs déjà surchargés au lieu de les aider."
+      },
+      {
+       "intertitre": "Les ambitions de la FAA et la réponse de l'agence",
+       "texte": "Ces informations suscitent des remous. Toujours d'après le New York Times, l'administrateur de la FAA, Bryan Bedford, pousse à un système où l'IA pourrait assumer certaines tâches de contrôle, dont la supervision des avions en haute altitude. Un responsable de la division du trafic de la FAA aurait annoncé à son personnel, lors d'une réunion le mois dernier, que l'agence dépasserait le stade de l'expérimentation pour diriger des appareils en altitude grâce à l'IA, les humains n'intervenant que par « contrôle par exception ». Des questions se posent déjà sur la transparence de l'intégration de l'IA dans le contrôle aérien quotidien. Rick Larsen, démocrate de l'État de Washington et futur président de la commission des transports de la Chambre, affirme que la FAA n'informe habituellement le Congrès de ses projets d'IA que lorsque la phase suivante est imminente. La porte-parole de la FAA, Hannah Walden, répond que l'agence voit dans l'IA un atout potentiel pour aider les contrôleurs, que toute extension ne serait poursuivie que si elle est jugée sûre, et que toute idée d'un remplacement des contrôleurs par l'IA est « fausse »."
+      },
+      {
+       "intertitre": "Un contexte déjà tendu",
+       "texte": "L'affaire inquiète d'autant plus que, le mois dernier, la FAA a imposé un arrêt au sol national, qui a entraîné l'annulation ou le retard de milliers de vols. Les responsables ont invoqué une maintenance de routine ; Bryan Bedford a assuré qu'il n'y avait « aucune preuve de quoi que ce soit de malveillant » ni « aucune preuve d'un lien avec l'IA ». CXOToday rappelle que le manque de contrôleurs n'est pas nouveau : il remonte à 1981 et au licenciement de milliers de grévistes par Ronald Reagan, puis s'est aggravé avec l'attrition et la retraite obligatoire à 56 ans, certains contrôleurs travaillant parfois six jours par semaine."
+      }
+     ],
+     "synthese": "Deux lectures s'opposent : un contrôleur y voit un déploiement bâclé qui accroît le risque, tandis que la FAA présente l'IA comme une aide et nie tout projet de remplacement des contrôleurs. Le débat se double d'une question de transparence envers le Congrès.",
+     "republication": "",
+     "reference": "",
+     "sources_complementaires": [
+      {
+       "source": "CXOToday.com",
+       "url": "https://cxotoday.com/ai/us-whistleblower-warns-that-ai-rollout-is-leaving-air-traffic-controllers-confused/"
+      }
+     ],
+     "format": "long",
+     "id": "a16"
+    }
+   },
+   {
+    "type": "breves",
+    "bloc": "ia",
+    "taille": 1,
+    "breves": [
+     {
+      "rubrique": "IA",
+      "source": "The Decoder",
+      "date": "2026-12-20",
+      "url": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/",
+      "auteur": "Manuel Uth",
+      "id": "a3",
+      "titre": "Les conditions d'utilisation servent à bloquer les tests indépendants d'IA",
+      "texte": "Des chercheurs de Stanford ont analysé plus de 30 000 conditions d'utilisation et contrats de licence d'entreprises technologiques et d'autres fournisseurs. La part des contrats de produits limitant les tests a progressé d'environ 70 % entre 2019 et 2026, surtout chez les éditeurs de logiciels dont le chiffre d'affaires annuel dépasse 1 milliard de dollars. Ces restrictions peuvent compliquer l'évaluation indépendante de la sécurité et de la qualité des systèmes d'IA."
+     },
+     {
+      "rubrique": "IA",
+      "source": "The Decoder",
+      "date": "2026-12-20",
+      "url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
+      "auteur": "Matthias Bastian",
+      "id": "a4",
+      "titre": "OpenAI montre le potentiel d'auto-optimisation de l'IA qu'Anthropic avait signalé",
+      "texte": "En 28 heures, les modèles d'OpenAI ont écrit du code d'inférence pour des puces Etched, dont l'architecture ne figurait pas dans leurs données d'entraînement. Pour une opération, ce code a atteint 97 % du plafond de performance estimé. Avec Deepseek-V3.1, la génération de sortie a été accélérée jusqu'à 116 %. Ces résultats illustrent la boucle de rétroaction de l'IA dont met en garde Anthropic."
+     }
+    ]
+   },
+   {
+    "type": "article",
+    "bloc": "france",
+    "taille": 2,
+    "article": {
+     "rubrique": "France",
+     "source": "Le Monde",
+     "date": "2026-12-20",
+     "url": "https://www.lemonde.fr/societe/article/2026/12/20/deux-adolescents-ecroues-pour-avoir-elabore-un-projet-d-attaque-terroriste-visant-notamment-le-siege-de-la-france-insoumise_6823737_3224.html",
+     "auteur": "",
+     "titre": "Deux adolescents écroués pour un projet d'attaque terroriste visant LFI",
+     "chapo": "Un mineur de 17 ans et un jeune homme de 18 ans, mis en examen et placés en détention provisoire, sont soupçonnés d'avoir préparé ensemble une action violente contre plusieurs cibles.",
+     "sections": [
+      {
+       "intertitre": "Ce qui leur est reproché",
+       "texte": "Selon Le Monde, confirmé de source judiciaire, un mineur de 17 ans et un jeune homme de 18 ans ont été mis en examen pour « association de malfaiteurs terroriste en vue de la préparation de crimes d'atteintes aux personnes », puis placés en détention provisoire. Il leur est reproché « l'élaboration commune d'un projet d'action violente », avec plusieurs cibles envisagées, dont le siège de La France insoumise (LFI), à Paris. Le mineur est aussi mis en examen pour « violence avec usage ou menace d'une arme sans incapacité en relation avec une entreprise terroriste ». Tous deux contestent les faits ; les investigations ont été confiées à la DGSI. Les sources divergent sur la date : Le Monde indique une mise en examen le 21 novembre, tandis qu'une source judiciaire citée par ici.fr évoque une garde à vue le 18 novembre et une mise en examen deux jours plus tard."
+      },
+      {
+       "intertitre": "Le point de départ de l'enquête",
+       "texte": "Une enquête préliminaire a été ouverte le 10 septembre, d'après cette source judiciaire. Au départ, selon Le Monde, un renseignement étranger parvient à la DGSI : un Français, sous pseudonyme, cherche de l'aide pour fabriquer un détonateur avec un téléphone portable, en vue d'une attaque explosive. Il est identifié comme un adolescent de 17 ans vivant dans les Bouches-du-Rhône, décrit comme désocialisé et partisan de l'idéologie néonazie. Il tient des propos ouvertement racistes, semble fasciné par les armes à feu et les tueries de masse, et crée des sites Internet qui relèvent, selon les enquêteurs, de « l'inspiration d'ultradroite »."
+      },
+      {
+       "intertitre": "Les cibles et les objets saisis",
+       "texte": "Interrogé sur France Inter le dimanche 20 décembre, le ministre de l'Intérieur, Laurent Nuñez, a indiqué que les « cibles étaient diverses » : des médias plutôt proches de l'extrême droite, des personnalités de La France insoumise et des personnalités politiques de tout bord. Selon une source proche de l'enquête citée par franceinfo, de la poudre de ricine, une substance toxique, et une imprimante 3D ont été découvertes lors de perquisitions. Le ministre a ajouté que les auteurs ont été « mis hors d'état de nuire » et qu'une procédure judiciaire est en cours."
+      },
+      {
+       "intertitre": "Un profil de la nouvelle menace",
+       "texte": "Pour Le Monde, l'affaire illustre des projets terroristes observés depuis environ trois ans : des protagonistes adolescents ou tout juste majeurs, happés par une radicalisation exclusivement numérique, dans des courants idéologiques fluctuants, voire contradictoires, sur fond de fascination pour l'ultraviolence. Laurent Nuñez parle de « nouvelle forme de terrorisme » : des jeunes qui s'isolent et communiquent entre eux sur les réseaux sociaux, sans forcément de contact physique, puis décident de passer à l'action. Il les rattache au « nihilisme violent ». L'un d'eux se réfère à l'ultradroite, voire au néonazisme, et en même temps à l'État islamique, ce qui « peut paraître contradictoire »."
+      },
+      {
+       "intertitre": "Les réactions politiques",
+       "texte": "Manuel Bompard, coordinateur national de LFI, a jugé « stupéfiant de ne pas avoir été directement informé » du projet, regrettant de n'avoir pu prendre les mesures de sécurité nécessaires pour protéger les salariés et les bénévoles du parti. Le ministre lui a répondu qu'on « n'a pas à prévenir toutes les personnes qui peuvent être concernées », très nombreuses en l'occurrence, et que des dispositifs de protection permanente sont en place, les services de renseignement travaillant en continu : on protège des meetings et des personnalités lorsque des menaces caractérisées les concernent. Jean-Luc Mélenchon a remercié le FBI et le renseignement français, tout en dénonçant une police « dérisoire » à Paris et à Marseille, qui persécutait selon lui Rima Hassan et Sébastien Delogu, avant de conclure que « la macronie est un naufrage »."
+      }
+     ],
+     "synthese": "Deux jeunes de 17 et 18 ans sont en détention provisoire pour un projet d'attaque aux cibles multiples, dont LFI, qu'ils contestent. Le ministre de l'Intérieur y voit une forme nouvelle de terrorisme, nourrie par l'isolement en ligne et l'ultraviolence.",
+     "republication": "",
+     "reference": "",
+     "sources_complementaires": [
+      {
+       "source": "Radio France",
+       "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/projet-attentat-terroriste-6179202"
+      },
+      {
+       "source": "ici.fr",
+       "url": "https://www.ici.fr/ile-de-france/paris-75/paris/deux-adolescents-mis-en-examen-soupconnes-d-avoir-elabore-une-attaque-terroriste-visant-des-partis-politiques-dont-lfi-4751941"
+      }
+     ],
+     "format": "long",
+     "id": "a21"
+    }
+   },
+   {
+    "type": "article",
+    "bloc": "france",
+    "taille": 2,
+    "article": {
+     "rubrique": "France",
+     "source": "Le Monde",
+     "date": "2026-12-21",
+     "url": "https://www.lemonde.fr/societe/article/2026/12/21/neuf-personnes-mises-en-examen-apres-la-cyberattaque-au-credit-mutuel-arkea-pour-un-prejudice-estime-a-une-centaine-de-millions-d-euros_6823843_3224.html",
+     "auteur": "",
+     "titre": "Cyberattaque contre Arkéa : neuf mises en examen, préjudice encore incertain",
+     "chapo": "Neuf personnes ont été mises en examen après le piratage de Crédit mutuel Arkéa début novembre, dont le coût est chiffré à 100 ou 220 millions d'euros selon les sources.",
+     "sections": [
+      {
+       "intertitre": "Les mises en examen",
+       "texte": "Le parquet de Paris a déclaré à l'AFP, samedi 19 décembre, que neuf personnes avaient été mises en examen pour leur participation présumée à la cyberattaque qui a visé Crédit mutuel Arkéa début novembre. Une information judiciaire a été ouverte vendredi pour diverses infractions liées au piratage, mais aussi pour vol en bande organisée, association de malfaiteurs et blanchiment. Le même jour, les neuf personnes ont été présentées à un juge d'instruction : cinq ont été placées en détention provisoire, les quatre autres sous contrôle judiciaire. Ouest-France précise que leur profil n'est pas encore connu, et que l'information a d'abord été donnée par Le Parisien."
+      },
+      {
+       "intertitre": "La période des faits",
+       "texte": "Selon le parquet de Paris, le piratage des systèmes informatiques, le vol consécutif et les opérations de blanchiment ont été commis entre le 1er juillet et le 15 décembre 2026. L'attaque a été révélée début novembre : elle visait Crédit mutuel Arkéa, dont le siège est situé près de Brest. Zoom Invest résume ainsi l'ensemble des infractions retenues : des infractions informatiques, du vol en bande organisée, de l'association de malfaiteurs et du blanchiment, le parquet parlant plus largement de « diverses infractions liées au piratage »."
+      },
+      {
+       "intertitre": "Le préjudice : 100 ou 220 millions d'euros",
+       "texte": "Les sources ne s'accordent pas sur le montant. Le Monde rappelle que le président de la banque, Julien Carmona, évoquait dès l'attaque « une centaine de millions d'euros », soit « 1 % des fonds propres » ou « l'équivalent d'un trimestre de résultats », ce qui, selon lui, laissait la solidité de l'établissement « absolument pas affectée ». Un préjudice de 220 millions d'euros avait été évoqué samedi, mais d'après Le Monde, le parquet, après avoir reçu de nouvelles informations, a jugé ce montant « pas certain à ce stade » et estimé que le préjudice définitif ne pouvait être déterminé « en l'état ». À l'inverse, Zoom Invest écrit que le préjudice atteint désormais environ 220 millions d'euros, plus du double de l'estimation initiale, et Ouest-France cite le parquet évoquant « le vol consécutif d'environ 220 millions d'euros »."
+      },
+      {
+       "intertitre": "Une attaque jugée inédite",
+       "texte": "Dans un entretien à l'AFP après le piratage, Julien Carmona avait décrit une attaque « inédite en termes de sophistication » et de « technicité ». Il disait avoir le « douteux honneur d'être la première banque française, et je crois européenne, à faire l'objet d'une attaque frauduleuse (…) réussie ». Il parlait d'un « groupe criminel très bien organisé, très bien équipé, très bien outillé », auteur d'un « casse ou d'un braquage d'un genre nouveau », et affirmait n'avoir alors ni « informations » ni « revendications » de la part des attaquants. Zoom Invest souligne que son jugement sur la solidité de la banque reposait sur la première estimation des pertes, comparée à environ 1 % des fonds propres ou à un trimestre de résultats. Le Monde et Ouest-France reprennent la même formule du « braquage d'un genre nouveau » pour qualifier l'opération."
+      },
+      {
+       "intertitre": "Ce qui reste à établir",
+       "texte": "Plusieurs éléments restent donc ouverts. Le profil des neuf personnes mises en examen n'est pas connu, d'après Ouest-France. Le préjudice définitif ne peut pas être fixé « en l'état », selon le parquet cité par Le Monde. Quant aux auteurs, Julien Carmona indiquait lors de son entretien ne pas disposer de revendication de leur part, tout en estimant que l'établissement ne subissait aucune atteinte à sa solidité sur la base de la première estimation, celle d'une centaine de millions d'euros que Le Monde reprend dans son titre."
+      }
+     ],
+     "synthese": "Neuf personnes, dont cinq en détention provisoire, sont mises en examen pour une attaque menée selon le parquet entre le 1er juillet et le 15 décembre. Le montant du préjudice reste incertain : environ cent millions d'euros selon la banque, 220 selon deux sources, que Le Monde dit non confirmés par le parquet.",
+     "republication": "",
+     "reference": "",
+     "sources_complementaires": [
+      {
+       "source": "Zoom Invest",
+       "url": "https://zoominvest.fr/actualites/cyberattaque-contre-arkea-le-prejudice-reevalue-a-220-millions-deuros/tdaudyii434d1oosgcsyqcrf"
+      },
+      {
+       "source": "Ouest-France",
+       "url": "https://www.ouest-france.fr/societe/cyberattaque/cyberattaque-visant-le-credit-mutuel-arkea-neuf-mises-en-examen-le-prejudice-revu-a-220-millions-deuros-956ea9d4-fc79-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ],
+     "format": "long",
+     "id": "a28"
+    }
+   },
+   {
+    "type": "article",
+    "bloc": "france",
+    "taille": 2,
+    "article": {
+     "rubrique": "France",
+     "source": "franceinfo",
+     "date": "2026-12-20",
+     "url": "https://www.franceinfo.fr/faits-divers/rassemblement-interdit-route-bloquee-nouveaux-incidents-en-bretagne-apres-le-placement-d-un-enfant-de-la-communaute-des-gens-du-voyage_8337846.html#xtor=RSS-3-[lestitres]",
+     "auteur": "",
+     "titre": "Morbihan : nouveaux incidents après le placement d'un enfant des gens du voyage",
+     "chapo": "Depuis jeudi soir, des membres de la communauté des gens du voyage protestent, parfois violemment, contre le placement judiciaire d'un enfant qui dénonce des violences intrafamiliales.",
+     "sections": [
+      {
+       "intertitre": "Les incidents de dimanche à Pontivy",
+       "texte": "De nouvelles violences se sont produites dimanche 20 décembre dans l'après-midi en périphérie de Pontivy, selon la préfecture du Morbihan. Un rassemblement souhaité par des gens du voyage devant la sous-préfecture, à 14 heures, avait été interdit par la préfecture. Malgré cela, environ 200 personnes se sont réunies, rapporte France 3 Bretagne, et quatre escadrons de gendarmerie mobile ont été déployés. Lors d'une conférence de presse à Pontivy, le préfet du Morbihan, Michaël Galy, a évoqué des troubles « de type violences urbaines » en périphérie de la commune, tandis que d'autres forces étaient « en train de converger dans le Morbihan ». La préfecture qualifie ces événements de nouvelles violences, après plusieurs jours de tensions dans le département, où les gens du voyage protestent contre le placement de l'un des leurs."
+      },
+      {
+       "intertitre": "Une route bloquée à Vannes",
+       "texte": "Samedi, vers 22 heures, « un groupe de 70 individus a bloqué la RN 165 dans les deux sens de circulation » sur la commune de Vannes, « en procédant à l'incendie de palettes », a précisé la préfecture dans un communiqué. Selon la même source, six automobilistes ont été pris à partie par des membres de la communauté. Des gendarmes et des policiers sont intervenus pour disperser le groupe, après quoi les pompiers ont pu éteindre l'incendie. Ces faits s'ajoutent à ceux des jours précédents, rappelés par la préfecture : jeudi, des gens du voyage avaient pris pour cible la brigade de gendarmerie de Baud, puis bloqué pendant plus de cinq heures la route nationale Rennes-Lorient ; vendredi, un « véritable raid, violent et organisé » avait touché plusieurs villes du centre-Bretagne, d'après la préfecture."
+      },
+      {
+       "intertitre": "L'origine : un enfant placé",
+       "texte": "Ces incidents font suite à la mise en protection urgente par la justice d'un enfant de la communauté. Le 14 décembre, le parquet de Lorient a reçu le signalement d'un établissement scolaire concernant un enfant né en 2017 qui se plaignait de violences intrafamiliales, a expliqué dimanche la procureure de la République de Lorient, Laëtitia Mirande, d'après ICI Armorique. Selon elle, la brigade de Baud a pris la procédure immédiatement en main, avant l'audition de l'enfant. Lors de son audition, l'enfant a dénoncé des violences physiques, mais aussi des agressions sexuelles « dans le milieu intrafamilial »."
+      },
+      {
+       "intertitre": "La décision de justice",
+       "texte": "Selon la magistrate, compte tenu de ces dénonciations, et parce que l'enfant avait demandé de l'aide à plusieurs reprises et craignait pour son intégrité physique, le parquet a pris une ordonnance de placement provisoire afin d'assurer sa sécurité, dans le cadre d'une mise en protection urgente décidée par la justice. Le lieu de placement est tenu secret pour « d'évidentes raisons de sécurité ». Par ailleurs, selon la même source, une enquête en flagrance a été ouverte des chefs de violences sur personnes de l'autorité publique, de menaces de mort, de dégradations et de tentatives de cambriolage."
+      },
+      {
+       "intertitre": "La réponse des autorités",
+       "texte": "Face à ces troubles qui touchent le département depuis jeudi soir, le préfet a jugé « inacceptables » et « incompréhensibles » les exactions, les troubles à l'ordre public et les « raids punitifs » constatés. Il a assuré que l'État poursuivait le dialogue avec la communauté, mais que sa réponse serait « ferme » et « intraitable », et que les forces de sécurité intérieure seraient déployées « tant que nécessaire » pour mettre un terme à ces troubles à l'ordre public. Le préfet a tenu ces propos dans l'après-midi du dimanche, alors que les incidents étaient encore en cours en périphérie de Pontivy."
+      }
+     ],
+     "synthese": "Depuis jeudi, des gens du voyage manifestent, parfois violemment, dans le Morbihan contre le placement d'un enfant qui dénonce des violences physiques et sexuelles dans son entourage familial. La préfecture promet une réponse ferme, tout en maintenant le dialogue avec la communauté.",
+     "republication": "",
+     "reference": "",
+     "sources_complementaires": [
+      {
+       "source": "Franceinfo",
+       "url": "https://www.franceinfo.fr/faits-divers/rassemblement-interdit-route-bloquee-nouveaux-incidents-en-bretagne-apres-le-placement-d-un-enfant-de-la-communaute-des-gens-du-voyage_8337846.html"
+      }
+     ],
+     "format": "long",
+     "id": "a37"
+    }
+   },
+   {
+    "type": "breves",
+    "bloc": "france",
+    "taille": 1,
+    "breves": [
+     {
+      "rubrique": "France",
+      "source": "Le Monde",
+      "date": "2026-12-20",
+      "url": "https://www.lemonde.fr/politique/video/2026/12/20/l-exercice-du-pouvoir-selon-emmanuel-macron-le-documentaire-du-monde-dans-les-coulisses-de-l-elysee_6823683_823448.html",
+      "auteur": "",
+      "id": "a18",
+      "titre": "Macron : le « Monde » raconte dix ans de pouvoir à l'Élysée",
+      "texte": "Le Monde consacre un documentaire inédit aux coulisses de l'Élysée depuis 2017. Le quotidien décrit une verticalisation du rapport entre la présidence et le reste du pays, loin de la promesse d'une ascension de la société civile."
+     },
+     {
+      "rubrique": "France",
+      "source": "franceinfo",
+      "date": "2026-12-20",
+      "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/en-images-vagues-hautes-de-20-m-rafales-de-vent-depassant-110-km-h-la-tempete-diane-a-balaye-le-littoral-atlantique_8337324.html#xtor=RSS-3-[lestitres]",
+      "auteur": "",
+      "id": "a32",
+      "titre": "Tempête Diane : vagues de 20 m et rafales au-delà de 110 km/h",
+      "texte": "La tempête Diane a balayé le littoral atlantique, avec des vagues hautes de 20 m et des rafales dépassant 110 km/h. Neuf départements français restaient en vigilance jaune dimanche."
+     },
+     {
+      "rubrique": "France",
+      "source": "franceinfo",
+      "date": "2026-12-20",
+      "url": "https://www.franceinfo.fr/faits-divers/terrorisme/ce-que-l-on-sait-du-projet-d-attentat-de-deux-jeunes-soupconnes-d-appartenir-a-la-mouvance-du-nihilisme-violent-et-qui-voulaient-s-en-prendre-a-des-politiques-et-des-medias_8337537.html#xtor=RSS-3-[lestitres]",
+      "auteur": "",
+      "id": "a30",
+      "titre": "Projet d'attentat : ce que l'on sait des deux suspects",
+      "texte": "Les deux suspects, âgés de 17 et 18 ans, ont été mis en examen pour association de malfaiteurs terroriste criminelle. Ils sont soupçonnés d'appartenir à la « mouvance du nihilisme violent » et voulaient s'en prendre à des responsables politiques et à des médias."
+     }
+    ]
+   },
+   {
+    "type": "article",
+    "bloc": "monde",
+    "taille": 2,
+    "article": {
+     "rubrique": "Géopolitique",
+     "source": "Le Grand Continent",
+     "date": "2026-12-19",
+     "url": "https://legrandcontinent.eu/fr/2026/12/19/sous-xi-la-recomposition-des-elites-chinoises-fragilise-le-regime/",
+     "auteur": "Ramona Bloj",
+     "titre": "Chine : la chute de Chen Jining révèle la fragilité des élites de Xi Jinping",
+     "chapo": "L'éviction du secrétaire du Parti à Shanghai, Chen Jining, prolonge les purges et pose la question de la succession de Xi Jinping à l'approche du XXIe Congrès.",
+     "sections": [
+      {
+       "intertitre": "Le déclencheur",
+       "texte": "Les changements politiques déclenchés en Chine au début de l'année avec la mise à l'écart de deux des plus hauts gradés de l'armée ne cessent de s'amplifier. Le 24 novembre, la chute de Chen Jining, secrétaire du Parti communiste chinois (PCC) à Shanghai et membre du Politburo, a été officiellement annoncée. Considéré par beaucoup comme un potentiel Premier ministre, voire un possible successeur de Xi Jinping, il n'avait donné aucun signe avant-coureur de disgrâce. Il aurait été convoqué par le Bureau général du Comité central le 29 octobre, jour de clôture du cinquième plénum du XXe Comité central, consacré au renforcement de la discipline. Il serait rentré à Shanghai le lendemain, puis serait apparu en public peu avant l'annonce. Le 7 décembre, Xi Jinping a désigné pour lui succéder Zhang Guoqing, l'un des quatre vice-Premiers ministres."
+      },
+      {
+       "intertitre": "Les raisons possibles",
+       "texte": "Le communiqué officiel se borne à évoquer des « graves violations de la discipline et de la loi », formule qui renvoie généralement à la corruption ou aux activités factionnelles, c'est-à-dire à un défaut de loyauté envers Xi. L'article juge la seconde hypothèse moins convaincante, Chen devant rester très prudent et multipliant les marques de respect envers Xi et sa ligne. La corruption lui paraît plus probable, même si les faits n'ont pas été révélés. Selon des rumeurs relayées notamment par le quotidien taïwanais Lianhe Bao, l'épouse de Chen, Hu Qing, aurait fait partie d'un cercle animé par l'épouse de Ma Xingrui, autre membre du Politburo, visé par une enquête début avril puis exclu du Parti. Les autorités accusent Ma d'avoir monnayé sa position contre des faveurs sexuelles et d'avoir aidé des proches à acquérir des logements à prix réduit."
+      },
+      {
+       "intertitre": "Un parcours issu de Tsinghua",
+       "texte": "Chen Jining incarne le passage du monde universitaire et de l'expertise à la politique. Diplômé de Tsinghua, il a mené dix ans d'études et de recherches en sciences de l'environnement à Londres, notamment à l'Imperial College, jusqu'en 1998, puis il est devenu président de Tsinghua en 2012. Cette université, qui compte Zhu Rongji, Hu Jintao et Xi Jinping parmi ses anciens élèves, est un vivier de dirigeants. Sa carrière y a croisé celle de Chen Xi, alors responsable du Parti dans l'établissement et ancien colocataire de Xi Jinping, devenu l'un de ses plus proches collaborateurs à la tête du département de l'Organisation du Comité central. Chen Xi a favorisé plusieurs personnalités issues de Tsinghua, d'où la « faction de Tsinghua ». Ministre de l'Environnement en 2015, puis maire de Pékin, Chen Jining avait été transféré à Shanghai en 2022 en remplacement de Li Qiang, appelé à devenir Premier ministre."
+      },
+      {
+       "intertitre": "Une purge qui peut se retourner contre Xi",
+       "texte": "La chute de Chen Jining, de Ma Xingrui et de Zhang Youxia marque la décomposition de l'ancienne sphère politique. Des sept membres de la Commission militaire centrale formée par Xi quatre ans auparavant, il ne reste que lui-même et un autre fidèle. Sur les 24 membres du Politburo élus lors du précédent Congrès, quatre ont été écartés en un peu plus d'un an. Xi écarte les rivaux potentiels et entretient une campagne anticorruption permanente, outil de contrôle très efficace mais qui peut lui échapper et devenir une arme entre prétendants. Comme il privilégie l'idéologie et la loyauté, l'expertise et les diplômes ne sont plus des atouts. En détruisant les règles de succession et de limitation des mandats, il a concentré un pouvoir quasi total, mais créé un vide politique dangereux. Les purgés ayant été promus par Xi lui-même, il ne peut en imputer la faute à ses prédécesseurs, ce qui peut réduire la légitimité du Parti et de sa campagne anticorruption."
+      }
+     ],
+     "synthese": "À moins d'un an du XXIe Congrès, les purges ont écarté des figures majeures, dont certaines promues par Xi lui-même. Malgré l'image de sérénité qu'il affiche, par exemple lors de sa rencontre avec son homologue américain au G20, cette fragilité structurelle rend l'avenir politique de la Chine incertain.",
+     "republication": "",
+     "reference": "",
+     "sources_complementaires": [],
+     "format": "long",
+     "id": "a89"
+    }
+   },
+   {
+    "type": "article",
+    "bloc": "monde",
+    "taille": 2,
+    "article": {
+     "rubrique": "Géopolitique",
+     "source": "Le Grand Continent",
+     "date": "2026-12-20",
+     "url": "https://legrandcontinent.eu/fr/2026/12/20/avec-le-sabotage-en-serbie-la-guerre-politique-de-poutine-contre-leurope-change-dechelle/",
+     "auteur": "Ramona Bloj",
+     "titre": "Serbie : Washington attribue au GRU l'explosion de l'usine Prva Iskra",
+     "chapo": "Selon le New York Times, le renseignement américain impute au GRU russe le sabotage de l'usine d'explosifs serbe Prva Iskra, qui a fait seize morts le 12 décembre.",
+     "sections": [
+      {
+       "intertitre": "Ce qui est annoncé",
+       "texte": "Le 19 décembre, le New York Times a révélé que la communauté du renseignement américaine attribue au GRU, le service de renseignement militaire russe, le sabotage qui a détruit l'usine d'explosifs Prva Iskra. Le 12 décembre vers 3 h 30, une série d'explosions a ravagé l'ensemble du site, à une vingtaine de kilomètres au sud-ouest de la capitale serbe. Le bilan s'élève à seize morts et à plus de 1 700 blessés. Plus de 6 000 personnes ont été déplacées, leurs habitations ayant été soufflées et l'eau potable contaminée. Selon le quotidien, un sabotage de cette ampleur serait sans précédent en Europe hors du théâtre ukrainien. Ni la CIA, ni le Kremlin, ni les autorités serbes n'ont répondu à ses sollicitations."
+      },
+      {
+       "intertitre": "Une usine liée à l'effort de guerre",
+       "texte": "L'usine occupait une place importante dans les chaînes de valeur soutenant l'effort de guerre en Ukraine. Majoritairement détenue par l'État serbe, Prva Iskra, « première étincelle » en serbe, produisait du TNT et d'autres matériaux explosifs depuis 1938. Sa destruction laisse l'usine polonaise Nitro-Chem de Bydgoszcz comme seul grand producteur de TNT en Europe hors de Russie. D'après un document gouvernemental serbe obtenu par The Times, le site devait expédier seize tonnes d'explosifs deux jours après la catastrophe, par la division transport du groupe tchèque STV, fournisseur de munitions de l'Ukraine."
+      },
+      {
+       "intertitre": "Un pays officiellement aligné sur Moscou",
+       "texte": "Une telle attaque pourrait être considérée comme un acte de guerre contre un pays réputé aligné sur Moscou, qui n'applique pas de sanctions contre la Russie et a accueilli des dizaines de milliers de ses ressortissants depuis 2022. L'ancien homme fort serbe, Aleksandar Vučić, menait pourtant depuis quatre ans une sorte de double jeu : il vendait du matériel militaire à l'Ukraine via des intermédiaires turcs et tchèques. Un audit ukrainien obtenu par le New York Times documente l'achat, en 2024, de 13 millions de dollars d'artillerie à roquettes serbe par sociétés interposées. Depuis la victoire de la Liste étudiante en octobre, la Serbie attend la formation d'un gouvernement, et une élection présidentielle doit se tenir dimanche prochain. L'enquête sur la responsabilité russe se déroule dans cet interrègne, entre les mains de responsables sécuritaires issus de l'ancien régime."
+      },
+      {
+       "intertitre": "Une campagne plus large en Europe",
+       "texte": "Du 12 au 18 décembre, l'Observatoire de la guerre politique en Europe du Grand Continent a recensé 24 actions hostiles, dont dix attribuées à la Russie ou soupçonnées de l'être : sept sabotages, cinq incidents aériens, quatre affaires d'espionnage et trois opérations d'ingérence. Le 17 décembre, la Roumanie a déclaré avoir déjoué « de multiples tentatives de sabotage », coordonnées depuis la Fédération de Russie, et le groupe polonais Orlen a subi une cyberattaque. Selon l'enquête Eurobazooka de Cluster17, menée auprès de 6 141 personnes en novembre, 58 % des Européens estiment que la Russie est déjà en guerre contre l'Europe."
+      }
+     ],
+     "synthese": "Washington impute au GRU la destruction d'une usine de TNT serbe, qui a fait seize morts et plus de 1 700 blessés. Cet acte s'inscrit dans une campagne de sabotage visant l'Europe, alors que la Serbie attend la formation d'un gouvernement.",
+     "republication": "",
+     "reference": "",
+     "sources_complementaires": [],
+     "format": "long",
+     "id": "a88"
+    }
+   },
+   {
+    "type": "breves",
+    "bloc": "monde",
+    "taille": 1,
+    "breves": [
+     {
+      "rubrique": "Monde",
+      "source": "Al Jazeera",
+      "date": "2026-12-20",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
+      "auteur": "",
+      "id": "a87",
+      "titre": "Que signifie la fin de la mission de l'ONU au Liban ?",
+      "texte": "Les Casques bleus de l'ONU doivent quitter le Liban dans le cadre d'un retrait échelonné. Dans le même temps, la mission de l'ONU en Syrie a été prolongée."
+     },
+     {
+      "rubrique": "Europe",
+      "source": "Politico Europe",
+      "date": "2026-12-20",
+      "url": "https://www.politico.eu/article/4-dead-dozens-injured-following-russian-strikes-ukrainian-city/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "auteur": "Victor Goury-Laffont",
+      "id": "a59",
+      "titre": "Quatre morts et des dizaines de blessés après des frappes russes sur une ville ukrainienne",
+      "texte": "Les frappes russes sur une ville ukrainienne ont fait quatre morts et des dizaines de blessés. Ces attaques surviennent alors que Moscou accuse à nouveau Kiev d'avoir frappé le pont de Kertch, en Crimée, stratégiquement important."
+     },
+     {
+      "rubrique": "Monde",
+      "source": "Al Jazeera",
+      "date": "2026-12-21",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+      "auteur": "Enes Abuomer; Kristina Harazim",
+      "id": "a82",
+      "titre": "Araghchi : les Iraniens ne plieront pas malgré les sanctions américaines",
+      "texte": "Le chef de la diplomatie iranienne tient ces propos alors que, selon les forces iraniennes, deux autres pétroliers ont heurté des mines et pris feu dans le détroit d'Ormuz."
+     }
+    ]
+   },
+   {
+    "type": "article",
+    "bloc": "recherche",
+    "taille": 2,
+    "article": {
+     "rubrique": "Droit",
+     "source": "Verfassungsblog",
+     "date": "2026-12-19",
+     "url": "https://verfassungsblog.de/climate-change-and-computing-in-courts/",
+     "auteur": "Nick Scott; Heng Wang",
+     "titre": "IA et climat : les recours contre les data centres montrent leurs limites",
+     "chapo": "Nick Scott et Heng Wang examinent comment les tribunaux sont saisis des effets climatiques des centres de données liés à l'IA, et pourquoi ces recours ne suffisent pas.",
+     "sections": [
+      {
+       "intertitre": "La question",
+       "texte": "Alors que gouvernements, entreprises et investisseurs cherchent les gains économiques promis par l'intelligence artificielle (IA), les inquiétudes sur son impact environnemental grandissent. Les data centres, de plus en plus vastes et souvent regroupés, consomment beaucoup d'électricité : environ 1,5 % de la consommation mondiale en 2024, mais près d'un quart de la demande en Irlande et en Virginie. L'IA aggrave aussi le climat par ses usages, notamment en rendant l'extraction fossile moins chère et plus efficace. Face à une opinion américaine et britannique de plus en plus sceptique, des communautés et associations contestent ces projets en justice. Les auteurs se demandent ce que ces recours permettent vraiment, au regard de régimes juridiques mal accordés entre eux."
+      },
+      {
+       "intertitre": "Les conclusions",
+       "texte": "Les recours contre les data centres visent surtout des décisions publiques d'autorisation. Dans Center for Biological Diversity v City of Pittsburg, en Californie, une transaction a imposé des mesures d'atténuation et un financement de projets climatiques. En janvier 2026, le gouvernement britannique a cédé devant la High Court et accepté d'évaluer les émissions d'un centre hyperscale. Aux États-Unis, NAACP v X.AI Corp. vise, au titre du Clean Air Act, des turbines au méthane non autorisées, ce qui touche indirectement le climat. En Irlande, Friends of the Irish Environment invoque les objectifs climatiques nationaux. Mais ces actions restent limitées : elles portent sur un projet et peuvent être contournées par un déplacement ou une réduction de taille ; elles exigent une législation climatique que certains pays, comme les États-Unis au niveau fédéral, n'ont pas ; et elles saisissent mal les émissions liées aux usages de l'IA dans les secteurs polluants."
+      },
+      {
+       "intertitre": "La méthode",
+       "texte": "Le texte est une analyse juridique. Les auteurs mettent en regard les cadres du droit de l'environnement et ceux du droit de l'IA, comme le règlement européen 2024/1689, puis passent en revue plusieurs affaires récentes, aux États-Unis, au Royaume-Uni et en Irlande, pour voir comment le climat y est invoqué. Ils s'appuient aussi sur des sondages d'opinion et sur des décisions de justice antérieures, par exemple R (Finch) v Surrey County Council, pour évaluer les émissions indirectes."
+      },
+      {
+       "intertitre": "Ce que ça implique",
+       "texte": "Les auteurs plaident pour des « passerelles » entre monde numérique et monde physique. Des objectifs d'énergie renouvelable pour les data centres existent déjà en Allemagne, en Espagne et à New York, et la Chine a affiché une stratégie d'implantation, « Eastern Data and Western Computing ». Les lois sur l'IA pourraient tenir compte du climat : les catégories de systèmes « à haut risque » dans l'UE et « à fort impact » en Corée du Sud pourraient viser les activités qui alimentent les risques climatiques. Les entreprises pourraient aussi être visées : en décembre 2026, ClientEarth et Leitmotiv ont déposé une plainte contre OpenAI devant le Conseil des droits de l'homme de l'ONU, dénonçant des émissions opaques et mal alignées sur la neutralité carbone. Les recours contre les data centres resteront un levier majeur, mais un élément parmi d'autres."
+      },
+      {
+       "intertitre": "Les limites",
+       "texte": "Les auteurs soulignent que ces recours s'attaquent aux projets plutôt qu'au système : les développeurs peuvent changer de juridiction ou réduire la taille des sites pour échapper aux seuils. Ils exigent une base législative climatique parfois absente. Enfin, les émissions indirectes de l'IA, dites de « scope 3 », sont difficiles à établir à l'échelle d'un data centre, la chaîne de causalité étant plus complexe et moins directe que pour l'extraction fossile. Chaque mesure proposée se heurtera aussi à des difficultés de mise en œuvre et aux forces politiques et économiques qui poussent l'IA."
+      }
+     ],
+     "synthese": "Les recours contre les data centres révèlent l'impact climatique de l'IA, mais ils restent locaux et dépendent des législations en vigueur. Les auteurs estiment qu'ils doivent s'inscrire dans des efforts plus larges, transfrontaliers et couvrant plusieurs régimes juridiques.",
+     "republication": "",
+     "reference": "Nick Scott et Heng Wang, Verfassungsblog, 19 décembre 2026, billet de blog de chercheurs (« Climate Change and Computing in Courts ») ; institutions non précisées dans le texte fourni.",
+     "sources_complementaires": [],
+     "format": "long",
+     "id": "a98"
+    }
+   },
+   {
+    "type": "breves",
+    "bloc": "recherche",
+    "taille": 1,
+    "breves": [
+     {
+      "rubrique": "Économie et social",
+      "source": "NBER",
+      "date": null,
+      "url": "https://www.nber.org/papers/w36115#fromrss",
+      "auteur": "Johanna Catherine Maclean; Stefan Pichler; Nicolas R Ziebarth",
+      "id": "a94",
+      "titre": "Congé payé public et avantages privés : un effet d'éviction aux États-Unis",
+      "texte": "Depuis 2017, dix États américains et le District de Columbia ont mis en place un congé familial et médical payé, financé par des cotisations sur les salaires. À partir de données de la National Compensation Survey (2009-2023), les auteurs constatent un effet d'éviction substantiel : la part d'emplois proposant un congé familial payé par l'employeur recule de 4,7 points, soit 30 % de son niveau antérieur de 15,6 %."
+     },
+     {
+      "rubrique": "Économie et social",
+      "source": "NBER",
+      "date": null,
+      "url": "https://www.nber.org/papers/w36111#fromrss",
+      "auteur": "Michael Kremer; Christopher M Snyder; Witold Więcek",
+      "id": "a92",
+      "titre": "Dosage optimal des vaccins face à la pénurie : étude de Kremer, Snyder et Więcek",
+      "texte": "L'urgence de maîtriser une épidémie par une vaccination rapide d'une large population peut créer des pénuries, que des doses fractionnées peuvent atténuer. Un modèle simplifié montre comment la dose optimale varie selon la rareté des approvisionnements, la forme de la relation dose-réponse et l'ampleur des effets secondaires et autres coûts. Dans un modèle épidémiologique calibré sur le Covid-19, le dosage fractionné réduirait la mortalité jusqu'à 28 % par rapport aux doses pleines."
+     },
+     {
+      "rubrique": "Économie et social",
+      "source": "NBER",
+      "date": null,
+      "url": "https://www.nber.org/papers/w36105#fromrss",
+      "auteur": "",
+      "id": "a91",
+      "titre": "Centre de l'économie mondiale : la frontière russo-kazakhe",
+      "texte": "Selon un document de travail du NBER signé Jeffrey Sachs, le centre médian de l'économie mondiale se situe en 2026 sur la frontière russo-kazakhe, entre Troïsk et Kostanaï. Il s'agit d'un vaste plateau plutôt que d'un point précis."
+     }
+    ]
+   },
+   {
+    "type": "breves",
+    "bloc": "recherche",
+    "taille": 1,
+    "breves": [
+     {
+      "rubrique": "Économie et social",
+      "source": "NBER",
+      "date": null,
+      "url": "https://www.nber.org/papers/w36120#fromrss",
+      "auteur": "",
+      "id": "a96",
+      "titre": "Travail via plateforme : une définition encore absente",
+      "texte": "Il n'existe pas de définition largement admise du travail via plateforme numérique, ce qui fait varier fortement les estimations de sa taille d'une étude à l'autre. Anne Polivka examine ces questions de mesure dans un document de travail du NBER."
+     }
+    ]
+   },
+   {
+    "type": "article",
+    "bloc": "veille",
+    "taille": 2,
+    "article": {
+     "rubrique": "Sanctions et export",
+     "source": "Crowdfund Insider",
+     "date": "2026-12-20",
+     "url": "https://www.crowdfundinsider.com/2026/12/331231-eu-22nd-sanctions-package-targets-russian-crypto-infrastructure-and-seven-mining-firms/",
+     "auteur": "Omar Faridi",
+     "titre": "Sanctions européennes : sept sociétés russes de cryptomonnaies visées",
+     "chapo": "Le 22e paquet de sanctions de l'UE contre la Russie interdit toute transaction avec sept entreprises russes d'actifs numériques et vise pour la première fois un pays entier, le Kirghizistan.",
+     "sections": [
+      {
+       "intertitre": "Ce qui est annoncé",
+       "texte": "Selon Crowdfund Insider, les autorités européennes ont interdit les transactions, directes ou indirectes, avec sept entreprises russes d'actifs numériques : Bitcluster, GIS Mining, Intellion Data Systems, Sibmain, Promminer, Tokeon et Sistema Crypto LLC. La mesure s'applique depuis le 18 décembre 2026, dans le cadre du 22e paquet de sanctions contre la Russie, que le Conseil de l'Union européenne a formellement adopté la veille. Aucune personne ni société relevant de l'UE ne peut plus commercer avec elles. Le règlement (UE) 2026/2846 élargit l'article 5ad de la législation existante, ce qui donne aux autorités de plus larges motifs juridiques pour sanctionner ceux qui construisent, gèrent ou font fonctionner une infrastructure d'actifs numériques en Russie."
+      },
+      {
+       "intertitre": "Le contexte",
+       "texte": "D'après Crowdfund Insider, l'extension répond à des décisions prises par le Kremlin ces deux dernières années. Dans son argumentaire juridique, le Conseil rappelle que Moscou a autorisé l'usage des actifs numériques pour le règlement des échanges transfrontaliers et mis en place des cadres légalisant le minage sur son territoire. Les responsables européens y voient une stratégie délibérée de l'État pour contourner le blocus bancaire occidental et bâtir des circuits de paiement internationaux alternatifs et résilients. Le minage russe attirant de gros investissements, Bruxelles a voulu couper l'accès européen aux fournisseurs de matériel et aux exploitants de centres de données qui le soutiennent. Selon la même source, Bitcluster est spécialisée dans le matériel et les solutions de minage, tandis que GIS Mining exploite de grands centres de données qui hébergent des équipements très gourmands en énergie."
+      },
+      {
+       "intertitre": "Ce que ça change",
+       "texte": "Pour éviter des perturbations brutales chez les entreprises européennes de bonne foi qui doivent rompre leurs liens, l'UE a prévu un délai de liquidation très limité. Jusqu'au 7 janvier 2027, les opérateurs concernés peuvent effectuer les seules transactions strictement nécessaires pour mettre fin aux relations contractuelles existantes ou pour déconnecter les services de messagerie financière spécialisée liés aux sociétés désignées. Selon Crowdfund Insider, les échanges courants, les transferts commerciaux et la poursuite normale des activités sont expressément exclus de cette dérogation, et tout retrait ou transfert d'actifs durant cette période doit servir directement à la fermeture définitive de comptes ou de contrats."
+      },
+      {
+       "intertitre": "Un paquet bien plus large",
+       "texte": "Le paquet dépasse largement le secteur des cryptomonnaies. Les deux sources indiquent que les sanctions économiques sectorielles sont prolongées jusqu'à la fin de décembre 2029 (le 19 décembre 2029 selon Crowdfund Insider, contre juillet 2027 auparavant). Digital Watch Observatory compte 163 inscriptions supplémentaires, dont six banques russes soumises à un gel des avoirs et 63 établissements financiers frappés d'une interdiction de transaction. Les restrictions sur les opérateurs, plateformes et portefeuilles de cryptoactifs, liés surtout au réseau de paiement A7, touchent des entités de plusieurs pays, dont la Serbie, les Émirats arabes unis et le Vietnam. Le texte ajoute 74 navires à la liste de la flotte fantôme, qui en compte désormais 735, et gèle les avoirs de 12 facilitateurs de cette flotte."
+      },
+      {
+       "intertitre": "Le cas du Kirghizistan",
+       "texte": "Pour la première fois, l'UE active son mécanisme anti-contournement pour les cryptoactifs à l'égard d'un pays entier. À partir du 7 janvier 2027, les entités soumises au droit européen ne pourront plus traiter avec les prestataires de services et plateformes d'échange d'actifs numériques établis au Kirghizistan, qu'ils figurent ou non individuellement sur une liste de sanctions. Bruxelles invoque l'échec persistante des autorités kirghizes à freiner les réseaux de contournement sur leur sol."
+      }
+     ],
+     "synthese": "L'Union européenne passe de gels de comptes ponctuels à une action sur l'infrastructure même des cryptoactifs russes et sur leurs intermédiaires dans des pays tiers. Elle cherche ainsi à réduire les voies par lesquelles Moscou peut déplacer des capitaux hors du système bancaire mondial traditionnel.",
+     "republication": "",
+     "reference": "",
+     "sources_complementaires": [
+      {
+       "source": "Digital Watch Observatory",
+       "url": "https://dig.watch/updates/eu-sanctions-russian-crypto-financial-networks"
+      }
+     ],
+     "format": "long",
+     "id": "a109"
+    }
+   },
+   {
+    "type": "article",
+    "bloc": "veille",
+    "taille": 2,
+    "article": {
+     "rubrique": "Sanctions et export",
+     "source": "Reuters",
+     "date": "2026-12-21",
+     "url": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/",
+     "auteur": "",
+     "titre": "Le Sénat américain adopte trois lois sur les exportations de puces d'IA",
+     "chapo": "Le Sénat des États-Unis a adopté dimanche trois textes pour freiner l'accès de la Chine aux puces d'IA avancées, dans le sillage des critiques visant Nvidia.",
+     "sections": [
+      {
+       "intertitre": "Ce qui a été adopté",
+       "texte": "Selon Reuters, dont seul le titre figure dans la matière disponible, le Sénat américain a adopté une législation de contrôle des exportations, sur fond d'inquiétudes concernant Nvidia. Les précisions qui suivent proviennent d'Al Jazeera, seule source détaillée. Ces textes visent à limiter le flux de puces d'intelligence artificielle avancées vers des adversaires étrangers, alors que la pression monte pour restreindre l'accès de la Chine à des technologies américaines sensibles, dans le contexte du scandale Nvidia. Les trois projets de loi, soutenus par un large consensus entre républicains et démocrates, ont été adoptés sans objection tôt dimanche, lors d'une séance de nuit, au moment où les sénateurs terminaient leurs travaux de l'année."
+      },
+      {
+       "intertitre": "Les trois textes",
+       "texte": "D'après Al Jazeera, le Chip Security Act exigerait que les puces exportées comportent des technologies de vérification de leur localisation, ou d'autres moyens de les suivre, afin de s'assurer qu'elles ne sont pas détournées de manière illicite. L'AI Overwatch Act durcirait les restrictions applicables aux exportations de puces d'IA avancées vers la Chine et certains autres pays. Enfin, le MATCH Act demanderait aux agences fédérales de travailler plus étroitement avec les alliés des États-Unis, pour que les équipements de fabrication de semi-conducteurs et d'autres matériels ne soient pas exportés vers des pays jugés préoccupants."
+      },
+      {
+       "intertitre": "Le contexte : Nvidia et l'enquête du Congrès",
+       "texte": "Al Jazeera explique que les parlementaires espéraient inclure ces contrôles à l'export dans un vaste projet de loi sur la politique de défense. Lorsque celui-ci a échoué, ils ont agi rapidement pour faire adopter les mesures séparément. Cette législation intervient alors que le Congrès élargit son enquête sur la manière dont l'administration du président Donald Trump gère les exportations, les puces d'IA les plus avancées de Nvidia étant parvenues en Chine malgré les restrictions américaines. Le chef de file des démocrates au Sénat, Chuck Schumer, a déclaré que le texte visait en particulier le fabricant américain de puces Nvidia."
+      },
+      {
+       "intertitre": "Les auditions et les réactions",
+       "texte": "Toujours selon Al Jazeera, le directeur général de Nvidia, Jensen Huang, a été longuement interrogé lors de plusieurs auditions au Congrès ce mois-ci. Il y a reconnu une liaison amoureuse avec Alice Huang, ancienne dirigeante de Megaspeed, dont l'entreprise a acquis pour des milliards de dollars de puces d'IA avancées de Nvidia et qui est soupçonnée d'avoir des liens avec le renseignement chinois. La semaine dernière, des sénateurs ont aussi questionné le secrétaire au Commerce, Howard Lutnick, qui a refusé d'assumer la responsabilité de la circulation des puces américaines à l'étranger et a rejeté sur d'autres agences fédérales la faute d'éventuels trafics et leur surveillance. Le sénateur démocrate Ruben Gallego a déclaré dimanche sur Fox News que les démocrates comme les républicains ne pensent pas que Howard Lutnick exerçait correctement les contrôles à l'export."
+      },
+      {
+       "intertitre": "Les déclarations et la suite",
+       "texte": "La sénatrice Elizabeth Warren, première démocrate de la commission bancaire du Sénat, a jugé que l'adoption de ces textes est une étape essentielle pour que la technologie américaine avancée ne tombe pas entre les mains de la Chine ou d'autres pays préoccupants. Le républicain Pete Ricketts, cosignataire du MATCH Act, a écrit sur X qu'un monde où la Chine communiste dominerait l'IA serait mauvais pour l'Amérique et pour le reste du monde, et il a appelé la Chambre des représentants à adopter le paquet au plus vite. La Chambre doit, selon Al Jazeera, approuver une législation similaire lundi. Al Jazeera relève que républicains et démocrates montrent un rare accord sur la nécessité de mieux contrôler cette technologie, centrale dans la course à l'IA."
+      }
+     ],
+     "synthese": "Le Sénat américain a adopté sans objection trois textes sur les exportations de puces d'IA, après l'échec de leur intégration à la loi sur la défense. La Chambre des représentants doit se prononcer sur une législation similaire lundi, tandis que l'enquête du Congrès sur Nvidia et l'administration se poursuit.",
+     "republication": "",
+     "reference": "",
+     "sources_complementaires": [
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss"
+      },
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal"
+      }
+     ],
+     "format": "long",
+     "id": "a118"
+    }
+   },
+   {
+    "type": "breves",
+    "bloc": "veille",
+    "taille": 1,
+    "breves": [
+     {
+      "rubrique": "Sanctions et export",
+      "source": "Briefs Finance",
+      "date": "2026-12-20",
+      "url": "https://www.briefs.co/news/binance-restricts-kucoin-transactions-after-eu-sanctions/",
+      "auteur": "",
+      "id": "a111",
+      "titre": "Binance restreint les transactions liées à KuCoin après des sanctions de l'UE",
+      "texte": "Binance restreint les transactions liées à KuCoin après l'adoption de sanctions européennes, selon Briefs Finance."
+     },
+     {
+      "rubrique": "CSRD et CSDDD",
+      "source": "Économie Matin",
+      "date": "2026-12-19",
+      "url": "https://www.economiematin.fr/bce-garanties-csrd-criteres-eligibilite-decision-decembre-2026",
+      "auteur": "",
+      "id": "a129",
+      "titre": "La BCE renonce à exiger le reporting de durabilité pour certaines garanties",
+      "texte": "La Banque centrale européenne ne fait plus du reporting de durabilité un critère d'éligibilité de certaines garanties, selon Économie Matin."
+     }
+    ]
+   },
+   {
+    "type": "article",
+    "bloc": "curiosites",
+    "taille": 2,
+    "article": {
+     "rubrique": "Idées",
+     "source": "The Conversation",
+     "date": "2026-12-19",
+     "url": "https://theconversation.com/pourquoi-noel-est-il-celebre-le-25-decembre-299408",
+     "auteur": "Aaron Gale",
+     "titre": "Pourquoi Noël est-il célébré le 25 décembre ? Deux hypothèses",
+     "chapo": "Aucun Évangile ne date la naissance de Jésus ; la fête du 25 décembre n'apparaît qu'au IVe siècle, et son origine reste débattue entre fêtes païennes et calculs chrétiens.",
+     "sections": [
+      {
+       "intertitre": "Une date que la Bible ne donne pas",
+       "texte": "Beaucoup de chrétiens célèbrent Noël le 25 décembre, alors que la Bible ne dit pas que Jésus est né ce jour-là et que certaines confessions fêtent Noël en janvier. Seuls deux des quatre Évangiles mentionnent d'ailleurs la naissance de Jésus. Selon Aaron Gale, qui étudie le judaïsme ancien jusqu'à l'époque de Jésus et le développement du christianisme primitif, certains savants soutiennent depuis le XIIe siècle que les premiers chrétiens ont adopté cette date pour concurrencer, ou plus vraisemblablement remplacer, deux fêtes païennes. Les chercheurs contemporains continuent d'explorer ces liens."
+      },
+      {
+       "intertitre": "Les Saturnales et le Soleil invaincu",
+       "texte": "La première fête, les Saturnales, honorait le dieu romain de l'agriculture et durait plusieurs jours, probablement autour du 17 décembre plutôt que le 25, à un moment où les agriculteurs avaient fini leurs semailles d'hiver, comme l'atteste Columelle. Antérieures au christianisme, elles sont attestées au moins depuis 217 avant notre ère, d'après Tite-Live. Tertullien, qui vécut moins de deux siècles après Jésus, critiquait déjà les chrétiens qui y participaient, ce qui suggère que certains cherchaient à les remplacer. La seconde, Sol Invictus, « le Soleil invaincu », célébrait l'anniversaire du dieu Soleil romain, « lumière » du monde selon Arnobe, et se tenait peut-être le 25 décembre. Selon certains chercheurs, l'empereur Aurélien l'a instituée vers 274 ; la naissance de Jésus a pu être pensée comme un « renouveau », Jésus étant, selon l'Évangile de Jean, la nouvelle lumière du monde. Au IVe siècle, Ambroise soutenait que Jésus avait remplacé le dieu Soleil et était la véritable lumière du monde, ce qui irait dans le sens d'un christianisme supplantant cette fête."
+      },
+      {
+       "intertitre": "L'hypothèse de la conception",
+       "texte": "L'autre hypothèse, défendue par de nombreux chercheurs actuels, relie le 25 décembre à des calculs des premiers chrétiens sur la date de la conception de Jésus. L'Église primitive semblait même déconseiller de fêter les anniversaires : Origène, au IIIe siècle, écrit n'en trouver aucun célébré par un homme juste dans les Écritures. Quelques auteurs, dont Tertullien, situent la conception au 25 mars, date de la Pâque juive et de la Passion. Tertullien y arrive en conciliant calendriers solaire romain et lunaire juif ; il part de l'Évangile selon Jean, qui place la mort de Jésus le 14 nissan, soit le 25 mars actuel. Comme on croyait alors que les grandes figures étaient conçues et mouraient le même jour, neuf mois plus tard donnent le 25 décembre. Hippolyte, auteur de la fin du IIe au début du IIIe siècle, évoque aussi cette date, mais ces calculs sont rares. Clément d'Alexandrie proposait de multiples dates, dont le 20 mai ou peut-être le 18 novembre."
+      },
+      {
+       "intertitre": "La première trace et l'adoption",
+       "texte": "Pendant deux à trois siècles au moins, la majorité des chrétiens n'ont pas jugé qu'il existât une date fixe. Vers le milieu du IVe siècle, le calendrier de Philocalus, compilé en 354, donne la plus ancienne mention de la naissance de Jésus comme jour de fête, le 25 décembre (« natus Christus in Betleem Iudeae »), le même jour que Sol Invictus. Rien ne prouve qu'on allait alors à l'église pour l'occasion ; cette pratique est venue plus tard. Augustin d'Hippone jugeait logique que Jésus naisse vers le jour le plus court, quand la lumière commence à croître. En 386, Jean Chrysostome indique que les chrétiens d'Antioche fêtaient Noël le 25 décembre depuis une dizaine d'années, et laisse penser que d'autres le faisaient depuis bien plus longtemps. Au Moyen Âge, la date s'est étendue, mais elle n'est pas universelle : l'Église apostolique arménienne et de nombreuses Églises orthodoxes fêtent Noël les 6 ou 7 janvier."
+      }
+     ],
+     "synthese": "L'origine païenne ou chrétienne de la date reste débattue, mais Noël, lui, n'est pas contesté : le 25 décembre est l'une des dates les plus fortes du calendrier chrétien. L'importance de la naissance de Jésus ne se discute pas pour ses fidèles, plus de 2 milliards environ.",
+     "republication": "",
+     "reference": "",
+     "sources_complementaires": [],
+     "format": "long",
+     "id": "a137"
+    }
+   },
+   {
+    "type": "breves",
+    "bloc": "curiosites",
+    "taille": 1,
+    "breves": [
+     {
+      "rubrique": "Science",
+      "source": "Sciences et Avenir",
+      "date": "2026-12-20",
+      "url": "https://www.sciencesetavenir.fr/archeo-paleo/au-guatemala-une-trentaine-de-visages-sculptes-refont-surface-dans-une-cite-maya_196830?xtor=RSS-4",
+      "auteur": "",
+      "id": "a131",
+      "titre": "Des têtes sculptées exceptionnelles mises au jour dans la cité maya d'El Mirador",
+      "texte": "El Mirador, l'une des plus importantes cités-États précolombiennes, a livré un ensemble exceptionnel de têtes sculptées."
+     },
+     {
+      "rubrique": "Science",
+      "source": "Sciences et Avenir",
+      "date": "2026-12-19",
+      "url": "https://www.sciencesetavenir.fr/fondamental/le-secret-du-volcan-cracheur-de-methane_196828?xtor=RSS-10",
+      "auteur": "",
+      "id": "a133",
+      "titre": "Le volcan Fentale a rejeté du méthane en quantité inédite, sans éruption",
+      "texte": "En Éthiopie, le volcan Fentale a relâché plus de 38 000 tonnes de méthane en quelques semaines, sans entrer en éruption. Cette découverte révèle un mécanisme souterrain jusqu'ici inconnu."
+     },
+     {
+      "rubrique": "Climat",
+      "source": "Inside Climate News",
+      "date": "2026-12-20",
+      "url": "https://insideclimatenews.org/news/20122026/texas-unpermitted-air-pollution-decline/",
+      "auteur": "",
+      "id": "a145",
+      "titre": "Texas : nette baisse des rejets de pollution non autorisés",
+      "texte": "Les industriels du Texas, dont les exploitants pétroliers et gaziers, ont déclaré nettement moins d'émissions polluantes non autorisées liées à des pannes d'équipements, entre l'exercice 2023 et 2025. Le constat figure dans un rapport publié ce mois-ci par l'association Environment Texas."
+     }
+    ]
+   },
+   {
+    "type": "breves",
+    "bloc": "curiosites",
+    "taille": 1,
+    "breves": [
+     {
+      "rubrique": "Science",
+      "source": "Sciences et Avenir",
+      "date": "2026-12-19",
+      "url": "https://www.sciencesetavenir.fr/sante/depression-pendant-la-grossesse-soigner-la-mere-pour-proteger-le-cerveau-du-bebe_196829?xtor=RSS-16",
+      "auteur": "",
+      "id": "a132",
+      "titre": "Psychothérapie prénatale : un bénéfice pour le cerveau du bébé ?",
+      "texte": "Traiter la dépression maternelle pendant la grossesse pourrait favoriser le bon développement cérébral du bébé, selon une étude américaine."
+     }
+    ]
+   },
+   {
+    "type": "solutions",
+    "bloc": "",
+    "taille": 1
+   }
+  ],
+  "jeux": {
+   "sudoku": {
+    "grille": [
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     5,
+     0,
+     9,
+     2,
+     4,
+     6,
+     0,
+     1,
+     0,
+     0,
+     7,
+     0,
+     0,
+     0,
+     0,
+     0,
+     9,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     8,
+     0,
+     7,
+     1,
+     0,
+     0,
+     8,
+     0,
+     3,
+     0,
+     4,
+     0,
+     0,
+     7,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     8,
+     0,
+     5,
+     9,
+     0,
+     0,
+     6,
+     0,
+     0,
+     0,
+     7,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     3,
+     6,
+     0,
+     8,
+     0,
+     0
+    ],
+    "solution": [
+     8,
+     4,
+     2,
+     1,
+     7,
+     9,
+     6,
+     3,
+     5,
+     5,
+     3,
+     9,
+     2,
+     4,
+     6,
+     7,
+     1,
+     8,
+     6,
+     7,
+     1,
+     8,
+     5,
+     3,
+     2,
+     9,
+     4,
+     4,
+     5,
+     3,
+     6,
+     2,
+     8,
+     9,
+     7,
+     1,
+     1,
+     9,
+     8,
+     7,
+     3,
+     5,
+     4,
+     2,
+     6,
+     7,
+     2,
+     6,
+     9,
+     1,
+     4,
+     5,
+     8,
+     3,
+     2,
+     8,
+     4,
+     5,
+     9,
+     1,
+     3,
+     6,
+     7,
+     3,
+     6,
+     7,
+     4,
+     8,
+     2,
+     1,
+     5,
+     9,
+     9,
+     1,
+     5,
+     3,
+     6,
+     7,
+     8,
+     4,
+     2
+    ]
+   },
+   "shikaku": {
+    "largeur": 10,
+    "hauteur": 10,
+    "indices": [
+     [
+      1,
+      5,
+      12
+     ],
+     [
+      7,
+      6,
+      9
+     ],
+     [
+      2,
+      7,
+      9
+     ],
+     [
+      2,
+      0,
+      8
+     ],
+     [
+      3,
+      1,
+      8
+     ],
+     [
+      5,
+      5,
+      7
+     ],
+     [
+      6,
+      7,
+      12
+     ],
+     [
+      4,
+      4,
+      4
+     ],
+     [
+      5,
+      2,
+      3
+     ],
+     [
+      5,
+      4,
+      2
+     ],
+     [
+      6,
+      2,
+      12
+     ],
+     [
+      7,
+      4,
+      3
+     ],
+     [
+      8,
+      7,
+      3
+     ],
+     [
+      7,
+      9,
+      6
+     ],
+     [
+      9,
+      6,
+      2
+     ]
+    ],
+    "rectangles": [
+     [
+      0,
+      0,
+      2,
+      6
+     ],
+     [
+      0,
+      6,
+      9,
+      1
+     ],
+     [
+      0,
+      7,
+      3,
+      3
+     ],
+     [
+      2,
+      0,
+      8,
+      1
+     ],
+     [
+      2,
+      1,
+      2,
+      4
+     ],
+     [
+      2,
+      5,
+      7,
+      1
+     ],
+     [
+      3,
+      7,
+      4,
+      3
+     ],
+     [
+      4,
+      1,
+      1,
+      4
+     ],
+     [
+      5,
+      1,
+      1,
+      3
+     ],
+     [
+      5,
+      4,
+      2,
+      1
+     ],
+     [
+      6,
+      1,
+      4,
+      3
+     ],
+     [
+      7,
+      4,
+      3,
+      1
+     ],
+     [
+      7,
+      7,
+      3,
+      1
+     ],
+     [
+      7,
+      8,
+      3,
+      2
+     ],
+     [
+      9,
+      5,
+      1,
+      2
+     ]
+    ]
+   },
+   "futoshiki": {
+    "n": 6,
+    "donnes": [
+     [
+      1,
+      1,
+      2
+     ],
+     [
+      3,
+      5,
+      2
+     ],
+     [
+      2,
+      1,
+      6
+     ],
+     [
+      3,
+      3,
+      3
+     ],
+     [
+      3,
+      0,
+      4
+     ],
+     [
+      0,
+      5,
+      5
+     ]
+    ],
+    "signes": [
+     [
+      [
+       5,
+       2
+      ],
+      [
+       5,
+       1
+      ]
+     ],
+     [
+      [
+       5,
+       0
+      ],
+      [
+       5,
+       1
+      ]
+     ],
+     [
+      [
+       3,
+       2
+      ],
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      [
+       1,
+       4
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      [
+       5,
+       2
+      ],
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      [
+       2,
+       4
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      [
+       2,
+       2
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     [
+      [
+       1,
+       4
+      ],
+      [
+       2,
+       4
+      ]
+     ],
+     [
+      [
+       4,
+       2
+      ],
+      [
+       4,
+       1
+      ]
+     ],
+     [
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      [
+       4,
+       4
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     [
+      [
+       5,
+       5
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     [
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     [
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     [
+      [
+       1,
+       5
+      ],
+      [
+       0,
+       5
+      ]
+     ],
+     [
+      [
+       3,
+       3
+      ],
+      [
+       3,
+       4
+      ]
+     ]
+    ],
+    "solution": [
+     [
+      3,
+      1,
+      6,
+      2,
+      4,
+      5
+     ],
+     [
+      6,
+      2,
+      5,
+      4,
+      1,
+      3
+     ],
+     [
+      2,
+      6,
+      4,
+      5,
+      3,
+      1
+     ],
+     [
+      4,
+      5,
+      1,
+      3,
+      6,
+      2
+     ],
+     [
+      5,
+      4,
+      3,
+      1,
+      2,
+      6
+     ],
+     [
+      1,
+      3,
+      2,
+      6,
+      5,
+      4
+     ]
+    ]
+   },
+   "compte": {
+    "plaques": [
+     4,
+     3,
+     6,
+     10,
+     7,
+     9
+    ],
+    "cible": 468,
+    "solution": [
+     "10 + 7 = 17",
+     "17 + 9 = 26",
+     "26 × 3 = 78",
+     "78 × 6 = 468"
+    ]
+   }
+  },
+  "quiz": [],
+  "solutions_hier": {
+   "sudoku": [
+    3,
+    9,
+    1,
+    7,
+    8,
+    5,
+    4,
+    6,
+    2,
+    8,
+    7,
+    2,
+    9,
+    6,
+    4,
+    1,
+    3,
+    5,
+    5,
+    6,
+    4,
+    3,
+    2,
+    1,
+    7,
+    9,
+    8,
+    7,
+    2,
+    3,
+    4,
+    5,
+    8,
+    6,
+    1,
+    9,
+    4,
+    1,
+    8,
+    2,
+    9,
+    6,
+    5,
+    7,
+    3,
+    9,
+    5,
+    6,
+    1,
+    3,
+    7,
+    2,
+    8,
+    4,
+    2,
+    8,
+    7,
+    5,
+    1,
+    9,
+    3,
+    4,
+    6,
+    1,
+    3,
+    9,
+    6,
+    4,
+    2,
+    8,
+    5,
+    7,
+    6,
+    4,
+    5,
+    8,
+    7,
+    3,
+    9,
+    2,
+    1
+   ],
+   "shikaku": {
+    "largeur": 10,
+    "hauteur": 10,
+    "rectangles": [
+     [
+      0,
+      0,
+      4,
+      2
+     ],
+     [
+      0,
+      2,
+      4,
+      1
+     ],
+     [
+      0,
+      3,
+      1,
+      7
+     ],
+     [
+      1,
+      3,
+      9,
+      1
+     ],
+     [
+      1,
+      4,
+      4,
+      2
+     ],
+     [
+      1,
+      6,
+      3,
+      2
+     ],
+     [
+      1,
+      8,
+      5,
+      2
+     ],
+     [
+      4,
+      0,
+      6,
+      2
+     ],
+     [
+      4,
+      2,
+      5,
+      1
+     ],
+     [
+      4,
+      6,
+      5,
+      2
+     ],
+     [
+      5,
+      4,
+      5,
+      1
+     ],
+     [
+      5,
+      5,
+      5,
+      1
+     ],
+     [
+      6,
+      8,
+      2,
+      2
+     ],
+     [
+      8,
+      8,
+      2,
+      2
+     ],
+     [
+      9,
+      2,
+      1,
+      1
+     ],
+     [
+      9,
+      6,
+      1,
+      2
+     ]
+    ]
+   },
+   "futoshiki": [
+    [
+     5,
+     2,
+     1,
+     3,
+     6,
+     4
+    ],
+    [
+     6,
+     5,
+     2,
+     4,
+     3,
+     1
+    ],
+    [
+     1,
+     4,
+     3,
+     5,
+     2,
+     6
+    ],
+    [
+     3,
+     6,
+     5,
+     1,
+     4,
+     2
+    ],
+    [
+     2,
+     1,
+     4,
+     6,
+     5,
+     3
+    ],
+    [
+     4,
+     3,
+     6,
+     2,
+     1,
+     5
+    ]
+   ],
+   "compte": [
+    "8 − 5 = 3",
+    "3 + 25 = 28",
+    "28 × 7 = 196",
+    "196 − 6 = 190",
+    "190 − 7 = 183"
+   ],
+   "quiz": []
+  },
+  "avertissements": [
+   "Flux indisponibles : Google DeepMind"
+  ],
+  "indisponibles": [],
+  "non_rediges": {}
+ },
+ "memoire": {
+  "date": "2026-12-21",
+  "nouveaux_mots": [
+   {
+    "mot": "Velléité",
+    "nature": "n. f.",
+    "niveau": "facile",
+    "domaine": "soutenu",
+    "definition": "Intention faible, qui ne se concrétise pas.",
+    "exemple": "Des velléités de réforme vite abandonnées."
+   },
+   {
+    "mot": "Cotisation",
+    "nature": "n. f.",
+    "niveau": "facile",
+    "domaine": "pro",
+    "definition": "Somme versée périodiquement à un organisme, une assurance ou une association.",
+    "exemple": "Le montant de la cotisation a été revu à la hausse."
+   },
+   {
+    "mot": "Éclectique",
+    "nature": "adj.",
+    "niveau": "intermediaire",
+    "domaine": "soutenu",
+    "definition": "Qui puise ses goûts, ses références ou ses méthodes dans des sources très variées.",
+    "exemple": "Son répertoire éclectique mêle jazz, chanson et musique baroque."
+   },
+   {
+    "mot": "Pérorer",
+    "nature": "v. intr.",
+    "niveau": "difficile",
+    "domaine": "soutenu",
+    "definition": "Parler longuement et avec emphase, souvent de manière pompeuse et sans écouter.",
+    "exemple": "Le ministre pérorait devant des journalistes amusés."
+   },
+   {
+    "mot": "Hermétique",
+    "nature": "adj.",
+    "niveau": "difficile",
+    "domaine": "soutenu",
+    "definition": "Impénétrable, difficile à comprendre; qui ne laisse rien passer.",
+    "exemple": "Le texte demeurait hermétique aux lecteurs non initiés à la philosophie."
+   }
+  ],
+  "revisions": [
+   {
+    "mot": "Incoercible",
+    "definition": "Qu'on ne peut contenir ou réprimer."
+   },
+   {
+    "mot": "Pallier",
+    "definition": "Remédier provisoirement à un manque (se construit sans « à »)."
+   },
+   {
+    "mot": "Équivoque",
+    "definition": "Qui peut s'interpréter de plusieurs façons ; ambigu, douteux."
+   },
+   {
+    "mot": "Sybarite",
+    "definition": "Personne qui recherche les plaisirs raffinés et une vie de luxe indolente."
+   },
+   {
+    "mot": "Coruscant",
+    "definition": "Qui brille d'un vif éclat ; au figuré, brillant, éclatant."
+   }
+  ],
+  "articles": [
+   "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
+   "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/",
+   "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
+   "https://www.lemonde.fr/societe/article/2026/12/20/deux-adolescents-ecroues-pour-avoir-elabore-un-projet-d-attaque-terroriste-visant-notamment-le-siege-de-la-france-insoumise_6823737_3224.html",
+   "https://www.lemonde.fr/societe/article/2026/12/21/neuf-personnes-mises-en-examen-apres-la-cyberattaque-au-credit-mutuel-arkea-pour-un-prejudice-estime-a-une-centaine-de-millions-d-euros_6823843_3224.html",
+   "https://www.franceinfo.fr/faits-divers/rassemblement-interdit-route-bloquee-nouveaux-incidents-en-bretagne-apres-le-placement-d-un-enfant-de-la-communaute-des-gens-du-voyage_8337846.html#xtor=RSS-3-[lestitres]",
+   "https://www.lemonde.fr/politique/video/2026/12/20/l-exercice-du-pouvoir-selon-emmanuel-macron-le-documentaire-du-monde-dans-les-coulisses-de-l-elysee_6823683_823448.html",
+   "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/en-images-vagues-hautes-de-20-m-rafales-de-vent-depassant-110-km-h-la-tempete-diane-a-balaye-le-littoral-atlantique_8337324.html#xtor=RSS-3-[lestitres]",
+   "https://www.franceinfo.fr/faits-divers/terrorisme/ce-que-l-on-sait-du-projet-d-attentat-de-deux-jeunes-soupconnes-d-appartenir-a-la-mouvance-du-nihilisme-violent-et-qui-voulaient-s-en-prendre-a-des-politiques-et-des-medias_8337537.html#xtor=RSS-3-[lestitres]",
+   "https://legrandcontinent.eu/fr/2026/12/19/sous-xi-la-recomposition-des-elites-chinoises-fragilise-le-regime/",
+   "https://legrandcontinent.eu/fr/2026/12/20/avec-le-sabotage-en-serbie-la-guerre-politique-de-poutine-contre-leurope-change-dechelle/",
+   "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
+   "https://www.politico.eu/article/4-dead-dozens-injured-following-russian-strikes-ukrainian-city/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+   "https://verfassungsblog.de/climate-change-and-computing-in-courts/",
+   "https://www.nber.org/papers/w36115#fromrss",
+   "https://www.nber.org/papers/w36111#fromrss",
+   "https://www.nber.org/papers/w36105#fromrss",
+   "https://www.nber.org/papers/w36120#fromrss",
+   "https://www.crowdfundinsider.com/2026/12/331231-eu-22nd-sanctions-package-targets-russian-crypto-infrastructure-and-seven-mining-firms/",
+   "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/",
+   "https://www.briefs.co/news/binance-restricts-kucoin-transactions-after-eu-sanctions/",
+   "https://www.economiematin.fr/bce-garanties-csrd-criteres-eligibilite-decision-decembre-2026",
+   "https://theconversation.com/pourquoi-noel-est-il-celebre-le-25-decembre-299408",
+   "https://www.sciencesetavenir.fr/archeo-paleo/au-guatemala-une-trentaine-de-visages-sculptes-refont-surface-dans-une-cite-maya_196830?xtor=RSS-4",
+   "https://www.sciencesetavenir.fr/fondamental/le-secret-du-volcan-cracheur-de-methane_196828?xtor=RSS-10",
+   "https://insideclimatenews.org/news/20122026/texas-unpermitted-air-pollution-decline/",
+   "https://www.sciencesetavenir.fr/sante/depression-pendant-la-grossesse-soigner-la-mere-pour-proteger-le-cerveau-du-bebe_196829?xtor=RSS-16"
+  ],
+  "titres": [
+   "OpenAI affirme avoir résolu la conjecture de Birch et Swinnerton-Dyer",
+   "FAA : un lanceur d'alerte dénonce le déploiement hâtif de l'outil d'IA SMART",
+   "Deux adolescents écroués pour un projet d'attaque terroriste visant LFI",
+   "Cyberattaque contre Arkéa : neuf mises en examen, préjudice encore incertain",
+   "Morbihan : nouveaux incidents après le placement d'un enfant des gens du voyage",
+   "Chine : la chute de Chen Jining révèle la fragilité des élites de Xi Jinping",
+   "Serbie : Washington attribue au GRU l'explosion de l'usine Prva Iskra",
+   "IA et climat : les recours contre les data centres montrent leurs limites",
+   "Sanctions européennes : sept sociétés russes de cryptomonnaies visées",
+   "Le Sénat américain adopte trois lois sur les exportations de puces d'IA",
+   "Pourquoi Noël est-il célébré le 25 décembre ? Deux hypothèses"
+  ],
+  "solutions": {
+   "sudoku": [
+    8,
+    4,
+    2,
+    1,
+    7,
+    9,
+    6,
+    3,
+    5,
+    5,
+    3,
+    9,
+    2,
+    4,
+    6,
+    7,
+    1,
+    8,
+    6,
+    7,
+    1,
+    8,
+    5,
+    3,
+    2,
+    9,
+    4,
+    4,
+    5,
+    3,
+    6,
+    2,
+    8,
+    9,
+    7,
+    1,
+    1,
+    9,
+    8,
+    7,
+    3,
+    5,
+    4,
+    2,
+    6,
+    7,
+    2,
+    6,
+    9,
+    1,
+    4,
+    5,
+    8,
+    3,
+    2,
+    8,
+    4,
+    5,
+    9,
+    1,
+    3,
+    6,
+    7,
+    3,
+    6,
+    7,
+    4,
+    8,
+    2,
+    1,
+    5,
+    9,
+    9,
+    1,
+    5,
+    3,
+    6,
+    7,
+    8,
+    4,
+    2
+   ],
+   "shikaku": {
+    "largeur": 10,
+    "hauteur": 10,
+    "rectangles": [
+     [
+      0,
+      0,
+      2,
+      6
+     ],
+     [
+      0,
+      6,
+      9,
+      1
+     ],
+     [
+      0,
+      7,
+      3,
+      3
+     ],
+     [
+      2,
+      0,
+      8,
+      1
+     ],
+     [
+      2,
+      1,
+      2,
+      4
+     ],
+     [
+      2,
+      5,
+      7,
+      1
+     ],
+     [
+      3,
+      7,
+      4,
+      3
+     ],
+     [
+      4,
+      1,
+      1,
+      4
+     ],
+     [
+      5,
+      1,
+      1,
+      3
+     ],
+     [
+      5,
+      4,
+      2,
+      1
+     ],
+     [
+      6,
+      1,
+      4,
+      3
+     ],
+     [
+      7,
+      4,
+      3,
+      1
+     ],
+     [
+      7,
+      7,
+      3,
+      1
+     ],
+     [
+      7,
+      8,
+      3,
+      2
+     ],
+     [
+      9,
+      5,
+      1,
+      2
+     ]
+    ]
+   },
+   "futoshiki": [
+    [
+     3,
+     1,
+     6,
+     2,
+     4,
+     5
+    ],
+    [
+     6,
+     2,
+     5,
+     4,
+     1,
+     3
+    ],
+    [
+     2,
+     6,
+     4,
+     5,
+     3,
+     1
+    ],
+    [
+     4,
+     5,
+     1,
+     3,
+     6,
+     2
+    ],
+    [
+     5,
+     4,
+     3,
+     1,
+     2,
+     6
+    ],
+    [
+     1,
+     3,
+     2,
+     6,
+     5,
+     4
+    ]
+   ],
+   "compte": [
+    "10 + 7 = 17",
+    "17 + 9 = 26",
+    "26 × 3 = 78",
+    "78 × 6 = 468"
+   ]
+  },
+  "reponses_quiz": []
+ },
+ "essai": false
+}
