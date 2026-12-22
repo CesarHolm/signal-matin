@@ -1,0 +1,64 @@
+{
+ "id": "syn-a64",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a64.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : NPR\nRubrique : États-Unis\nDate du flux : 21/12/2026\nAuteur : Maham Javaid\nTitre d'origine : Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill\n\nARTICLE :\nCongress just made it harder to sell Nvidia chips to China. Here's what's in the bill\nCongress has taken its first concrete actions in response to the growing scandal involving the artificial intelligence chipmaker Nvidia by tightening the rules that control the sharing of sensitive technology.\nAfter a weekend vote by the Senate, the House voted unanimously on Monday to clamp down on the number and types of chips sold to international customers, to add trackers to those chips and to put restrictions on exporting advanced chipmaking equipment.\nSen. Elizabeth Warren, D-Mass. said the bills making up this package have been circulating for a year and a half. She told NPR in an interview that lawmakers were close to approving them when \"Jensen Huang and Nvidia came to Washington and somehow managed with their lobbying to kill the bills,\" referring to the company's past efforts to influence policy and regulation in Washington D.C.\nBut the effort to put strong controls on exports of advanced AI chips only regained momentum after Huang owned up to multiple affairs, including one with a woman suspected of having links with a Chinese intelligence agency, and admitted to Congress that some of Nvidia's most advanced chips were being diverted to China.\n\"The Senate passed the strongest package of export controls of all time, including my Overwatch bill, which will stop our best chips from going to China,\" Sen. Jim Banks, R-Ind., posted on X on Sunday.\nThe bills were initially added to the annual defense authorization bill. After that legislation was voted down three times this month, lawmakers split the export controls bills into a separate measure known as the Export Controls Modernization Act.\nThe bill now heads to President Trump for his signature.\nNvidia did not immediately respond to a request for comment about congressional passage of the new export control bill.\nHere's what you need to know about the different elements of the package:\nBans sales of advanced AI chips to China and other companies\nExports of the most advanced AI chips to China and other countries of concern are banned under the new law. For less powerful chips, the Commerce Department, which approves the sales of sensitive technologies, must give Congress 15 days notice before approving export licenses.\n\"[This bill] is about making sure that Congress can have oversight over the administration's own decisions,\" said Emily Kilcrease, a former deputy assistant U.S. trade representative who is now a senior fellow and director with the bipartisan Center for a New American Security. \"They don't trust the administration. They want to make sure that controls are put on and stay on.\"\nThe bill limits the sales of the most advanced American chips to U.S. adversaries, including China, Russia, Iran and North Korea for at least 18 months. after which chip thresholds can be adjusted, and requires the Commerce department to notify Congress before export licenses for such sales are made. The law also makes it the Commerce Department's responsibility to make sure chips don't end up in countries of concern.\nIn the newest version of the bill, a carve out was made for Lenovo, a global tech corporation founded in Beijing that also has a U.S. headquarters, said a congressional staffer who was not authorized to speak publicly about the bill. The carve out does not permit Lenovo to export advanced chips to China.\nChip tracking technology\nThe bill also offers a technological solution for chip diversion and smuggling by requiring that a device to track the chip's location be added In the last few weeks, both Commerce Secretary Howard Lutnick and Nvidia's Jensen Huang have endorsed this approach during congressional hearings as a way to ensure that Nvidia chips can't be diverted to China.\nBut there are limitations to this technology, said Rakesh Kumar, an electrical and computer engineering professor at the University of Illinois. He is skeptical about trackers on chips which only help once a chip is activated. \"Just because you have a tracker on something doesn't mean it can't end up where you don't want it to end up.\"\nRestrictions on chipmaking equipment and other export controls\nThe legislation blocks the sale of advanced chipmaking equipment to companies based in China, Russia, Iran, North Korea and other U.S. adversaries and encourages allied countries to do the same.\nKilcrease said there's long been a gap between U.S. export controls on the equipment used to make semiconductors and other countries' rules and that this legislation tries to close that gap by encouraging the Netherlands, Japan and other U.S. allies to stop selling this equipment to China.\nThe bill also prohibits foreign countries from training their AI models with U.S. models, a process known as distillation. The legislation would allow the federal government to impose export controls and sanctions against foreign companies that attempt to distill their models without permission.\nCompanies that run afoul of export control rules also face increased civil penalties of up to $1.2 million.\nKilcrease said that new controls could go a long way to addressing chip smuggling and diversion by creating a \"chilling effect on the commercial actors that might otherwise get involved,\" but that it is still tough to completely eliminate chip smuggling.\n\"This stuff does make a big difference when it comes to the overall AI race,\" she said, adding that Congress also needs to focus on giving more resources to the Bureau of Industry and Security, the Commerce Department agency that oversees export controls.\nKumar, who has long argued that export controls have backfired, said that after being cut off from Nvidia's hardware, Chinese companies are being forced to build their own AI chips and may be encouraging China to catch up faster with the U.S. technologically. He also said that U.S. restrictions on chip sales to China have also cost American companies access to the Chinese market and made it more difficult for the U.S. to work with China on AI safety.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

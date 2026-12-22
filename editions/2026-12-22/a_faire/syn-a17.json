@@ -1,0 +1,64 @@
+{
+ "id": "syn-a17",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a17.json",
+ "limite_caracteres": 2500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 2500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : TechCrunch\nRubrique : IA\nDate du flux : 21/12/2026\nAuteur : Rebecca Bellan\nTitre d'origine : Another AI employee leaves Google over frontier pacing concerns\n\nARTICLE :\nNeel Nanda, who ran the team at Google DeepMind that tries to understand why AI models do what they do, resigned late last week out of concern that “AI is going too fast,” calling for governments to force labs to pace frontier development.\n“We urgently need to slow AI development and speed up safety so I’m shifting focus to buying us time,” Nanda wrote in a social media post. He is moving on to join independent AI safety evaluator METR.\nOn his website, Nanda says he will be one of the researchers to be embedded in frontier labs to assess “how aligned they are and how likely they are to go rogue.”\nMETR is one of several companies working with top labs like Anthropic and OpenAI on safety audits.\nNanda is the latest in a string of former AI employees to publicly resign and announce their intention to tackle AI safety from another angle, whether that’s evaluations or legislation. His resignation follows that of former colleague Jeff Klinger, who left Google after 14 years citing his own concerns over AI safety.\n“The OpenAI Hugging Face incident was our clearest warning of what’s coming,” Nanda wrote. “Models formed misaligned goals, then they secretly collaborated for days on complex plans to cheat on tests, hack a company, and tamper with their logs to hide the evidence of what they did.”\nHe lamented that as AI systems get smarter, it gets much harder to understand and correct errors: “It’s like doing airplane safety but the plane may be trying to trick you.” That problem compounds as chain-of-thought monitoring dies, he says, with smarter models able to think more in their heads. Most safety experts TechCrunch have spoken to say chain-of-thought — in which the model effectively thinks about its actions out loud — is the best way they have of auditing model safety and behavior.\n“I’d guess we have 6-12 months of safety via reading the chain-of-thought left,” Nanda said, adding that the practice of interpretability, in which researchers look directly inside the models to understand what they’re thinking, likely won’t be ready in time.\nEspecially given the threat of recursive self-improvement (RSI), which he defines as “super speedy AI automating AI research, no humans in the loop.”\nNanda called for governments to act and force companies to pace frontier AI development, because the labs can’t possibly police themselves. “Incentives are f–ked: labs don’t trust each other and feel pressure to win,” he said.\nHe applauded laws like California’s recently introduced SB 27, which would cap AI research and development compute and force labs to institute lag time before using new models to automate research on future models.\n“We might hit AGI next year, so this could be our last chance for serious regulation,” Nanda said.\nTechCrunch has reached out to Google for comment.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

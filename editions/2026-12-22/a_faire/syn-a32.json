@@ -1,0 +1,64 @@
+{
+ "id": "syn-a32",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a32.json",
+ "limite_caracteres": 3194,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 3194 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : Le Monde\nRubrique : France\nDate du flux : 21/12/2026\nAuteur : Michaël Moreau\nTitre d'origine : Après la hausse de la TVA, Canal+ ouvre la voie à une remise en cause des accords de financement du cinéma\n\nARTICLE :\nSOURCE 1 (Le Monde) :\nLe groupe Canal+ s’apprête-t-il à mettre ses menaces à exécution ? Le premier banquier du cinéma français, contrôlé par Vincent Bolloré, a envoyé, lundi 21 décembre, une lettre aux organisations professionnelles du septième art qui ouvre la voie à une remise en cause de ses investissements dans la filière. Trois jours plus tôt, vendredi 18 décembre, l’Assemblée nationale adoptait définitivement le projet de loi de finances pour 2027, prévoyant, à compter du 1er janvier, de faire passer la taxe sur la valeur ajoutée (TVA) applicable à la télévision payante de 10 % à 20 %, malgré le lobbying intensif de Canal+, premier concerné par la mesure, et malgré le rejet initial d’une telle disposition par les deux chambres parlementaires. Le gouvernement entend ainsi aligner la TVA de Canal+ sur celle des plateformes de programmes à la demande comme Netflix.\nDans ce courrier que Le Monde s’est procuré et conformément à ses mises en garde, le groupe prévient qu’il pourrait « résilier » les accords de financement actuels et futurs avec le secteur du cinéma : celui du 3 mars 2025, prévoyant jusqu’à 170 millions d’euros annuels d’investissements sur la période 2025-2027, et surtout celui du 27 juillet 2026 qui établissait une hausse sensible d’engagements portés à 196 millions d’euros en moyenne de 2028 à 2032, soit un total de 980 millions d’euros sur cinq ans.\nIl vous reste 69.49% de cet article à lire. La suite est réservée aux abonnés.\n\nSOURCE 2 (La Croix) :\nCanal+ a envoyé lundi aux organisations du cinéma un courrier annonçant qu’il « mettra en œuvre » la procédure ouvrant la voie à une résiliation des accords de financement actuel et futur du 7e art, a appris l’AFP auprès d’organisations de la filière.\nPremier financeur du cinéma français, Canal+ réagit ainsi à l’adoption du budget 2027 qui prévoit la hausse de 10 % à 20 % de la TVA applicable au groupe audiovisuel, une mesure que le groupe audiovisuel a combattue en vain aux côtés des acteurs de la filière durant les débats au Parlement.\nUn milliard d’investissements entre 2028 et 2032\nEn vertu d’un accord avec la filière pour 2025-2027, Canal+ investit jusqu’à 170 millions d’euros par an dans le cinéma français en contrepartie du droit de diffuser les films six mois après leur sortie en salles. Un nouvel accord, signé en juillet dernier, prévoit de porter ces investissements annuels à 196 millions en moyenne pour 2028-2032.\nDans son courrier, Canal+ annonce qu’il entend activer pour ces deux accords la clause de résiliation prévue notamment en cas d’« alourdissement du régime de TVA applicable à la télévision payante ». « Dans ces circonstances, Canal+ mettra en œuvre l’article 21 (clause de résiliation, NDLR) de chacun de ces accords, incluant la procédure de concertation de 30 jours. À défaut de solution rétablissant l’équilibre des accords, une résiliation de plein droit pourra être prononcée », écrit le groupe dans ce courrier, confirmant une information de Satellifacts.\nUn échange proposé aux organisations\nÀ ce stade, Canal+ n’active pas encore formellement la procédure mais propose aux organisations un « échange », « dans la seconde quinzaine de janvier ». À plusieurs reprises, le groupe s’était élevé contre la hausse de la TVA, rejetée au Parlement mais réintégrée à la faveur du recours au 49.3, y voyant « l’hostilité persistante » du gouvernement. Les professionnels s’étaient aussi dressés contre cette mesure et redoutent désormais la suite.\n« Le gouvernement a choisi de ne pas écouter la représentation nationale et j’ai bien peur qu’on en subisse les conséquences », déclare Sylvain Desclous, de la Société des réalisatrices et réalisateurs de films (SRF). « J’ai du mal à imaginer que Canal+ pourrait abandonner le cinéma qui est sa principale source d’abonnement, mais je ne sais pas ce qu’ils ont en tête », complète Jérôme Enrico, au nom de la Société civile des auteurs réalisateurs producteurs (ARP). Canal+ n’a pas souhaité faire de commentaires.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

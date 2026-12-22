@@ -1,0 +1,64 @@
+{
+ "id": "syn-a28",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a28.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : Le Monde\nRubrique : France\nDate du flux : 21/12/2026\nAuteur : Le Monde avec AFP\nTitre d'origine : Au Liban, Emmanuel Macron appelle au déploiement d’une « nouvelle mission multinationale » après la Finul\n\nARTICLE :\nSOURCE 1 (Le Monde) :\nEmmanuel Macron, en déplacement au Liban, a appelé, lundi 21 décembre, au déploiement d’une « nouvelle mission multinationale » pour accompagner l’armée libanaise après le retrait progressif des Casques bleus de la Finul, qui ne doit pas laisser un « vide sécuritaire ». Mais cette nouvelle mission devra reposer sur un « cadre clair », « c’est-à-dire le respect de la souveraineté du Liban, la demande assumée par les autorités libanaises » et un « mécanisme de coordination (…) où la France doit absolument être présente », a-t-il souligné.\nLe chef de l’Etat, en visite auprès des soldats français de la force onusienne au Liban (Finul) pour le Noël des troupes, a également insisté sur le retrait des soldats israéliens qui occupent une partie du sud du Liban, tout comme sur le désarmement du Hezbollah. « C’est aussi la condition d’une sécurité durable pour les populations du nord d’Israël comme pour celle du sud du Liban », a-t-il relevé.\nIl s’agit des mesures prévues par l’accord conclu en juin entre ces deux Etats. Celui-ci devait mettre fin aux hostilités qui ont commencé en mars, quand le Hezbollah, mouvement pro-iranien, avait précipité le Liban dans une guerre régionale en attaquant Israël, qui avait répliqué par des bombardements et une offensive terrestre.\nMais la mise en place de l’accord patine : Israël a lié son retrait au désarmement du Hezbollah, qui le refuse. Le mouvement, à la fois politique et militaire, fait monter la pression depuis le début du mois et s’est livré, dimanche, à une démonstration de force en massant à Beyrouth environ 200 000 de ses partisans.\nLa Finul en sursis\nC’est dans ce contexte tendu qu’Emmanuel Macron est arrivé, lundi, au Liban, pour sa quatrième visite en tant que chef de l’Etat. Le président français – qui fêtait ce jour-là ses 49 ans – voulait envoyer un message en choisissant de passer son huitième et dernier Noël des troupes, un traditionnel déplacement de fin d’année, avec celles de la Finul, en sursis. Il s’est ainsi plongé dans le quotidien des Casques bleus de la base de Deir Kifa, où vivent la majeure partie des quelque 700 soldats français de la Finul.\nPortant une veste de treillis, il a suivi plusieurs exercices, comme la neutralisation d’un faux engin explosif. Il a ensuite rencontré le commandant de la Finul, le général italien Diodato Abagnara, avant un dîner de réveillon, sur cette même base, avec les soldats qu’il a remerciés, les qualifiant de « témoins directs » des ravages de la guerre au Liban. « Ce conflit régional est une impasse », a-t-il jugé.\nDans son discours, Emmanuel Macron a aussi rendu hommage aux militaires français morts au Liban, dont ceux de la Finul Anicet Girardin et Florian Montorio tués au mois d’avril. Il déposera une gerbe en leur honneur mardi.\nLe président français, qui sera reçu, mardi, à Beyrouth par son homologue libanais, Joseph Aoun, a souligné la nécessité d’« éviter un retrait prématuré de la Finul, et par là même un vide sécuritaire qui n’est dans l’intérêt de personne ». La Finul, poussée dehors par les Etats-Unis et Israël, doit entamer un retrait progressif à partir du 31 décembre, même si elle reste autorisée à poursuivre certaines missions en 2027. Déployée depuis 1978 pour surveiller les hostilités avec Israël, la Finul compte environ 7 500 membres issus de près de 50 pays.\nLe Conseil de sécurité se donne par ailleurs jusqu’au 31 mars 2027 pour se prononcer sur « le soutien multilatéral futur au Liban », en tenant compte notamment du cadre trilatéral associant ce pays aux Etats-Unis et à Israël. Si le texte ne réclame pas explicitement le retrait israélien, il réaffirme une résolution de 2006 qui, elle, le prévoit.\n\nSOURCE 2 (franceinfo) :\nAu Liban, Emmanuel Macron appelle au déploiement d'une \"nouvelle mission multinationale\" après la Finul\nLe chef de l'Etat s'est rendu lundi sur la base militaire de Deir Kifa, au Liban, pour partager un dîner de Noël avec les des Casques bleus français de la Force intérimaire des Nations unies au Liban (Finul).\nEmmanuel Macron est arrivé lundi 21 décembre au Liban, plongé dans des tensions avec le Hezbollah, pour célébrer Noël sur la base militaire de Deir Kifa avec des Casques bleus français. Le président a appelé au déploiement d'une \"nouvelle mission multinationale\" afin d'éviter un \"vide sécuritaire\" après le retrait progressif de la Force intérimaire des Nations unies au Liban (Finul). Ce contingent, qui rassemble des militaires d'une cinquantaine de nationalités et surveille les hostilités avec Israël depuis 1978, devra plier bagage d'ici à la fin de l'année 2027.\n\"La France demeurera aux côtés du Liban\", a-t-il également promis. La Finul a obtenu une prolongation de certaines de ses missions en 2027 mais il ne s'agit que d'une solution provisoire. Le président a affirmé progresser sur l'idée d'une \"nouvelle mission multinationale\" avec ses \"partenaires internationaux\", sans plus de détails. La France doit \"absolument être présente\" si un \"mécanisme de coordination\" est mis en place, a-t-il ajouté.\nIl a aussi insisté sur le retrait des soldats israéliens qui occupent une partie du sud du Liban ainsi que sur le désarmement du Hezbollah, la \"condition d'une sécurité durable\" pour ce pays et Israël. Il s'agit des mesures prévues par l'accord conclu en juin entre ces deux Etats, mais la mise en place de l'accord patine. Israël a lié son retrait au désarmement du Hezbollah, qui le refuse.\nEmmanuel Macron qui fête aussi lundi ses 49 ans, a partagé son dernier dîner de Noël des troupes comme président. Dans son discours, il a aussi rendu hommage aux soldats français morts au Liban, dont ceux de la Finul Anicet Girardin et Florian Montorio, tués en avril. Il déposera une gerbe en leur honneur mardi. Le président sera ensuite reçu à Beyrouth par son homologue libanais Joseph Aoun, avant de rentrer à Paris en fin de journée.\n- \"C'est cher mais ça fonctionne bien\" : comment fonctionne le système néerlandais de sécurité sociale, vanté par David Lisnard ?\n- \n        \nvidéo Les Casques bleus français se préparent à quitter le sud du Liban\n- \n        \nvidéo Allemagne : en Saxe-Anhalt, l’AfD veut soutenir un art \"patriote\"\n- Pourquoi Emmanuel Macron se rend-il au Liban à la rencontre des soldats français de la Finul ?\n- Emmanuel Macron appelle \"au retrait de l'armée israélienne du territoire libanais\", lors d'un discours devant les Casques bleus français déployés au Liban",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

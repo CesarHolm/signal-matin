@@ -1,0 +1,64 @@
+{
+ "id": "syn-a185",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a185.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : The Conversation\nRubrique : Idées\nDate du flux : 21/12/2026\nAuteur : Alan Collins\nTitre d'origine : Des géologues découvrent les traces d’une ancienne chaîne de montagnes, plus imposante que tout ce qui existe aujourd’hui sur Terre\n\nARTICLE :\nL’ESSENTIEL\n- Il y a environ 600 millions d’années, l’orogène est-africain s’étendait sur plus de 6 000 kilomètres et culminait à sept ou huit kilomètres d’altitude.\n- Son érosion a libéré du strontium 87, dont la trace dans les calcaires océaniques permet de reconstituer la chaîne de montagnes disparue.\n- Cette chaîne a nourri les océans et contribué à l’essor des premiers animaux.\nDans un nouvel article publié par la Société géologique de Londres, la Geological Society, mes collègues et moi décrivons la chaîne de montagnes la plus longue, la plus large et la plus haute du dernier milliard d’années, et sans doute de toute l’histoire de la Terre.\nCette ancienne chaîne de montagnes est connue sous le nom d’orogène est-africain (un orogène est un ensemble de reliefs et de structures géologiques). Elle s’est formée pendant l’assemblage du supercontinent Gondwana, il y a environ 600 millions d’années, juste avant l’apparition des premiers animaux.\nCette chaîne de montagnes est peut-être aussi l’une des grandes raisons de notre présence sur Terre.\nLes montagnes de taille himalayenne sont rares\nEn matière de géologie, l’Himalaya est assez jeune. Il a commencé à se former il y a environ 40 à 50 millions d’années, lorsque les plaques indienne et eurasienne sont entrées en collision.\nIl existe, aujourd’hui, sur Terre des chaînes de montagnes beaucoup plus anciennes, par exemple dans le centre de l’Australie. Mais une vision qui s’impose de plus en plus, portée par les travaux de chercheurs de l’Université nationale australienne, nous permet de constater que les montagnes de taille vraiment himalayenne sont rares dans l’histoire de la Terre.\nLes montagnes du centre de l’Australie auraient été d’une ampleur comparable à celle des Alpes européennes ou des montagnes Rocheuses d’Amérique du Nord, tandis que l’orogène est-africain, lui, détenait le record. Il s’étendait sur plus de 6 000 kilomètres, coupait en deux le supercontinent du Gondwana et s’élevait à des hauteurs avoisinant celles de l’Himalaya actuel. Au centre de la ceinture montagneuse, nous estimons qu’il formait un plateau semblable à celui du Tibet, qui s’élevait à environ sept à huit kilomètres.\nComment reconstituer une chaîne de montagnes\nL’érosion est l’un des principaux processus géologiques à la surface de notre planète. Elle retire les roches d’un endroit pour les déposer ailleurs. En étudiant les grains minéraux qui ont été érodés puis déposés à d'autres endroits, nous pouvons comprendre comment les paysages ont évolué il y a des centaines de millions d’années.\nEn effet, quand les montagnes s’érodent, elles laissent une trace chimique dans les roches sédimentaires qui se forment dans les océans. En les étudiant, nous pouvons comprendre à quelle hauteur s’élevaient les montagnes et quelles étaient leurs étendues. L’un des moyens de déterminer l’âge de ces roches consiste à rechercher un isotope du rubidium, un élément assez courant que l’on retrouve, avec le potassium, dans nos dents, dans les sols et dans de nombreuses roches.\nSur des durées gigantesques, de l’ordre de plusieurs milliards d’années, cetisotope particulier du rubidium se transforme par radioactivité en strontium 87, ou 87Sr.\nLorsque les roches anciennes sont soulevées pour former des montagnes et se voient ensuite érodées, le strontium 87 se dissout dans l’eau et finit dans l’océan. Peu à peu, ce strontium modifie la chimie de l’eau de mer, et ce changement est enregistré dans les roches qui se forment dans l’océan.\nMieux encore pour les géologues, les calcaires qui se forment dans les océans contiennent du strontium quand ils cristallisent, ce qui donne des indications sur la chimie de l’eau de mer à l'époque de la formation des calcaires.\nLes océans actuels sont riches en strontium 87 provenant d’anciennes roches exposées dans l’Himalaya. Ainsi, quand nous trouvons du strontium 87 dans l’histoire des océans, nous pouvons être à peu près certains qu’il s’agit de l’érosion de montagnes anciennes et élevées.\nLa seule autre fois, au cours du dernier milliard d’années, où une augmentation similaire du strontium 87 se produit, c’est pendant la formation de l’orogène est-africain, il y a environ 600 millions d’années.\nEn travaillant avec des collègues en Inde, à Madagascar, en Afrique de l’Est, au Sri Lanka et en Arabie, nous avons collecté des roches provenant de différentes parties de la chaîne de montagnes, puis nous avons soigneusement analysé leur chimie pour déterminer ce qu’elles ont enregistré. Un événement de formation de montagnes comme celui-ci produit certaines des conditions de pression et de température les plus extrêmes que l’on connaisse dans la croûte terrestre : plus de 10 kilobars de pression et 900 degrés Celsius.\nEn reconstituant ensuite la tectonique des plaques passée et en ajoutant ces informations, nous avons pu reconstituer la taille et la forme de la chaîne de montagnes.\nComment les montagnes ont changé le climat\nIdentifier et reconstituer la plus grande chaîne de montagnes du dernier milliard d’années de l’histoire de la Terre est en soi une étape scientifique importante. Mais c’est aussi essentiel pour comprendre comment notre planète est devenue le seul monde que nous connaissions à posséder une atmosphère clémente, des océans et, surtout, la vie.\nÀ la surface, les montagnes sont une frontière entre la Terre profonde et l’atmosphère. En plus d’être les points les plus élevés de notre planète, les montagnes sont la source des sédiments. Elles servent aussi d’intermédiaires dans les interactions entre les minéraux des roches et l’atmosphère, en particulier le cycle du carbone, qui régule le climat.\nL’érosion de cette immense chaîne de montagnes a inondé les océans de nutriments qui ont facilité l’évolution des premiers animaux du monde.\nDes chercheurs ont récemment souligné que l’érosion de ces montagnes a peut-être aussi enfoui tant de matière organique que les niveaux d’oxygène ont atteint des valeurs similaires à celles d’aujourd’hui.\nLes montagnes de taille himalayenne sont rares, mais quand elles se forment, elles changent le climat, le rythme de la vie et la composition de l’atmosphère, à tel point que nous pouvons encore les détecter aujourd’hui.\nRead more: Ce que le séisme en Afghanistan nous apprend de la tectonique des plaques dans la région",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

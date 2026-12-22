@@ -1,0 +1,64 @@
+{
+ "id": "syn-a2",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a2.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : The Decoder\nRubrique : IA\nDate du flux : 21/12/2026\nAuteur : Matthias Bastian\nTitre d'origine : Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning\n\nARTICLE :\nAnthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning\nKey Points\n- Anthropic is launching Claude Opus 5.6 and Sonnet 5.6 without raising per-token prices. Sonnet 5.6 is the new default model on the free plan.\n- Anthropic says both models are better at coding, analysis, and design. Opus 5.6 makes particularly big strides in spatial awareness, computer use, and generating visualizations with code.\n- Anthropic says Sonnet 5.6 is more reliable under heavy workloads. In a test spanning 540 pages of documents, it caught 94 percent of the planted errors, up from 65 percent for its predecessor.\nAnthropic is launching Claude Opus 5.6 and Sonnet 5.6 at the same per-token prices as their predecessors. The company says both models are better at coding, analysis, and design. Sonnet 5.6 also replaces its predecessor as the default model on the free plan.\nAnthropic says both models also cost less to run on individual tasks. At the default effort setting, Opus 5.6 should outperform its predecessor while costing the same or less per task. Even at its \"low\" effort setting, Sonnet 5.6 delivers better results than Sonnet 5.5 at a lower cost, according to the company. Independent tests by Artificial Analysis back up those claims: Opus 5.6, in particular, matched Fable 5.2's performance at about 10 percent of the cost per task.\nOpus 5.6 gets better at spatial reasoning and using a computer\nAnthropic highlights Opus 5.6's gains in visual understanding and spatial awareness, including on tasks that rely on its Computer Use feature. To show how much progress it's made, Anthropic gave Opus 5.6 and Opus 5.5 the same puzzle and the same time limit. Opus 5.6 solved it in all five runs, taking 13 to 17 minutes each time. Opus 5.5 failed to solve it in any of the five attempts. On OSWorld, a benchmark for computer use, both new models narrowly beat GPT-6.3 Astra.\nAnthropic also reports substantial improvements in how Opus 5.6 creates simulations and visualizations. One video shows a continuous zoom from a forest of giant sequoias all the way down to individual atoms, complete with a scale bar. Like its predecessors, Opus has no dedicated image or video generation capabilities. It creates all of these visuals with code.\nAnthropic also introduced a new artifact format called 3D Builds. Users can describe, create, and refine 3D objects, simulate how they behave, and export the results for construction or 3D printing. The feature has been available in beta to Pro, Max, and Ultra subscribers since December 21.\nSonnet 5.6 handles heavier workloads and spots more design flaws\nAnthropic says Sonnet 5.6 delivers better results overall and works more reliably under heavy workloads. According to the company, early testers found its answers clearer and easier to read. Document review is one area where Sonnet 5.6 made a big leap. In a test covering 540 pages of documents, Sonnet 5.6 caught 94 percent of the planted errors, according to Anthropic. Sonnet 5.5 caught just 65 percent.\nIn one demo, Sonnet 5.6 correctly applied all 1,048 marked-up edits to a set of presentation slides. Sonnet 5.5 missed 44. Overall, the new model fixed 34 percent more design flaws than its predecessor, according to Anthropic. In one example, it fixed 10 of 11 flaws, some as small as two pixels.\nA 10-point jump puts Opus 5.6 at the top of the Artificial Analysis rankings\nClaude Opus 5.6 took first place in the Artificial Analysis Intelligence Index (v5.1), scoring 65 points at its highest effort setting, \"max.\" Claude Fable 5.2 came in second with 62 points, followed by GPT-6.3 Astra with 61. That puts Opus 5.6 10 points ahead of Opus 5.5, which scored 55. Sonnet 5.6 scored 59 on \"max,\" tying Gemini 4 Neon on \"xhigh\" and beating both Opus 5.5 (55) and Sonnet 5.5 (52).\nWhile per-token prices remain unchanged, the cost of completing individual tasks has dropped sharply because the models use fewer tokens, according to the results. On \"xhigh,\" Opus 5.6 matches Fable 5.2 on \"max\" at about 10 percent of the cost ($3.35 versus $32.63). Even on \"low,\" it beats Opus 5.5 on \"max\" at around 12 percent of the cost ($1.42 versus $12.22). Sonnet 5.6 on \"xhigh\" scores two points higher than Opus 5.5 on \"max\" at roughly 23 percent of the cost ($2.80 versus $12.22).\nOpus 5.6 leads in three of the index's nine individual tests, scoring 73 percent on Terminal-Bench 4.1, 51 percent on FrontierCode-AA 2.0, and 92 percent on AutomationBench-AA. Running in Claude Code, it scored 60 points on \"max\" in the Coding Agent Index, ahead of Gemini 4 Neon (59 on \"xhigh\") and Opus 5.5. Sonnet 5.6 scored 57. On the AA-Omniscience fact-checking benchmark, Opus 5.6's hallucination rate fell to 31 percent, down from 50 percent for Opus 5.5. Opus 5.6 also made substantial gains on two science benchmarks, Terminal-Bench-Science and FrontierPhysics, but still trails GPT-6.3 Astra.\nThe picture is more mixed when it comes to agentic knowledge work. Both new models fell behind their predecessors on AA-Briefcase. Opus 5.6 dropped from 1,789 to 1,758 Elo, a decline outside the confidence interval, while Sonnet 5.6 fell from 1,804 to 1,732 Elo. On GDP.pdf, Opus 5.6 improved from 39 to 42 percent, while Sonnet 5.6 slipped from 44 to 39 percent.\nAnthropic accepts the risk of blocking legitimate requests with strict safety filters\nAnthropic says it's currently erring on the side of caution with Claude's safety measures, which had already drawn attention ahead of the launch. The restrictions cover biology, cybersecurity, cryptanalysis, and a narrow slice of AI research. For Opus 5.6, that specifically means LLM pretraining. Anthropic had previously announced that the new models wouldn't actively help with machine learning tasks that accelerate AI development.\nThe company acknowledges that the filters could get in the way of legitimate work for some users. It says it would rather start with stricter filters and gradually reduce false positives than risk causing harm. Anthropic says it even delayed the release of Opus 5.6 to strengthen those safeguards.\nAnthropic says an automated behavioral evaluation found that both models matched or outperformed other recent models on most tests for unwanted behavior. The accompanying system card details the full set of safety and alignment tests. Anthropic also updated Claude's constitution, the document that spells out how the company wants the model to behave. Anthropic expects most users won't notice much of a difference in everyday use.\nAvailability and pricing\nBoth models are available now in the Claude apps on all paid plans, as well as through AWS, Google Cloud, and Microsoft Foundry. Sonnet 5.6 is also the default model on the free plan. The API model IDs are claude-opus-5-6 and claude-sonnet-5-6.\nPer-token prices are unchanged from the previous generation. Opus 5.6 costs $4 per million input tokens and $20 per million output tokens. Sonnet 5.6 costs $2 and $10, respectively. Google Cloud also offers a Fast Mode for Opus that generates output at up to 2.5 times the standard rate. It costs $8 per million input tokens and $40 per million output tokens. Opus 5.6 is also rolling out to Claude Duet.\nThrough January 3, 2027, Anthropic is running a holiday promotion that gives eligible Pro, Max, Ultra, Team, and Enterprise accounts up to double their usual usage limits.\nTHE DECODER+\nGo deeper with THE DECODER+\n- All Plus articles and our complete archive\n- No banner ads\n- Six issues of Frontier Radar a year\nPrices are in USD before tax. You may be charged in your local currency.\nAlready a subscriber? Sign in",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

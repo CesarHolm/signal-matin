@@ -1,0 +1,64 @@
+{
+ "id": "syn-a139",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a139.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : CNIL\nRubrique : RGPD\nDate du flux : 21/12/2026\nTitre d'origine : Approbation de la certification européenne « Sous-traitant RGPD », le futur label de confiance fondé sur un référentiel commun\n\nARTICLE :\nApprobation de la certification européenne « Sous-traitant RGPD », le futur label de confiance fondé sur un référentiel commun\n21 décembre 2026\nLe Comité européen de la protection des données (CEPD) vient d’approuver une certification destinée aux établis en Europe. Cette certification, initiée par la CNIL, a vocation à devenir une marque de confiance européenne, gage de conformité au RGPD.\nUn référentiel d’évaluation pour les européens\nLes critères approuvés par le CEPD lors de la séance plénière du 15 décembre 2026 constituent la liste des exigences qu’un candidat devra respecter pour prétendre à la certification « Sous-traitant RGPD », délivrée pour une durée de3 années renouvelables. Cette approbation par le CEPD fait de cette certification un label européen de protection des données, tel que prévu à l’article 42 du RGPD.\nDès lors qu’il est établi dans l’Union européenne, un sous-traitant pourra soumettre à la procédure de certification une prestation ou un service qu’il fournit à ses clients. Un organisme certificateur agréé évaluera alors sa conformité au référentiel.\nPour rendre cette certification disponible à une grande diversité de sous-traitants, les critères approuvés par le CEPD sont généralistes : les traitements évalués peuvent concerner tous les secteurs d’activité (par exemple, le secteur de la santé ou celui des prestataires de services informatiques) et ne sont pas liés à l’usage d’une technologie particulière (telle que l’intelligence artificielle ou le cloud).\nLa CNIL, à l’origine du projet, a souhaité rendre cette certification accessible et adaptée aux petites et moyennes entreprises. Ses critères sont « explicites » (ils détaillent comment répondre aux exigences), « familiers » (ils reflètent des recommandations habituelles) et « autoporteurs » (ils ne comportent pas de renvois à des documents externes, ni à des normes). L’évaluation privilégie la vérification de la mise en œuvre effective des mesures de protection des données plutôt qu’une documentation à tenir ou la mise en œuvre d’un système de gouvernance.\nL’approbation de ce référentiel par le CEPD confère une reconnaissance européenne aux certifications qui seront délivrées.\nLes prochaines étapes\nLes sous-traitants intéressés peuvent, sans attendre, se familiariser avec les critères de cette certification, accessibles gratuitement, en français et en anglais sur le site de la CNIL et depuis le registre du CEPD, où ils peuvent être téléchargés. En tout état de cause, le référentiel européen « Sous-traitant RGPD » constitue une « recette de conformité » déjà utilisable pour conduire une démarche de conformité au RGPD.\nPour plus d’informations, la CNIL met en place un programme de sensibilisation et d’accompagnement tout au long de l’année 2027, à commencer par un webinaire de présentation prévu le 2 mars 2027 (inscriptions à venir).\nPar ailleurs, la CNIL travaille actuellement avec le Comité français d'accréditation (Cofrac) afin que les organismes certificateurs puissent candidater à l’accréditation leur permettant de réaliser les premières évaluations. La liste des organismes certificateurs agréés sera bientôt disponible sur le site de la CNIL. Les sous-traitants intéressés pourront, par la suite, soumettre leurs dossiers de certification.\nQue contiennent les critères ?\nLe référentiel compte 76 critères : le candidat à la certification devra démontrer le respect de chacun d’entre eux en vue d’obtenir la certification.\nLes critères sont organisés en quatre parties correspondant à la chronologie de la mise en œuvre d’un traitement de données personnelles pour le compte d’un responsable de traitement :\n- contractualisation (n°1)\n- préparation du traitement (n°2)\n- mise en œuvre (n°3)\n- fin du traitement (n°4)\nL’organisme certificateur réalisera son audit en collectant des preuves de conformité pour chacune de ces phases, démontrant ainsi le principe de protection des données dès la conception et par défaut prévu à l’article 25 du RGPD.\nCes quatre parties sont complétées par :\n- une annexe « mesures de sécurité » avec 26 critères définissant un socle de sécurité commun ;\n- des critères relatifs aux plans d’action (partie n°5) qui sont à mener sur toute la durée de la certification ;\n- des critères d’éligibilité (partie n°0) avec les informations à fournir lors d’une demande de certification auprès d’un organisme certificateur, notamment afin de s’assurer de la qualification juridique de sous-traitant.\nLes simplifications apportées après la consultation publique menée par la CNIL\nLa CNIL a mené une consultation publique en 2025 et adapté son référentiel pour prendre en compte les nombreuses contributions reçues.\n198 réponses ont été reçues, dont :\n- 38 % issues de délégués à la protection des données ;\n- 21 % issues de représentants d’un , dont pour moitié du représentant d’une PME (12 %).\nIl en ressort globalement que :\n- la sécurité des données est la principale problématique de conformité qui est rapportée dans le cadre de la sous-traitance (56 % des réponses) ;\n- la conformité au moment de la contractualisation est la principale attente vis-à-vis de la certification (60 % des réponses) : les  souhaitent simplifier le choix de leurs sous-traitants. Les sous-traitants, eux, ont besoin de se différencier de leurs concurrents lors d’un appel d’offres ;\n- la disponibilité de la documentation liée à la sous-traitance est la seconde attente (40 % des réponses) : les responsables de traitement ont des difficultés à vérifier l’effectivité de la protection des données chez leurs nombreux sous-traitants, et les sous-traitants se plaignent d’avoir à renseigner des questionnaires d’évaluation très différents d’un client à un autre ;\n- le niveau à atteindre et le coût de la certification suscitent des inquiétudes (31 % des réponses), avec la crainte que celle-ci crée une inégalité pour les PME qui s’efforcent de veiller à la protection des données mais qui ne pourront pas financer une certification RGPD.\nCes retours ont conforté la CNIL dans son approche et ont nécessité des ajustements, à savoir :\n- un socle de sécurité maîtrisé, avec une liste imposée de mesures à l’état de l’art, tout en permettant au sous-traitant de justifier de dérogations ou d’un délai de mise en œuvre (par exemple, via un plan d’amélioration), sous réserve d’une transparence avancée envers le responsable de traitement ;\n- une transparence adaptée, notamment lors de la phase précontractuelle : le responsable de traitement pourra s’appuyer sur le certificat obtenu par un sous-traitant pour justifier de garanties suffisantes, tout en bénéficiant d’un cadre pour solliciter certains documents prévus par les critères et échanger sur les risques spécifiques au contexte du traitement pour les droits et libertés des personnes concernées ;\n- une gouvernance resserrée, en contrepartie du maintien de l’exigence pour tous de désigner un délégué à la protection des données ;\n- une période entre deux évaluations allongée de 12 mois à 18 mois afin de réduire les coûts liés aux audits de surveillance et la charge pesant sur les équipes, souvent plus réduites, d’une PME.\nRappel sur les certifications RGPD\nLes articles 42 et 43 du règlement général sur la protection des données (RGPD) permettent le recours à la certification en matière de protection des données. Un mécanisme de certification peut être de portée nationale, ou bien européenne lorsqu’il est conçu pour s’appliquer à des traitements mis en œuvre dans plusieurs États membres de l’Union européenne.\nLa certification est une attestation qui établit qu’un produit, un service, un processus ou un système de données a été évalué conforme aux critères d’un référentiel donné. Cette attestation est délivrée pour une durée de trois ans par un organisme certificateur qui doit lui-même disposer d’un agrément.\nLes critères d’un référentiel approuvé par la CNIL, ou par le Comité européen de la protection des données (CEPD), peuvent être utilisés par un responsable de traitement ou un sous-traitant comme éléments permettant de démontrer le respect des exigences du RGPD. Ces critères peuvent être élaborés par un organisme public ou privé (le porteur). Celui-ci peut également intervenir en tant qu’organisme certificateur, mais pas nécessairement.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "id": "breves",
+ "modele": "haiku",
+ "sortie": "faits/breves.json",
+ "limite_caracteres": null,
+ "systeme": "Tu rédiges des brèves en français pour un journal personnel lu sur téléphone.\n\nPour chaque article fourni (identifiant, source, titre, résumé du flux, éventuellement en anglais) :\n- « titre » : en français, factuel, 90 caractères maximum ;\n- « texte » : 2 à 3 phrases en français, environ 400 caractères, UNIQUEMENT d'après le titre et le résumé fournis, sans aucune information extérieure ; plus court si le résumé est pauvre.\nIgnore un article dont le résumé est vide ou inexploitable.\n\nRéponds uniquement en JSON : {\"breves\": [{\"id\": \"a7\", \"titre\": \"…\", \"texte\": \"…\"}]}",
+ "contenu": "[{\"id\": \"a6\", \"source\": \"The Decoder\", \"titre\": \"New York requires AI developers to disclose what data they train their models on\", \"resume\": \"New York Gov. Kathy Hochul signed two AI bills into law. One requires developers to publish summaries of their training data, while the other mandates metadata identifying the origins of AI-generated content. It's unclear whether a summary alone will help creators prove that developers used specific works. The article New York requires AI developers to disclose what data they train their models on appeared first on The Decoder .\"}, {\"id\": \"a36\", \"source\": \"Le Monde\", \"titre\": \"A Lille et à Roubaix, désarroi et colère contre le trafic de drogue après la mort par balles de trois personnes en deux jours\", \"resume\": \"Deux enquêtes ont été confiées à la police après les fusillades survenues vendredi 18 décembre au Cul-de-Four, à Roubaix, et le lendemain à Lille-Sud. Sur place, l’abattement domine, malgré les programmes de rénovation urbaine engagés dans ces quartiers.\"}, {\"id\": \"a78\", \"source\": \"Politico Europe\", \"titre\": \"US tells Europe: Make a security deal with Putin or we won’t protect Ukraine\", \"resume\": \"Jared Kushner names the price for considering an American security guarantee to Kyiv as European officials push back.\"}, {\"id\": \"a106\", \"source\": \"Al Jazeera\", \"titre\": \"Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike\", \"resume\": \"IRGC says it targeted Patriot missiles at Kuwait air base as Iraq condemns deadly drone strike south of Baghdad.\"}, {\"id\": \"a116\", \"source\": \"Le Grand Continent\", \"titre\": \"Poutine veut recruter plus d’un demi-million de soldats supplémentaires\", \"resume\": \"Depuis 2022, le Kremlin a augmenté de 53 % le plafond des effectifs militaires russes L’article Poutine veut recruter plus d’un demi-million de soldats supplémentaires est apparu en premier sur Le Grand Continent .\"}, {\"id\": \"a130\", \"source\": \"NBER\", \"titre\": \"Creating New Businesses in America: The Determinants of and Returns to Entrepreneurship -- by Raj Chetty, Gaia Dossi, Matthew Smith, John Van Reenen, Owen M. Zidar, Eric Zwick\", \"resume\": \"We study the determinants of and returns to entrepreneurship using anonymized data on 10 million business founders constructed by linking individual and corporate tax returns. Individuals’ propensities to start businesses—especially high-growth firms—vary sharply by parental background and childhood location. We investigate the sources of these differences by analyzing three key components of the pipeline to entrepreneurship: financial capital at startup, early-career labor market experience, and pre-labor-market childhood environment. We identify the causal effect of financial capital using variation in windfalls from IPOs; the effect of labor market experience using fluctuations in local sector-specific hiring rates across cohorts; and the effect of childhood environment by comparing chi\"}, {\"id\": \"a122\", \"source\": \"NBER\", \"titre\": \"Differential Impacts of Medicare, Medicaid, and Private Health Insurance -- by Marcus Dillender\", \"resume\": \"Health insurance can affect both how much care patients receive and what that care costs, but causal evidence comparing major coverage sources is limited. Using linked administrative health care data from Colorado, this paper estimates the effects of Medicare relative to private insurance and Medicaid during medical emergencies. The results indicate that Medicare increases relative value units of care by 9.5% relative to private insurance and 12.3% relative to Medicaid. Yet relative to private insurance, Medicare reduces total health care costs by 46%, implying that Medicare’s lower prices more than offset the cost of the additional care. Relative to Medicaid, Medicare increases total costs by 27%. Medicare reduces patient out-of-pocket costs and financial risk relative to private insuranc\"}, {\"id\": \"a127\", \"source\": \"NBER\", \"titre\": \"Walking Out: The Lasting Consequences of Student-Led School Shutdowns -- by Catalina Morales Lema, Cristina Riquelme, Sergio S. Urzúa\", \"resume\": \"Student-led school shutdowns recur around the world, from Chile in 2011 to France in 2026, when high school students blockaded hundreds of schools. Yet the evidence on the impact of lost schooling comes from disruptions imposed on students, such as teacher strikes or weather closures. We study the 2011 Chilean student movement, when high school students occupied their schools and stopped classes for months. Participation varied across schools within the same municipality, so the disruption fell on some and not on others. Using administrative data from 2006 to 2016 and a difference-in-differences design, we find that twelfth graders at public schools affected by the strike were 4.6 percentage points less likely to reach the university application threshold and 4.9 points less likely to enro\"}, {\"id\": \"a168\", \"source\": \"Reuters\", \"titre\": \"US House approves broad chips export-control legislation, sends bill to Trump\", \"resume\": \"US House approves broad chips export-control legislation, sends bill to Trump Reuters\"}]",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "breves": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string"
+      },
+      "titre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "id",
+      "titre",
+      "texte"
+     ]
+    }
+   }
+  },
+  "required": [
+   "breves"
+  ]
+ }
+}
