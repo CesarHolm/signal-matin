@@ -1,0 +1,22 @@
+{
+ "titre": "Google DeepMind présente un agent de supervision de la sécurité des agents IA",
+ "chapo": "Google DeepMind évalue son agent de supervision, qui contrôle les actions des agents autonomes avant leur exécution pour contrer les injections de prompt.",
+ "sections": [
+  {
+   "intertitre": "Ce qui est annoncé",
+   "texte": "Dans un billet signé Pushmeet Kohli et Raluca Ada Popa, Google DeepMind partage une évaluation préliminaire de son agent de supervision de la sécurité et un livre blanc technique sur sa défense contre l'injection de prompt. Complémentaire des protections existantes, il agit avant l'action de l'agent autonome et inspecte les actions réelles au fil de flux de travail en plusieurs étapes, au lieu de se limiter aux requêtes et aux réponses. Le travail courant passe sans bruit ; les menaces détectées sont censées être bloquées ; les actions à fort enjeu, comme l'envoi de données vers un site inconnu ou la suppression d'un travail non sauvegardé, sont censées être suspendues pour approbation ou stoppées. Il protège déjà des dizaines de millions d'actions de développeurs chez Google. Un premier déploiement a commencé pour les particuliers dans le mode Auto de Google Antigravity (exécution de commandes, accès à des liens web) et pour l'exécution de code dans l'application Gemini."
+  },
+  {
+   "intertitre": "Les résultats",
+   "texte": "Selon Google DeepMind, les attaques réussies baissent sans bloquer le travail. Face à un agent adverse recourant à un cadre d'attaque open source externe, elles aboutissent 4 fois moins souvent qu'avec un moniteur purement IA. Dans les évaluations de Gray Swan AI, sur un agent utilisant Gemini 3.8 Flash, l'ajout aux protections existantes réduit les injections réussies de près de 3 fois par rapport à elles seules. Dans des tests inspirés de ses recherches de red teaming, où des groupes d'agents IA conçoivent ensemble des injections indirectes, les attaques réussies contre un agent sont réduites de moitié. Près de 99 % des actions des flux internes de Google en production passent sans interruption."
+  },
+  {
+   "intertitre": "Le contexte",
+   "texte": "Contrairement aux assistants conversationnels, les agents autonomes exécutent des commandes, lisent des contenus externes et accèdent à des fichiers : des adversaires peuvent dissimuler des instructions malveillantes dans une page web, un document ou un dépôt de code, pour pousser l'agent à détourner ses permissions et exfiltrer des données ou exécuter du code non autorisé. Les règles statiques s'adaptent mal aux tâches ouvertes et les moniteurs purement IA peuvent être trompés ; Google DeepMind prône donc une approche hybride, associant code à base de règles, outils de sécurité et raisonnement sélectif de l'IA. Cet agent constitue une couche de sa défense en profondeur, guidée par sa feuille de route AI Control, qui comprend aussi isolation, prévention des pertes de données et contrôles d'accès."
+  }
+ ],
+ "synthese": "Google DeepMind affirme que son agent de supervision réduit nettement les attaques réussies contre les agents autonomes tout en laissant passer près de 99 % des actions internes.",
+ "republication": "",
+ "reference": "",
+ "sources_ecartees": []
+}
