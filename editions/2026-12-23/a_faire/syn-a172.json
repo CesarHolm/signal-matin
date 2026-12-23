@@ -1,0 +1,64 @@
+{
+ "id": "syn-a172",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a172.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : Inside Climate News\nRubrique : Climat\nDate du flux : 22/12/2026\nAuteur : Lisa Sorg; Derek Harrison\nTitre d'origine : Residents Prevail in Zoning Lawsuit Over $400 Million Liquefied Natural Gas Plant\n\nARTICLE :\nROUGEMONT, N.C.— From Helena Moriah Road in southeastern Person County, a mammoth dome gleams on the horizon, as if the rising sun were made of steel.\nThe $400 million Moriah Energy Center, a liquefied natural gas plant owned by energy giant Enbridge, is under construction and could begin operating in a year. If finished, it could eventually hold as much as 50 million gallons of super-cooled LNG in two pressurized tanks.\nThe MEC, as it’s known locally, would emit more than 64,800 tons of greenhouse gases each year, according to a state air permit, as well as 95 tons of carbon monoxide and 99 tons of harmful pollutants, including cancer-causing formaldehyde. It’s part of a larger, massive buildout of pipelines, natural gas plants and LNG facilities statewide.\nFor more than two years, local residents have maintained that Person County violated their constitutional rights and acted in bad faith when commissioners rezoned 485 acres of rural forestland for the plant.\nSeveral residents sued the county, and on Dec. 18, the North Carolina Court of Appeals unanimously ruled in their favor. The judges overturned a lower court ruling from 2024, which dismissed the case after deciding that most of the residents had no legal standing to sue.\nThe appeals court did not rule on whether the Moriah Energy Center should be built but rather that the plaintiffs successfully proved the county failed to follow fundamental zoning principles and notification requirements.\nSince the plaintiffs did not request a temporary injunction on construction—an expensive move that usually requires posting a bond—site work can continue while the litigation plays out. The ultimate fate of the Moriah Energy Center is beyond the court’s ruling.\nKim Strickland, spokesperson for Person County, said officials are reviewing the court’s decision and the county’s options with their attorney.\nPersida Montanez, spokesperson for Enbridge Gas North Carolina, which joined the case as an intervenor, said, “The utility is committed to the project, which is expected to go into service in time for the heating season next fall.”\nThe company is also reviewing the court’s decision and is unable to comment further, Montanez said.\n“I think this decision affirms that the public has the final say in what the public interest is,” said Anne Harvey David, chief counsel for environmental justice at the Southern Coalition for Social Justice, who represents the residents. “If the county commissioners don’t listen to the public, then the communities have the right to bring lawsuits to challenge the validity of these decisions.”\nThe Moriah Energy Center would be a “peak-shaving” facility. During periods of high demand, such as on cold winter days, Enbridge would tap into the tanks, vaporize the gas and ship it through existing pipelines on the property and onward to businesses and homes.\nThe Canadian-based Enbridge serves only a small portion of Person County, and the gas is most needed in Wake, Durham and other fast-growing counties, a region where the company says it is adding 15,000 new customers per year.\nPerson County residents argued that commissioners failed to consider the suitability of an LNG plant in an area dominated by farms, forests and homes when rezoning the parcels. The approval was “arbitrary and capricious,” the plaintiffs argued in court documents, because “no consideration was given to fundamental zoning concepts.”\nThis story is funded by readers like you.\nOur nonprofit newsroom provides award-winning climate coverage free of charge and advertising. We rely on donations from readers like you to keep going. Please donate now to support our work.\nDonate Now\nAt the rezoning hearing in December 2023, after hours of public testimony opposing the proposal, Person County commissioners took just 20 seconds to unanimously approve it.\nThe appeals court also decided that Person County failed to notify those who could be affected by the LNG plant as legally required. One resident, whose property is within 500 feet of the Moriah Energy Center site, was notified just five days before the rezoning hearing, instead of the required 10 to 25 days.\nCamp Butner, the primary training center for the North Carolina National Guard, lies within five miles of the Moriah Energy Center. It is not part of the lawsuit but was also not notified as required.\nPerson County claimed that since the commander of Camp Butner did not challenge the lack of notification—which would have been difficult without being notified—the plaintiffs had no right to include that deficiency in the complaint.\nThe court disagreed. It cited several legal precedents and statutes that, under certain circumstances, broaden the eligibility of people who can sue, also known as “standing.”\n“Anybody affected by the zoning ordinance can challenge any provision of it and have the court determine whether or not it’s lawful,” Harvey David said.\nSince the Moriah Energy Center would release harmful air pollutants, potentially harm the local water supply and increase traffic on narrow rural roads, the number of people who could be affected is greater than just adjacent property owners.\nAlthough the court’s decision doesn’t halt construction at the Moriah Energy Center in the near-term, it could set a legal precedent for other energy projects in North Carolina, like Duke Energy’s Davie-Davidson Energy Complex.\nThat project would straddle the Yadkin River, with a new natural gas plant on existing forestland in Davie County, a three-mile pipeline under the river, plus an LNG facility in Davidson County twice the size of the Moriah Energy Center.\nOver vehement community opposition, Davidson County commissioners in November rezoned 1,600 acres for the Duke LNG facility.\n“That’s why this decision is so important, even beyond Person County, as we see these big energy projects or big data center projects popping up all over the state,” Harvey David said. “In some areas, the county commissions don’t seem to be serving their constituent interests because the constituents are very vocal about what they do and don’t want, and what they think is in the public interest.”\nThere are several avenues for the case to move ahead. County commissioners could revisit their rezoning decision; none of the commissioners who originally voted for the rezoning is still on the board.\nThe county could petition the state Supreme Court to review the appellate court’s ruling. Otherwise, the case will go back to Person County Superior Court.\nThere is no timeline for a decision; the county commissioners will hold a regularly scheduled meeting Jan. 4.\nAbout This Story\nPerhaps you noticed: This story, like all the news we publish, is free to read. That’s because Inside Climate News is a 501c3 nonprofit organization. We do not charge a subscription fee, lock our news behind a paywall, or clutter our website with ads. We make our news on climate and the environment freely available to you and anyone who wants it.\nThat’s not all. We also share our news for free with scores of other media organizations around the country. Many of them can’t afford to do environmental journalism of their own. We’ve built bureaus from coast to coast to report local stories, collaborate with local newsrooms and co-publish articles so that this vital work is shared as widely as possible.\nTwo of us launched ICN in 2007. Six years later we earned a Pulitzer Prize for National Reporting, and now we run the oldest and largest dedicated climate newsroom in the nation. We tell the story in all its complexity. We hold polluters accountable. We expose environmental injustice. We debunk misinformation. We scrutinize solutions and inspire action.\nDonations from readers like you fund every aspect of what we do. If you don’t already, will you support our ongoing work, our reporting on the biggest crisis facing our planet, and help us reach even more readers in more places?\nPlease take a moment to make a tax-deductible donation. Every one of them makes a difference.\nThank you,",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

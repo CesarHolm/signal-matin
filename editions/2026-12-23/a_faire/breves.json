@@ -1,0 +1,38 @@
+{
+ "id": "breves",
+ "modele": "haiku",
+ "sortie": "faits/breves.json",
+ "limite_caracteres": null,
+ "systeme": "Tu rédiges des brèves en français pour un journal personnel lu sur téléphone.\n\nPour chaque article fourni (identifiant, source, titre, résumé du flux, éventuellement en anglais) :\n- « titre » : en français, factuel, 90 caractères maximum ;\n- « texte » : 2 à 3 phrases en français, environ 400 caractères, UNIQUEMENT d'après le titre et le résumé fournis, sans aucune information extérieure ; plus court si le résumé est pauvre.\nIgnore un article dont le résumé est vide ou inexploitable.\n\nRéponds uniquement en JSON : {\"breves\": [{\"id\": \"a7\", \"titre\": \"…\", \"texte\": \"…\"}]}",
+ "contenu": "[{\"id\": \"a10\", \"source\": \"The Decoder\", \"titre\": \"Around 9,100 malicious skills trick AI agents into installing malware\", \"resume\": \"A large-scale malware campaign has infiltrated skills.sh, a directory of skills for AI agents. According to JFrog, attackers have planted around 9,100 malicious skills and used fake install counts to push them onto the trending lists. Install one, and Windows malware goes after your browser passwords, cookies, and crypto wallet data. The platform's security checks failed to stop the attack. The article Around 9,100 malicious skills trick AI agents into installing malware appeared first on The Decoder .\"}, {\"id\": \"a22\", \"source\": \"Le Monde\", \"titre\": \"Marine Le Pen réfléchit au retrait de son pourvoi en cassation, synonyme de condamnation définitive, pour éviter l’inéligibilité\", \"resume\": \"La candidate du RN à l’élection présidentielle attend un signe de la Cour de cassation, qui la rassurerait sur les conséquences d’une cassation de l’arrêt de la cour d’appel qui l’a condamnée dans l’affaire des assistants parlementaires européens du Front national. Elle construit déjà le récit du retrait de son pourvoi, au risque d’un passage devant le juge de l’application des peines avant le premier tour.\"}, {\"id\": \"a28\", \"source\": \"Le Monde\", \"titre\": \"L’Office anti-stupéfiants alerte sur un possible « doublement » du marché du narcotrafic en France « d’ici à 2030 »\", \"resume\": \"Dans un rapport à diffusion restreinte consulté mardi, l’Ofast s’inquiète de l’explosion du trafic de stupéfiants et de l’« embolie de la chaîne pénale », qui « obère les capacités de riposte » et alimente « la perte de confiance des citoyens envers les institutions ».\"}, {\"id\": \"a63\", \"source\": \"Politico Europe\", \"titre\": \"EU runs short of options to fend off US chip export curbs\", \"resume\": \"Brussels plans no immediate retaliation — and still hopes dialogue can prevail.\"}, {\"id\": \"a62\", \"source\": \"Politico Europe\", \"titre\": \"Resignation calls hound Mitsotakis as Greek spyware case heats up\", \"resume\": \"Greece's prime minister is under growing pressure over the \\\"Predator\\\" scandal, which has dogged his government for years.\"}, {\"id\": \"a154\", \"source\": \"Sciences et Avenir\", \"titre\": \"Après l’échec de la COP31, l’Australie poursuit ses projets d’énergies fossiles\", \"resume\": \"Un mois après avoir coprésidé les négociations climatiques de la COP31, l’Australie poursuit le développement de ses activités gazières et charbonnières. Une stratégie dénoncée par les ONG environnementales, alors que le pays est particulièrement exposé aux conséquences du réchauffement climatique.\"}, {\"id\": \"a153\", \"source\": \"Sciences et Avenir\", \"titre\": \"Protoxyde d’azote : comment le gaz hilarant est devenu un casse-tête pour les communes\", \"resume\": \"Risques de paralysie, accidents mortels de la route, explosions de bonbonnes dans les incinérateurs : les conséquences de la consommation de protoxyde d’azote se multiplient. Face à un marché de plus en plus structuré, les communes peinent à endiguer le phénomène et attendent les effets de la loi Ripost.\"}]",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "breves": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string"
+      },
+      "titre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "id",
+      "titre",
+      "texte"
+     ]
+    }
+   }
+  },
+  "required": [
+   "breves"
+  ]
+ }
+}

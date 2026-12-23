@@ -1,0 +1,64 @@
+{
+ "id": "syn-a138",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a138.json",
+ "limite_caracteres": 3528,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 3528 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : Kharon\nRubrique : Sanctions et export\nDate du flux : 22/12/2026\nAuteur : Kharon\nTitre d'origine : Congress Just Passed ‘Significant’ New Export-Control Legislation. Here’s What It Would Do.\n\nARTICLE :\nCongress has sent President Trump a bill that would write key limits on advanced chip exports into law and extend U.S. controls to chipmaking equipment, cloud access, and, in some cases, allied suppliers.\nThe House passed the Export Controls Modernization Act of 2026 by a vote of 331-0 on Monday, a day after the Senate approved it by unanimous consent. The White House has not said whether Trump will sign it. \nIts passage comes a year after Trump cleared sales of Nvidia’s H200 chips to approved Chinese customers. Pressure for tighter limits has grown in Congress amid allegations that Nvidia chips were diverted to China under Trump ally Jensen Huang’s watch.\nPeter Harrell, a former senior White House official  who worked on supply chain and export-control policy under President Biden, this week called the bill “the most significant new US export control legislation” since Congress passed the Export Control Reform Act in 2018.\nHere are five ways the Export Controls Modernization Act would change U.S. regulations.\n1. The most advanced chips would face mandatory denial\nThe Commerce Department now presumes it will deny licenses to sell China the most advanced AI chips, but officials can make exceptions. The bill would end that discretion. For chips above a set performance threshold, it says the department “shall deny all licenses” to recipients in China and other countries of concern.\nThe prohibition would also extend to any other companies on the Pentagon’s list of Chinese military companies, known as the Section 1260H list,  and their subsidiaries, even outside China. \n- That list, which includes Alibaba, Tencent, and Baidu, now mainly restricts Pentagon contracting and doesn’t by itself block U.S. exports.\nLess powerful chips could still be sold in China with a license, if exporters certify that U.S. supply is sufficient and meet other conditions. Congress would get at least 15 days’ notice before approval.\n2. Even allies’ chip-equipment makers could fall under U.S. controls \nThe bill would press allies to match tougher U.S. limits on selling key chipmaking equipment to China. If they don’t within 150 days, Washington could impose its own controls on equipment made there.\nThe provision has drawn opposition from the Netherlands, home to the lithography giant ASML. The Dutch government called it “unnecessary and ill-advised” after Monday’s House vote. Prime Minister Rob Jetten said earlier this month that he had told Trump it was a “bad, bad bill.”\n3. Remote access to advanced chips would need a license\nChinese companies don’t have to buy advanced chips to benefit from them; they can rent computing power through the cloud. A Commerce rule that took effect in November restricts chip shipments to overseas data centers that provide them with such access on a large scale.\nThe export-control bill would go further, requiring a license for the access itself by actors tied to countries of concern, including when that access results from negligence. Commerce would have 60 days to issue final rules and decide how much computing power would trigger the requirement.\n4. Exported AI chips would need checks for diversion / Compliance would continue after the sale\nThe bill targets schemes like one alleged by U.S. prosecutors this month, in which $2.5 billion of servers with Nvidia chips were illegally diverted to China. \nCommerce would have a year to require a way to verify that exported AI chips haven’t been illegally diverted to China or other restricted destinations. Options include on-site audits, software-based location checks, and attestations from U.S. companies that the chips remain under their control.\n5. Violations would cost more and stay open longer\nCompanies that violate export controls could be fined up to four times the value of the transaction, double the current limit. A $50 million server sale, for example, could bring a fine of as much as $200 million. \nFor smaller deals, the cap would be $1.2 million, more than triple today’s level.\nWhat’s next?\nChina’s Commerce Ministry said Tuesday that it would “resolutely take countermeasures” if Washington proceeds. It accused the U.S. of overstretching national security and warned that American chip, cloud, and software companies would suffer, too.\nFor the Trump administration, the tension could bring more knock-on effects: The U.S.-China trade truce expires Jan. 10.\nRead more from The Brief",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

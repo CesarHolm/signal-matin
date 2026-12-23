@@ -1,0 +1,64 @@
+{
+ "id": "syn-a89",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a89.json",
+ "limite_caracteres": 4267,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4267 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : Al Jazeera\nRubrique : Monde\nDate du flux : 23/12/2026\nAuteur : Al Jazeera Staff\nTitre d'origine : Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire\n\nARTICLE :\nSOURCE 1 (Al Jazeera) :\nRussian forces have fired ballistic missiles at Ukraine’s capital, Kyiv, killing at least one person and disrupting the city’s power and heating supply as winter sets in, according to officials.\nThe attack on Tuesday evening came as Russian forces also pounded the southeastern city of Zaporizhzhia, killing at least six people, emergency services said.\nThe deadly strikes come less than two days before Russia and Ukraine are due to begin the first of three ceasefires to coincide with Christmas and New Year. Both sides have pledged to observe the ceasefires.\nIn Kyiv, Mayor Vitali Klitschko said the body of one person was found in the courtyard of a badly damaged apartment block. Fourteen people were wounded, with at least eight of them being treated in hospital.\nKlitschko said emergency crews were trying to rescue at least one family trapped in their apartment. A school was also hit in the attack.\n“Several of the city’s infrastructure facilities have been damaged,” Klitschko wrote on social media. “There are disruptions to electricity, heating and water supply on the left bank and in some other districts.”\nIn Zaporizhzhia, Ukraine’s State Emergency Service said at least six people were killed and “nine wounded, including a child, in enemy strikes”.\nRussia “had been attacking Zaporizhzhia for nearly three hours” on Tuesday evening, it said. “Two residential buildings, a Red Cross building, five cars and a store were damaged.”\nUkrainian President Volodymyr Zelenskyy condemned the strikes, saying Russia “wants to split Zaporizhzhia in two”.\n“That is, of course, Russia’s goal: to take out all the bridges,” Zelenskyy said during a meeting with Ukrainian ambassadors.\nHe called the situation there “very difficult” and said that Zaporizhzhia “is the most important issue today”.\nStrikes on Zaporizhzhia, which had a pre-war population of 700,000, have intensified this month. Strikes on two buses on December 11 killed at least 25 people.\nThe first of Ukraine and Russia’s three-day ceasefires will begin at 12:01am Moscow time on Thursday (21:01 GMT on Wednesday). Truces will also be observed for New Year and on January 6-8 for Orthodox Christmas.\nThe pauses were agreed after United States President Donald Trump discussed holiday ceasefires with Zelenskyy and Russian President Vladimir Putin in separate calls.\nZelenskyy said that Kyiv was counting on 700 more Ukrainians returning from Russian captivity “in the near future”.\nMore than 2,000 prisoners of war were returned earlier this month in a two-phase exchange.\nThe swap is one of the few concrete results of US-led peace efforts, which have otherwise faltered.\n\nSOURCE 2 (Al Jazeera) :\nRussian forces have fired ballistic missiles at Ukraine’s capital, Kyiv, killing at least one person and disrupting the city’s power and heating supply as winter sets in, according to officials.\nThe attack on Tuesday evening came as Russian forces also pounded the southeastern city of Zaporizhzhia, killing at least six people, emergency services said.\nThe deadly strikes come less than two days before Russia and Ukraine are due to begin the first of three ceasefires to coincide with Christmas and New Year. Both sides have pledged to observe the ceasefires.\nIn Kyiv, Mayor Vitali Klitschko said the body of one person was found in the courtyard of a badly damaged apartment block. Fourteen people were wounded, with at least eight of them being treated in hospital.\nKlitschko said emergency crews were trying to rescue at least one family trapped in their apartment. A school was also hit in the attack.\n“Several of the city’s infrastructure facilities have been damaged,” Klitschko wrote on social media. “There are disruptions to electricity, heating and water supply on the left bank and in some other districts.”\nIn Zaporizhzhia, Ukraine’s State Emergency Service said at least six people were killed and “nine wounded, including a child, in enemy strikes”.\nRussia “had been attacking Zaporizhzhia for nearly three hours” on Tuesday evening, it said. “Two residential buildings, a Red Cross building, five cars and a store were damaged.”\nUkrainian President Volodymyr Zelenskyy condemned the strikes, saying Russia “wants to split Zaporizhzhia in two”.\n“That is, of course, Russia’s goal: to take out all the bridges,” Zelenskyy said during a meeting with Ukrainian ambassadors.\nHe called the situation there “very difficult” and said that Zaporizhzhia “is the most important issue today”.\nStrikes on Zaporizhzhia, which had a pre-war population of 700,000, have intensified this month. Strikes on two buses on December 11 killed at least 25 people.\nThe first of Ukraine and Russia’s three-day ceasefires will begin at 12:01am Moscow time on Thursday (21:01 GMT on Wednesday). Truces will also be observed for New Year and on January 6-8 for Orthodox Christmas.\nThe pauses were agreed after United States President Donald Trump discussed holiday ceasefires with Zelenskyy and Russian President Vladimir Putin in separate calls.\nZelenskyy said that Kyiv was counting on 700 more Ukrainians returning from Russian captivity “in the near future”.\nMore than 2,000 prisoners of war were returned earlier this month in a two-phase exchange.\nThe swap is one of the few concrete results of US-led peace efforts, which have otherwise faltered.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

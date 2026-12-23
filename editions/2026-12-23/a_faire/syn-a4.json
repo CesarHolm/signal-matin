@@ -1,0 +1,64 @@
+{
+ "id": "syn-a4",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a4.json",
+ "limite_caracteres": 4401,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4401 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : The Decoder\nRubrique : IA\nDate du flux : 22/12/2026\nAuteur : Matthias Bastian\nTitre d'origine : \"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help\n\nARTICLE :\n\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help\nOpenAI is expanding its Daybreak security program with GPT-6.2 Cyber, a specialized model designed to find and fix vulnerabilities in compiled software and device firmware largely on its own.\nOpenAI calls GPT-6.2 Cyber \"our strongest model for finding exploits, patching associated bugs, and redteaming the robustness of its own patches.\" One example is ExploitBench Plus. The benchmark tests whether models can exploit a known vulnerability to run arbitrary code in Chrome's rendering engine. GPT-6.2 Cyber succeeded 82.7 percent of the time, compared with 63.5 percent for Gemini Titanium and just 36.5 percent for Mythos 5.2. OpenAI says Gemini also used more than five times as many output tokens as GPT-6.2 Cyber.\nGPT-6.2 Cyber set records on other benchmarks, too. On ExploitGym, it carried out successful attacks even with common security protections enabled. At the model's highest reasoning setting, turning on those protections cut its success rate by just 2.9 percentage points, from 78.3 to 75.4 percent. Earlier models took a much bigger hit or failed altogether.\nVibe hacking\nOpenAI says what stood out over several weeks of internal testing was how little human guidance GPT-6.2 Cyber needed. A broad goal and a description of possible attack paths were often enough, even without readable source code or a ready-to-use development environment. Sometimes the model wrote its own emulators (virtual replicas of the devices it was testing) to run firmware, reproduce vulnerabilities, and check its fixes.\nIn one case, GPT-6.2 Cyber examined the firmware of a proprietary network security appliance and chained together six vulnerabilities spanning the operating system kernel and user space. A remote attacker could have gained full control of the system without login credentials. OpenAI says it privately reported the findings to the manufacturer as part of a coordinated disclosure process.\nFor one router test, OpenAI says, the model needed only the firmware binary and a goal: determine whether an attacker who knew nothing but the network name could take control of the router wirelessly, without credentials or user interaction. The model found a flaw that could have let an attacker within Wi-Fi range do just that, even from outside the building.\nTesting software the way attackers see it\nUntil now, OpenAI has relied mainly on source code analysis to find and fix bugs in widely used software like the Linux kernel. But attackers don't need source code. As soon as a vendor releases an update, they can examine the compiled files, leaving defenders less time to secure systems that haven't been updated yet.\nOpenAI says GPT-6.2 Cyber can analyze compiled programs, known as binaries, along with third-party libraries and proprietary firmware before they ship. Even when firmware is closely tied to the hardware, the model can work from raw data or disassembled machine code alone.\nThe model has also patched binaries directly without access to the source code, according to OpenAI. In one test, it verified on the physical router that the original attack no longer worked. OpenAI says patching binaries directly could help secure older systems that no longer get updates or serve as a temporary fix until a vendor releases an official patch.\nOpenAI is launching a private preview of its binary analysis tools. Participating companies will work directly with OpenAI's security researchers and its most advanced internal models. The company is recruiting software vendors, device manufacturers, and critical infrastructure operators as design partners.\nOpenAI limits the initial rollout and adds new cryptography safeguards\nOpenAI is making GPT-6.2 Cyber available to select customers in the Red tier of its Daybreak program, including through Amazon Bedrock. All Daybreak Red customers also get a version of GPT-6.3 Astra that refuses fewer requests, though the model still faces restrictions on certain offensive security tasks.\nOpenAI is also tightening restrictions on what its models can do with encryption. Earlier this month, the company reported significant advances in its models' capabilities in cryptography and cryptanalysis. The new safeguards aim to prevent models from attacking modern or quantum-resistant encryption schemes and secure communications protocols.\nOpenAI acknowledges that the restrictions could hinder legitimate research, including in mathematics. To reduce false positives and allow independent research to continue, the company plans to gradually give trusted researchers access through its Daybreak for Cryptography pilot program.\nIn the new year, OpenAI plans to open Daybreak Blue to far more defenders, add more of its latest models, further reduce unnecessary refusals, and expand support for authorized security testing.\nOpenAI's push to expand its models' offensive cyber capabilities comes amid a debate over the role of AI labs themselves. Microsoft CEO Satya Nadella recently agreed with JPMorgan CEO Jamie Dimon, who compared paying AI labs for cyber defense to buying fire extinguishers from arsonists. Every time the labs release a more capable model, Dimon argued, companies have to spend more on defense.\nTHE DECODER+\nGo deeper with THE DECODER+\n- All Plus articles and our complete archive\n- No banner ads\n- Six issues of Frontier Radar a year\nPrices are in USD before tax. You may be charged in your local currency.\nAlready a subscriber? Sign in",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

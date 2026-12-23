@@ -1,0 +1,64 @@
+{
+ "id": "syn-a118",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a118.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : ESMA\nRubrique : DORA\nDate du flux : 22/12/2026\nTitre d'origine : Joint Board of Appeal dismisses InterXion HeadQuarters B.V.’s appeal against the ESAs on DORA designation\n\nARTICLE :\nSOURCE 1 (ESMA) :\nThe Joint Board of Appeal of the European Supervisory Authorities (EBA, EIOPA and ESMA, the ESAs) has dismissed an appeal brought by InterXion HeadQuarters B.V. (‘InterXion’ – part of Digital Realty Group), acting on behalf of itself and its subsidiaries (DLR). This is the first case where a joint ESAs decision is challenged and reviewed by the Board of Appeal.\nThe appeal concerned the ESAs’ decision of 11 November 2025 to designate InterXion as a critical ICT third-party service provider for financial entities in the EU, under the Digital Operational Resilience Act (DORA).\nInterXion challenged its designation on several grounds, including the classification of its data centre and colocation services as ICT services under DORA, the information used to assess its criticality, and the ESAs’ calculation methodology.\nThe Board of Appeal rejected all the grounds unanimously and upheld the ESAs’ decision in its entirety. It confirmed that Appellant’s services qualify as ICT services within the meaning of DORA, as it provides and continuously operates an essential component of the integrated systems through which ICT services are supplied. In addition, it confirmed that the ESAs correctly used the Registers of information as the primary and mandatory source of information to perform the criticality assessment and that InterXion met the relevant thresholds, even under alternative calculations.\nBackground\nThe Board of Appeal is a joint body of the European Supervisory Authorities composed of independent members. It reviews appeals against certain decisions taken by the European Banking Authority (EBA), the European Insurance and Occupational Pensions Authority (EIOPA) and the European Securities and Markets Authority (ESMA), in accordance with the relevant Regulations.\nFurther information:\nTayfun Yilmaz\nCommunications Officer\nContact for press\n\nSOURCE 2 (Securities.io) :\nKey PointsThe Board ruled that integrated data-centre and colocation services count as DORA ICT…\nView more\n- The Board ruled that integrated data-centre and colocation services count as DORA ICT services.\n- Registers of information are a mandatory starting point but their S07 label does not define ICT services.\n- Alternative calculations using total population or asset value still showed InterXion met the criticality thresholds.\nInterXion HeadQuarters B.V. remains subject to European Union oversight as a critical ICT third-party service provider for financial entities after the Joint Board of Appeal unanimously dismissed its challenge and upheld the designation in full. The European Securities and Markets Authority (ESMA) disclosed the outcome on December 22, 2026, marking the first time the Board had reviewed a challenge to a joint decision by the three European Supervisory Authorities.\nThe Board’s decision, dated November 30, 2026, rejected all four objections brought by InterXion, part of Digital Realty Group, for itself and its subsidiaries. It preserves the November 11, 2025 designation under the Digital Operational Resilience Act (DORA), confirming that InterXion’s integrated data-centre and colocation services qualify as ICT services and that the relevant criticality thresholds were met even under alternative calculations.\nIntegrated Data Centre Services Fall Within DORA\nInterXion argued that its core colocation business supplies physical space, power, cooling and security for computing equipment owned and operated by customers, rather than digital and data services delivered through ICT systems on an ongoing basis. Its position rested on not hosting, managing or processing customer data and on customers owning and operating the equipment housed in its facilities.\nThe Board rejected that distinction, concluding that the integrated data-centre and colocation services constitute digital and data services provided through ICT systems on an ongoing basis. The conclusion treats InterXion as providing and continuously operating an essential component of the integrated systems through which ICT services are supplied, rather than merely offering premises that sit outside those systems.\nRegisters Remain Mandatory but Not Conclusive\nInterXion also challenged the use of financial entities’ registers of information, which record contractual arrangements for ICT services. It argued that the reporting category for ICT, facilities and hosting services, identifier S07, combines ICT infrastructure and hosting with utilities, telecom access and physical security, so an S07 entry does not by itself establish that a customer receives an ICT service.\nThe Board held that the authorities correctly used the registers as the primary and mandatory source for the criticality assessment, but could not treat their contents as legally conclusive. They remained required to examine concrete and material objections concerning the registers’ accuracy, relevance or completeness. S07 forms part of a binding reporting taxonomy, but it does not independently define or expand DORA’s ICT-services definition. The Board also lacks the power to declare EU acts of general application invalid.\nAlternative Calculations Supported Designation\nThe calculation dispute concerned the denominators used in the criticality assessment. InterXion alleged that the authorities used only financial entities that submitted registers rather than the total population of each relevant financial-entity category, inflating the resulting ratios. Using its proposed approach could push relevant ratios below the 10% threshold relevant to designation.\nThe Board acknowledged two possible interpretations of the methodology but found that alternative calculations using either the total population or total asset value of the relevant category still demonstrated that InterXion met the quantitative thresholds material to its designation. That branch of the appeal therefore could not justify sending the designation back to the authorities.\nThe Board found an initial inadequacy in the explanation of a confidential denominator and counting methodology, but concluded that additional reasoning supplied during the appeal remedied the deficiency. Those explanations gave InterXion an effective opportunity to address the supplemented reasoning and enabled the Board to conduct its full review.\nThe designation was adopted jointly on November 11, 2025 by the European Banking Authority (EBA), the European Insurance and Occupational Pensions Authority and ESMA. It subjected InterXion and its subsidiaries to oversight from November 17, 2025 and appointed the EBA as Lead Overseer. InterXion filed its appeal on February 14, 2026, and an oral hearing took place in Paris on September 14, 2026.\nThe result leaves that oversight in place and distinguishes the evidence used in a DORA assessment from the legal classification of the service: financial-entity registers supply the mandatory starting point, while their reporting labels do not determine the meaning of ICT services. For InterXion, customer ownership of the equipment and control of the data did not remove its integrated, continuously operated data-centre services from that framework.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

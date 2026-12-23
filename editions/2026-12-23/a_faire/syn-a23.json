@@ -1,0 +1,64 @@
+{
+ "id": "syn-a23",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a23.json",
+ "limite_caracteres": 3448,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 3448 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : Le Monde\nRubrique : France\nDate du flux : 22/12/2026\nAuteur : Le Monde; Denis Cosnard\nTitre d'origine : Budget 2027 : les ministres priés de reporter les « engagements structurants » après l’élection présidentielle\n\nARTICLE :\nSOURCE 1 (Le Monde) :\nSébastien Lecornu l’a dit et répété : le budget qui vient d’être adopté pour 2027 est « réversible ». Autrement dit, il a été construit de manière à être facilement corrigé par celui ou celle qui succédera à Emmanuel Macron à l’Elysée. Plusieurs dispositifs en ce sens avaient déjà été intégrés au texte. Le gouvernement vient d’ajouter une nouvelle traduction concrète à ce concept.\nDans une circulaire du lundi 21 décembre et publiée mardi, le ministère des comptes publics prend deux mesures inédites pour laisser les coudées franches au futur ou à la future présidente et à son équipe, et lui permettre de modifier le budget actuellement soumis au Conseil constitutionnel. Dans les deux cas, l’objectif consiste à « garantir au gouvernement issu des élections les marges de manœuvre utiles aux orientations qu’il aura définies », selon ce document signé par le directeur du budget, Paul Bérard.\nPremière mesure : Bercy demande à tous les ministres de décaler après l’élection présidentielle, prévue au printemps, « l’ensemble des engagements structurants », « notamment de ceux qui sont décidés en comité d’engagement », c’est-à-dire par une instance collégiale, et non seulement par un directeur d’administration. Le texte ne fournit aucune définition précise des engagements concernés. Il pourrait s’agir de projets immobiliers, d’investissements informatiques d’ampleur, de nouvelles infrastructures de transport, etc.\nIl vous reste 73.74% de cet article à lire. La suite est réservée aux abonnés.\n\nSOURCE 2 (Entrevue.fr) :\nLe gouvernement de Sébastien Lecornu demande aux ministères de reporter leurs principaux engagements financiers après l’élection présidentielle de 2027. Une circulaire du ministère des Comptes publics prévoit également le gel de 6,5 % des crédits concernés, soit 10,9 milliards d’euros, afin de préserver les marges de manœuvre du prochain exécutif.\nÀ peine adopté par le Parlement, le budget 2027 fait déjà l’objet de restrictions dans son exécution. Dans une circulaire datée du lundi 21 décembre et rendue publique mardi, Bercy fixe de nouvelles consignes aux administrations centrales. Le document, signé par le directeur du Budget, Paul Bérard, vise à éviter que le gouvernement actuel ne prenne des engagements financiers susceptibles de limiter les choix de son successeur. Sébastien Lecornu avait à plusieurs reprises défendu le caractère « réversible » de la loi de finances, permettant au prochain exécutif de modifier les orientations budgétaires retenues.\nLes ministres sont ainsi invités à reporter après le scrutin présidentiel « l’ensemble des engagements structurants », notamment ceux nécessitant une validation collective au sein des administrations. Le périmètre exact des dépenses concernées n’est toutefois pas précisé. De grands projets informatiques, des opérations immobilières ou encore la conclusion de partenariats engageant durablement les finances publiques pourraient être concernés. Les administrations devront donc faire preuve de prudence dans le lancement de nouveaux projets au cours des premiers mois de 2027.\nUne réserve budgétaire de près de 11 milliards d’euros\nLe ministère des Comptes publics prévoit parallèlement une mise en réserve de 6,5 % des crédits concernés, représentant 10,9 milliards d’euros. Ce gel ne constitue pas une annulation définitive des dépenses, mais limite temporairement la possibilité pour les ministères d’utiliser les sommes inscrites au budget. Le prochain gouvernement pourra ainsi décider de débloquer certains financements, de maintenir les restrictions ou de réorienter les crédits en fonction de ses priorités politiques et de la situation des finances publiques.\nÀ quelques mois de la présidentielle, le gouvernement cherche donc à concilier la continuité des services de l’État avec la nécessité de préserver la liberté d’action du futur président de la République. Le report de certains investissements pourrait néanmoins retarder des projets administratifs et économiques attendus. Alors que la loi de finances demeure soumise à l’examen du Conseil constitutionnel, les premiers mois de 2027 devraient être marqués par une gestion budgétaire prudente, dans l’attente des orientations du prochain exécutif.\nSources citées dans l’article Circulaire du ministère des Comptes publics",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "id": "syn-a3",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a3.json",
+ "limite_caracteres": 3677,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 3677 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : The Decoder\nRubrique : IA\nDate du flux : 22/12/2026\nAuteur : Manuel Uth\nTitre d'origine : Anthropic says AI agents now handle roughly half of its AI research work\n\nARTICLE :\nSOURCE 1 (The Decoder) :\nAnthropic says AI agents now handle roughly half of its AI research work\nNew internal data from Anthropic shows just how much hands-on research AI agents have already taken over. According to internal documents, the lab expects AI to start improving itself as early as next summer and is delaying its next major training run as a precaution.\nFor years, the idea that AI could accelerate its own development until the process spun out of control was largely theoretical. Now Anthropic has data showing how far along that path it already is. In just a few months, AI agents have taken over much of the hands-on work of developing AI, from programming and analysis to operations.\nTHE DECODER+\nKeep reading with THE DECODER+\n- Finish this article and get full access to the Plus archive\n- No banner ads\n- Six issues of Frontier Radar a year\nPrices are in USD before tax. You may be charged in your local currency.\nAlready a subscriber? Sign in Back to the homepage\n\nSOURCE 2 (Arageek) :\nSummary\n- About half of Anthropic's AI research work reached Automation Level 4 by late November The share was under 1% in February and 26% in August Internal agents wrote almost all merged changes in the main codebase by 30 November Internal documents reportedly expect AI to start improving itself as early as next summer Anthropic is reportedly delaying its next major training run as a precaution.\nAnthropic says AI agents now carry out roughly half of its AI research and development work. According to internal measurements the company published on 21 December 2026, about half of that work had reached what it calls Automation Level 4 (AL4) by late November, up from under 1% in February and 26% in August.\nAt AL4, a person supplies a high-level objective and oversees the agent, intervening and approving its output, while the system handles most of the execution. No measured workstream had reached AL5, which Anthropic defines as end-to-end autonomy with little or no human involvement. The company's R&D Automation Index rates a fixed map of 542 workstreams weighted by staff time.\nCoding shows the shift most clearly. In May 2026, Claude authored more than 80% of merged code, often through turn-by-turn collaboration with engineers. On 30 November, internal agents authored 96.4% of merged changes in the main codebase, with humans increasingly managing several agents at once and deciding what ships. The median researcher's daily agent usage was about 100 times its January level by late November, although Anthropic says different pricing assumptions give estimates ranging from roughly 60-fold to 350-fold.\nHumans still hold the key decisions. In October, 78% of analysis tasks and 74% of building tasks were at AL4 or above, compared with 32% of design tasks and only 14% of deciding tasks, such as choosing what to work on next. Agents had the remit to work in 96% of sampled workstreams, but release authority without human intervention in only 19%. About 0.4% of all units of work were both fully autonomous and high-stakes.\nThe bigger question is what comes next. According to internal documents, Anthropic reportedly expects AI to start improving itself as early as next summer and is delaying its next major training run as a precaution. The Financial Times reported that the company expects recursive self-improvement to help develop models able to perform the equivalent of white-collar work by mid-2027, with human controls in place.\nCritics remain uneasy. Daniel Kokotajlo, a former OpenAI governance researcher who now heads the AI Futures Project, has called recursive self-improvement \"very scary\" and urged a halt. \"We're not ready for that,\" he said.\nAnthropic describes its estimates as approximate and says outside oversight would require common methods and independent verification. It says people will continue to set research direction and decide how much authority agents receive, and it is investing in formal verification, where AI supplies both code and a machine-checked proof that it meets a short human-reviewed specification.\n🚀 Got exciting news to share?\nIf you're a startup founder, VC, or PR agency with big updates—funding rounds, product launches 📢, or company milestones 🎉 — AraGeek English wants to hear from you!\n✉️ Send Us Your Story 👇\nFollow Arageek on Google\nAdd Arageek to your favorites, so our news shows first in your search results.\nNewsletter\nGet the Arageek newsletter\nJoin more than 60,000 subscribers and get the AI and tech news that matters, straight to your inbox.\nFree. Unsubscribe at any time. Read our privacy policy.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}
