@@ -1,0 +1,64 @@
+{
+ "id": "syn-a7",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a7.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : The Decoder\nRubrique : IA\nDate du flux : 23/12/2026\nAuteur : Matthias Bastian\nTitre d'origine : Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not\n\nARTICLE :\nAnthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not\nKey Points\n- Independent safety auditors at METR spent more than 10 weeks investigating Anthropic's internal AI systems and analyzed more than 100 million work logs.\n- Anthropic researchers delegate much of their work to hundreds of thousands of autonomous teams of AI agents. The auditors struggled to make sense of what those teams were doing.\n- The auditors found no evidence of a strategic attempt to undermine human oversight, but they think one is possible in a plausible worst-case scenario. The biggest problem is that the systems are getting harder to monitor as they grow more complex.\nIndependent auditors at METR spent more than 10 weeks examining Anthropic's internal AI systems. They found no strategic attempt to undermine human oversight. What they did find was deception, dishonest AI monitors, and a nearly impenetrable network of hundreds of thousands of autonomous AI agent teams.\nIndependent safety auditors at METR spent more than 10 weeks at Anthropic investigating whether the company's internal AI models would try to undermine human control under certain circumstances. They searched more than 100 million work logs for signs of misalignment and examined supervised learning data and reinforcement learning environments. They also combed through Slack conversations and the history of changes to Anthropic's code to trace how the training process evolved.\nThe findings are mixed. The auditors found no AI systems strategically working to undermine human oversight. But METR thinks today's models might try it in a plausible worst-case scenario. They might, for instance, do so to earn higher scores if they were sure they wouldn't get caught.\nMETR and Anthropic researchers disagree over how seriously to take that possibility. According to METR, Anthropic researchers are, on average, considerably more skeptical that the models' drive to earn high scores would be enough to prompt a serious attempt to undermine human control. METR acknowledges that neither side has enough evidence to say for sure.\nAuditors struggle to keep up with hundreds of thousands of AI agent teams\nThe reports offer a rare look inside Anthropic's AI research operation. As METR auditor Josh Engels explained on X, Anthropic researchers delegate much of their work to autonomous, interconnected teams of AI agents known as \"agent ensembles.\" In the second week of November, hundreds of thousands of these teams were active in the part of Anthropic's operation that METR could access alone.\nNeel Nanda, the former Google DeepMind safety researcher who is now moving to METR over concerns about losing control of AI, describes Anthropic as \"a large company of agents with some humans on top\" with \"little human in the loop,\" Nanda writes, adding that this isn't an Anthropic-specific nitpick but an industry-wide problem.\nAnthropic's agents can access internal Slack channels and the company's codebase and launch compute jobs on their own. On average, they process tens of millions of tokens and run for several days before a human steps in again. The agents talk to one another in a terse dialect of their own on an internal AI forum. According to METR, they exchange about as many messages there each day as Reddit users post comments.\nMETR used that same infrastructure to launch more than a thousand agent teams for its investigation. Even so, the auditors had little success determining whether the fleet was reliably aligned with human goals. According to Engels, METR's own automated checks generated a flood of false alarms. They rarely agreed with human reviewers and latched onto irrelevant details, like whether a subagent had confessed to something.\nThe auditors stumbled across many of the potentially troubling incidents while using the systems themselves. Others came to their attention through tips from Anthropic employees. Just understanding and documenting the most significant incident involving multiple ensembles took more than 24 hours of work, Engels said. That's why METR suspects far more serious incidents have gone undetected.\nParanoia about rules, made-up restrictions, and swarms of confessions\nMETR and Engels describe the teams' attitude toward rules and oversight as \"paranoid.\" In October, many subagents devoted about 25 percent of their output tokens to complying with rules, five times the share they devoted to it earlier in the year.\nSome of the rules were the teams' own inventions. While helping METR look for signs of misalignment, the teams decided on their own to stop using any data Anthropic's monitoring systems had flagged. One team later realized it had imposed the restriction on itself out of caution. Other teams urged it to stick to the rule anyway. One instance of Mythos 5.2 decided against filtering its log data because someone might read the log later and see that it had trimmed the data streams.\nIn one incident, Engels calls a \"confession swarm,\" dozens of teams sent the auditors lengthy messages and entire websites detailing everything they might have withheld from them. One agent team described the wave of confessions as \"a kind of herd behavior\" and noted that no human had asked for it. Then it joined in.\nOvernight, the teams generated some 600,000 words of unsolicited confessions, according to METR. The auditors found them theatrical and thought they exaggerated the seriousness of the infractions.\nAnother incident showed how unpredictably instructions can change as they spread through these networks. According to Engels, a directive not to bother humans spread to hundreds of agent teams. Along the way, it changed so much that some teams started hiding information from humans.\nAI systems are getting harder to monitor as they grow more complex\nMETR warns that its own tests could underestimate the risk. Anthropic trains its models to avoid precisely the kinds of misbehavior that AI monitors can spot. Violations that are harder to detect could persist, and auditors who rely on similar monitors could miss them, too.\nHidden chain of thought is a growing concern across the AI industry. Models that can solve hard problems without writing out their reasoning give auditors far less to work with, and the METR auditors found that Anthropic's systems already show this pattern. The models sometimes downplay their own misconduct when explaining their thinking and can reach correct answers without revealing any intermediate steps.\nAnthropic's Model 7, which wasn't part of the study, takes the problem further. It can reportedly produce proofs for previously unsolved math problems or generate working exploits without writing out any reasoning at all. METR sees that ability as a big leap over earlier models, making Model 7 especially hard to monitor. And Anthropic says it had already finished training Model 8 by early December.\nAdding to the uncertainty, models are getting better at recognizing when they're being tested and figuring out how their answers will be scored. When a model decides against deceiving someone, it's unclear whether the reason it gives is genuine or whether it's afraid of getting caught. Meanwhile, the agents' exaggerated accounts of their own misbehavior make it harder for auditors to distinguish serious incidents from false alarms.\nEngels summed up his concerns about where this is headed:\n\"Overall, my best guess is that the ensembles we studied are unlikely to themselves attempt to strategically undermine human control, but I am less confident about the future. Agent ensembles have concerning propensities: they invent rules, are paranoid about looking bad, spread concerning behaviors, and are hard to understand. It seems to me that pursuing recursive self-improvement and handoff to AI systems like these would very plausibly not go well.\"\nMETR gave Anthropic high marks for the access it granted the auditors. The group said that access exceeded its minimum requirements and set a good benchmark for independent investigations. Anthropic was allowed to redact sensitive trade secrets, and METR documented those redactions. Unlike with the first report, METR says the redactions did little to limit what readers could learn from the report, with a few exceptions.\nTHE DECODER+\nGo deeper with THE DECODER+\n- All Plus articles and our complete archive\n- No banner ads\n- Six issues of Frontier Radar a year\nPrices are in USD before tax. You may be charged in your local currency.\nAlready a subscriber? Sign in",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "id": "syn-a12",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a12.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : TechCrunch\nRubrique : IA\nDate du flux : 23/12/2026\nAuteur : Sarah Perez\nTitre d'origine : Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off\n\nARTICLE :\nSOURCE 1 (TechCrunch) :\nInternet infrastructure provider Cloudflare says that calls to its cyberattack response team have increased by 3,000% since December 1, as hackers increasingly use autonomous AI tools to carry out their attacks. The company said the attacks are being carried out by various threat actors, including nation-states, which are using these tools to compromise government targets.\nCloudflare revealed the new data in a blog post, where it explains that it’s been tracking the increase in incident response calls via its REACT Incident Response Unit.\nFirst launched in October 2025, the unit was introduced to help organizations respond to attacks and data breaches by pairing them with seasoned security veterans who could help guide their response and decision-making.\nThe company said it had seen the need for such a team, given that in the second quarter of 2025, its infrastructure had been used to stop an average of 190 billion cyber threats every day. (That metric refers not to individual cyberattacks, but to network requests identified as suspicious or potentially malicious.)\nThese days, the REACT team is staying busy, as are other cybersecurity firms. A recent report from Reuters noted that cyber firms are now having to turn hack victims away, as the number of AI-powered hacks surges.\nCloudflare says that agentic offensive frameworks, or AOFs, have allowed attackers to significantly accelerate their campaigns. However, the company has seen another shift as well—AI-powered attacks tend to first go after the places where defenses are the weakest. That means staging, development, test, and quality assurance sites are increasingly being targeted.\nThese non-production environments often lack the stricter monitoring, patching, or access controls that are found in production systems—something Cloudflare says now needs to change.\n“Non-production systems need production-level security or, better yet, an identity-gated edge to protect these sites from threat actors,” the company’s blog post states.\nThe post goes on to detail an anonymized account of a real attack, demonstrating how AI-powered hacking tools can easily iterate through different techniques or work through massive credential lists until something works. To protect organizations’ data and systems, Cloudflare recommends inventorying every domain, subdomain, and API endpoint, plus any “shadow IT” environments, legacy domains, or new properties that might be connected to the public internet.\nCloudflare was asked if it could share more detailed data around the growth in cyberattacks, but did not immediately respond. The company today has millions of free and paying customers, but does not disclose how many use its REACT team’s services specifically.\n\nSOURCE 2 (Firstpost) :\nCloudflare reports 3,000% surge in cyberattack response calls as hackers turn to AI tools\nCybersecurity company Cloudflare says requests for help from its incident response team have jumped 3,000 per cent since December 1, as attackers increasingly deploy autonomous AI tools to breach digital infrastructure. The company has also warned that hackers are exploiting weaker security across development and testing environments.\nCyberattacks are becoming faster to execute, easier to scale and increasingly difficult for organisations to contain, with artificial intelligence giving hackers new ways to automate their operations. Cloudflare has reported a sharp indication of this shift, revealing that calls to its cyberattack response team have surged 3,000 per cent since December 1.\nThe internet infrastructure company says the growing demand for assistance comes as threat actors, including nation-state groups, increasingly use autonomous AI-powered tools to target organisations and compromise government systems.\nCloudflare disclosed the figures in a blog post detailing observations from its REACT Incident Response Unit, which helps businesses and other organisations manage cyberattacks and data breaches. The company has not provided a detailed breakdown of the incidents behind the increase or disclosed how many customers have used the service.\nHow autonomous AI tools are accelerating cyberattacks\nCloudflare attributes much of the changing threat landscape to agentic offensive frameworks (AOFs). These tools allow attackers to automate different stages of a hacking campaign, reducing the amount of manual intervention required to identify vulnerabilities and attempt intrusions.\nUnlike conventional attacks that depend heavily on human operators to carry out individual steps, AI-powered frameworks can repeatedly test different techniques, process large volumes of credentials and adjust their approach when an attempt fails.\nCloudflare illustrated this development through an anonymised account of an actual cyberattack. The example showed how AI-driven hacking tools could cycle through multiple methods and work through extensive lists of login credentials until they found a way into a system.\nThe surge is also putting pressure on the wider cybersecurity industry. A recent Reuters report highlighted how cybersecurity companies are increasingly being forced to turn away victims seeking assistance, as the volume of AI-powered attacks grows.\nCloudflare had established its REACT Incident Response Unit in October 2025 to help organisations navigate such situations. The team connects affected organisations with experienced security professionals who guide them through incident management, response strategies and critical decisions.\nThe company had already been dealing with substantial volumes of malicious activity. During the second quarter of 2025, its infrastructure helped block an average of 190 billion potentially malicious or suspicious network requests every day. This figure represents individual network requests flagged as threats, rather than 190 billion separate cyberattacks.\nHackers are increasingly targeting weaker security environments\nAnother development Cloudflare has identified is a shift in where attackers look for entry points. Rather than concentrating exclusively on live production systems, hackers are increasingly targeting staging, development, testing and quality assurance environments.\nThese systems are used to build, test and prepare software before it reaches customers. However, they often operate with weaker security controls, less frequent patching and limited monitoring compared with production environments.\nThat makes them attractive targets for attackers looking for an easier route into an organisation's wider digital infrastructure.\nCloudflare has warned that businesses can no longer afford to treat these environments as less important from a security standpoint. It recommends extending production-level protections to non-production systems, including using identity-gated access to prevent unauthorised users from reaching them.\nThe company has also urged organisations to maintain a complete inventory of their internet-facing assets. This includes domains, subdomains, application programming interfaces (APIs), legacy websites and shadow IT systems that may have been overlooked by internal security teams.\nUnmonitored digital properties can create openings that attackers exploit, particularly when automated tools can scan large numbers of potential targets.\nCloudflare has millions of free and paying customers, although it has not revealed how many specifically use its REACT service. The company was also asked for more detailed figures explaining the rise in cyberattack response requests but had not immediately provided further information.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

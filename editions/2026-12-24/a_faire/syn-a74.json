@@ -1,0 +1,64 @@
+{
+ "id": "syn-a74",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a74.json",
+ "limite_caracteres": 3350,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 3350 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : Al Jazeera\nRubrique : Monde\nDate du flux : 24/12/2026\nTitre d'origine : Zelenskyy condemns Russian strikes ahead of Christmas ceasefire\n\nARTICLE :\nSOURCE 1 (Al Jazeera) :\nUkrainian President Volodymyr Zelenskyy condemned Russian missile and drone strikes ahead of the agreed upon ceasefire.\n\nSOURCE 2 (The Guardian) :\n- A fragile Christmas truce between Russia and Ukraine took hold late on Wednesday after almost 24 hours of deadly Russian missile and drone attacks across Ukraine. The first of three 48-hour ceasefires over the next two weeks came into effect at 11.01pm Kyiv time and will run until the end of 25 December. Hours before it started, Kyiv and Moscow vowed to retaliate immediately if the other side violated the agreement. Ukrainian president Volodymyr Zelenskyy had earlier called Russia “evil” with a “desire to destroy lives” after a barrage of more than 80 missiles and 200 drones hit several cities. The Russian strikes killed at least 19 people.\n- In Kyiv, the strikes damaged the office of the International Committee of the Red Cross (ICRC), prompting the organisation to demand that international humanitarian law be upheld. “The ICRC strongly condemns the incident. ‌The building was clearly marked ‌and its location was duly notified,” ICRC president Mirjana Spoljaric said in ‌a statement issued at its Swiss headquarters. “Today’s incident reflects the dangerous reality that people in Ukraine, including our colleagues, have been living through for years. This cannot continue. International humanitarian law is clear: civilians and civilian objects, including humanitarian facilities, must be spared at all times.” The statement ‌said all ICRC staff were accounted for. But parts of the building “are non-operational as a result of the incident”.\n- Canadian prime minister Mark Carney condemned the Russian strikes. “This brutality, on the eve of a Christmas ceasefire, is reprehensible. It will weaken neither the resolve of the Ukrainian people nor the support of their allies,” he said, pledging Canadian humanitarian support and backing for Ukraine’s defence. French president Emmanuel Macron rebuked “Russia’s cynicism”. “Nothing justifies targeting civilians and those who come to their aid,” he said on X, referring to the strikes on the ICRC headquarters.\n- Donald Trump said on Wednesday he expected Russia and Ukraine to “fully honour” their ceasefire. “Today marks an important step forward toward PEACE, and a wonderful Christmas gift for millions of families in Russia and Ukraine,” the US president posted on Truth Social. Ukraine told the Trump administration it was willing to extend its ceasefire with Russia beyond 8 January, Zelenskyy said on Wednesday. “If it’s possible to continue, we are ‌all ready,” he told Axios, adding that he was sceptical Russia’s Vladimir Putin would agree to a further ‌halt in fighting.\n- The EU’s top diplomat said the “world will be watching how Russia respects” the agreement. “The Kremlin’s brutality is on full display, even on the eve of Christmas,” Kaja Kallas said on X. “There must be no impunity for Russia’s crimes.” Nato secretary general Mark Rutte told the German news agency dpa: “I welcome the planned ceasefires over the holidays because they can save lives. But what Ukraine needs is lasting peace.”\n- Kremlin spokesperson Dmitry Peskov said Russia and Europe needed to hold talks on security arrangements as part of a process to hammer out a peace deal. “Russia will eventually need to reach an agreement with Europe, and Europe will need to reach an agreement with Russia,” he told reporters on Wednesday. “In any case, such an agreement will become an integral part of a Ukrainian settlement.”\n- Elon Musk’s SpaceX acknowledged for the first time on Wednesday that it had imposed speed limits on Ukraine’s use of its Starlink in October over suspected unauthorised drone use, reports Nadeem Badshah. The restrictions had caused a dispute involving Zelenskyy, the White ‌House and Musk over who ordered the slowdown. SpaceX said Starlink satellite connections supplied under a US air force contract for Ukraine were being used for drone warfare, an activity it said was banned under the agreement.\nCanada’s Mark Carney and France’s Emmanuel Macron denounce Russia’s pre-holiday barrage as brutal and cynical. What we know on day 1,765",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

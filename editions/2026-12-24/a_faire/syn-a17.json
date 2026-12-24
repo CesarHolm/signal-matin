@@ -1,0 +1,64 @@
+{
+ "id": "syn-a17",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a17.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : Le Monde\nRubrique : France\nDate du flux : 23/12/2026\nAuteur : Le Monde avec AFP\nTitre d'origine : Présidentielle 2027 : le premier tour de l’élection avancé au 11 avril et le second tour au 25 avril\n\nARTICLE :\nSOURCE 1 (Le Monde) :\nL’Elysée a annoncé, mercredi 23 décembre, que l’élection présidentielle aura finalement lieu les 11 et 25 avril prochains, une semaine avant les dates prévues, pour éviter un second tour au lendemain des défilés très politiques du 1er-Mai.\nCes nouvelles dates chevauchent les vacances scolaires des trois zones, qui s’étalent du 3 avril au 2 mai. Mais une grande majorité des partis politiques avaient contesté le choix initial de convocation des électeurs le 18 avril et le 2 mai.\nEn Guadeloupe, en Martinique, en Guyane, à Saint-Pierre-et-Miquelon, à Saint-Barthélemy, à Saint-Martin et en Polynésie française, les électeurs voteront le samedi pour tenir compte du décalage horaire, a précisé le communiqué de l’Elysée.\nEn vertu de la Constitution, le premier tour doit se tenir de vingt à trente-cinq jours avant la fin du quinquennat actuel, Emmanuel Macron ayant commencé sa seconde présidence le 14 mai 2022. Pour le second tour, le choix du 2 mai devait permettre la meilleure participation possible compte tenu des vacances scolaires, avait argué l’Elysée pendant des mois avant de rouvrir les discussions devant la levée générale de boucliers.\nDébat relancé par les manifestations du 17 octobre\nA l’exception de Jean-Luc Mélenchon (La France insoumise) et de Fabien Roussel (Parti communiste français), la quasi-totalité des prétendants à l’Elysée, du social-démocrate Raphaël Glucksmann (Parti socialiste-Place publique) à la candidate du Rassemblement national, Marine Le Pen, avaient réclamé d’avancer les dates, tout comme le président du Sénat, Gérard Larcher (Les Républicains, LR).\n« Mieux vaut tard que jamais », a réagi sur son compte X Bruno Retailleau, le candidat de LR à la présidentielle, qui a rappelé avoir alerté le gouvernement « il y a déjà plusieurs mois ». Le débat avait été relancé par les violences et pillages en marge des manifestations du 17 octobre. Le président de LR avait alors évoqué « une date de bordelisation » si le second tour était maintenu le 2 mai.\n« Nous avions déjà indiqué qu’un tel ajustement nous semblait pertinent pour garantir la meilleure organisation du scrutin », a réagi l’équipe de campagne du social-démocrate Raphaël Glucksmann dans un communiqué. « Les échéances sont désormais connues : dont acte », a-t-elle ajouté. « Nous demandons au ministère de l’intérieur de faire preuve d’une très grande vigilance face aux risques d’ingérences étrangères », a-t-elle encore souligné.\n« C’est une bonne décision, nous avions plaidé en ce sens depuis le début », a réagi l’entourage du maire (Horizons) du Havre Edouard Philippe auprès de l’Agence France-Presse.\n« Bricolage » et « amateurisme »\nJean-Luc Mélenchon a, lui, dénoncé sur X une situation « insupportable », s’interrogeant notamment sur le remboursement des frais d’annulation des salles de meeting déjà réservées. Il a promis de créer une « autorité électorale indépendante » dès le début de son mandat en cas de victoire en 2027.\nLa secrétaire nationale des Ecologistes, Marine Tondelier, ralliée à M. Mélenchon, a également contesté ce changement de calendrier, dénonçant sur X un « bricolage » effectué « à la demande d’un camp politique, pour le satisfaire et le favoriser ». Elle a estimé que l’exécutif devrait assumer « son amateurisme et son parti pris ».\nLe code électoral prévoit une pause dans la campagne à partir du vendredi précédant le vote. Toute propagande officielle, toute réunion électorale, toute distribution de tracts, toute publication de sondage ou entretien de candidat dans les médias est strictement interdite.\nSi le second tour avait été maintenu le 2 mai, la campagne aurait dû s’interrompre dans la nuit du 30 avril au 1er-Mai. Difficilement compatible avec les défilés de la fête du travail, où des syndicalistes et responsables politiques s’expriment.\nCe changement est sans effet sur la candidature de Marine Le Pen, qui sera fixée par la Cour de cassation sur son sort judiciaire dans l’affaire des assistants des eurodéputés de son parti fin mars ou tout début avril. Si elle se désiste de son pourvoi, au plus tard le 4 mars, sa condamnation pour détournement de fonds publics sera définitive mais ne l’empêchera pas de se présenter.\n\nSOURCE 2 (LCP-Assemblée nationale) :\nAprès plusieurs semaines d’hésitation et de consultations des principales forces politiques du pays, les dates de l'élection présidentielle ont officiellement été avancées. La présidence de la République annonce en effet que le premier tour aura lieu le 11 avril et non plus le 18, et le second tour le 25 avril, et non plus le 2 mai.\nC'est officiel. Les dates de l'élection présidentielle sont avancées d'une semaine. \"Après nouvelle consultation des forces politiques, la date du dimanche 11 avril 2027 a été retenue pour l’organisation du premier tour de l’élection du président de la République et le 25 avril 2027 pour le second tour\", indique le communiqué de presse publié par l'Élysée.\nSi le second tour n'aura donc pas lieu au lendemain des défilés très politiques du 1er-Mai, ces nouvelles dates chevauchent les vacances scolaires des trois zones, qui s'étalent du 3 avril au 2 mai. Nombre de responsables politiques et candidats à l'élection présidentielle avaient cependant dit leur préférence pour l'option finalement retenue ce mercredi par l'Élysée.\nLes scénarios de modification étaient somme toute limités, puisque l'article 7 de la Constitution fixe que le scrutin doit se dérouler 20 jours au moins et 35 jours au plus avant l'expiration du mandat du président de la République en exercice. Le deuxième quinquennat d'Emmanuel Macron se terminant le 13 mai prochain à minuit, seules les dates initiales et celles finalement retenues étaient envisageables. À noter que la date du second tour est toujours dépendante du premier, le même article 7 stipulant que le second tour est organisé \"le quatorzième jour suivant\" le dimanche du premier tour.\nL'exécutif a désormais jusqu'au 31 janvier, soit dix semaines avant la date du scrutin, pour publier le décret de convocation des électeurs.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

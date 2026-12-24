@@ -1,0 +1,64 @@
+{
+ "id": "syn-a5",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a5.json",
+ "limite_caracteres": 3164,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 3164 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : The Decoder\nRubrique : IA\nDate du flux : 23/12/2026\nAuteur : Jonathan Kemper\nTitre d'origine : Coding agents can pause their own work to rewrite the software that runs them\n\nARTICLE :\nSOURCE 1 (The Decoder) :\nCoding agents can pause their own work to rewrite the software that runs them\nBoxbox lets coding agents decide for themselves when to revise their instructions and rework their tools. In tests on real-world software projects, the agents produced faster code at a lower cost.\nAI agents that spend hours on a single task eventually run into problems their harness wasn't designed to handle, according to a new study by researchers at Microsoft and several universities. The harness is the software surrounding a language model that generates instructions, provides tools, manages context, and executes commands. Boxbox lets agents adapt that software as they work. Its name comes from \"Box, Box,\" the radio call Formula 1 teams use to bring drivers in for a pit stop.\nTHE DECODER+\nKeep reading with THE DECODER+\n- Finish this article and get full access to the Plus archive\n- No banner ads\n- Six issues of Frontier Radar a year\nPrices are in USD before tax. You may be charged in your local currency.\nAlready a subscriber? Sign in Back to the homepage\n\nSOURCE 2 (Crypto Briefing) :\nMicrosoft researchers built a system where coding agents pause, review their own work, and upgrade the software that runs them without restarting.\nMicrosoft researchers have built a system that lets an AI coding agent stop what it’s doing and rework the software that controls it. Then it gets back to work, without losing its place.\nThe system is called Boxbox. As The Decoder reported, the agent produced faster code at a lower cost than most competing approaches in tests on real-world software projects. The researchers also say it isn’t ready for production, because it still lacks the safeguards it would need.\nHow Boxbox works\nEvery coding agent runs inside a “harness.” That’s the scaffolding around the language model: its prompts, its tools, and the logic that decides how tasks get executed.\nUsually that harness is fixed before a job starts. Boxbox makes it editable while the job is running.\nWhen the agent invokes a boxbox() call, its current task pauses. The agent then reviews its own execution trajectory, which is the record of what it has tried so far, and decides what to change.\nA separate kernel handles hot-reloading those changes. The agent can upgrade its harness without a full restart and without dropping the context of the task it was working on.\nThe underlying language model stays exactly the same. Only the harness gets edited.\nAI, tech, and the markets they move, in one daily briefing.\nDaily. Free. Join 34,000+ readers across crypto, finance, and policy.\nThe benchmark results\nTo test the system, the team built a new benchmark called PerfRace. It includes 100 real-world, repository-level performance optimization tasks spanning several domains. Runs were given a four-hour window.\nOn 50 held-out PerfRace tasks, Boxbox delivered an average speedup of 1.702x. The strongest alternative, Harness Scaling, reached 1.539x.\nThe other baselines trailed further:\n- Frozen Harness: 1.442x\n- Offline Harness Evolution: 1.281x\nThe self-editing didn’t eat much of the budget either. Agents ran a median of five reviews per run. Those revisions took about 2.1% of task time and 13.8% of model cost.\nThe paper’s authors come from Microsoft, Nanjing University, Zhejiang University, and Birkbeck University of London. The work is posted as an arXiv preprint.\nWhy it matters, and why it’s not shipping yet\nMost efforts to improve coding agents focus on the model itself, or on tuning the harness offline between runs. Boxbox points to a third option: let the agent fix its own workflow while a long optimization session is still running.\nThe researchers say Boxbox doesn’t yet have the safeguards required for production use, so caution is warranted before anyone points it at critical systems.\nDisclosure: This article was edited by John Chen. For more information on how we create and review content, see our Editorial Policy.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}
