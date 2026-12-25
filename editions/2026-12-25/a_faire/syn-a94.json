@@ -1,0 +1,64 @@
+{
+ "id": "syn-a94",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a94.json",
+ "limite_caracteres": 3531,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 3531 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : CiberCuba\nRubrique : Sanctions et export\nDate du flux : 24/12/2026\nAuteur : CiberCuba Editorial Team\nTitre d'origine : Miami-Dade investigates 576 businesses operating with Cuba: what will happen to shipments, remittances, and travel?\n\nARTICLE :\nRelated videos:\nThe Miami-Dade tax collector, Dariel Fernández, ordered on Wednesday to review the sworn statements of 83,475 businesses in the county, among which 576 claimed to conduct operations with Cuba under federal authorization.\nThe investigation does not automatically entail the closure of those companies or a general ban on package services, remittances, or travel to the island, which many Cuban families in South Florida rely on.\nFernández announced that he will verify the declared authorizations and investigate whether any business concealed illegal transactions.\nUntil the announcement, the authorities did not publicly identify the 576 companies nor communicated confirmed violations resulting from this review.\nWhat operations with Cuba remain legal?\nThe U.S. sanctions against the Cuban regime include general licenses that allow certain activities without the need to seek individual authorization.\n- Remittances: la Office of Foreign Assets Control (OFAC) permite determinados envíos de dinero a familiares, emprendedores privados y organizaciones independientes, sujetos a condiciones. Los bancos y transmisores de dinero debidamente registrados They can process authorized remittances.\n- Packaging: la Office of Industry and Security (BIS) permite la exportación de determinados alimentos, medicamentos, suministros médicos y otros productos, con restricciones sobre las mercancías y sus destinatarios.\n- Travel: las Agencies can provide services related to authorized travel, incluidas las visitas familiares. Los viajes exclusivamente turísticos continúan prohibidos.\nNevertheless, the U.S. government tightened sanctions on September 30, 2026, by extending the restrictions on indirect financial transactions to entities included in the Cuba Restricted List, linked to the military, intelligence, or security apparatus of the regime.\nIn the case of remittances, the exclusion of transactions involving entities on that list has been in effect since November 2020.\nAdditionally, Washington has revoked the general authorizations for certain group educational exchange trips and professional meetings, with temporary exceptions for some previously booked travel.\nWhen can Miami-Dade revoke a business's permit?\nThe state law HB 905, signed by Governor Ron DeSantis on May 8 and effective from July 1, 2026, empowers local authorities to request sworn statements regarding business operations with Cuba.\nThe section 205.0532 of the Florida Statutes allows for the revocation or denial of the renewal of the local business license when a business operates with Cuba in violation of federal law.\nDeliberately presenting a false statement constitutes perjury, a third-degree felony typically punishable by up to five years in prison and a fine of up to 5000 dollars.\nFernández announced that he will forward the evidence of possible illegal activities to the appropriate state and federal authorities.\nIn June, your office revoked the business license of Vanguard Energy for projected operations with the Cuban state oil company CUPET without the appropriate U.S. license.\nIn September, it took a similar action against Lux Sky Cargo, after receiving information from federal authorities about its business ties to a sanctioned entity.\nWhat can clients of agencies do?\nThe initiation of an investigation does not by itself nullify the contracted services. However, in the event of potential operational disruptions, consumers can take several precautions:\n- Packages: keep the invoices, request the tracking number, and confirm whether the merchandise has been shipped.\n- Remittances: guardar el comprobante de la transferencia y verificar la licencia del operador ante la Florida Financial Regulation Office.\n- Passages: confirmar directamente con la aerolínea que el boleto ha sido emitido y consultar el state registry of travel agencies.\nCustomers can also verify the validity of a business's commercial license by calling 305-375-5448, according to the official Miami-Dade record verification service.\nThe tax collector's office has a transparency portal where it publishes documentation related to its business investigations. However, the validity of the local license does not, by itself, guarantee compliance with all federal sanctions.\nIn the event of a breach of a contracted service, those affected can file a complaint with the Miami-Dade Consumer Protection Office.\nFiled under:",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

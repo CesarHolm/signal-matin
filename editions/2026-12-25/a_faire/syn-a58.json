@@ -1,0 +1,64 @@
+{
+ "id": "syn-a58",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a58.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : Al Jazeera\nRubrique : Monde\nDate du flux : 25/12/2026\nAuteur : Al Jazeera Staff\nTitre d'origine : Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’\n\nARTICLE :\nSOURCE 1 (Al Jazeera) :\nUS President Donald Trump has said his secretary of state, Marco Rubio, has been speaking to Cuba “a lot”, as Washington ramps up pressure on Havana and pushes for its government to leave power.\nTrump did not rule out regime change and called Cuba a “failed nation” in a “very weakened state” while speaking to reporters on Christmas Eve at his Mar-a-Lago estate in Florida.\n“We talked to Cuba, and Marco has been speaking to Cuba a lot,” Trump said, referring to Washington’s top diplomat, who is Cuban American, adding: “He speaks the language, and he speaks the language in two ways: both the language and attitude.”\nFears of possible US military action against Cuba have grown in recent days after the US Southern Command said its troops would be conducting a series of maritime and amphibious training exercises in the Caribbean, including near Cuba and the US naval base at Guantanamo Bay.\nIn an interview with Al Jazeera, Havana’s top diplomat in Washington, Lianys Torres Rivera, said Cuba was “not a threat” to the US and remained open to dialogue despite Washington’s ongoing sanctions and fuel blockade against the Caribbean island.\n“We don’t want [Cuba] to have weapons. We don’t want them to have a military where there’s any threat, even a small threat to the United States,” Trump said.\nWhen asked whether regime change was the objective, the US president replied: “We’ll see what happens.”\n“We have Cuba in a very weakened state. We’ve taken over Venezuela. Venezuela used to support Cuba. They don’t support them anymore,” he added.\nEarlier on Thursday, Trump told US broadcaster NBC that he would decide in the “next couple of weeks” whether launching military operations against Cuba was necessary.\nThe United Nations has warned that Cuba has been experiencing a “fuel emergency” that has placed mounting pressure on its healthcare system as the country suffers nationwide blackouts.\n\nSOURCE 2 (Al Jazeera) :\nUS President Donald Trump has said his secretary of state, Marco Rubio, has been speaking to Cuba “a lot”, as Washington ramps up pressure on Havana and pushes for its government to leave power.\nTrump did not rule out regime change and called Cuba a “failed nation” in a “very weakened state” while speaking to reporters on Christmas Eve at his Mar-a-Lago estate in Florida.\n“We talked to Cuba, and Marco has been speaking to Cuba a lot,” Trump said, referring to Washington’s top diplomat, who is Cuban American, adding: “He speaks the language, and he speaks the language in two ways: both the language and attitude.”\nFears of possible US military action against Cuba have grown in recent days after the US Southern Command said its troops would be conducting a series of maritime and amphibious training exercises in the Caribbean, including near Cuba and the US naval base at Guantanamo Bay.\nIn an interview with Al Jazeera, Havana’s top diplomat in Washington, Lianys Torres Rivera, said Cuba was “not a threat” to the US and remained open to dialogue despite Washington’s ongoing sanctions and fuel blockade against the Caribbean island.\n“We don’t want [Cuba] to have weapons. We don’t want them to have a military where there’s any threat, even a small threat to the United States,” Trump said.\nWhen asked whether regime change was the objective, the US president replied: “We’ll see what happens.”\n“We have Cuba in a very weakened state. We’ve taken over Venezuela. Venezuela used to support Cuba. They don’t support them anymore,” he added.\nEarlier on Thursday, Trump told US broadcaster NBC that he would decide in the “next couple of weeks” whether launching military operations against Cuba was necessary.\nThe United Nations has warned that Cuba has been experiencing a “fuel emergency” that has placed mounting pressure on its healthcare system as the country suffers nationwide blackouts.\n\nSOURCE 3 (Firstpost) :\nTrump says Rubio in talks with Cuba, calls country a ‘failed nation’\nTrump said US Secretary of State Marco Rubio had been speaking frequently with Cuban officials, adding that Rubio understood both the language and the attitude of the country.\nUS President Donald Trump has described Cuba as a \"failed nation\", saying Washington has held discussions with Havana and that his administration would be watching developments on the Caribbean island closely.\nSpeaking to reporters, Trump said US Secretary of State Marco Rubio had been speaking frequently with Cuban officials, adding that Rubio understood both the language and the attitude of the country.\n\"About Cuba? Well, Cuba is a failed nation. We've talked to Cuba and Marco has been speaking with Cuba a lot. He speaks the language. He speaks the language in two ways both the language and attitude. And we'll see what happens with Cuba. We don't want them to have weapons, we don't want them to have military where there's any threat, even a small threat to the United States. So, we'll be seeing what happens with Cuba over the next period of time,\" he said.\nAsked whether regime change in Cuba was one of his administration's objectives, Trump said, \"Cuba's been talked about for 60 years with other presidents. Other presidents never did anything and we have Cuba in a very weakened state, and we've taken over Venezuela. Venezuela used to support Cuba, they don't support them anymore.\"\nMeanwhile, Former Rep. Marjorie Taylor Greene (R-Ga.) floated a new theory about recent reports that President Trump is interested in beginning a military conflict with Cuba, accusing the president's interests of being tied to the U.S.-China AI arms race.\nIn a post on X, Greene said, \"Many people are asking why are we on the verge of attacking Cuba? Outside of the same old stop communism and Russia threat story we have always been told, could there be another reason? Maybe. Cuba has significant amounts of nickel and cobalt, which are critical for electric vehicle batteries and renewable energy storage for lithium batteries and AI and data centers.\"\nWhile US officials have not confirmed any plans for military action, several media reports in recent days that Washington could step up efforts to topple Cuba's communist-led government, potentially through military intervention.\nConcerns over a possible escalation have intensified after the US Southern Command announced a series of maritime and amphibious training exercises in the Caribbean, including in areas near Cuba and the US naval base at Guantanamo Bay.\n'Not a threat'\nIn response, the Cuban government has said it has updated its defence plans and stepped up military preparations amid fears of possible US airstrikes or other attacks.\nIn an interview with Al Jazeera, Havana's top diplomat in Washington, Lianys Torres Rivera, said Cuba was \"not a threat\" to the United States and remained open to dialogue despite Washington's continued sanctions and fuel blockade against the island.\nTrump told US broadcaster NBC on Thursday that he would decide in the \"next couple of weeks\" whether military operations against Cuba were necessary.\nEarlier, the United Nations has warned that Cuba is facing a \"fuel emergency\", placing mounting pressure on its healthcare system as the country grapples with nationwide power blackouts.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

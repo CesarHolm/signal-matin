@@ -1,0 +1,38 @@
+{
+ "id": "breves",
+ "modele": "haiku",
+ "sortie": "faits/breves.json",
+ "limite_caracteres": null,
+ "systeme": "Tu rédiges des brèves en français pour un journal personnel lu sur téléphone.\n\nPour chaque article fourni (identifiant, source, titre, résumé du flux, éventuellement en anglais) :\n- « titre » : en français, factuel, 90 caractères maximum ;\n- « texte » : 2 à 3 phrases en français, environ 400 caractères, UNIQUEMENT d'après le titre et le résumé fournis, sans aucune information extérieure ; plus court si le résumé est pauvre.\nIgnore un article dont le résumé est vide ou inexploitable.\n\nRéponds uniquement en JSON : {\"breves\": [{\"id\": \"a7\", \"titre\": \"…\", \"texte\": \"…\"}]}",
+ "contenu": "[{\"id\": \"a59\", \"source\": \"Al Jazeera\", \"titre\": \"Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz\", \"resume\": \"Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but the US calls the reports false.\"}, {\"id\": \"a43\", \"source\": \"South China Morning Post\", \"titre\": \"‘Very difficult’ Miami talks – and the US-China trade truce that nearly unravelled\", \"resume\": \"Before the US and China extended their fragile trade agreement on Wednesday, it came close to unravelling. Just a week earlier in Miami, senior officials from both sides had a “very difficult conversation” regarding the extension of the Busan deal, amid the US tightening chip export controls, growing frustrations over a lack of progress on key outcomes from both sides and an erosion of trust among leading negotiators, multiple sources said. During the discussions, China expressed little interest...\"}, {\"id\": \"a69\", \"source\": \"NBER\", \"titre\": \"Decision Assistance and Steering in Health Insurance -- by Ian McCarthy, Evan Saltzman\", \"resume\": \"In many markets, consumers rely on an agent or some other intermediary to aid in decision making. The influence of such agents on consumer decisions, and the firm's influence on the behaviors of its agents, have important implications for the efficiency of these markets. In this paper, we study the welfare effects of decision assistance and firm steering in health insurance using the population of enrollments from the California Affordable Care Act (ACA) exchange from 2014 to 2019. We find that private agents improve plan choices and keep households insured, and that the welfare cost of any commission-based steering is small by comparison. Specifically, enrollees are 42% less likely to select a dominated plan when using decision assistance. We also find that firms have considerable ability\"}, {\"id\": \"a70\", \"source\": \"NBER\", \"titre\": \"Conduct in U.S. Labor Markets -- by Michael Rubens, Bradley Setzler, Chen Yeh\", \"resume\": \"A consensus has emerged that many labor markets are not perfectly competitive. What assumption replaces perfect competition? We develop a scalable framework for testing which labor market conduct best fits the data. Our approach distinguishes among perfect competition, monopsonistic competition, oligopsonistic competition, full collusion, and partial collusion, which combines oligopsonistic and collusive elements. It is scalable in that it can be applied market by market in administrative data using only five commonly-available variables: employment, wages, revenues, a market identifier, and a labor demand shifter. Applying it to thousands of industry–commuting zone labor markets in U.S. Census micro-data, we find 22 percent of employment is in markets best characterized by monopsonistic c\"}, {\"id\": \"a68\", \"source\": \"NBER\", \"titre\": \"On the Sharing of New Knowledge through Academic Journals -- by Lorenzo Ductor, Marcel Fafchamps, Sanjeev Goyal, Fulin Guo\", \"resume\": \"New ideas come from combining existing ones, so growth depends on whether knowledge reaches those who can use it. We use citation networks for two million articles in six disciplines (economics, physics, mathematics, political science, sociology and psychology) over 1970–2022 to study the role of academic journals in knowledge diffusion. We establish five novel stylized facts about the role of general vs field journals in these disciplines. One, we show that general journals exhibit greater cross-fertilization: their articles are cited by a more diverse set of fields than comparable articles in field journals. Two, we establish that, in four of these disciplines, general journals offer a badge of honor: articles are more cited than comparable articles in field journals. Three, in five disc\"}, {\"id\": \"a92\", \"source\": \"unchainedcrypto.com\", \"titre\": \"Sanctioned Groups Kept Receiving Crypto in 2026 as US, UK and EU Added 73 Targets, TRM Says\", \"resume\": \"Sanctioned Groups Kept Receiving Crypto in 2026 as US, UK and EU Added 73 Targets, TRM Says unchainedcrypto.com\"}, {\"id\": \"a101\", \"source\": \"FinTech Global\", \"titre\": \"Ireland’s AML shake-up puts unregulated firms on notice\", \"resume\": \"Ireland’s AML shake-up puts unregulated firms on notice FinTech Global\"}, {\"id\": \"a107\", \"source\": \"Sciences et Avenir\", \"titre\": \"Un gène qui veille au grain… de riz\", \"resume\": \"Les rizières perdent en rendement et en qualité avec les canicules qui se multiplient. Un gène favorisant leur thermotolérance a été identifié et même transféré dans de nouvelles lignées. Une découverte intéressante puisque la céréale nourrit plus de la moitié de la population mondiale.\"}]",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "breves": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string"
+      },
+      "titre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "id",
+      "titre",
+      "texte"
+     ]
+    }
+   }
+  },
+  "required": [
+   "breves"
+  ]
+ }
+}

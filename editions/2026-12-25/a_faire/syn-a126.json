@@ -1,0 +1,64 @@
+{
+ "id": "syn-a126",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a126.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : Inside Climate News\nRubrique : Climat\nDate du flux : 24/12/2026\nAuteur : Teresa Tomassoni; Kiley Bense\nTitre d'origine : Hurricanes in Hawai‘i Trigger First Payouts From Novel Coral Reef Insurance\n\nARTICLE :\nFive days after Hurricane Lala unleashed torrential rains and fierce winds across Hawai‘i in August, triggering catastrophic flooding and mass power outages across the state, Julia Rose snorkeled offshore Hawai‘i Island to assess a more hidden trail of destruction.\nUnderwater, she was overwhelmed by what she saw.\nCoral colonies 10 feet wide were flipped upside down and “thrown across the reef,” said Rose, coral restoration program manager for The Nature Conservancy in Hawai‘i and Palmyra.\nThe same winds that had ripped apart houses and torn down trees on land had generated massive waves and strong ocean currents that tore corals from their anchors on the reef. Some of those loose corals, Rose said, were now causing more damage, pulverizing the surrounding reef, turning it to rubble. In some cases, entire coral colonies were swept onto beaches and roadways by enormous swells.\nPreventing further damage to the reef would require a swift, coordinated response and the funds to carry it out. And for the first time, Hawai‘i had access to a mechanism that could help finance such an effort.\nFour years ago, The Nature Conservancy—a global environmental nonprofit—purchased the nation’s first coral reef insurance policy, specifically designed to provide rapid funding for damage assessment and reef repair in Hawai‘i in the wake of a severe storm.\nBut until this year, the policy had never been used.\nUnlike conventional insurance policies, which typically offer payouts after damage is assessed, this novel policy aimed at salvaging coral reefs is parametric, meaning predetermined sums of money are automatically granted once certain pre-agreed upon conditions are met—in this case, when a storm’s winds reach specific speeds.\nHurricane Lala, with sustained winds of 75 mph, became the first storm to trigger an initial $200,000 payout under the policy, which requires wind speeds above 57 mph. A few weeks later, Hurricane Lowell triggered another $300,000 payout.\nThe funds were distributed to members of the Hawai‘i Emergency Reef Restoration Network—a statewide coalition, led by Rose, which includes at least a dozen conservation and community groups, universities and businesses.\nBeneficiaries then used the funds to pay for divers, boats and other supplies needed to respond quickly to widespread coral damage. Once a hurricane hits, there is a small window of opportunity to salvage corals while they are still alive.\n“Speed is critical. Corals that have been dislodged can continue to move with waves and currents, become overturned or buried by sediment, and suffer additional tissue loss and abrasion,” said Calina Zepada, a climate risk, resilience and restoration specialist with The Nature Conservancy based in Mexico, in an email to Inside Climate News. “The longer they remain unstable, the greater the risk of further damage and mortality.”\nBut even with robust efforts, many cannot be saved.\nThis story is funded by readers like you.\nOur nonprofit newsroom provides award-winning climate coverage free of charge and advertising. We rely on donations from readers like you to keep going. Please donate now to support our work.\nDonate Now\nThe funds were limited, and Hawai‘i would need more than what was allotted to address the widespread destruction.\n“Considering the scale of damage Hawaii experienced, the funds were nowhere near sufficient to make significant impact in reef repair across all of Hawaii,” Dustin Paradis, executive director\nStill, using the funds available, groups across the state set out to repair all they could after both hurricanes, knowing how much was at stake.\nCoral reefs are integral to the well-being of Hawai‘i’s coastal communities. “They’re natural breakwaters. They protect our coastlines. They provide habitat for fish,” said Rose. They also hold significant cultural importance, said Alika Peleholani Garcia, executive director of Kuleana Coral Restoration, a Native Hawaiian-led nonprofit on Oahu. Some Native Hawaiians believe all life began as a single coral polyp.\nOver the course of several weeks, most emergency response groups aimed to maximize their efforts by homing in on several “hot spots” where they identified the bulk of the damage had occurred. Then they worked to recover as many dislodged coral colonies as possible in those areas and re-attach the corals to the reef using cement—a proven method used by coral restoration experts around the world, including by Zepada in Mexico. Most of the recovered corals were less than 3 feet across. Some of the loose corals were too big to move.\n“These are 100-year-old corals the size of small cars that are just flipped and move like hundreds of feet,” Garcia said of coral colonies he observed off the coast of Oahu after Hurricane Lowell.\nSome days, Rose said, her team was able to re-attach between 200 and 400 corals a day off the coast of Hawai‘i Island, focusing primarily on adult, reproductive-sized coral colonies.\n“I know how important every one of those adult, mature corals is for the future of the reef, because those are the breeding corals,” Rose said.\nIn total, the various groups involved in the emergency response efforts across the state rescued and re-attached 7,000 corals.\nBut their work is far from finished. Some groups are already preparing for the future storms.\n“With the strong El Niño occurring in the Pacific, our community is worried next year could be worse—more frequent hurricanes, stronger weather systems, coral bleaching,” Paradis wrote in an email. “We are preparing for this by building capacity as a community to respond to these disturbance events, we are working with regional and national partners to share knowledge, and we are exploring creative funding pathways to help us prepare and respond when needed.”\nAbout This Story\nPerhaps you noticed: This story, like all the news we publish, is free to read. That’s because Inside Climate News is a 501c3 nonprofit organization. We do not charge a subscription fee, lock our news behind a paywall, or clutter our website with ads. We make our news on climate and the environment freely available to you and anyone who wants it.\nThat’s not all. We also share our news for free with scores of other media organizations around the country. Many of them can’t afford to do environmental journalism of their own. We’ve built bureaus from coast to coast to report local stories, collaborate with local newsrooms and co-publish articles so that this vital work is shared as widely as possible.\nTwo of us launched ICN in 2007. Six years later we earned a Pulitzer Prize for National Reporting, and now we run the oldest and largest dedicated climate newsroom in the nation. We tell the story in all its complexity. We hold polluters accountable. We expose environmental injustice. We debunk misinformation. We scrutinize solutions and inspire action.\nDonations from readers like you fund every aspect of what we do. If you don’t already, will you support our ongoing work, our reporting on the biggest crisis facing our planet, and help us reach even more readers in more places?\nPlease take a moment to make a tax-deductible donation. Every one of them makes a difference.\nThank you,",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

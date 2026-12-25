@@ -1,0 +1,64 @@
+{
+ "id": "syn-a118",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a118.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : The Conversation\nRubrique : Idées\nDate du flux : 24/12/2026\nAuteur : Hendri A F Kaharudin; Kristofer M Helgen; Marlon Ririmasse; Shimona Kealy\nTitre d'origine : Wallabies en Indonésie : pourquoi des humains les ont-ils transportés par mer il y a 42 000 ans ?\n\nARTICLE :\nL’ESSENTIEL\n- Il y a environ 42 000 ans, des humains ont transporté par mer des wallabies, vivants, jusqu’aux îles Tanimbar, dans l’est de l’Indonésie.\n- Les populations naturelles les plus proches se trouvaient à plus de 100 kilomètres, au-delà d’une mer ouverte, et les animaux ont dû voyager aux côtés de l’équipage sur des embarcations rudimentaires.\n- Cette découverte recule d’environ 20 000 ans les plus anciennes preuves connues d’un tel transport et suggère que les humains se déplaçaient aussi vers l’Ouest, depuis le continent qui réunissait alors l’Australie et la Papouasie-Nouvelle-Guinée.\nIl y a environ 42 000 ans, des humains se sont rendus sur une île indonésienne isolée avec une cargaison insolite : des wallabies vivants.\nNotre nouvelle étude, parue le 3 décembre 2026 dans la revue Science, fait état d’abondants restes de deux espèces de wallabies sur un site archéologique de l’île de Fordata, dans les îles Tanimbar, à l’est de l’Indonésie.\nLes wallabies n’auraient pas pu atteindre Tanimbar par leurs seuls moyens. Les populations naturelles les plus proches se trouvaient à plus de 100 kilomètres de là, séparées par une mer ouverte : des personnes ont donc dû transporter les animaux jusqu’à l’île.\nCette découverte recule d’environ 20 000 ans les plus anciennes preuves connues d’un transport délibéré d’animaux par mer.\nDes wallabies inattendus\nLes îles Tanimbar se situent à l’extrémité orientale de la chaîne insulaire méridionale de Wallacea, entre l’Asie du Sud-Est et le Sahul, la masse continentale de l’âge glaciaire qui réunissait l’Australie et la Papouasie-Nouvelle-Guinée. Contrairement au Sahul, les îles de Wallacea n’ont jamais été reliées à un continent : pour y parvenir, humains et animaux ont dû franchir des eaux profondes.\nRead more: Une nouvelle étude met en lumière le rôle du climat dans la disparition de l’homme de Florès\nOn ne connaissait pas de wallabies à Tanimbar. Il n’existe aucune population actuelle, ni aucun témoignage historique de wallabies sur ces îles : rien ne laissait donc attendre leur présence parmi les vestiges archéologiques. Puis nous les avons trouvés.\nElivavan est un abri sous roche calcaire de Fordata. Nos fouilles antérieures ont montré que des humains y ont vécu pour la première fois il y a environ 42 000 ans et y ont laissé des outils en pierre, des coquillages et des os d’animaux.\nBeaucoup de ces os étaient ceux de wallabies. De fait, les wallabies sont l’animal terrestre le plus fréquent dans le dépôt, et près des deux tiers de leurs restes proviennent des couches d’occupation les plus anciennes.\nLa découverte était extraordinaire. Les wallabies sont des animaux terrestres, piètres nageurs sur de longues distances, et il n’existait ni pont terrestre ni autre voie naturelle plausible par laquelle ils auraient pu atteindre Tanimbar par leurs propres moyens. Que faisaient-ils là ?\nCombien de wallabies ?\nÀ partir des mâchoires et des dents mises au jour dans le dépôt d’Elivavan, nous avons identifié deux espèces de wallabies différentes. Elles appartenaient au wallaby agile (Notamacropus agilis) et à un pademelon (Thylogale, petit marsupial proche du wallaby), très probablement le pademelon à queue courte (Thylogale brunii) ou le pademelon à pattes rouges (T. stigmatica).\nIl ne s’agissait pas d’un unique animal échoué sur le rivage. Les os apparaissent dès la première occupation humaine et abondent dans tout le dépôt. Des populations reproductrices se sont clairement établies à Tanimbar et y ont survécu très longtemps.\nLa seule explication raisonnable est que des humains les ont transportés délibérément. Ce n’était pas une mince affaire. Pour établir des populations de deux espèces de wallabies, il faut au moins un couple reproducteur vivant de chacune, et probablement davantage. Et les animaux ont dû voyager au côté de l’équipage humain, sur les embarcations rudimentaires probablement disponibles il y a 42 000 ans.\nIl est difficile d’imaginer qu’une seule traversée ait pu transporter des humains et plusieurs wallabies énergiques. Les exigences logistiques suggèrent donc que ces introductions ont impliqué des voyages répétés entre l’ouest du Sahul et Tanimbar.\nPourquoi transporter un wallaby de l’autre côté de la mer ?\nOn ne peut pas savoir exactement ce que les premiers occupants de Tanimbar avaient en tête. Une hypothèse solide est que les wallabies aient constitué un « garde-manger vivant ».\nDes îles comme Tanimbar comptaient peu de grands animaux terrestres à chasser et, dans un monde sans réfrigération, garder des animaux en vie pouvait assurer une source durable de viande fraîche.\nIls ont aussi pu voyager comme animaux captifs ou comme animaux de compagnie. Des animaux ont alors pu être relâchés volontairement, ou s’échapper, puis donner naissance à des populations sauvages.\nDans un cas comme dans l’autre, une fois les populations de wallabies établies, les habitants les ont à l’évidence chassés et consommés. L’effort que ces translocations ont demandé donne à penser que trouver une source fiable de protéines à Tanimbar posait un problème sérieux, suffisamment grave pour justifier le transport d’animaux vivants à travers la mer.\nUn élément d’un plan\nLes wallabies de Tanimbar s’ajoutent aux indices de plus en plus nombreux selon lesquels les humains qui s’installaient sur les îles de Wallacea anticipaient et mettaient en œuvre des stratégies d’installation spécifiques.\nÀ Timor, sur le site de la grotte de Laili, une occupation humaine intensive a commencé brusquement il y a environ 44 000 ans. Cela laisse penser qu’un groupe important est arrivé ensemble, plutôt que quelques naufragés arrivés par accident.\nCes premiers occupants de Timor se sont d’abord largement nourris de poissons, une source de protéines qu’ils connaissaient déjà sur d’autres îles, avant de se tourner vers les animaux terrestres locaux. Sur l’île voisine d’Alor, les premiers occupants tiraient leur nourriture des récifs et du littoral dans une baie abritée.\nÀ Tanimbar, les occupants semblent avoir réglé le même problème autrement : ils ont apporté avec eux une viande nouvelle.\nPris ensemble, ces sites montrent des humains qui arrivent avec des stratégies pour se nourrir sur de petites îles pauvres en ressources. Cela concorde avec des travaux de modélisation qui suggèrent que les premiers arrivants au Sahul sont venus nombreux, et ce, de façon délibérée.\nUn cap à l’ouest, depuis le Sahul\nLe récit habituel des premiers déplacements humains à travers Wallacea est celui d’une progression d’île en île vers l’est, en direction du Sahul.\nLes wallabies ajoutent une autre direction. Leur origine la plus probable est la bordure occidentale du Sahul, vers les actuelles îles Aru, alors rattachées à la Papouasie-Nouvelle-Guinée et où les deux espèces étaient présentes. Leur présence à Tanimbar atteste que des humains se déplaçaient vers l’ouest, du Sahul, de retour vers Wallacea.\nOn ne peut pas encore dire si les premiers occupants de Tanimbar venaient du Sahul, ou si l’île a été peuplée depuis l’ouest, puis reliée plus tard au Sahul par des voyages en mer. Mais il est clair que les déplacements à travers Wallacea n’étaient pas à sens unique.\nLes wallabies de Tanimbar ont fini par disparaître, probablement entre le XVIIᵉ et le XIXᵉ siècle. Leurs os conservent quelque chose de bien plus ancien : des humains transportant des animaux vivants par-delà la mer tandis qu’ils faisaient de nouvelles îles leur foyer.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}
