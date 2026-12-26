@@ -1,0 +1,64 @@
+{
+ "id": "syn-a12",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a12.json",
+ "limite_caracteres": 3711,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 3711 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : Le Monde\nRubrique : France\nDate du flux : 25/12/2026\nAuteur : Laura Motet et Simon Piel\nTitre d'origine : Le rappeur Maes, soupçonné d’avoir commandité des assassinats, de nouveau interpellé au Maroc un mois après sa sortie de prison\n\nARTICLE :\nSOURCE 1 (Le Monde) :\nUn mois après sa sortie de la prison où il purgeait une peine au Maroc, le rappeur franco-marocain Maes, de son vrai nom Walid Georgey, a de nouveau été interpellé jeudi 24 décembre, à Marrakech, sur la base d’un mandat d’arrêt émis par la France, a appris Le Monde vendredi. Sollicités, ni le parquet de Paris ni les avocats du rappeur n’ont répondu pour l’instant.\nLe trentenaire était recherché par la justice française depuis octobre 2023, date à laquelle il ne s’était pas présenté devant le tribunal judiciaire de Paris pour répondre de coups donnés à un automobiliste, en septembre 2018, avec d’autres personnes, à la sortie de son studio d’enregistrement. La victime, laissée inconsciente au sol par la petite dizaine d’individus qui l’avaient frappée, avait, par la suite, été indemnisée par Maes dans le cadre d’un protocole d’accord – ce qui ne l’avait pas empêché d’être condamné, en son absence, à dix mois de prison ferme et 10 000 euros d’amende.\nCette fois, la justice s’intéresse à Walid Georgey pour des affaires plus graves, qui ont entraîné, en décembre 2024, l’émission d’une notice rouge – ces demandes envoyées par un pays membre d’Interpol, pour localiser une personne suspecte et procéder à son arrestation provisoire dans l’attente de son extradition. La juridiction interrégionale spécialisée du parquet de Paris le soupçonne en effet d’être le commanditaire de trois attaques (ayant fait deux morts et plusieurs blessés) à Villepinte (Seine-Saint-Denis) en octobre 2023, ainsi qu’à Sevran et Aulnay-sous-Bois (Seine-Saint-Denis) entre mai et juin 2024, sur fond d’opposition entre bandes rivales.\nIl vous reste 72.45% de cet article à lire. La suite est réservée aux abonnés.\n\nSOURCE 2 (Le HuffPost) :\nLes faits sont bien plus graves que ceux connus jusqu’à présent. Le rappeur Maes a été interpellé à Marrakech, jeudi 24 décembre, un mois après sa sortie de prison au Maroc, révèle Le Monde ce vendredi. L’interpellation a eu lieu sur la base d’un mandat d’arrêt émis par la France car l’artiste est soupçonné d’avoir commandité plusieurs attaques meurtrières en Île-de-France, précise le quotidien.\nLe rappeur franco-marocain était déjà recherché par la France depuis qu’il ne s’était pas présenté devant la justice, en octobre 2023, pour répondre de coups portés à un automobiliste au côté d’autres personnes en septembre 2018. Maes avait alors été condamné à dix mois de prison ferme et à 10 000 euros d’amende en 2024.\nMais, selon les informations du Monde, la justice soupçonne également le rappeur, de son vrai nom Walid Georgey, d’être le commanditaire d’attaques meurtrières, qui ont fait deux morts et plusieurs blessés au cours des années précédentes en Île-de-France, et qui ont entraîné l’émission d’une notice rouge d’Interpol en décembre 2024.\nDans le détail, les attaques en question concernent des faits survenus dans le département de la Seine-Saint-Denis, d’abord à Villepinte, en octobre 2023, puis à Sevran et à Aulnay-sous-Bois, entre mai et juin 2024, sur fond de désaccord entre bandes rivales.\nMaes sera-t-il extradé ?\nPour ces trois attaques, les enquêteurs ont découvert la préparation voire l’exécution des opérations par des membres du clan de Maes puis ont identifié le rappeur comme commanditaire. « L’exploitation des conversations tenues sur les messageries chiffrées permettait d’identifier le commanditaire de ces projets de meurtres en bande organisée en la personne de Walid Georgey utilisant les pseudonymes 'Renard' et 'Mario' », est-il indiqué dans la notice rouge consultée par Le Monde.\n« Dirigeant les opérations depuis Dubaï en fournissant des instructions précises et en désignant les cibles à abattre, il finançait également cette organisation en opérant des virements bancaires au bénéfice de plusieurs de ses membres », est-il ajouté.\nL’artiste avait déjà été mentionné dans deux des attaques citées par Le Monde dans le livre Empire – Enquête au cœur du rap français, publié à l’automne 2025. « C’est un de ceux qui, dans cet univers du rap, a peut-être probablement franchi la ligne rouge », estimait Joan Tilouine, l’un des auteurs de l’ouvrage.\nMalgré son interpellation jeudi, il reste impossible de savoir si le rappeur sera in fine entendu par la France car le Maroc n’extrade pas ses ressortissants. Contactés par Le Monde, les avocats du rappeur n’ont par ailleurs pas répondu au quotidien national.\nConcernant son affaire au Maroc, Maes avait été condamné à sept ans de prison ferme en novembre 2025 pour tentative d’enlèvement et de séquestration, avant que sa peine ne soit réduite à un an de détention ferme en novembre dernier.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

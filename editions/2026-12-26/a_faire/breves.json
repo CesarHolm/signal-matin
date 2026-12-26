@@ -1,0 +1,38 @@
+{
+ "id": "breves",
+ "modele": "haiku",
+ "sortie": "faits/breves.json",
+ "limite_caracteres": null,
+ "systeme": "Tu rédiges des brèves en français pour un journal personnel lu sur téléphone.\n\nPour chaque article fourni (identifiant, source, titre, résumé du flux, éventuellement en anglais) :\n- « titre » : en français, factuel, 90 caractères maximum ;\n- « texte » : 2 à 3 phrases en français, environ 400 caractères, UNIQUEMENT d'après le titre et le résumé fournis, sans aucune information extérieure ; plus court si le résumé est pauvre.\nIgnore un article dont le résumé est vide ou inexploitable.\n\nRéponds uniquement en JSON : {\"breves\": [{\"id\": \"a7\", \"titre\": \"…\", \"texte\": \"…\"}]}",
+ "contenu": "[{\"id\": \"a3\", \"source\": \"The Decoder\", \"titre\": \"Dutch court orders Meta to stop selling its AI smart glasses immediately\", \"resume\": \"A Dutch court has ordered Meta to immediately stop selling its AI smart glasses and barred the company from processing recordings for AI training. The court found that the glasses' discreet design makes it easier to film people without their knowledge and that Meta is violating the GDPR. Meta faces up to €10 million in penalties if it fails to comply. The article Dutch court orders Meta to stop selling its AI smart glasses immediately appeared first on The Decoder .\"}, {\"id\": \"a66\", \"source\": \"NBER\", \"titre\": \"An Automated Pipeline for Building Family Trees from Scanned Chinese Genealogies -- by Yue Yu, Carol H. Shiue, Wolfgang Keller\", \"resume\": \"Chinese genealogies are among the longest continuous records of families available for any historical population. Although tens of thousands of these books survive, many covering fifteen or twenty generations, only a small fraction have been used in quantitative research. The challenge is not simply one of transcription. Genealogies typically express kinship relationships between individuals spatially in page layouts, and biographical entries of close relatives may extend across pages, sometimes in different sections of the volume, requiring individuals to be identified from references scattered throughout the book. We develop an automated end-to-end pipeline that addresses these problems by combining layout-specific reading with the extraction of structured records, and finally the recons\"}, {\"id\": \"a88\", \"source\": \"Sciences et Avenir\", \"titre\": \"Le cerveau s’éteint-il lorsqu’on ne pense à rien ?\", \"resume\": \"L’analyse de l’activité cérébrale montre que différents profils peuvent conduire à une même impression de vide mental.\"}, {\"id\": \"a89\", \"source\": \"Sciences et Avenir\", \"titre\": \"« Crise de foie » : le foie est-il vraiment en cause ?\", \"resume\": \"En cette période de repas festifs, les excès de gras, de sucre et d’alcool sont souvent accusés de provoquer une « crise de foie ». Mais cette expression correspond-elle réellement à un trouble du foie ? C’est la question que nous pose l’une de nos lectrices ce mois-ci.\"}]",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "breves": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string"
+      },
+      "titre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "id",
+      "titre",
+      "texte"
+     ]
+    }
+   }
+  },
+  "required": [
+   "breves"
+  ]
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "id": "syn-a4",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a4.json",
+ "limite_caracteres": 3668,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 3668 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : The Decoder\nRubrique : IA\nDate du flux : 25/12/2026\nAuteur : Matthias Bastian\nTitre d'origine : OpenAI explains how your personal data shapes what ChatGPT finds on the web\n\nARTICLE :\nOpenAI explains how your personal data shapes what ChatGPT finds on the web\nWhether you're using Google, Claude, or ChatGPT, AI is becoming the default way to search the web. But giving you a complete answer takes more work than putting together a list of links. Chatbots also have to decide which sources to trust and how to combine what they find.\nChatGPT turns your latest message and the conversation so far into one or more search queries. It also factors in your location and, if you've enabled Memory, any preferences it's saved.\nOpenAI lists three main factors that determine which results you see and in what order: relevance, freshness, and search intent.\nIf you ask about seasonal allergies, for example, a page on that topic might rank higher than a general article on respiratory conditions. For train delays or election results, freshness matters more.\nEven a slight change in wording can signal a different intent. Ask \"How do I renew my passport?\" and a step-by-step guide might come out on top. Ask \"Where do I renew my passport?\" and you might get a direct link to the online form instead.\nChatGPT can personalize your searches even with Memory turned off\nChatGPT's Memory feature can significantly change both what it searches for and how it answers. Depending on your plan, region, and account settings, it can draw on past chats, saved memories, custom instructions, files in \"Library\" or \"Space,\" and connected apps.\nIf ChatGPT knows you prefer vegetarian or vegan food, for instance, it might specifically look for those options even if you just ask for recipes or restaurant recommendations. OpenAI says Memory is off by default in the European Economic Area, but you can turn it on in the personalization settings.\nTurning Memory off doesn't eliminate personalization altogether. ChatGPT can still tailor search results to your location, earlier messages in the same conversation, custom instructions, and information from connected apps.\nIf you don't want personalized results, OpenAI recommends starting a temporary chat and selecting \"Unpersonalized\" before you send your first message. That disables custom instructions and plugins for the session.\nOther search engines help shape ChatGPT's list of sources\nChatGPT Search draws on its own web index as well as those of other search providers, including Microsoft's Bing and, apparently, Google in some experiments. How those providers rank their results can influence the order of related links in ChatGPT's list of sources.\nDepending on what turns up in the initial search, ChatGPT may refine its queries and send them to additional providers. It also works with specialized partners for local services like restaurant reservations and ticket bookings.\nTo show up in ChatGPT Search, a website has to allow OpenAI's OAI-SearchBot crawler and accept traffic from OpenAI's published SearchBot IP addresses.\nBusinesses may also want to look into Businesses in ChatGPT, OpenAI's answer to Google My Business. Google's listings can help companies show up more prominently in search results. OpenAI hasn't said whether its own listings give businesses a similar boost in ChatGPT.\nChatGPT can share your location without sharing your IP address\nWhen you ask about nearby restaurants, local news, or the weather, ChatGPT uses your IP address to estimate your location, typically down to the country, state, or city. A VPN or the location of your network can throw off that estimate.\nSharing your device's location is optional and off by default, according to OpenAI. You can manage the setting in ChatGPT's data controls, on your device, or through parental controls. On iOS and Android, you may also be able to choose between sharing your precise and approximate location.\nOpenAI says it may pass your approximate location along to external search providers to get local results. It may also share location data with other companies for specific purposes, such as providing business listings or weather reports. Your IP address and ChatGPT account details, however, aren't shared with third parties, the company says.\nAccording to OpenAI's documentation, ChatGPT doesn't store your precise location separately from the conversation and removes it from maps in your chat history. But any places mentioned in the conversation itself remain there until you delete the chat.\nTHE DECODER+\nGo deeper with THE DECODER+\n- All Plus articles and our complete archive\n- No banner ads\n- Six issues of Frontier Radar a year\nPrices are in USD before tax. You may be charged in your local currency.\nAlready a subscriber? Sign in",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "id": "syn-a75",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a75.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : Legal 500\nRubrique : Sanctions et export\nDate du flux : 25/12/2026\nAuteur : Wiley Rein\nTitre d'origine : OFAC Issues Tailored General Licenses Authorizing Certain Internet-Based Communications and Related Software Downloads\n\nARTICLE :\nThe Department of the Treasury's Office of Foreign Assets Control (OFAC) has issued general licenses authorizing a limited set of free internet-based communications with persons in Cuba, Iran and Sudan.1 OFAC has simultaneously announced a policy to consider specific license requests for the export of communications-related services to Iran and Sudan. This move appears intended to close the gap between the letter of the law and advances in internet-based communications. It also highlights OFAC's focus on \"smart sanctions\" that reduce the collateral impact of sanctions on persons living in sanctioned countries. The focus on mobile communications also responds to concerns raised regarding the integrity of communications services in Iran available to Iranians protesting the June 2009 presidential elections. It is not yet clear whether OFAC and the Department of State are ready to expand the scope of licenses for internet-based communications that are offered on a subscription or pay-as-you-go basis in sanctioned countries, but the policy statement suggests that applications to provide such services would be taken seriously.\nThe General Licenses for Iran, Cuba and Sudan\nOFAC has issued narrowly tailored general licenses 2 that authorize U.S. persons to export to Iran, Cuba and Sudan services incident to the exchange of personal communications over the internet. These services include instant messaging, chat and email, social networking, sharing of photos and movies, web browsing, and blogging. The general license applies so long as the services are publicly available and are provided at no cost to the user. It is clear from the list of activities that are not authorized3 that these general licenses are only intended to close the gap between the letter of the law and the advances in internet-based communications.\nIn addition, OFAC has generally licensed the exportation from the United States or by a U.S. person, to persons in Iran and Sudan (but not Cuba), the limited types of software that enable the services described above. In order to qualify for the general licenses, exported software must be classified as EAR 99, not subject to the EAR at all, or classified as mass market software under export control classification number 5D992. Ultimately, this means that U.S. internet-based entities are now authorized to provide software downloads to persons in Iran and Sudan. This is an activity that, while technically prohibited prior to the March 8 action, was not, to our knowledge, ever enforced. OFAC has not issued a comparable license for exports of software to Cuba because exports are separately regulated by the Department of Commerce under the Export Administration Regulations (EAR).\nPolicy to Consider Specific License Requests\nOFAC has also stated that it will consider, on a case-by-case basis, specific licenses for other exports of services to Iran, Cuba and Sudan; and of software to Iran and Sudan, where the software is EAR99, not subject to the EAR or is mass market software (ECCN 5D992).\nThe announcement of the general licenses described above could be interpreted as a straightforward effort by OFAC to align its regulations with advances in internet-based communications. We think that, in addition, this move indicates that OFAC is promoting \"smart sanctions,\" i.e., sanctions that target the governments and chief economic entities in the sanctioned countries. Statements that it will consider applications for specific licenses to provide internet services to persons in Iran and Sudan implies that it desires to encourage communications by individuals within sanctioned countries and between those countries and the rest of the world, while ensuring that services are not inadvertently provided to the proper targets of sanctions. If our interpretation is accurate, this could be the perfect time for telecommunications and internet-based entities seeking to provide subscription or pay-as-you-go communications-based services in Iran, Sudan and Cuba to approach OFAC with requests for specific licenses.\nFootnotes\n1. The general licenses issued on March 8, 2010 invoke the foreign policy position established in the Department of State's December 15, 2009 letter to Senator Levin, Chairman of the Committee on Armed Services (and expand its scope to include Sudan and Cuba). This correspondence established that the license for the export of specified services to Iran is \"essential to the national interest of the United States\". See Assistant Secretary, Legislative Affairs Richard R. Verma's correspondence to the Honorable Carl Levin, Chairman, Committee on Armed Services, United States Senate (December 15, 2009), available at http://levin.senate.gove/newsrrom/supporting/2009/SASC.IranReport.121509.pdf .\n2. The general licenses are as follows:\n- The Sudanese Sanctions Regulations, 31 C.F.R. Part 538, is amended to add Section 538.533.\n- The Iranian Transactions Regulations, 31 C.F.R. Part 560, is amended to add Section 560.540\n- The Cuban Assets Control Regulations, 31 C.F.R. Part 515, is amended to add Section 515.578.\nSee 75 Fed. Reg. 10997 (March 10, 2010), available at http://www.treas.gov/offices/enforcement/ofac/programs/iran/gls/soc_net.pdf\n3. The general licenses explicitly do not authorize transactions with Specially Designated Nationals or the Governments of Iran, Sudan or Cuba. They also do not authorize the exportation of\n- internet connectivity services or telecommunications transmission facilities (such as satellite links or dedicated lines);\n- web-hosting services that are for purposes other than personal communications (e.g., for commercial endeavors) or of domain name registration services.\nThe content of this article is intended to provide a general guide to the subject matter. Specialist advice should be sought about your specific circumstances.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}
