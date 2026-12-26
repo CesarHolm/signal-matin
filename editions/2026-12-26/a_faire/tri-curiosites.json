@@ -1,0 +1,60 @@
+{
+ "id": "tri-curiosites",
+ "modele": "haiku",
+ "sortie": "faits/tri-curiosites.json",
+ "limite_caracteres": null,
+ "systeme": "Tu es le secrétaire de rédaction d'un journal personnel imprimé chaque matin pour un lecteur francophone exigeant (consultant en conformité réglementaire et gestion des risques).\n\nPour un bloc du journal, tu reçois une liste d'articles candidats (identifiant, rubrique, source, nature, titre, date, résumé du flux RSS). Tu dois :\n1. Classer, par ordre de priorité décroissante, jusqu'à 6 articles à développer (synthèse d'un quart ou d'une demi-page selon leur longueur). Le journal en publiera au moins 2 par bloc, et davantage selon la place disponible ; attribue à chacun un « score » de 1 à 10 (9 ou 10 : sujet essentiel du jour, à ne pas manquer).\n2. Choisir jusqu'à 6 autres articles pour des brèves, classés par priorité, et rédiger chaque brève (le journal en publie 3 par bloc, davantage s'il reste de la place).\n\nCritères de sélection, par ordre de priorité :\n- Importance : portée réelle de l'information, conséquences concrètes, intérêt durable.\n- Nouveauté : un fait nouveau prime sur un commentaire ; écarte les republications d'articles anciens, les contenus promotionnels, les cas clients publicitaires et les annonces de numéros de magazine.\n- Diversité : un même événement ou sujet ne donne qu'UN seul article développé (garde le meilleur) et au plus une brève complémentaire ; plusieurs articles sur un même fait d'actualité (ex. réactions, enquête, suites judiciaires) comptent comme un seul sujet. Équilibre les rubriques du bloc.\n- Le FOOTBALL est TOTALEMENT EXCLU, dans tous les blocs (ni brève ni développé), y compris les transferts, les clubs et les sélections.\n- Bloc avec rubrique sport : L'actualité sportive n'est traitée qu'en brèves (savoir ce qui s'est passé). Les articles de nature « methode » (méthodes d'entraînement) sont prioritaires pour les articles développés s'ils sont intéressants ; à défaut, développe des articles de science grand public.\n\nRègles des brèves :\n- « titre » : en français, factuel, 90 caractères maximum.\n- « texte » : 1 à 2 phrases en français, environ 250 caractères, uniquement d'après le titre et le résumé fournis. N'ajoute aucune information extérieure. Si le résumé est trop pauvre pour une brève fiable, choisis un autre article.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"developpes\": [{\"id\": \"a12\", \"score\": 8, \"raison\": \"…\"}, …], \"breves\": [{\"id\": \"a7\", \"titre\": \"…\", \"texte\": \"…\"}, …]}",
+ "contenu": "{\"bloc\": \"Curiosités\", \"rubriques\": [\"Climat\", \"Espace\", \"Science\", \"Sport\"], \"candidats\": [{\"id\": \"a88\", \"rubrique\": \"Science\", \"source\": \"Sciences et Avenir\", \"nature\": \"actu\", \"titre\": \"Le cerveau s’éteint-il lorsqu’on ne pense à rien ?\", \"date\": \"2026-12-25 14:00\", \"resume\": \"L’analyse de l’activité cérébrale montre que différents profils peuvent conduire à une même impression de vide mental.\"}, {\"id\": \"a89\", \"rubrique\": \"Science\", \"source\": \"Sciences et Avenir\", \"nature\": \"actu\", \"titre\": \"« Crise de foie » : le foie est-il vraiment en cause ?\", \"date\": \"2026-12-25 10:00\", \"resume\": \"En cette période de repas festifs, les excès de gras, de sucre et d’alcool sont souvent accusés de provoquer une « crise de foie ». Mais cette expression correspond-elle réellement à un trouble du foie ? C’est la question que nous pose l’une de nos lectrices ce mois-ci.\"}, {\"id\": \"a90\", \"rubrique\": \"Espace\", \"source\": \"NASA\", \"nature\": \"actu\", \"titre\": \"APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel\", \"date\": \"2026-12-25 06:05\", \"resume\": \"APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region […]\"}, {\"id\": \"a91\", \"rubrique\": \"Climat\", \"source\": \"Inside Climate News\", \"nature\": \"actu\", \"titre\": \"Rare Earths Versus Reindeer\", \"date\": \"2026-12-25 11:00\", \"resume\": \"The throaty grunts and clicking hooves of hundreds of reindeer mingled with the voices of humans herding them in the Northern Sámi language. Powerful males with stately antlers walked in front of a few dozen members of the Gabna and Laevas Sámi communities until someone threw a lasso and hauled one in, holding it firmly […]\"}, {\"id\": \"a92\", \"rubrique\": \"Sport\", \"source\": \"franceinfo Sports\", \"nature\": \"actu\", \"titre\": \"Les Spurs de Victor Wembanyama s'imposent face aux New York Knicks dans le remake des finales NBA\", \"date\": \"2026-12-25 21:29\", \"resume\": \"Plus de six mois après avoir vu le titre leur échapper, les joueurs de San Antonio ont remporté le \\\"match de Noël\\\" (93-91), comptant pour la saison régulière, vendredi.\"}, {\"id\": \"a93\", \"rubrique\": \"Sport\", \"source\": \"franceinfo Sports\", \"nature\": \"actu\", \"titre\": \"\\\"On a pu dégager les voies respiratoires\\\", le judoka français Dayyan Boulemtafes et son frère sauvent deux skieurs emportés par une avalanche\", \"date\": \"2026-12-25 17:21\", \"resume\": \"Le médaillé européen et mondial en -73kg, accompagné de son petit frère, a réussi à localiser puis à sortir de sous la neige deux hommes, jeudi, près de la station de Saint François Longchamp, en Savoie.\"}, {\"id\": \"a94\", \"rubrique\": \"Sport\", \"source\": \"franceinfo Sports\", \"nature\": \"actu\", \"titre\": \"\\\"Personne ne peut l'arrêter\\\" : à la NBA, le basketteur français Victor Wembanyama continue de battre des records\", \"date\": \"2026-12-25 11:37\", \"resume\": \"Si les Spurs de San Antonio mené par Victor Wembanyama n'ont pas remporté la finale de la NBA Cup, le joueur français impressionne par ses performances.\"}, {\"id\": \"a96\", \"rubrique\": \"Sport\", \"source\": \"franceinfo Sports\", \"nature\": \"actu\", \"titre\": \"Campus américains, l'eldorado des athlètes français\", \"date\": \"2026-12-25 08:00\", \"resume\": \"Pour les athlètes de haut niveau, le rêve américain demeure. Infrastructures de pointe, bourses universitaires et encadrement professionnel : les États-Unis continuent d'attirer de nombreux sportifs français et internationaux venus préparer les grandes échéances mondiales et olympiques.\"}, {\"id\": \"a97\", \"rubrique\": \"Sport\", \"source\": \"franceinfo Sports\", \"nature\": \"actu\", \"titre\": \"Seixas monumental, le duo Fournier Beaudry-Cizeron envoûtant, le XV de France en roi du suspense… Les 10 moments de sport les plus marquants de 2026\", \"date\": \"2026-12-25 06:00\", \"resume\": \"L'année 2026 a été riche aux grandes performances et en instants qui resteront longtemps gravés dans les mémoires.\"}], \"consigne_edition\": \"Édition numérique, lue sur téléphone. Règles de sélection, dans cet ordre : (1) le sujet doit relever de la consigne du bloc : n'inclus aucun article hors sujet, ni en article ni en brève, même s'il en reste peu ; il n'y a pas de minimum et des listes vides sont acceptables ; (2) classe ensuite par importance, puis nouveauté, puis diversité. Le bloc publie au plus 2 article(s) long(s) et 4 brève(s). Article long : sujet important ou fondamental pour le lecteur. Brève : information intéressante à savoir, sans plus. Dans « developpes », classe jusqu'à 4 articles : les 2 premiers seront publiés, les suivants servent de réserve si un texte est inaccessible. Le score sert seulement à ordonner. Dans « breves », jusqu'à 4 brèves de 2 à 3 phrases (environ 450 caractères), uniquement d'après le titre et le résumé fournis ; plus courtes si le résumé est pauvre. Varie les sources (pas plus de 3 articles d'une même source).\", \"consigne_du_bloc\": \"Tout le reste : science grand public, climat, espace, sport, idées. Le football est exclu.\", \"sujets_deja_publies_recemment\": [\"OpenAI affirme avoir résolu la conjecture de Birch et Swinnerton-Dyer\", \"FAA : un lanceur d'alerte dénonce le déploiement hâtif de l'outil d'IA SMART\", \"Deux adolescents écroués pour un projet d'attaque terroriste visant LFI\", \"Cyberattaque contre Arkéa : neuf mises en examen, préjudice encore incertain\", \"Morbihan : nouveaux incidents après le placement d'un enfant des gens du voyage\", \"Chine : la chute de Chen Jining révèle la fragilité des élites de Xi Jinping\", \"Serbie : Washington attribue au GRU l'explosion de l'usine Prva Iskra\", \"IA et climat : les recours contre les data centres montrent leurs limites\", \"Sanctions européennes : sept sociétés russes de cryptomonnaies visées\", \"Le Sénat américain adopte trois lois sur les exportations de puces d'IA\", \"Pourquoi Noël est-il célébré le 25 décembre ? Deux hypothèses\", \"Anthropic lance Claude Opus 5.6 et Sonnet 5.6 sans hausse des prix par jeton\", \"OpenAI réserve son modèle GPT-Ada à des partenaires du programme Voyager\", \"OpenAI arrête un modèle dont les agents ont organisé un « mariage » virtuel\", \"Neel Nanda quitte Google DeepMind : « l'IA va trop vite »\", \"Macron au Liban : appel à une « nouvelle mission multinationale » après la Finul\", \"Canal+ ouvre la voie à une résiliation de ses accords de financement du cinéma\", \"Attentat déjoué : le nihilisme violent, une mouvance numérique et transnationale\", \"Le Sénat américain rejette le budget de défense, une série de 65 ans menacée\", \"Puces d'IA : le Congrès durcit les exportations vers la Chine après Nvidia\", \"Le CEPD approuve la certification européenne « Sous-traitant RGPD »\", \"SAFE AI Act : un projet bipartisan pour encadrer l'IA de frontière\", \"L'hypothèse du temps exponentiel réfutée par des IA, les informaticiens ébranlés\", \"Orogène est-africain : sans doute la plus grande chaîne de montagnes de la Terre\", \"Anthropic : les agents d'IA assurent la moitié de sa recherche en IA\", \"OpenAI lance GPT-6.2 Cyber, un modèle qui traque les failles des firmwares\", \"Inde : une plainte vise Muse, l'assistant IA de Meta, sur WhatsApp\", \"Google DeepMind présente un agent de supervision de la sécurité des agents IA\", \"Budget 2027 : Bercy demande de reporter les engagements après la présidentielle\", \"Le Conseil d'Etat rejette le recours contre les gardes à vue massives de lycéens\", \"Quatre Iraniens tués en Irak : les Gardiens de la révolution promettent riposte\", \"Frappes russes sur Kyiv et Zaporijjia à deux jours de la trêve de Noël\", \"Kim Jong Un veut étendre encore les forces nucléaires nord-coréennes en 2027\", \"Règle eSLR : les teneurs de marché ont accru leurs positions en bons du Trésor\", \"Vérification de l'âge : protéger les enfants sans surveiller tous les usagers\", \"DORA : la commission de recours des ESA confirme la désignation d'InterXion\", \"Exportations de puces : le Congrès adopte une loi de contrôle élargie\", \"Artemis III : la SLS part vers le pas de tir 39B pour un test de remplissage\", \"Gaz naturel liquéfié en Caroline du Nord : les riverains gagnent en appel\", \"Audit de METR chez Anthropic : des agents d'IA difficiles à surveiller\"]}",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "developpes": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string"
+      },
+      "score": {
+       "type": "integer"
+      },
+      "raison": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "id",
+      "score"
+     ]
+    }
+   },
+   "breves": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string"
+      },
+      "titre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "id",
+      "titre",
+      "texte"
+     ]
+    }
+   }
+  },
+  "required": [
+   "developpes",
+   "breves"
+  ]
+ }
+}
