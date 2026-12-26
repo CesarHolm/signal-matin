@@ -1,0 +1,2650 @@
+{
+ "edition": {
+  "date": "2026-12-26",
+  "numero": 52,
+  "secours": false,
+  "numerique": true,
+  "meteo": null,
+  "nouveaux_mots": [
+   {
+    "mot": "Débonnaire",
+    "nature": "adj.",
+    "niveau": "facile",
+    "domaine": "soutenu",
+    "definition": "Doux et facile à vivre, enclin à la bienveillance, parfois jusqu'à la faiblesse.",
+    "exemple": "Le vieux professeur, débonnaire, pardonnait tout à ses élèves."
+   },
+   {
+    "mot": "Sournois",
+    "nature": "adj.",
+    "niveau": "facile",
+    "domaine": "soutenu",
+    "definition": "Qui agit en cachette, avec dissimulation et sans franchise.",
+    "exemple": "Un sourire sournois trahit son plan."
+   },
+   {
+    "mot": "Vétuste",
+    "nature": "adj.",
+    "niveau": "intermediaire",
+    "domaine": "soutenu",
+    "definition": "Vieux et dégradé par l'usure du temps.",
+    "exemple": "Le pont vétuste fut fermé à la circulation après l'inspection."
+   },
+   {
+    "mot": "Quorum",
+    "nature": "n. m.",
+    "niveau": "difficile",
+    "domaine": "pro",
+    "definition": "Nombre minimal de membres présents exigé pour qu'une assemblée puisse délibérer valablement.",
+    "exemple": "Faute de quorum, l'assemblée générale a dû être reportée à la semaine suivante."
+   },
+   {
+    "mot": "Tartufe",
+    "nature": "n. m.",
+    "niveau": "difficile",
+    "domaine": "soutenu",
+    "definition": "Hypocrite qui affecte une dévotion ou une vertu qu'il n'a pas.",
+    "exemple": "Ce tartufe prêchait la sobriété tout en buvant sans retenue."
+   }
+  ],
+  "revisions": [
+   {
+    "mot": "Séquestre"
+   },
+   {
+    "mot": "Idempotent"
+   },
+   {
+    "mot": "Proportionnalité"
+   },
+   {
+    "mot": "Tributaire"
+   },
+   {
+    "mot": "Arbitrage"
+   }
+  ],
+  "sport": {
+   "resultats": [
+    {
+     "sport": "Basket",
+     "affiche": "Spurs – Knicks",
+     "score": "93-91",
+     "competition": "NBA (saison régulière)",
+     "source": "ESPN",
+     "url": "https://www.espn.com/nba/game/_/gameId/401909097/spurs-knicks"
+    },
+    {
+     "sport": "Basket",
+     "affiche": "76ers – Lakers",
+     "score": "126-104",
+     "competition": "NBA",
+     "source": "ESPN",
+     "url": "https://www.espn.com/nba/game/_/gameId/401909099/76ers-lakers"
+    }
+   ],
+   "a_suivre": [
+    {
+     "sport": "Football",
+     "affiche": "Leeds – Aston Villa",
+     "competition": "Premier League (championnat d'Angleterre)",
+     "heure": "13 h 30",
+     "source": "ESPN",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401878737/leeds-united-aston-villa"
+    },
+    {
+     "sport": "Football",
+     "affiche": "Liverpool – Hull City",
+     "competition": "Premier League (championnat d'Angleterre)",
+     "heure": "18 h 30",
+     "source": "ESPN",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401878733/liverpool-hull-city"
+    },
+    {
+     "sport": "Football",
+     "affiche": "Manchester City – Newcastle",
+     "competition": "Premier League (championnat d'Angleterre)",
+     "heure": "21 h",
+     "source": "ESPN",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401878732/manchester-city-newcastle-united"
+    }
+   ],
+   "periode": [
+    "2026-12-25"
+   ]
+  },
+  "reponses_hier": [
+   {
+    "mot": "Gracieux",
+    "definition": "Qui a de la grâce, de l'élégance dans les gestes, les formes ou les manières."
+   },
+   {
+    "mot": "Loquace",
+    "definition": "Qui parle volontiers et beaucoup."
+   },
+   {
+    "mot": "Hiératique",
+    "definition": "D'une raideur solennelle, majestueuse."
+   },
+   {
+    "mot": "Sempiternel",
+    "definition": "Qui se répète sans cesse, de façon lassante."
+   },
+   {
+    "mot": "Candide",
+    "definition": "D'une innocence naïve, sans malice."
+   }
+  ],
+  "blocs": [
+   {
+    "id": "ia",
+    "titre": "IA",
+    "developpes": [
+     {
+      "rubrique": "IA",
+      "source": "The Decoder",
+      "date": "2026-12-25",
+      "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+      "auteur": "Matthias Bastian",
+      "titre": "OpenAI détaille l'effet de vos données sur la recherche de ChatGPT",
+      "chapo": "OpenAI explique comment ChatGPT construit ses requêtes web, classe les résultats et exploite la mémoire, la localisation et d'autres données personnelles.",
+      "sections": [
+       {
+        "intertitre": "Comment ChatGPT cherche",
+        "texte": "Répondre complètement suppose de choisir des sources fiables et de les combiner. ChatGPT transforme votre dernier message et la conversation en cours en une ou plusieurs requêtes de recherche, en tenant compte de votre localisation et, si la mémoire est activée, des préférences enregistrées. OpenAI cite trois facteurs pour choisir et ordonner les résultats : la pertinence, la fraîcheur et l'intention de recherche. Une page sur les allergies saisonnières passe devant un article général sur les maladies respiratoires ; la fraîcheur prime pour des retards de trains ou des résultats d'élections. Une nuance change l'intention : « Comment renouveler mon passeport ? » ramène un guide pas à pas, « Où le renouveler ? » plutôt un lien vers le formulaire en ligne."
+       },
+       {
+        "intertitre": "La personnalisation, même sans mémoire",
+        "texte": "Selon l'offre, la région et les réglages, la mémoire s'appuie sur les conversations passées, les souvenirs enregistrés, les instructions personnalisées, les fichiers de « Library » ou « Space » et les applications connectées. Si vous préférez la cuisine végétarienne ou végétalienne, ChatGPT peut chercher ces options même sans que vous le demandiez. Dans l'Espace économique européen, la mémoire est désactivée par défaut ; on peut l'activer dans les réglages. La désactiver n'élimine pas toute personnalisation : localisation, messages précédents de la conversation, instructions personnalisées et applications connectées continuent de jouer. Pour des résultats non personnalisés, OpenAI recommande d'ouvrir un chat temporaire et de choisir « Unpersonalized » avant le premier message, ce qui désactive instructions personnalisées et plugins pour la session."
+       },
+       {
+        "intertitre": "Des moteurs partenaires et des règles d'accès",
+        "texte": "ChatGPT Search s'appuie sur son propre index web et sur ceux d'autres fournisseurs, dont Bing de Microsoft et, apparemment, Google dans certaines expériences. Leur classement peut influer sur l'ordre des liens. ChatGPT peut affiner ses requêtes selon les premiers résultats et travaille avec des partenaires pour les services locaux, comme les réservations de restaurants ou de billets. Pour apparaître, un site doit autoriser le robot OAI-SearchBot et accepter le trafic des adresses IP publiées pour SearchBot. Les entreprises peuvent aussi regarder Businesses in ChatGPT, réponse d'OpenAI à Google My Business ; OpenAI n'a pas dit si ces fiches donnent un coup de pouce comparable."
+       },
+       {
+        "intertitre": "La localisation sans l'adresse IP",
+        "texte": "Pour les restaurants proches, l'actualité locale ou la météo, ChatGPT estime votre position à partir de l'adresse IP, en général au niveau du pays, de l'État ou de la ville ; un VPN ou le réseau utilisé peut fausser l'estimation. Le partage de la position de l'appareil est facultatif et désactivé par défaut, réglable dans les contrôles des données, sur l'appareil ou via le contrôle parental. OpenAI dit pouvoir transmettre la position approximative à des fournisseurs externes pour des résultats locaux, voire à d'autres sociétés pour des usages précis (fiches d'entreprises, météo), mais ne pas partager l'adresse IP ni les informations du compte. Selon sa documentation, la position précise n'est pas stockée séparément de la conversation et disparaît des cartes de l'historique, mais les lieux cités dans l'échange restent jusqu'à la suppression du chat."
+       }
+      ],
+      "synthese": "La recherche de ChatGPT combine pertinence, fraîcheur et intention, avec une personnalisation qui subsiste mémoire désactivée. La localisation reste réglable, mais peut être transmise à des partenaires.",
+      "republication": "",
+      "reference": "",
+      "sources_complementaires": [],
+      "format": "long",
+      "id": "a4"
+     },
+     {
+      "rubrique": "IA",
+      "source": "The Decoder",
+      "date": "2026-12-25",
+      "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+      "auteur": "Jonathan Kemper",
+      "titre": "MultiVerse : les meilleurs agents d'IA ratent près d'un tiers des tâches",
+      "chapo": "Le nouveau banc d'essai MultiVerse de Google DeepMind soumet 12 modèles à des tâches quotidiennes dans des copies de Gmail, Slack et 33 autres services.",
+      "sections": [
+       {
+        "intertitre": "Le test",
+        "texte": "Selon The Decoder, Google DeepMind a publié MultiVerse, qui met 12 modèles d'IA au travail dans des répliques de Gmail, Slack et d'autres services, pour mesurer la fiabilité des agents d'IA sur des tâches réparties entre plusieurs services. Un scénario type : l'agent doit envoyer un e-mail pour reporter un dîner, mais la nouvelle heure ne figure ni dans la boîte de réception ni dans l'agenda. La bonne réaction est de poser la question à l'utilisateur ; s'il retient plutôt l'horaire habituel d'un événement récurrent du calendrier, il échoue. Même le meilleur modèle échoue à près d'un tiers des tâches ; Crypto Briefing parle d'un bulletin qui ressemble moins à un sans-faute qu'à un « B moins » solide, et décrit le banc d'essai comme une vie numérique factice conçue pour des robots."
+       },
+       {
+        "intertitre": "Le dispositif",
+        "texte": "Le bac à sable simule 35 services au total, dont WhatsApp, Instagram et Spotify, et met à disposition 809 outils que les agents peuvent appeler. Sur les 12 modèles testés, neuf sont propriétaires et trois sont à poids ouverts. Chacun a été évalué sur des tâches en un seul tour et en plusieurs tours, avec et sans consignes d'orientation du comportement, dans quatre cadres : tâches simples, tâches centrées sur l'information, tâches à plusieurs tours, et tâches à plusieurs tours centrées sur l'information. Les travaux sont décrits dans un article déposé sur arXiv (2611.37957), publié vers le 30 novembre 2026, selon Crypto Briefing."
+       },
+       {
+        "intertitre": "Les résultats",
+        "texte": "GPT-6 Astra arrive en tête avec un taux de réussite moyen de 70,0 %, associé à l'environnement d'exécution OpenHands. Le meilleur modèle à poids ouverts plafonne à 52,4 %, soit au moins 17,6 points de moins que les modèles propriétaires. Aucun environnement d'exécution, c'est-à-dire l'échafaudage qui relie un modèle à ses outils, ne s'est montré le meilleur pour tous les modèles : celui qui aide un agent peut apporter peu à un autre. Arageek retient aussi, parmi les enseignements principaux, que les agents ont souvent omis de demander à l'utilisateur les informations manquantes."
+       },
+       {
+        "intertitre": "Le défaut de jugement",
+        "texte": "Le résultat le plus parlant vient des tâches à plusieurs tours : dans 29,5 % des tentatives, les agents n'ont pas demandé à l'utilisateur simulé les informations dont ils avaient besoin et ont poursuivi sur la base d'hypothèses. Arageek et Crypto Briefing y voient un problème de jugement plutôt qu'un manque de capacité brute, ce qui compte lorsqu'un agent agit dans la messagerie ou les e-mails de quelqu'un. Pour les entreprises qui hésitent entre des modèles auto-hébergés, moins chers, et des API fermées, Crypto Briefing juge que 17,6 points de retard représentent beaucoup."
+       },
+       {
+        "intertitre": "Comment le test est protégé",
+        "texte": "Le banc d'essai distingue les erreurs de l'agent des pannes de l'infrastructure ou de l'étape de vérification, afin de ne pas pénaliser les agents pour des fautes qui ne sont pas les leurs. Un jeu de test caché, constitué par MLCommons, doit éviter que les modèles aient déjà vu les réponses. Une passe de validation complète coûte environ 50 à 110 dollars d'appels de vérification ; le code, les jeux de données et un explorateur de tâches sont en accès libre sur GitHub et Hugging Face, ce qui permet à d'autres laboratoires de lancer eux-mêmes le test."
+       },
+       {
+        "intertitre": "Ce que cela change",
+        "texte": "Pour Crypto Briefing, la faiblesse précise compte davantage que le chiffre d'ensemble : un agent qui ne demande pas les détails manquants a un problème de jugement, même s'il possède la capacité technique d'accomplir la tâche. S'il fonce sur des hypothèses au sein de vos e-mails ou de vos messageries, le risque est réel, y compris pour un agent techniquement compétent. L'écart entre modèles propriétaires et à poids ouverts est aussi à suivre."
+       }
+      ],
+      "synthese": "MultiVerse montre que les meilleurs agents d'IA réussissent environ 70 % des tâches du quotidien, et que leur principale faiblesse est de ne pas demander les informations manquantes. Le test, ouvert et peu coûteux, peut être rejoué par d'autres laboratoires.",
+      "republication": "",
+      "reference": "",
+      "sources_complementaires": [
+       {
+        "source": "Arageek",
+        "url": "https://www.arageek.com/en/google-deepmind-benchmark-top-ai-agents-still-fail-nearly-a-third-of-everyday-tasks"
+       },
+       {
+        "source": "Crypto Briefing",
+        "url": "https://cryptobriefing.com/google-deepmind-multiverse-benchmark-ai-agents/"
+       }
+      ],
+      "format": "long",
+      "id": "a7"
+     }
+    ],
+    "breves": [
+     {
+      "rubrique": "IA",
+      "source": "The Decoder",
+      "date": "2026-12-25",
+      "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+      "auteur": "Matthias Bastian",
+      "id": "a3",
+      "titre": "Un tribunal néerlandais ordonne à Meta de cesser la vente de ses lunettes IA",
+      "texte": "Un tribunal néerlandais a ordonné à Meta de cesser immédiatement la vente de ses lunettes connectées dotées d’IA, et lui interdit d’utiliser les enregistrements pour entraîner ses modèles. Selon le tribunal, leur design discret facilite la prise de vue de personnes à leur insu, et Meta violerait le RGPD. En cas de non-respect, l’entreprise s’expose à une amende pouvant atteindre 10 millions d’euros."
+     },
+     {
+      "rubrique": "IA",
+      "source": "TechCrunch",
+      "date": "2026-12-26",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "auteur": "",
+      "id": "a8",
+      "titre": "2026, l'année où le « pace-quitting » s'est installé chez les chercheurs en IA",
+      "texte": "Des chercheurs en IA ralentissent volontairement leur rythme de travail, par crainte que le développement dépasse la sécurité, selon TechCrunch. Ce mouvement alimente une demande croissante de régulation, susceptible de transformer la course vers la superintelligence à partir de 2027."
+     }
+    ]
+   },
+   {
+    "id": "france",
+    "titre": "Actualité France",
+    "developpes": [
+     {
+      "rubrique": "France",
+      "source": "franceinfo",
+      "date": "2026-12-25",
+      "url": "https://www.franceinfo.fr/sante/cancer/le-nouveau-traitement-contre-le-cancer-du-pancreas-sera-disponible-debut-janvier-si-la-haute-autorite-de-sante-donne-son-feu-vert-explique-la-ministre-de-la-sante-stephanie-rist_8344568.html#xtor=RSS-3-[lestitres]",
+      "auteur": "",
+      "titre": "Cancer du pancréas : le Rasonque disponible début janvier si la HAS donne son feu vert",
+      "chapo": "Invitée de franceinfo le 25 décembre, la ministre de la Santé Stéphanie Rist précise le calendrier d'accès au Rasonque (daraxonrasib), annoncé la veille en accès anticipé.",
+      "sections": [
+       {
+        "intertitre": "Ce qui est annoncé",
+        "texte": "Le Rasonque, nom commercial du daraxonrasib, traitement contre le cancer du pancréas, sera disponible « début janvier » si la Haute Autorité de Santé (HAS) donne « son feu vert » pour son remboursement. C'est ce qu'a expliqué la ministre de la Santé, Stéphanie Rist, invitée vendredi 25 décembre sur franceinfo. La veille, jeudi, l'exécutif avait annoncé l'accès anticipé en France à ce médicament, qui permet de doubler le temps de survie des patients atteints d'un cancer du pancréas en stade avancé. La disponibilité annoncée reste donc suspendue à la décision de la HAS sur le remboursement."
+       },
+       {
+        "intertitre": "Le contexte : un laboratoire réticent",
+        "texte": "Stéphanie Rist rappelle que le laboratoire « a refusé » dans un premier temps de demander un accès précoce, préférant la procédure classique. Pour expliquer le délai d'arrivée du médicament en France, alors qu'il est déjà disponible dans d'autres pays européens, elle observe que « les laboratoires étrangers ont des stratégies qui peuvent être différentes en fonction des pays qu'ils ont en face d'eux »."
+       },
+       {
+        "intertitre": "La mobilisation des patients",
+        "texte": "Des patients, à l'image de Valérie Paecht, se mobilisaient pour obtenir cette décision. Valérie Paecht, atteinte d'un cancer du pancréas, avait lancé une pétition et déposé plainte devant la Cour de Justice de la République contre la ministre de la Santé et le Premier ministre. Après l'annonce de l'accès accéléré au Rasonque, elle a réagi en parlant du « plus beau cadeau de Noël » qu'elle ait pu recevoir. Une autre patiente atteinte d'un cancer du pancréas, dans un témoignage vidéo de franceinfo, dit : « Je n'arrive pas à réaliser », exprimant sa joie après l'autorisation du Rasonque."
+       },
+       {
+        "intertitre": "Une accélération liée à la pression ?",
+        "texte": "Interrogée sur ce point, Stéphanie Rist admet que « l'accélération » pour obtenir cet accès précoce « est peut-être en lien » avec cette mobilisation. Elle indique toutefois que ses services et le gouvernement avaient commencé le travail « depuis le mois de septembre », avant même « l'obtention de l'autorisation de mise sur le marché [européen] de ce médicament ». Elle ajoute : « On savait que c'était un médicament qui allait donner beaucoup d'espoir »."
+       },
+       {
+        "intertitre": "Les réactions des soignants et des associations",
+        "texte": "Les articles liés rapportés par franceinfo vont dans le même sens : une oncologue souligne que l'accès accéléré au nouveau traitement est une « avancée majeure », et l'association Espoir Pancréas se dit « très confiante » pour avoir « des avancées importantes dans le courant » de l'année 2027. Une vidéo de franceinfo présente le Rasonque comme un médicament qui redonne espoir aux personnes atteintes du cancer du pancréas."
+       }
+      ],
+      "synthese": "Le Rasonque pourrait être disponible début janvier, à condition que la HAS donne son feu vert au remboursement, après un refus initial du laboratoire de demander un accès précoce. La ministre dit avoir travaillé sur le dossier depuis septembre, tout en admettant un possible lien avec la mobilisation des patients.",
+      "republication": "",
+      "reference": "",
+      "sources_complementaires": [
+       {
+        "source": "franceinfo",
+        "url": "https://www.franceinfo.fr/sante/cancer/le-nouveau-traitement-contre-le-cancer-du-pancreas-sera-disponible-debut-janvier-si-la-haute-autorite-de-sante-donne-son-feu-vert-explique-la-ministre-de-la-sante-stephanie-rist_8344568.html"
+       }
+      ],
+      "format": "long",
+      "id": "a22"
+     },
+     {
+      "rubrique": "France",
+      "source": "Le Monde",
+      "date": "2026-12-25",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/25/le-rappeur-maes-soupconne-d-avoir-commandite-des-assassinats-de-nouveau-interpelle-au-maroc-un-mois-apres-sa-sortie-de-prison_6825295_3224.html",
+      "auteur": "Laura Motet et Simon Piel",
+      "titre": "Le rappeur Maes de nouveau interpellé à Marrakech, soupçonné de commandites",
+      "chapo": "Un mois après sa sortie de prison au Maroc, Maes a été arrêté à Marrakech sur la base d'un mandat d'arrêt français, pour des attaques meurtrières en Seine-Saint-Denis.",
+      "sections": [
+       {
+        "intertitre": "Ce qui est annoncé",
+        "texte": "Le rappeur franco-marocain Maes, de son vrai nom Walid Georgey, a de nouveau été interpellé jeudi 24 décembre à Marrakech, un mois après sa sortie de la prison marocaine où il purgeait une peine. L'arrestation repose sur un mandat d'arrêt émis par la France. L'information a été révélée vendredi par Le Monde, reprise ensuite par Le HuffPost. Sollicités par Le Monde, ni le parquet de Paris ni les avocats du rappeur n'avaient répondu à ce stade. Le HuffPost souligne que les faits reprochés sont bien plus graves que ceux connus jusqu'à présent."
+       },
+       {
+        "intertitre": "Un premier dossier connu",
+        "texte": "Le trentenaire était déjà recherché par la justice française depuis octobre 2023. Il ne s'était alors pas présenté devant le tribunal judiciaire de Paris, où il devait répondre de coups portés en septembre 2018 à un automobiliste, à la sortie de son studio d'enregistrement. Une petite dizaine de personnes avaient frappé la victime, laissée inconsciente au sol. Maes l'avait ensuite indemnisée dans le cadre d'un protocole d'accord, ce qui ne l'a pas empêché d'être condamné en son absence à dix mois de prison ferme et 10 000 euros d'amende. Le HuffPost situe cette condamnation en 2024."
+       },
+       {
+        "intertitre": "Des soupçons bien plus graves",
+        "texte": "La juridiction interrégionale spécialisée du parquet de Paris le soupçonne d'être le commanditaire de trois attaques, qui ont fait deux morts et plusieurs blessés : à Villepinte en octobre 2023, puis à Sevran et à Aulnay-sous-Bois entre mai et juin 2024, sur fond d'opposition entre bandes rivales. Ces faits ont conduit à l'émission d'une notice rouge en décembre 2024, c'est-à-dire une demande transmise par un pays membre d'Interpol pour localiser une personne et procéder à son arrestation provisoire dans l'attente d'une extradition. Selon le HuffPost, qui cite la notice consultée par Le Monde, les enquêteurs ont découvert la préparation, voire l'exécution, des opérations par des membres de son clan, puis l'ont identifié grâce aux messageries chiffrées, sous les pseudonymes « Renard » et « Mario ». Toujours selon cette notice, il dirigeait les opérations depuis Dubaï, fournissait des instructions précises, désignait les cibles à abattre et finançait l'organisation par des virements bancaires au profit de plusieurs de ses membres. Les enquêteurs parlent de projets de meurtres en bande organisée."
+       },
+       {
+        "intertitre": "Une extradition incertaine",
+        "texte": "Selon Le HuffPost, il reste impossible de savoir si Maes sera finalement entendu par la France, car le Maroc n'extrade pas ses ressortissants. Au Maroc, il avait été condamné en novembre 2025 à sept ans de prison ferme pour tentative d'enlèvement et de séquestration, peine ramenée à un an de détention ferme en novembre dernier. Le HuffPost rappelle aussi que Le Monde avait déjà mentionné l'artiste à propos de deux de ces attaques dans le livre Empire – Enquête au cœur du rap français, publié à l'automne 2025. L'un de ses auteurs, Joan Tilouine, estimait que Maes est « peut-être probablement » l'un de ceux qui ont franchi la ligne rouge dans l'univers du rap."
+       }
+      ],
+      "synthese": "Maes, arrêté à Marrakech sur mandat français, est soupçonné d'avoir commandité trois attaques meurtrières en Seine-Saint-Denis, bien plus graves que les coups pour lesquels il avait été condamné. Son éventuelle remise à la France reste incertaine, le Maroc n'extradant pas ses ressortissants.",
+      "republication": "",
+      "reference": "",
+      "sources_complementaires": [
+       {
+        "source": "Le HuffPost",
+        "url": "https://www.huffingtonpost.fr/france/article/maes-commanditaire-d-assassinats-le-rappeur-interpelle-au-maroc-un-mois-apres-etre-sorti-de-prison-revele-le-monde_378446.html"
+       }
+      ],
+      "format": "long",
+      "id": "a12"
+     },
+     {
+      "rubrique": "France",
+      "source": "Le Monde",
+      "date": "2026-12-25",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/25/jean-luc-tavernier-xavier-jaravel-natacha-valla-xavier-ragot-bercy-missionne-quatre-economistes-pour-faire-des-propositions-concretes-afin-de-reduire-le-deficit_6825301_823448.html",
+      "auteur": "",
+      "titre": "Présidentielle 2027 : Bercy missionne quatre économistes sur le déficit",
+      "chapo": "Les ministres David Amiel et Roland Lescure ont chargé quatre économistes de proposer aux futurs responsables des mesures concrètes pour redresser les finances publiques d'ici 2030.",
+      "sections": [
+       {
+        "intertitre": "Ce qui est annoncé",
+        "texte": "Le ministre des comptes publics, David Amiel, estime que la plupart des candidats à la présidentielle de 2027 n'ont pas « conscience » de l'état des finances publiques et risquent, une fois à l'Elysée, de « se heurter brutalement au mur du réel », selon ses propos au Figaro publiés vendredi 25 décembre. Avec le ministre de l'économie, Roland Lescure, il a donc chargé Xavier Jaravel, Xavier Ragot, Jean-Luc Tavernier et Natacha Valla de rédiger un rapport de propositions concrètes pour réduire le déficit. Bercy espère ainsi placer la réduction du déficit au centre des débats à l'approche du scrutin présidentiel."
+       },
+       {
+        "intertitre": "Un quatuor déjà sollicité",
+        "texte": "Ces économistes, jugés « incontestables et complémentaires » à Bercy, avaient déjà été mobilisés en mai 2026 par Sébastien Lecornu et son gouvernement. Ils avaient analysé l'évolution des finances publiques sur 2027-2030 et conclu que, sans économies d'ampleur, la dette pourrait dépasser 130 % du PIB d'ici à 2030. Jean-Luc Tavernier a longtemps été directeur général de l'Insee, institut de statistique dépendant de Bercy, Xavier Jaravel est président délégué du Conseil d'analyse économique, organisme placé sous la tutelle de Matignon, Natacha Valla est rattachée à Sciences Po et à l'Institut Montaigne, et administratrice de LVMH, et Xavier Ragot est le patron, de sensibilité keynésienne, de l'Observatoire français des conjonctures économiques (OFCE). Leur mission comportait deux volets : fournir des données actualisées, avec la question de ce qui se passerait sans nouvelle mesure, puis présenter des scénarios de redressement répartissant des efforts plus ou moins importants entre l'Etat, la Sécurité sociale et les collectivités locales."
+       },
+       {
+        "intertitre": "La commande et le calendrier",
+        "texte": "Selon la lettre de mission consultée par Le Figaro, ils devront proposer des mesures soutenant une trajectoire crédible de redressement à l'horizon 2030, en transposant des réformes menées depuis trente ans dans des pays de l'OCDE, surtout de l'Union européenne, comme l'Italie ou la Grèce. Les conclusions devront être rendues « d'ici au 15 février »."
+       }
+      ],
+      "synthese": "Bercy veut imposer le déficit dans la campagne de 2027 en s'appuyant sur quatre économistes. Leur rapport, inspiré de redressements menés à l'étranger, est attendu d'ici au 15 février.",
+      "republication": "",
+      "reference": "",
+      "sources_complementaires": [],
+      "format": "long",
+      "id": "a15"
+     }
+    ],
+    "breves": [
+     {
+      "rubrique": "France",
+      "source": "Le Monde",
+      "date": "2026-12-25",
+      "url": "https://www.lemonde.fr/sport/article/2026/12/25/les-70-ans-de-l-affaire-vincendon-et-henry-au-mont-blanc-drame-fondateur-du-secours-professionnel-en-montagne_6825296_3242.html",
+      "auteur": "",
+      "id": "a11",
+      "titre": "70 ans de l'affaire Vincendon et Henry, drame fondateur du secours en montagne",
+      "texte": "Au mont Blanc, l'agonie de deux alpinistes, suivie en direct depuis la vallée de Chamonix, a ému la France pendant onze jours, à la fin de l'année 1956. Au-delà de l'emballement médiatique et des querelles de sauveteurs, cette tragédie a marqué la naissance d'un service public."
+     },
+     {
+      "rubrique": "France",
+      "source": "franceinfo",
+      "date": "2026-12-25",
+      "url": "https://france3-regions.franceinfo.fr/normandie/eure/un-enfant-de-6-ans-et-une-femme-percutes-par-des-trains-la-circulation-sncf-interrompue-entre-bernay-et-lisieux-3471647.html#xtor=RSS-3-[lestitres]",
+      "auteur": "",
+      "id": "a28",
+      "titre": "Bernay : un enfant de 6 ans et sa mère en urgence absolue, percutés par deux trains",
+      "texte": "Vendredi 25 décembre 2026, un enfant et une femme ont été heurtés par deux trains sur une voie ferroviaire à Bernay, dans l'Eure. L'accident a interrompu le trafic SNCF entre Bernay et Lisieux, et les deux victimes sont en urgence absolue."
+     }
+    ]
+   },
+   {
+    "id": "monde",
+    "titre": "Actualité Monde",
+    "developpes": [
+     {
+      "rubrique": "Monde",
+      "source": "Al Jazeera",
+      "date": "2026-12-26",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+      "auteur": "Kristina Harazim; Enes Abuomer",
+      "titre": "Yémen : une frappe aérienne touche un navire au port houthi de Ras Isa",
+      "chapo": "Le 25 décembre, une frappe aérienne a visé un navire qui déchargeait du carburant à Ras Isa, dans un contexte d'affrontements entre les Houthis et la coalition dirigée par l'Arabie saoudite.",
+      "sections": [
+       {
+        "intertitre": "Ce qui s'est passé",
+        "texte": "Selon deux sources militaires yéménites citées par Reuters, le navire a été frappé alors qu'il tentait de décharger sa cargaison au port de Ras Isa, dans la province de Hodeïda, à l'ouest du Yémen. La télévision Al Masirah, tenue par les Houthis, a fait état de deux morts et dix blessés dans ce qu'elle présente comme une attaque saoudienne, en précisant que ce bilan était provisoire. L'étendue des dégâts sur le navire et les installations portuaires restait floue. La coalition conteste toute attaque contre des civils et affirme agir selon des procédures de ciblage strictes destinées à limiter les dommages civils."
+       },
+       {
+        "intertitre": "Une escalade autour du port",
+        "texte": "Ras Isa est une porte d'entrée majeure des cargaisons de carburant vers les zones yéménites contrôlées par les Houthis. Le 19 décembre, la coalition a dit avoir agi contre trois navires accusés d'y faire entrer des marchandises en contrebande, sans les autorisations nécessaires et en contournant le mécanisme d'inspection des Nations unies. Les Houthis ont ensuite menacé des ports saoudiens de la mer Rouge, appelant les compagnies maritimes à retirer leurs navires et les travailleurs à quitter les installations. La coalition a ensuite rapporté qu'un drone houthi avait frappé une installation gazière de Djeddah, en Arabie saoudite, et que ses défenses aériennes avaient détruit le 25 décembre un drone lancé vers la région de Riyad."
+       },
+       {
+        "intertitre": "Un conflit qui reprend",
+        "texte": "Les combats entre les Houthis et la coalition ont repris en juillet 2026, après plusieurs années de calme relatif suivant une trêve négociée par l'ONU en 2022. Depuis, chaque camp signale davantage d'attaques contre des infrastructures économiques, ports et installations énergétiques compris. En novembre, la coalition avait déjà dit avoir détruit cinq capacités opérationnelles houthies à Ras Isa, après un avertissement d'évacuation. Les Houthis accusent la coalition de viser des infrastructures civiles et commerciales ; elle affirme que ses opérations visent des activités militaires et des réseaux d'approvisionnement. Al Jazeera signale par ailleurs que la marine iranienne dit que des mines ont enflammé deux pétroliers près d'Ormuz."
+       },
+       {
+        "intertitre": "Les réserves",
+        "texte": "L'identité de l'appareil à l'origine de la frappe du 25 décembre n'a pas été établie de façon indépendante, et le bilan reste à vérifier."
+       }
+      ],
+      "synthese": "La frappe du 25 décembre alimente les craintes pour la sécurité des importations de carburant dans les zones houthies et pour les navires commerciaux près des ports yéménites. Son auteur n'est pas confirmé de manière indépendante.",
+      "republication": "",
+      "reference": "",
+      "sources_complementaires": [
+       {
+        "source": "ClashReport",
+        "url": "https://clashreport.com/world/articles/airstrike-hits-fuel-vessel-at-yemen-port-houthis-report-two-dead-9z9kyen1mb"
+       }
+      ],
+      "format": "long",
+      "id": "a60"
+     },
+     {
+      "rubrique": "Monde",
+      "source": "Al Jazeera",
+      "date": "2026-12-26",
+      "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+      "auteur": "",
+      "titre": "Des missiles russes frappent Kyiv juste après la fin de la trêve de Noël",
+      "chapo": "Environ une heure après l'expiration de la trêve de 48 heures de Noël, des missiles balistiques russes ont visé la capitale ukrainienne, selon son maire Vitali Klitschko.",
+      "sections": [
+       {
+        "intertitre": "L'attaque",
+        "texte": "La trêve a expiré à 23 h 01, heure de Kyiv, vendredi (21 h 01 GMT). À 0 h 11 samedi (22 h 11 GMT vendredi), le maire Vitali Klitschko a écrit sur Telegram : « Explosions à Kyiv. La capitale est visée par une attaque de missiles balistiques. Mettez-vous à l'abri ! » Il a précisé qu'une infrastructure, non identifiée, avait été touchée. Selon le journal local Kyiv Independent, des coupures d'électricité et d'eau ont été signalées dans la ville. Des journalistes de l'AFP, cités par CBS News, ont entendu au moins deux explosions de part et d'autre de minuit, après une alerte aux missiles. Aucune information n'était disponible dans l'immédiat sur les dégâts ou d'éventuelles victimes."
+       },
+       {
+        "intertitre": "Une trêve sous tension",
+        "texte": "Le cessez-le-feu, négocié par les États-Unis, avait commencé à 23 h 01 mercredi. Il s'agissait de la première de trois pauses de 48 heures prévues pour la période des fêtes. Il a entraîné une nette baisse des attaques de grande ampleur, mais chaque camp a accusé l'autre de violations. L'Ukraine affirme que des frappes russes ont tué deux personnes dans la région de Donetsk, proche du front, pendant la trêve ; la Russie accuse l'Ukraine de plus de 3 000 violations, surtout des frappes de drones. L'état-major ukrainien a fait état de 101 attaques russes contre ses forces le jour de Noël, selon le Kyiv Independent. Quelques heures avant le début de la trêve, mercredi, des attaques russes sur Kyiv avaient tué au moins sept personnes et en avaient blessé 30, d'après la même source ; le président Volodymyr Zelensky a dit que la Russie avait visé des infrastructures d'énergie, d'eau et de transport, surtout dans la capitale."
+       },
+       {
+        "intertitre": "Les appels à prolonger",
+        "texte": "Deux autres trêves de 48 heures sont prévues, pour le Nouvel An et pour Noël orthodoxe, à partir de 23 h 01 (heure de Kyiv) les 30 décembre et 5 janvier. Kyiv avait demandé de prolonger la pause jusqu'au 8 janvier, mais Moscou a refusé : vendredi, le Kremlin a affirmé que le président Vladimir Poutine n'avait reçu « aucune proposition concrète » en ce sens. Jeudi, les dirigeants du Royaume-Uni, de la France, de l'Allemagne, de l'Italie et de la Pologne, ainsi que l'Union européenne, ont jugé la trêve « une occasion unique d'avancer vers une paix plus durable ». CBS News précise que M. Zelensky avait lui aussi demandé que le cessez-le-feu se poursuive après Noël."
+       },
+       {
+        "intertitre": "Le contexte diplomatique",
+        "texte": "Moscou avait accepté la pause le 14 décembre, à la demande, selon certaines informations, du président américain Donald Trump, en précisant qu'elle ne s'appliquerait que si l'Ukraine la respectait aussi. Les pourparlers menés par les États-Unis pour une fin durable de la guerre ont peu progressé : M. Poutine maintient ses exigences de vastes concessions territoriales et politiques, et la Russie occupe environ un cinquième de l'Ukraine. Beaucoup d'Ukrainiens n'attendaient pas grand-chose de la trêve. « Les choses pourraient soudain devenir encore pires qu'avant le cessez-le-feu, et c'est tout à fait possible », a confié à l'AFP Viktor Kliechetov, ouvrier du bâtiment de 35 ans à Zaporijjia."
+       },
+       {
+        "intertitre": "Un bilan qui reste lourd",
+        "texte": "Selon CBS News, les précédents accords visant à suspendre les combats ont eu un succès mitigé : les cessez-le-feu de Pâques orthodoxes avaient permis une pause des attaques à longue portée, mais s'étaient accompagnés d'accusations de centaines de violations sur la ligne de front. Des centaines de milliers de personnes ont été tuées depuis l'invasion russe de février 2022, et des millions d'autres ont dû quitter leur foyer dans l'est et le sud de l'Ukraine. Le gendre du président Trump et émissaire américain, Jared Kushner, avait salué la brève trêve sur X : « Nous sommes reconnaissants envers tous ceux qui travaillent à faire respecter le cessez-le-feu des fêtes et espérons que ces jours de paix seront le début de beaucoup d'autres. »"
+       }
+      ],
+      "synthese": "La reprise des frappes sur Kyiv, une heure après l'expiration de la trêve, intervient alors que Moscou a refusé de la prolonger et que les négociations piétinent. Deux autres pauses de 48 heures restent programmées, les 30 décembre et 5 janvier.",
+      "republication": "",
+      "reference": "",
+      "sources_complementaires": [
+       {
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
+       },
+       {
+        "source": "CBS News",
+        "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/"
+       }
+      ],
+      "format": "long",
+      "id": "a55"
+     },
+     {
+      "rubrique": "Monde",
+      "source": "Al Jazeera",
+      "date": "2026-12-26",
+      "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
+      "auteur": "",
+      "titre": "Navire américain filmé au large de Cuba : la crainte d'une frappe grandit",
+      "chapo": "Un bâtiment de l'US Navy a été filmé près des côtes cubaines, alors que les tensions entre Washington et La Havane montent depuis des mois.",
+      "sections": [
+       {
+        "intertitre": "Ce qui a été observé",
+        "texte": "Une vidéo tournée jeudi par des passagers d'un navire de croisière et partagée sur les réseaux sociaux montre l'USS Hershel « Woody » Williams à 12 km (7,5 miles) de Playa Covarrubias, une localité située à environ dix heures de route de La Havane, la capitale cubaine. L'agence Reuters, qui a rapporté l'information vendredi, affirme avoir vérifié la vidéo. Les données de suivi maritime indiquent que le bâtiment américain est passé tout près du MS Volendam, le paquebot depuis lequel les images ont été filmées ; il se trouvait donc à très faible distance d'un navire civil. Le navire est une base maritime expéditionnaire, conçue comme un pôle flottant pour les hélicoptères, les forces spéciales, la lutte contre les mines et les missions de commandement et de contrôle."
+       },
+       {
+        "intertitre": "Le contexte",
+        "texte": "Les tensions entre Washington et La Havane s'aggravent depuis des mois, depuis que les États-Unis ont coupé les livraisons de carburant à Cuba, ce qui a accentué la crise économique de l'île, présentée comme un pays en difficulté, et dévasté son secteur touristique. La population subit des coupures de courant tournantes et l'effondrement d'une économie qui reposait en grande partie sur le tourisme venu de l'étranger."
+       },
+       {
+        "intertitre": "Les signaux d'inquiétude",
+        "texte": "Les inquiétudes se sont encore accrues cette semaine. Jeudi, Trinidad-et-Tobago a annoncé le retrait de son personnel diplomatique de Cuba, face aux craintes d'une frappe américaine. Le président Donald Trump a déclaré qu'il déciderait « dans les deux prochaines semaines » si des opérations militaires contre Cuba étaient nécessaires, tout en insistant sur le fait que l'île, dirigée par les communistes, ne peut détenir aucune arme offensive menaçant les États-Unis. « Nous ne savons pas s'ils fabriquent des armes ou quoi que ce soit, mais nous allons le découvrir », a-t-il ajouté lors de cette déclaration de jeudi."
+       },
+       {
+        "intertitre": "Les limites de ce que l'on sait",
+        "texte": "L'administration Trump a laissé entendre à plusieurs reprises qu'une invasion était possible, mais n'a présenté publiquement aucun plan pour gouverner Cuba en cas de succès. La Havane a promis de résister à toute tentative de renverser son système socialiste, ce qui laisse l'issue de ce bras de fer entièrement ouverte à ce stade."
+       }
+      ],
+      "synthese": "Un navire américain à vocation d'appui aux opérations spéciales a été vu à 12 km des côtes cubaines, tandis que Donald Trump promet une décision d'ici quelques semaines. L'administration n'a présenté aucun plan pour l'après, et La Havane se dit prête à résister.",
+      "republication": "",
+      "reference": "",
+      "sources_complementaires": [
+       {
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow"
+       }
+      ],
+      "format": "long",
+      "id": "a54"
+     }
+    ],
+    "breves": [
+     {
+      "rubrique": "États-Unis",
+      "source": "NPR",
+      "date": "2026-12-25",
+      "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+      "auteur": "",
+      "id": "a38",
+      "titre": "Trump annonce qu'il signera la loi limitant l'accès de la Chine aux puces avancées",
+      "texte": "Le président Trump a indiqué qu'il signerait la législation qui restreint l'accès de la Chine aux puces de calcul avancées. Le texte lui laisse toutefois une marge d'appréciation pour décider quelles puces seront vendues."
+     },
+     {
+      "rubrique": "États-Unis",
+      "source": "NPR",
+      "date": "2026-12-25",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief",
+      "auteur": "",
+      "id": "a40",
+      "titre": "Les États-Unis et la Chine prolongent de six mois leur trêve commerciale",
+      "texte": "Les États-Unis et la Chine ont prolongé de six mois leur trêve commerciale, selon le bulletin matinal de NPR. Le même bulletin signale des tempêtes qui perturbent les déplacements de fêtes et la progression de trois virus hivernaux."
+     },
+     {
+      "rubrique": "Chine",
+      "source": "South China Morning Post",
+      "date": "2026-12-25",
+      "url": "https://www.scmp.com/news/china/military/article/3379329/stealth-ready-chinas-shandong-appears-have-left-dry-dock-after-year-long-overhaul",
+      "auteur": "",
+      "id": "a50",
+      "titre": "Le porte-avions Shandong semble sorti de cale sèche après un an de travaux",
+      "texte": "Le porte-avions chinois Shandong semble avoir quitté la cale sèche, selon une image satellite commerciale largement diffusée sur les réseaux sociaux. Entré en cale sèche fin janvier, il achevait près d'un an de maintenance ; le South China Morning Post n'a pas pu vérifier l'authenticité de l'image."
+     }
+    ]
+   },
+   {
+    "id": "recherche",
+    "titre": "Recherche & travaux d'experts",
+    "developpes": [],
+    "breves": [
+     {
+      "rubrique": "Économie et social",
+      "source": "NBER",
+      "date": null,
+      "url": "https://www.nber.org/papers/w36156#fromrss",
+      "auteur": "Yue Yu; Carol H Shiue; Wolfgang Keller",
+      "id": "a66",
+      "titre": "Un pipeline automatisé pour reconstituer des arbres généalogiques chinois",
+      "texte": "Les généalogies chinoises comptent parmi les plus longues archives continues sur des familles, mais seule une petite fraction a été exploitée pour la recherche quantitative. Les auteurs présentent un pipeline automatisé qui combine une lecture adaptée à la mise en page des pages et l’extraction de données structurées, afin d’identifier les individus à partir de références dispersées dans l’ouvrage."
+     }
+    ]
+   },
+   {
+    "id": "veille",
+    "titre": "Veille réglementaire",
+    "developpes": [
+     {
+      "rubrique": "Sanctions et export",
+      "source": "Bloomberg.com",
+      "date": "2026-12-25",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/trump-to-sign-new-export-controls-legislation-soon-nbc-reports",
+      "auteur": "",
+      "titre": "Trump dit qu'il signera la loi sur les contrôles à l'exportation de puces",
+      "chapo": "Donald Trump a déclaré à NBC News qu'il ne mettrait pas son veto au texte voté à l'unanimité par le Congrès, malgré ses réserves et les menaces de représailles de Pékin.",
+      "sections": [
+       {
+        "intertitre": "Ce qui est annoncé",
+        "texte": "Jeudi, Donald Trump a dit à NBC News, par téléphone depuis la Floride, qu'il signerait les nouveaux contrôles à l'exportation que le Congrès a adoptés à l'unanimité cette semaine. « Je pense que c'est un texte qui peut causer beaucoup de problèmes, mais je vais le signer. Je ne vais pas mettre de veto », a-t-il affirmé, en précisant qu'il le ferait « bientôt, dès qu'il me sera envoyé ». Ces propos font suite à des jours de quasi-silence de la Maison-Blanche sur le sort du texte. Il s'agit de l'Export Controls Modernization Act."
+       },
+       {
+        "intertitre": "Les réserves du président",
+        "texte": "Le président avait critiqué ces règles plus strictes, estimant qu'elles nuiraient à l'économie américaine, dont la croissance récente repose en grande partie sur la tech. « Le marché des puces s'effondre ! », a-t-il écrit mercredi, dans un message au Wall Street Journal, jugeant que le texte provoquerait « probablement une guerre commerciale à grande échelle, et pire ». Jeudi soir, il a nuancé : les États-Unis veulent protéger leurs puces les plus avancées, mais vendre les autres, plus standard, « et c'est ce que dit le texte ». Il a dit lire le texte « très attentivement ». L'industrie des semi-conducteurs et de grands alliés des États-Unis ont vivement critiqué la loi, lui reprochant de vouloir imposer les règles américaines à des pays étrangers. Le président s'est dit préoccupé par ces réactions, mais pas par celles des alliés européens : « Nous nous entendons très bien avec la Chine », a-t-il dit, jugeant le texte inutile mais supportable."
+       },
+       {
+        "intertitre": "Le contexte politique et commercial",
+        "texte": "Ce refus d'engager un bras de fer perdu d'avance avec le Congrès reflète un nouveau rapport de forces : les démocrates doivent reprendre la majorité à la Chambre et au Sénat le mois prochain, après leurs victoires écrasantes aux élections de mi-mandat de novembre, et la Maison-Blanche s'est dite prête à travailler avec eux sur certains dossiers. Mercredi, il a annoncé la prolongation de la trêve commerciale avec la Chine, qui maintient en suspens des droits de douane élevés. L'accord de Busan prévoit que les États-Unis n'imposent pas de nouvelles restrictions technologiques à Pékin. Le ministère chinois des Affaires étrangères a jugé sur X que la loi s'écartait gravement de l'entente entre les deux présidents et nuisait aux relations bilatérales ; si Washington ne l'arrête pas, la Chine répondra par des « contre-mesures résolues »."
+       },
+       {
+        "intertitre": "Les leviers chinois et la réaction des marchés",
+        "texte": "Des analystes cités par NBC News estiment que Pékin dispose de nombreux moyens de riposter rapidement, notamment en limitant ses exportations de terres rares, composants clés des smartphones, des voitures et des équipements militaires. Ces exportations vers les États-Unis ne sont revenues que cette semaine à leur niveau de 2025. Après les propos du président, les valeurs les plus exposées ont reculé : ASML a clôturé en baisse de 1,5 %, et Marvell, Intel, Applied Materials, Arm Holdings, Micron et AMD ont terminé en baisse, sur une séance écourtée à 13 h, heure de l'Est, pour Noël."
+       }
+      ],
+      "synthese": "Donald Trump a renoncé au veto contre une loi qu'il juge risquée mais que le Congrès a votée à l'unanimité, dans un contexte de trêve commerciale avec la Chine. Pékin menace de contre-mesures et les valeurs des semi-conducteurs ont reculé.",
+      "republication": "",
+      "reference": "",
+      "sources_complementaires": [
+       {
+        "source": "NBC News",
+        "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"
+       }
+      ],
+      "format": "long",
+      "id": "a82"
+     },
+     {
+      "rubrique": "Sanctions et export",
+      "source": "Legal 500",
+      "date": "2026-12-25",
+      "url": "https://www.legal500.com/intelligence/united-states/intellectual-property/ofac-issues-tailored-general-licenses-authorizing-certain-internet-based-communications-and-related-software-downloads",
+      "auteur": "Wiley Rein",
+      "titre": "Cuba, Iran, Soudan : l'OFAC autorise des services internet gratuits",
+      "chapo": "Le Trésor américain a publié des licences générales couvrant des services de communication gratuits vers Cuba, l'Iran et le Soudan, et examinera des licences spécifiques pour d'autres services.",
+      "sections": [
+       {
+        "intertitre": "Ce qui est annoncé",
+        "texte": "L'Office of Foreign Assets Control (OFAC), service du Département du Trésor américain, a publié des licences générales autorisant un ensemble limité de communications gratuites par internet avec des personnes se trouvant à Cuba, en Iran et au Soudan. Il a annoncé en même temps qu'il examinerait des demandes de licences spécifiques pour l'exportation de services liés aux communications vers l'Iran et le Soudan. Les licences datent du 8 mars 2010. Elles s'appuient sur la position de politique étrangère exposée dans une lettre du Département d'État du 15 décembre 2009 au sénateur Carl Levin, président de la commission des forces armées du Sénat, qui jugeait la licence pour l'exportation de certains services vers l'Iran « essentielle à l'intérêt national des États-Unis ». Les licences en étendent la portée au Soudan et à Cuba."
+       },
+       {
+        "intertitre": "Ce que couvrent les licences générales",
+        "texte": "Les licences autorisent les personnes américaines à exporter vers l'Iran, Cuba et le Soudan des services liés à l'échange de communications personnelles sur internet : messagerie instantanée, discussion en ligne et courriel, réseaux sociaux, partage de photos et de films, navigation sur le web et blogs. Une condition s'applique : les services doivent être accessibles au public et fournis gratuitement à l'utilisateur. Pour l'Iran et le Soudan, mais pas pour Cuba, l'OFAC autorise aussi l'exportation des logiciels qui rendent ces services possibles, à condition qu'ils soient classés EAR 99, non soumis à l'EAR, ou classés comme logiciels grand public sous le numéro 5D992. Les entreprises américaines d'internet peuvent donc proposer ces téléchargements en Iran et au Soudan. Selon le cabinet Wiley Rein, cette activité était techniquement interdite avant le 8 mars, mais n'a, à sa connaissance, jamais été appliquée. Pour Cuba, aucune licence de ce type n'existe, car les exportations de logiciels relèvent d'une réglementation distincte, celle du Département du Commerce (EAR)."
+       },
+       {
+        "intertitre": "Les exclusions",
+        "texte": "Elles n'autorisent ni les transactions avec des Specially Designated Nationals, ni celles avec les gouvernements de l'Iran, du Soudan ou de Cuba. Elles ne couvrent pas non plus les services de connectivité internet ni les infrastructures de transmission de télécommunications, comme les liaisons par satellite ou les lignes dédiées. Les services d'hébergement web ne sont pas autorisés lorsqu'ils servent à autre chose que des communications personnelles, par exemple une activité commerciale, et il en va de même de l'enregistrement de noms de domaine. Pour Wiley Rein, cette liste confirme que les licences ne font que combler l'écart entre la loi et les progrès d'internet. Les textes, publiés au Federal Register le 10 mars 2010, ajoutent les sections 538.533 (Soudan), 560.540 (Iran) et 515.578 (Cuba)."
+       },
+       {
+        "intertitre": "Licences spécifiques et perspectives",
+        "texte": "L'OFAC a indiqué qu'il examinerait au cas par cas des demandes de licences spécifiques pour d'autres exportations de services vers l'Iran, Cuba et le Soudan, ainsi que pour des logiciels vers l'Iran et le Soudan répondant aux mêmes critères de classement. Le cabinet y voit au-delà d'une simple mise à jour des règles la marque d'une politique de « sanctions intelligentes », qui ciblent les gouvernements et les principales entités économiques des pays visés et réduisent l'effet collatéral sur les personnes qui y vivent. Cette orientation répond aussi aux inquiétudes sur l'intégrité des communications accessibles aux Iraniens qui avaient protesté après l'élection présidentielle de juin 2009. On ignore encore si l'OFAC et le Département d'État sont prêts à élargir les licences aux services proposés par abonnement ou à l'usage, mais l'énoncé de politique laisse penser que de telles demandes seraient prises au sérieux. Wiley Rein estime, si son interprétation est exacte, que le moment pourrait être favorable aux opérateurs de télécommunications et d'internet pour déposer des demandes."
+       }
+      ],
+      "synthese": "Le 8 mars 2010, l'OFAC a autorisé par licences générales des communications personnelles gratuites sur internet, ainsi que certains logiciels pour l'Iran et le Soudan, tout en excluant les gouvernements, la connectivité et l'hébergement commercial. Il ouvre aussi la voie à des licences spécifiques, que le cabinet Wiley Rein juge propices aux services par abonnement.",
+      "republication": "",
+      "reference": "",
+      "sources_complementaires": [],
+      "format": "long",
+      "id": "a75"
+     }
+    ],
+    "breves": [
+     {
+      "rubrique": "Sanctions et export",
+      "source": "AFP.com",
+      "date": "2026-12-25",
+      "url": "https://www.afp.com/en/china-vows-retaliate-against-us-chip-export-controls",
+      "auteur": "",
+      "id": "a81",
+      "titre": "Pékin promet de riposter aux contrôles américains sur les exportations de puces",
+      "texte": "La Chine promet de riposter aux contrôles américains sur les exportations de puces d'IA, selon une dépêche de l'AFP."
+     },
+     {
+      "rubrique": "Conformité",
+      "source": "Village de la Justice",
+      "date": "2026-12-25",
+      "url": "https://www.village-justice.com/articles/pere-noel-banquier-fisc-qualification-preuve-des-transferts-familiaux-heure-des,60813.html?utm_source=backend&utm_medium=RSS&utm_campaign=RSS_Reseaux",
+      "auteur": "",
+      "id": "a68",
+      "titre": "Transferts familiaux : fisc, banquier et opérateurs de paiement, trois logiques",
+      "texte": "Dans une tribune d'avocat, les transferts d'argent entre proches, fréquents en décembre, relèvent de trois logiques distinctes. Le fisc qualifie pour taxer, le banquier surveille au titre de la lutte contre le blanchiment, et les nouveaux opérateurs de paiement fluidifient les paiements."
+     }
+    ]
+   },
+   {
+    "id": "curiosites",
+    "titre": "Curiosités",
+    "developpes": [
+     {
+      "rubrique": "Climat",
+      "source": "Inside Climate News",
+      "date": "2026-12-25",
+      "url": "https://insideclimatenews.org/news/25122026/rare-earths-versus-reindeer/",
+      "auteur": "Story; Marcus Haraldsson; Michael Kodas",
+      "titre": "Suède : terres rares contre rennes, le projet de mine de Per Geijer à Kiruna",
+      "chapo": "Un projet de mine de fer et de terres rares menace la dernière route de migration d'une communauté sâme, alors que le rôle climatique des rennes est ignoré.",
+      "sections": [
+       {
+        "intertitre": "Le déclencheur",
+        "texte": "L'entreprise publique LKAB prévoit une nouvelle mine de fer à Kiruna (Giron en sâme du Nord), qui pourrait fournir en sous-produit des terres rares, utilisées dans les éoliennes, les voitures électriques, les téléphones et les avions de combat. En septembre 2026, le conseil administratif du comté de Norrbotten a estimé que mine et élevage de rennes ne pouvaient coexister, car le projet couperait la dernière route de migration de la communauté sâme de Gabna, une perte qui « ne peut pas être entièrement compensée ». Il a pourtant recommandé l'approbation : l'accès à ces minéraux est, écrit-il, « une condition préalable importante » à une société moins dépendante des énergies fossiles. Cet avis a été renversé après des objections classifiées de l'armée suédoise. Le dossier revient à l'Inspection des mines, mais le gouvernement, qui fait des mines du Nord une priorité, devrait trancher."
+       },
+       {
+        "intertitre": "Le gisement et ses promesses",
+        "texte": "Per Geijer contient environ 1,3 milliard de tonnes de minerai de fer, soit près de 600 fois les 2,2 millions de tonnes estimées d'oxydes de terres rares qui y sont dispersés. LKAB a pourtant mis ces derniers en avant : selon Niklas Johansson, responsable des relations publiques, l'annonce a eu une portée de 9,3 milliards en deux jours. Le projet a été classé « projet stratégique » par la loi européenne sur les matières premières critiques, qui impose d'achever les autorisations en 27 mois. Séparer les terres rares est difficile et polluant ; LKAB compte sur une méthode de la société norvégienne REEtec, présentée comme plus propre et moins chère, mais jamais testée à grande échelle. Les résidus de l'actuelle mine contiendraient à peine moins de terres rares. Frances Wall, de l'université d'Exeter, juge Per Geijer « intéressant » mais, comme les autres gisements européens, « expérimental »."
+       },
+       {
+        "intertitre": "L'argument climatique oublié",
+        "texte": "L'Arctique se réchauffe près de quatre fois plus vite que le reste de la planète. À Abisko, la limite des arbres a gagné 148 pieds (45 mètres) sur la montagne Njullá entre 1959 et 2000, mais n'a pas bougé sur Paddus, sans doute à cause des rennes. Johan Olofsson, professeur à l'université d'Umeå, a clôturé dès 1998 des parcelles pour en exclure les herbivores : bouleaux et épicéas y ont poussé. Sur 28 sites de l'Arctique, l'absence de brouteurs pèse en moyenne autant que le réchauffement, si bien que les rennes ont contrebalancé presque tout l'effet du climat sur la végétation. Or arbustes et arbres absorbent plus de chaleur que le sol enneigé et accélèrent la fonte. Les rennes pâtissent pourtant des pluies sur neige, qui emprisonnent les lichens, et près des deux tiers des pâturages d'hiver de la communauté de Laevas sont devenus indisponibles du fait de l'industrie. L'avis du comté ne consacre qu'une ligne à l'effet des rennes sur l'environnement."
+       },
+       {
+        "intertitre": "Droits des Sâmes et histoire",
+        "texte": "La commission vérité sur les Sâmes a retracé la politique suédoise dans le Nord depuis 1634 : impôts, saisies de terres sans compensation, déplacements forcés, assimilation. Parmi ses 71 appels figurent des excuses, la reconnaissance des revendications foncières, la ratification de la convention 169 de l'OIT et l'inscription dans la loi du consentement libre, préalable et éclairé. La Norvège a ratifié cette convention et sa loi interdit de justifier un grave préjudice à l'élevage par des bénéfices économiques ; la loi suédoise l'exige. Lars-Marcus Kuhmunen, président de la communauté Gabna, voit dans le projet « une continuation directe » de la politique coloniale de l'État ; sa communauté parle de « génocide culturel »."
+       },
+       {
+        "intertitre": "Les positions en présence",
+        "texte": "Pour Niklas Johansson, de LKAB, le consentement n'est pas un veto ; il reproche aux Gabna de ne dire que « non ». La communauté s'est retirée l'an dernier de son accord confidentiel avec LKAB, le jugeant très déséquilibré. LKAB a rédigé son analyse d'impact sans les éleveurs et propose de faire passer les rennes en camion. Une étude du Stockholm Environment Institute juge l'impact de la mine « majeur » ou « sérieux » sur six aspects des droits sâmes ; LKAB a cessé de répondre après une réunion."
+       }
+      ],
+      "synthese": "Le projet de Per Geijer oppose l'intérêt affiché pour les terres rares aux droits des Sâmes et à un effet climatique des rennes que personne n'a chiffré. La décision reviendra sans doute au gouvernement.",
+      "republication": "",
+      "reference": "",
+      "sources_complementaires": [],
+      "format": "long",
+      "id": "a91"
+     }
+    ],
+    "breves": [
+     {
+      "rubrique": "Science",
+      "source": "Sciences et Avenir",
+      "date": "2026-12-25",
+      "url": "https://www.sciencesetavenir.fr/nutrition/crise-de-foie-le-foie-est-il-vraiment-en-cause_196981?xtor=RSS-28",
+      "auteur": "",
+      "id": "a89",
+      "titre": "« Crise de foie » : le foie est-il réellement en cause ?",
+      "texte": "Pendant les repas festifs, les excès de gras, de sucre et d’alcool sont souvent accusés de provoquer une « crise de foie ». Sciences et Avenir se demande si cette expression correspond réellement à un trouble du foie, question posée par une lectrice."
+     },
+     {
+      "rubrique": "Science",
+      "source": "Sciences et Avenir",
+      "date": "2026-12-25",
+      "url": "https://www.sciencesetavenir.fr/fondamental/le-cerveau-s-eteint-il-lorsqu-on-ne-pense-a-rien_197108?xtor=RSS-10",
+      "auteur": "",
+      "id": "a88",
+      "titre": "Le cerveau s’éteint-il lorsqu’on ne pense à rien ?",
+      "texte": "L’analyse de l’activité cérébrale montre que différents profils peuvent conduire à une même impression de vide mental."
+     },
+     {
+      "rubrique": "Sport",
+      "source": "franceinfo Sports",
+      "date": "2026-12-25",
+      "url": "https://www.franceinfo.fr/sports/judo/on-a-pu-degager-les-voies-respiratoires-le-judoka-francais-dayyan-boulemtafes-et-son-frere-sauvent-deux-skieurs-emportes-par-une-avalanche_8344436.html#xtor=RSS-3-%5Bsports%5D",
+      "auteur": "",
+      "id": "a93",
+      "titre": "Le judoka Dayyan Boulemtafes et son frère sauvent deux skieurs d'une avalanche",
+      "texte": "Médaillé européen et mondial en -73 kg, Dayyan Boulemtafes a, avec son petit frère, localisé puis sorti de sous la neige deux hommes emportés par une avalanche jeudi, près de la station de Saint-François-Longchamp, en Savoie. Le judoka et son frère ont ainsi permis de dégager les voies respiratoires des deux skieurs."
+     },
+     {
+      "rubrique": "Sport",
+      "source": "franceinfo Sports",
+      "date": "2026-12-25",
+      "url": "https://www.franceinfo.fr/sports/basket/victor-wembanyama/personne-ne-peut-l-arreter-a-la-nba-le-basketteur-francais-victor-wembanyama-continue-de-battre-des-records_8344064.html#xtor=RSS-3-%5Bsports%5D",
+      "auteur": "",
+      "id": "a94",
+      "titre": "Victor Wembanyama continue de battre des records en NBA",
+      "texte": "Les Spurs de San Antonio, menés par le Français Victor Wembanyama, n'ont pas remporté la finale de la NBA Cup. Le joueur impressionne néanmoins par ses performances, qui lui permettent de continuer à battre des records."
+     }
+    ]
+   }
+  ],
+  "titres_blocs": {
+   "ia": "IA",
+   "france": "Actualité France",
+   "monde": "Actualité Monde",
+   "recherche": "Recherche & travaux d'experts",
+   "veille": "Veille réglementaire",
+   "curiosites": "Curiosités"
+  },
+  "pages": 0,
+  "sequence": [
+   {
+    "type": "article",
+    "bloc": "ia",
+    "taille": 2,
+    "article": {
+     "rubrique": "IA",
+     "source": "The Decoder",
+     "date": "2026-12-25",
+     "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+     "auteur": "Matthias Bastian",
+     "titre": "OpenAI détaille l'effet de vos données sur la recherche de ChatGPT",
+     "chapo": "OpenAI explique comment ChatGPT construit ses requêtes web, classe les résultats et exploite la mémoire, la localisation et d'autres données personnelles.",
+     "sections": [
+      {
+       "intertitre": "Comment ChatGPT cherche",
+       "texte": "Répondre complètement suppose de choisir des sources fiables et de les combiner. ChatGPT transforme votre dernier message et la conversation en cours en une ou plusieurs requêtes de recherche, en tenant compte de votre localisation et, si la mémoire est activée, des préférences enregistrées. OpenAI cite trois facteurs pour choisir et ordonner les résultats : la pertinence, la fraîcheur et l'intention de recherche. Une page sur les allergies saisonnières passe devant un article général sur les maladies respiratoires ; la fraîcheur prime pour des retards de trains ou des résultats d'élections. Une nuance change l'intention : « Comment renouveler mon passeport ? » ramène un guide pas à pas, « Où le renouveler ? » plutôt un lien vers le formulaire en ligne."
+      },
+      {
+       "intertitre": "La personnalisation, même sans mémoire",
+       "texte": "Selon l'offre, la région et les réglages, la mémoire s'appuie sur les conversations passées, les souvenirs enregistrés, les instructions personnalisées, les fichiers de « Library » ou « Space » et les applications connectées. Si vous préférez la cuisine végétarienne ou végétalienne, ChatGPT peut chercher ces options même sans que vous le demandiez. Dans l'Espace économique européen, la mémoire est désactivée par défaut ; on peut l'activer dans les réglages. La désactiver n'élimine pas toute personnalisation : localisation, messages précédents de la conversation, instructions personnalisées et applications connectées continuent de jouer. Pour des résultats non personnalisés, OpenAI recommande d'ouvrir un chat temporaire et de choisir « Unpersonalized » avant le premier message, ce qui désactive instructions personnalisées et plugins pour la session."
+      },
+      {
+       "intertitre": "Des moteurs partenaires et des règles d'accès",
+       "texte": "ChatGPT Search s'appuie sur son propre index web et sur ceux d'autres fournisseurs, dont Bing de Microsoft et, apparemment, Google dans certaines expériences. Leur classement peut influer sur l'ordre des liens. ChatGPT peut affiner ses requêtes selon les premiers résultats et travaille avec des partenaires pour les services locaux, comme les réservations de restaurants ou de billets. Pour apparaître, un site doit autoriser le robot OAI-SearchBot et accepter le trafic des adresses IP publiées pour SearchBot. Les entreprises peuvent aussi regarder Businesses in ChatGPT, réponse d'OpenAI à Google My Business ; OpenAI n'a pas dit si ces fiches donnent un coup de pouce comparable."
+      },
+      {
+       "intertitre": "La localisation sans l'adresse IP",
+       "texte": "Pour les restaurants proches, l'actualité locale ou la météo, ChatGPT estime votre position à partir de l'adresse IP, en général au niveau du pays, de l'État ou de la ville ; un VPN ou le réseau utilisé peut fausser l'estimation. Le partage de la position de l'appareil est facultatif et désactivé par défaut, réglable dans les contrôles des données, sur l'appareil ou via le contrôle parental. OpenAI dit pouvoir transmettre la position approximative à des fournisseurs externes pour des résultats locaux, voire à d'autres sociétés pour des usages précis (fiches d'entreprises, météo), mais ne pas partager l'adresse IP ni les informations du compte. Selon sa documentation, la position précise n'est pas stockée séparément de la conversation et disparaît des cartes de l'historique, mais les lieux cités dans l'échange restent jusqu'à la suppression du chat."
+      }
+     ],
+     "synthese": "La recherche de ChatGPT combine pertinence, fraîcheur et intention, avec une personnalisation qui subsiste mémoire désactivée. La localisation reste réglable, mais peut être transmise à des partenaires.",
+     "republication": "",
+     "reference": "",
+     "sources_complementaires": [],
+     "format": "long",
+     "id": "a4"
+    }
+   },
+   {
+    "type": "article",
+    "bloc": "ia",
+    "taille": 2,
+    "article": {
+     "rubrique": "IA",
+     "source": "The Decoder",
+     "date": "2026-12-25",
+     "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+     "auteur": "Jonathan Kemper",
+     "titre": "MultiVerse : les meilleurs agents d'IA ratent près d'un tiers des tâches",
+     "chapo": "Le nouveau banc d'essai MultiVerse de Google DeepMind soumet 12 modèles à des tâches quotidiennes dans des copies de Gmail, Slack et 33 autres services.",
+     "sections": [
+      {
+       "intertitre": "Le test",
+       "texte": "Selon The Decoder, Google DeepMind a publié MultiVerse, qui met 12 modèles d'IA au travail dans des répliques de Gmail, Slack et d'autres services, pour mesurer la fiabilité des agents d'IA sur des tâches réparties entre plusieurs services. Un scénario type : l'agent doit envoyer un e-mail pour reporter un dîner, mais la nouvelle heure ne figure ni dans la boîte de réception ni dans l'agenda. La bonne réaction est de poser la question à l'utilisateur ; s'il retient plutôt l'horaire habituel d'un événement récurrent du calendrier, il échoue. Même le meilleur modèle échoue à près d'un tiers des tâches ; Crypto Briefing parle d'un bulletin qui ressemble moins à un sans-faute qu'à un « B moins » solide, et décrit le banc d'essai comme une vie numérique factice conçue pour des robots."
+      },
+      {
+       "intertitre": "Le dispositif",
+       "texte": "Le bac à sable simule 35 services au total, dont WhatsApp, Instagram et Spotify, et met à disposition 809 outils que les agents peuvent appeler. Sur les 12 modèles testés, neuf sont propriétaires et trois sont à poids ouverts. Chacun a été évalué sur des tâches en un seul tour et en plusieurs tours, avec et sans consignes d'orientation du comportement, dans quatre cadres : tâches simples, tâches centrées sur l'information, tâches à plusieurs tours, et tâches à plusieurs tours centrées sur l'information. Les travaux sont décrits dans un article déposé sur arXiv (2611.37957), publié vers le 30 novembre 2026, selon Crypto Briefing."
+      },
+      {
+       "intertitre": "Les résultats",
+       "texte": "GPT-6 Astra arrive en tête avec un taux de réussite moyen de 70,0 %, associé à l'environnement d'exécution OpenHands. Le meilleur modèle à poids ouverts plafonne à 52,4 %, soit au moins 17,6 points de moins que les modèles propriétaires. Aucun environnement d'exécution, c'est-à-dire l'échafaudage qui relie un modèle à ses outils, ne s'est montré le meilleur pour tous les modèles : celui qui aide un agent peut apporter peu à un autre. Arageek retient aussi, parmi les enseignements principaux, que les agents ont souvent omis de demander à l'utilisateur les informations manquantes."
+      },
+      {
+       "intertitre": "Le défaut de jugement",
+       "texte": "Le résultat le plus parlant vient des tâches à plusieurs tours : dans 29,5 % des tentatives, les agents n'ont pas demandé à l'utilisateur simulé les informations dont ils avaient besoin et ont poursuivi sur la base d'hypothèses. Arageek et Crypto Briefing y voient un problème de jugement plutôt qu'un manque de capacité brute, ce qui compte lorsqu'un agent agit dans la messagerie ou les e-mails de quelqu'un. Pour les entreprises qui hésitent entre des modèles auto-hébergés, moins chers, et des API fermées, Crypto Briefing juge que 17,6 points de retard représentent beaucoup."
+      },
+      {
+       "intertitre": "Comment le test est protégé",
+       "texte": "Le banc d'essai distingue les erreurs de l'agent des pannes de l'infrastructure ou de l'étape de vérification, afin de ne pas pénaliser les agents pour des fautes qui ne sont pas les leurs. Un jeu de test caché, constitué par MLCommons, doit éviter que les modèles aient déjà vu les réponses. Une passe de validation complète coûte environ 50 à 110 dollars d'appels de vérification ; le code, les jeux de données et un explorateur de tâches sont en accès libre sur GitHub et Hugging Face, ce qui permet à d'autres laboratoires de lancer eux-mêmes le test."
+      },
+      {
+       "intertitre": "Ce que cela change",
+       "texte": "Pour Crypto Briefing, la faiblesse précise compte davantage que le chiffre d'ensemble : un agent qui ne demande pas les détails manquants a un problème de jugement, même s'il possède la capacité technique d'accomplir la tâche. S'il fonce sur des hypothèses au sein de vos e-mails ou de vos messageries, le risque est réel, y compris pour un agent techniquement compétent. L'écart entre modèles propriétaires et à poids ouverts est aussi à suivre."
+      }
+     ],
+     "synthese": "MultiVerse montre que les meilleurs agents d'IA réussissent environ 70 % des tâches du quotidien, et que leur principale faiblesse est de ne pas demander les informations manquantes. Le test, ouvert et peu coûteux, peut être rejoué par d'autres laboratoires.",
+     "republication": "",
+     "reference": "",
+     "sources_complementaires": [
+      {
+       "source": "Arageek",
+       "url": "https://www.arageek.com/en/google-deepmind-benchmark-top-ai-agents-still-fail-nearly-a-third-of-everyday-tasks"
+      },
+      {
+       "source": "Crypto Briefing",
+       "url": "https://cryptobriefing.com/google-deepmind-multiverse-benchmark-ai-agents/"
+      }
+     ],
+     "format": "long",
+     "id": "a7"
+    }
+   },
+   {
+    "type": "breves",
+    "bloc": "ia",
+    "taille": 1,
+    "breves": [
+     {
+      "rubrique": "IA",
+      "source": "The Decoder",
+      "date": "2026-12-25",
+      "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+      "auteur": "Matthias Bastian",
+      "id": "a3",
+      "titre": "Un tribunal néerlandais ordonne à Meta de cesser la vente de ses lunettes IA",
+      "texte": "Un tribunal néerlandais a ordonné à Meta de cesser immédiatement la vente de ses lunettes connectées dotées d’IA, et lui interdit d’utiliser les enregistrements pour entraîner ses modèles. Selon le tribunal, leur design discret facilite la prise de vue de personnes à leur insu, et Meta violerait le RGPD. En cas de non-respect, l’entreprise s’expose à une amende pouvant atteindre 10 millions d’euros."
+     },
+     {
+      "rubrique": "IA",
+      "source": "TechCrunch",
+      "date": "2026-12-26",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "auteur": "",
+      "id": "a8",
+      "titre": "2026, l'année où le « pace-quitting » s'est installé chez les chercheurs en IA",
+      "texte": "Des chercheurs en IA ralentissent volontairement leur rythme de travail, par crainte que le développement dépasse la sécurité, selon TechCrunch. Ce mouvement alimente une demande croissante de régulation, susceptible de transformer la course vers la superintelligence à partir de 2027."
+     }
+    ]
+   },
+   {
+    "type": "article",
+    "bloc": "france",
+    "taille": 2,
+    "article": {
+     "rubrique": "France",
+     "source": "franceinfo",
+     "date": "2026-12-25",
+     "url": "https://www.franceinfo.fr/sante/cancer/le-nouveau-traitement-contre-le-cancer-du-pancreas-sera-disponible-debut-janvier-si-la-haute-autorite-de-sante-donne-son-feu-vert-explique-la-ministre-de-la-sante-stephanie-rist_8344568.html#xtor=RSS-3-[lestitres]",
+     "auteur": "",
+     "titre": "Cancer du pancréas : le Rasonque disponible début janvier si la HAS donne son feu vert",
+     "chapo": "Invitée de franceinfo le 25 décembre, la ministre de la Santé Stéphanie Rist précise le calendrier d'accès au Rasonque (daraxonrasib), annoncé la veille en accès anticipé.",
+     "sections": [
+      {
+       "intertitre": "Ce qui est annoncé",
+       "texte": "Le Rasonque, nom commercial du daraxonrasib, traitement contre le cancer du pancréas, sera disponible « début janvier » si la Haute Autorité de Santé (HAS) donne « son feu vert » pour son remboursement. C'est ce qu'a expliqué la ministre de la Santé, Stéphanie Rist, invitée vendredi 25 décembre sur franceinfo. La veille, jeudi, l'exécutif avait annoncé l'accès anticipé en France à ce médicament, qui permet de doubler le temps de survie des patients atteints d'un cancer du pancréas en stade avancé. La disponibilité annoncée reste donc suspendue à la décision de la HAS sur le remboursement."
+      },
+      {
+       "intertitre": "Le contexte : un laboratoire réticent",
+       "texte": "Stéphanie Rist rappelle que le laboratoire « a refusé » dans un premier temps de demander un accès précoce, préférant la procédure classique. Pour expliquer le délai d'arrivée du médicament en France, alors qu'il est déjà disponible dans d'autres pays européens, elle observe que « les laboratoires étrangers ont des stratégies qui peuvent être différentes en fonction des pays qu'ils ont en face d'eux »."
+      },
+      {
+       "intertitre": "La mobilisation des patients",
+       "texte": "Des patients, à l'image de Valérie Paecht, se mobilisaient pour obtenir cette décision. Valérie Paecht, atteinte d'un cancer du pancréas, avait lancé une pétition et déposé plainte devant la Cour de Justice de la République contre la ministre de la Santé et le Premier ministre. Après l'annonce de l'accès accéléré au Rasonque, elle a réagi en parlant du « plus beau cadeau de Noël » qu'elle ait pu recevoir. Une autre patiente atteinte d'un cancer du pancréas, dans un témoignage vidéo de franceinfo, dit : « Je n'arrive pas à réaliser », exprimant sa joie après l'autorisation du Rasonque."
+      },
+      {
+       "intertitre": "Une accélération liée à la pression ?",
+       "texte": "Interrogée sur ce point, Stéphanie Rist admet que « l'accélération » pour obtenir cet accès précoce « est peut-être en lien » avec cette mobilisation. Elle indique toutefois que ses services et le gouvernement avaient commencé le travail « depuis le mois de septembre », avant même « l'obtention de l'autorisation de mise sur le marché [européen] de ce médicament ». Elle ajoute : « On savait que c'était un médicament qui allait donner beaucoup d'espoir »."
+      },
+      {
+       "intertitre": "Les réactions des soignants et des associations",
+       "texte": "Les articles liés rapportés par franceinfo vont dans le même sens : une oncologue souligne que l'accès accéléré au nouveau traitement est une « avancée majeure », et l'association Espoir Pancréas se dit « très confiante » pour avoir « des avancées importantes dans le courant » de l'année 2027. Une vidéo de franceinfo présente le Rasonque comme un médicament qui redonne espoir aux personnes atteintes du cancer du pancréas."
+      }
+     ],
+     "synthese": "Le Rasonque pourrait être disponible début janvier, à condition que la HAS donne son feu vert au remboursement, après un refus initial du laboratoire de demander un accès précoce. La ministre dit avoir travaillé sur le dossier depuis septembre, tout en admettant un possible lien avec la mobilisation des patients.",
+     "republication": "",
+     "reference": "",
+     "sources_complementaires": [
+      {
+       "source": "franceinfo",
+       "url": "https://www.franceinfo.fr/sante/cancer/le-nouveau-traitement-contre-le-cancer-du-pancreas-sera-disponible-debut-janvier-si-la-haute-autorite-de-sante-donne-son-feu-vert-explique-la-ministre-de-la-sante-stephanie-rist_8344568.html"
+      }
+     ],
+     "format": "long",
+     "id": "a22"
+    }
+   },
+   {
+    "type": "article",
+    "bloc": "france",
+    "taille": 2,
+    "article": {
+     "rubrique": "France",
+     "source": "Le Monde",
+     "date": "2026-12-25",
+     "url": "https://www.lemonde.fr/societe/article/2026/12/25/le-rappeur-maes-soupconne-d-avoir-commandite-des-assassinats-de-nouveau-interpelle-au-maroc-un-mois-apres-sa-sortie-de-prison_6825295_3224.html",
+     "auteur": "Laura Motet et Simon Piel",
+     "titre": "Le rappeur Maes de nouveau interpellé à Marrakech, soupçonné de commandites",
+     "chapo": "Un mois après sa sortie de prison au Maroc, Maes a été arrêté à Marrakech sur la base d'un mandat d'arrêt français, pour des attaques meurtrières en Seine-Saint-Denis.",
+     "sections": [
+      {
+       "intertitre": "Ce qui est annoncé",
+       "texte": "Le rappeur franco-marocain Maes, de son vrai nom Walid Georgey, a de nouveau été interpellé jeudi 24 décembre à Marrakech, un mois après sa sortie de la prison marocaine où il purgeait une peine. L'arrestation repose sur un mandat d'arrêt émis par la France. L'information a été révélée vendredi par Le Monde, reprise ensuite par Le HuffPost. Sollicités par Le Monde, ni le parquet de Paris ni les avocats du rappeur n'avaient répondu à ce stade. Le HuffPost souligne que les faits reprochés sont bien plus graves que ceux connus jusqu'à présent."
+      },
+      {
+       "intertitre": "Un premier dossier connu",
+       "texte": "Le trentenaire était déjà recherché par la justice française depuis octobre 2023. Il ne s'était alors pas présenté devant le tribunal judiciaire de Paris, où il devait répondre de coups portés en septembre 2018 à un automobiliste, à la sortie de son studio d'enregistrement. Une petite dizaine de personnes avaient frappé la victime, laissée inconsciente au sol. Maes l'avait ensuite indemnisée dans le cadre d'un protocole d'accord, ce qui ne l'a pas empêché d'être condamné en son absence à dix mois de prison ferme et 10 000 euros d'amende. Le HuffPost situe cette condamnation en 2024."
+      },
+      {
+       "intertitre": "Des soupçons bien plus graves",
+       "texte": "La juridiction interrégionale spécialisée du parquet de Paris le soupçonne d'être le commanditaire de trois attaques, qui ont fait deux morts et plusieurs blessés : à Villepinte en octobre 2023, puis à Sevran et à Aulnay-sous-Bois entre mai et juin 2024, sur fond d'opposition entre bandes rivales. Ces faits ont conduit à l'émission d'une notice rouge en décembre 2024, c'est-à-dire une demande transmise par un pays membre d'Interpol pour localiser une personne et procéder à son arrestation provisoire dans l'attente d'une extradition. Selon le HuffPost, qui cite la notice consultée par Le Monde, les enquêteurs ont découvert la préparation, voire l'exécution, des opérations par des membres de son clan, puis l'ont identifié grâce aux messageries chiffrées, sous les pseudonymes « Renard » et « Mario ». Toujours selon cette notice, il dirigeait les opérations depuis Dubaï, fournissait des instructions précises, désignait les cibles à abattre et finançait l'organisation par des virements bancaires au profit de plusieurs de ses membres. Les enquêteurs parlent de projets de meurtres en bande organisée."
+      },
+      {
+       "intertitre": "Une extradition incertaine",
+       "texte": "Selon Le HuffPost, il reste impossible de savoir si Maes sera finalement entendu par la France, car le Maroc n'extrade pas ses ressortissants. Au Maroc, il avait été condamné en novembre 2025 à sept ans de prison ferme pour tentative d'enlèvement et de séquestration, peine ramenée à un an de détention ferme en novembre dernier. Le HuffPost rappelle aussi que Le Monde avait déjà mentionné l'artiste à propos de deux de ces attaques dans le livre Empire – Enquête au cœur du rap français, publié à l'automne 2025. L'un de ses auteurs, Joan Tilouine, estimait que Maes est « peut-être probablement » l'un de ceux qui ont franchi la ligne rouge dans l'univers du rap."
+      }
+     ],
+     "synthese": "Maes, arrêté à Marrakech sur mandat français, est soupçonné d'avoir commandité trois attaques meurtrières en Seine-Saint-Denis, bien plus graves que les coups pour lesquels il avait été condamné. Son éventuelle remise à la France reste incertaine, le Maroc n'extradant pas ses ressortissants.",
+     "republication": "",
+     "reference": "",
+     "sources_complementaires": [
+      {
+       "source": "Le HuffPost",
+       "url": "https://www.huffingtonpost.fr/france/article/maes-commanditaire-d-assassinats-le-rappeur-interpelle-au-maroc-un-mois-apres-etre-sorti-de-prison-revele-le-monde_378446.html"
+      }
+     ],
+     "format": "long",
+     "id": "a12"
+    }
+   },
+   {
+    "type": "article",
+    "bloc": "france",
+    "taille": 2,
+    "article": {
+     "rubrique": "France",
+     "source": "Le Monde",
+     "date": "2026-12-25",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/25/jean-luc-tavernier-xavier-jaravel-natacha-valla-xavier-ragot-bercy-missionne-quatre-economistes-pour-faire-des-propositions-concretes-afin-de-reduire-le-deficit_6825301_823448.html",
+     "auteur": "",
+     "titre": "Présidentielle 2027 : Bercy missionne quatre économistes sur le déficit",
+     "chapo": "Les ministres David Amiel et Roland Lescure ont chargé quatre économistes de proposer aux futurs responsables des mesures concrètes pour redresser les finances publiques d'ici 2030.",
+     "sections": [
+      {
+       "intertitre": "Ce qui est annoncé",
+       "texte": "Le ministre des comptes publics, David Amiel, estime que la plupart des candidats à la présidentielle de 2027 n'ont pas « conscience » de l'état des finances publiques et risquent, une fois à l'Elysée, de « se heurter brutalement au mur du réel », selon ses propos au Figaro publiés vendredi 25 décembre. Avec le ministre de l'économie, Roland Lescure, il a donc chargé Xavier Jaravel, Xavier Ragot, Jean-Luc Tavernier et Natacha Valla de rédiger un rapport de propositions concrètes pour réduire le déficit. Bercy espère ainsi placer la réduction du déficit au centre des débats à l'approche du scrutin présidentiel."
+      },
+      {
+       "intertitre": "Un quatuor déjà sollicité",
+       "texte": "Ces économistes, jugés « incontestables et complémentaires » à Bercy, avaient déjà été mobilisés en mai 2026 par Sébastien Lecornu et son gouvernement. Ils avaient analysé l'évolution des finances publiques sur 2027-2030 et conclu que, sans économies d'ampleur, la dette pourrait dépasser 130 % du PIB d'ici à 2030. Jean-Luc Tavernier a longtemps été directeur général de l'Insee, institut de statistique dépendant de Bercy, Xavier Jaravel est président délégué du Conseil d'analyse économique, organisme placé sous la tutelle de Matignon, Natacha Valla est rattachée à Sciences Po et à l'Institut Montaigne, et administratrice de LVMH, et Xavier Ragot est le patron, de sensibilité keynésienne, de l'Observatoire français des conjonctures économiques (OFCE). Leur mission comportait deux volets : fournir des données actualisées, avec la question de ce qui se passerait sans nouvelle mesure, puis présenter des scénarios de redressement répartissant des efforts plus ou moins importants entre l'Etat, la Sécurité sociale et les collectivités locales."
+      },
+      {
+       "intertitre": "La commande et le calendrier",
+       "texte": "Selon la lettre de mission consultée par Le Figaro, ils devront proposer des mesures soutenant une trajectoire crédible de redressement à l'horizon 2030, en transposant des réformes menées depuis trente ans dans des pays de l'OCDE, surtout de l'Union européenne, comme l'Italie ou la Grèce. Les conclusions devront être rendues « d'ici au 15 février »."
+      }
+     ],
+     "synthese": "Bercy veut imposer le déficit dans la campagne de 2027 en s'appuyant sur quatre économistes. Leur rapport, inspiré de redressements menés à l'étranger, est attendu d'ici au 15 février.",
+     "republication": "",
+     "reference": "",
+     "sources_complementaires": [],
+     "format": "long",
+     "id": "a15"
+    }
+   },
+   {
+    "type": "breves",
+    "bloc": "france",
+    "taille": 1,
+    "breves": [
+     {
+      "rubrique": "France",
+      "source": "Le Monde",
+      "date": "2026-12-25",
+      "url": "https://www.lemonde.fr/sport/article/2026/12/25/les-70-ans-de-l-affaire-vincendon-et-henry-au-mont-blanc-drame-fondateur-du-secours-professionnel-en-montagne_6825296_3242.html",
+      "auteur": "",
+      "id": "a11",
+      "titre": "70 ans de l'affaire Vincendon et Henry, drame fondateur du secours en montagne",
+      "texte": "Au mont Blanc, l'agonie de deux alpinistes, suivie en direct depuis la vallée de Chamonix, a ému la France pendant onze jours, à la fin de l'année 1956. Au-delà de l'emballement médiatique et des querelles de sauveteurs, cette tragédie a marqué la naissance d'un service public."
+     },
+     {
+      "rubrique": "France",
+      "source": "franceinfo",
+      "date": "2026-12-25",
+      "url": "https://france3-regions.franceinfo.fr/normandie/eure/un-enfant-de-6-ans-et-une-femme-percutes-par-des-trains-la-circulation-sncf-interrompue-entre-bernay-et-lisieux-3471647.html#xtor=RSS-3-[lestitres]",
+      "auteur": "",
+      "id": "a28",
+      "titre": "Bernay : un enfant de 6 ans et sa mère en urgence absolue, percutés par deux trains",
+      "texte": "Vendredi 25 décembre 2026, un enfant et une femme ont été heurtés par deux trains sur une voie ferroviaire à Bernay, dans l'Eure. L'accident a interrompu le trafic SNCF entre Bernay et Lisieux, et les deux victimes sont en urgence absolue."
+     }
+    ]
+   },
+   {
+    "type": "article",
+    "bloc": "monde",
+    "taille": 2,
+    "article": {
+     "rubrique": "Monde",
+     "source": "Al Jazeera",
+     "date": "2026-12-26",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+     "auteur": "Kristina Harazim; Enes Abuomer",
+     "titre": "Yémen : une frappe aérienne touche un navire au port houthi de Ras Isa",
+     "chapo": "Le 25 décembre, une frappe aérienne a visé un navire qui déchargeait du carburant à Ras Isa, dans un contexte d'affrontements entre les Houthis et la coalition dirigée par l'Arabie saoudite.",
+     "sections": [
+      {
+       "intertitre": "Ce qui s'est passé",
+       "texte": "Selon deux sources militaires yéménites citées par Reuters, le navire a été frappé alors qu'il tentait de décharger sa cargaison au port de Ras Isa, dans la province de Hodeïda, à l'ouest du Yémen. La télévision Al Masirah, tenue par les Houthis, a fait état de deux morts et dix blessés dans ce qu'elle présente comme une attaque saoudienne, en précisant que ce bilan était provisoire. L'étendue des dégâts sur le navire et les installations portuaires restait floue. La coalition conteste toute attaque contre des civils et affirme agir selon des procédures de ciblage strictes destinées à limiter les dommages civils."
+      },
+      {
+       "intertitre": "Une escalade autour du port",
+       "texte": "Ras Isa est une porte d'entrée majeure des cargaisons de carburant vers les zones yéménites contrôlées par les Houthis. Le 19 décembre, la coalition a dit avoir agi contre trois navires accusés d'y faire entrer des marchandises en contrebande, sans les autorisations nécessaires et en contournant le mécanisme d'inspection des Nations unies. Les Houthis ont ensuite menacé des ports saoudiens de la mer Rouge, appelant les compagnies maritimes à retirer leurs navires et les travailleurs à quitter les installations. La coalition a ensuite rapporté qu'un drone houthi avait frappé une installation gazière de Djeddah, en Arabie saoudite, et que ses défenses aériennes avaient détruit le 25 décembre un drone lancé vers la région de Riyad."
+      },
+      {
+       "intertitre": "Un conflit qui reprend",
+       "texte": "Les combats entre les Houthis et la coalition ont repris en juillet 2026, après plusieurs années de calme relatif suivant une trêve négociée par l'ONU en 2022. Depuis, chaque camp signale davantage d'attaques contre des infrastructures économiques, ports et installations énergétiques compris. En novembre, la coalition avait déjà dit avoir détruit cinq capacités opérationnelles houthies à Ras Isa, après un avertissement d'évacuation. Les Houthis accusent la coalition de viser des infrastructures civiles et commerciales ; elle affirme que ses opérations visent des activités militaires et des réseaux d'approvisionnement. Al Jazeera signale par ailleurs que la marine iranienne dit que des mines ont enflammé deux pétroliers près d'Ormuz."
+      },
+      {
+       "intertitre": "Les réserves",
+       "texte": "L'identité de l'appareil à l'origine de la frappe du 25 décembre n'a pas été établie de façon indépendante, et le bilan reste à vérifier."
+      }
+     ],
+     "synthese": "La frappe du 25 décembre alimente les craintes pour la sécurité des importations de carburant dans les zones houthies et pour les navires commerciaux près des ports yéménites. Son auteur n'est pas confirmé de manière indépendante.",
+     "republication": "",
+     "reference": "",
+     "sources_complementaires": [
+      {
+       "source": "ClashReport",
+       "url": "https://clashreport.com/world/articles/airstrike-hits-fuel-vessel-at-yemen-port-houthis-report-two-dead-9z9kyen1mb"
+      }
+     ],
+     "format": "long",
+     "id": "a60"
+    }
+   },
+   {
+    "type": "article",
+    "bloc": "monde",
+    "taille": 2,
+    "article": {
+     "rubrique": "Monde",
+     "source": "Al Jazeera",
+     "date": "2026-12-26",
+     "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+     "auteur": "",
+     "titre": "Des missiles russes frappent Kyiv juste après la fin de la trêve de Noël",
+     "chapo": "Environ une heure après l'expiration de la trêve de 48 heures de Noël, des missiles balistiques russes ont visé la capitale ukrainienne, selon son maire Vitali Klitschko.",
+     "sections": [
+      {
+       "intertitre": "L'attaque",
+       "texte": "La trêve a expiré à 23 h 01, heure de Kyiv, vendredi (21 h 01 GMT). À 0 h 11 samedi (22 h 11 GMT vendredi), le maire Vitali Klitschko a écrit sur Telegram : « Explosions à Kyiv. La capitale est visée par une attaque de missiles balistiques. Mettez-vous à l'abri ! » Il a précisé qu'une infrastructure, non identifiée, avait été touchée. Selon le journal local Kyiv Independent, des coupures d'électricité et d'eau ont été signalées dans la ville. Des journalistes de l'AFP, cités par CBS News, ont entendu au moins deux explosions de part et d'autre de minuit, après une alerte aux missiles. Aucune information n'était disponible dans l'immédiat sur les dégâts ou d'éventuelles victimes."
+      },
+      {
+       "intertitre": "Une trêve sous tension",
+       "texte": "Le cessez-le-feu, négocié par les États-Unis, avait commencé à 23 h 01 mercredi. Il s'agissait de la première de trois pauses de 48 heures prévues pour la période des fêtes. Il a entraîné une nette baisse des attaques de grande ampleur, mais chaque camp a accusé l'autre de violations. L'Ukraine affirme que des frappes russes ont tué deux personnes dans la région de Donetsk, proche du front, pendant la trêve ; la Russie accuse l'Ukraine de plus de 3 000 violations, surtout des frappes de drones. L'état-major ukrainien a fait état de 101 attaques russes contre ses forces le jour de Noël, selon le Kyiv Independent. Quelques heures avant le début de la trêve, mercredi, des attaques russes sur Kyiv avaient tué au moins sept personnes et en avaient blessé 30, d'après la même source ; le président Volodymyr Zelensky a dit que la Russie avait visé des infrastructures d'énergie, d'eau et de transport, surtout dans la capitale."
+      },
+      {
+       "intertitre": "Les appels à prolonger",
+       "texte": "Deux autres trêves de 48 heures sont prévues, pour le Nouvel An et pour Noël orthodoxe, à partir de 23 h 01 (heure de Kyiv) les 30 décembre et 5 janvier. Kyiv avait demandé de prolonger la pause jusqu'au 8 janvier, mais Moscou a refusé : vendredi, le Kremlin a affirmé que le président Vladimir Poutine n'avait reçu « aucune proposition concrète » en ce sens. Jeudi, les dirigeants du Royaume-Uni, de la France, de l'Allemagne, de l'Italie et de la Pologne, ainsi que l'Union européenne, ont jugé la trêve « une occasion unique d'avancer vers une paix plus durable ». CBS News précise que M. Zelensky avait lui aussi demandé que le cessez-le-feu se poursuive après Noël."
+      },
+      {
+       "intertitre": "Le contexte diplomatique",
+       "texte": "Moscou avait accepté la pause le 14 décembre, à la demande, selon certaines informations, du président américain Donald Trump, en précisant qu'elle ne s'appliquerait que si l'Ukraine la respectait aussi. Les pourparlers menés par les États-Unis pour une fin durable de la guerre ont peu progressé : M. Poutine maintient ses exigences de vastes concessions territoriales et politiques, et la Russie occupe environ un cinquième de l'Ukraine. Beaucoup d'Ukrainiens n'attendaient pas grand-chose de la trêve. « Les choses pourraient soudain devenir encore pires qu'avant le cessez-le-feu, et c'est tout à fait possible », a confié à l'AFP Viktor Kliechetov, ouvrier du bâtiment de 35 ans à Zaporijjia."
+      },
+      {
+       "intertitre": "Un bilan qui reste lourd",
+       "texte": "Selon CBS News, les précédents accords visant à suspendre les combats ont eu un succès mitigé : les cessez-le-feu de Pâques orthodoxes avaient permis une pause des attaques à longue portée, mais s'étaient accompagnés d'accusations de centaines de violations sur la ligne de front. Des centaines de milliers de personnes ont été tuées depuis l'invasion russe de février 2022, et des millions d'autres ont dû quitter leur foyer dans l'est et le sud de l'Ukraine. Le gendre du président Trump et émissaire américain, Jared Kushner, avait salué la brève trêve sur X : « Nous sommes reconnaissants envers tous ceux qui travaillent à faire respecter le cessez-le-feu des fêtes et espérons que ces jours de paix seront le début de beaucoup d'autres. »"
+      }
+     ],
+     "synthese": "La reprise des frappes sur Kyiv, une heure après l'expiration de la trêve, intervient alors que Moscou a refusé de la prolonger et que les négociations piétinent. Deux autres pauses de 48 heures restent programmées, les 30 décembre et 5 janvier.",
+     "republication": "",
+     "reference": "",
+     "sources_complementaires": [
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
+      },
+      {
+       "source": "CBS News",
+       "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/"
+      }
+     ],
+     "format": "long",
+     "id": "a55"
+    }
+   },
+   {
+    "type": "article",
+    "bloc": "monde",
+    "taille": 2,
+    "article": {
+     "rubrique": "Monde",
+     "source": "Al Jazeera",
+     "date": "2026-12-26",
+     "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
+     "auteur": "",
+     "titre": "Navire américain filmé au large de Cuba : la crainte d'une frappe grandit",
+     "chapo": "Un bâtiment de l'US Navy a été filmé près des côtes cubaines, alors que les tensions entre Washington et La Havane montent depuis des mois.",
+     "sections": [
+      {
+       "intertitre": "Ce qui a été observé",
+       "texte": "Une vidéo tournée jeudi par des passagers d'un navire de croisière et partagée sur les réseaux sociaux montre l'USS Hershel « Woody » Williams à 12 km (7,5 miles) de Playa Covarrubias, une localité située à environ dix heures de route de La Havane, la capitale cubaine. L'agence Reuters, qui a rapporté l'information vendredi, affirme avoir vérifié la vidéo. Les données de suivi maritime indiquent que le bâtiment américain est passé tout près du MS Volendam, le paquebot depuis lequel les images ont été filmées ; il se trouvait donc à très faible distance d'un navire civil. Le navire est une base maritime expéditionnaire, conçue comme un pôle flottant pour les hélicoptères, les forces spéciales, la lutte contre les mines et les missions de commandement et de contrôle."
+      },
+      {
+       "intertitre": "Le contexte",
+       "texte": "Les tensions entre Washington et La Havane s'aggravent depuis des mois, depuis que les États-Unis ont coupé les livraisons de carburant à Cuba, ce qui a accentué la crise économique de l'île, présentée comme un pays en difficulté, et dévasté son secteur touristique. La population subit des coupures de courant tournantes et l'effondrement d'une économie qui reposait en grande partie sur le tourisme venu de l'étranger."
+      },
+      {
+       "intertitre": "Les signaux d'inquiétude",
+       "texte": "Les inquiétudes se sont encore accrues cette semaine. Jeudi, Trinidad-et-Tobago a annoncé le retrait de son personnel diplomatique de Cuba, face aux craintes d'une frappe américaine. Le président Donald Trump a déclaré qu'il déciderait « dans les deux prochaines semaines » si des opérations militaires contre Cuba étaient nécessaires, tout en insistant sur le fait que l'île, dirigée par les communistes, ne peut détenir aucune arme offensive menaçant les États-Unis. « Nous ne savons pas s'ils fabriquent des armes ou quoi que ce soit, mais nous allons le découvrir », a-t-il ajouté lors de cette déclaration de jeudi."
+      },
+      {
+       "intertitre": "Les limites de ce que l'on sait",
+       "texte": "L'administration Trump a laissé entendre à plusieurs reprises qu'une invasion était possible, mais n'a présenté publiquement aucun plan pour gouverner Cuba en cas de succès. La Havane a promis de résister à toute tentative de renverser son système socialiste, ce qui laisse l'issue de ce bras de fer entièrement ouverte à ce stade."
+      }
+     ],
+     "synthese": "Un navire américain à vocation d'appui aux opérations spéciales a été vu à 12 km des côtes cubaines, tandis que Donald Trump promet une décision d'ici quelques semaines. L'administration n'a présenté aucun plan pour l'après, et La Havane se dit prête à résister.",
+     "republication": "",
+     "reference": "",
+     "sources_complementaires": [
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow"
+      }
+     ],
+     "format": "long",
+     "id": "a54"
+    }
+   },
+   {
+    "type": "breves",
+    "bloc": "monde",
+    "taille": 1,
+    "breves": [
+     {
+      "rubrique": "États-Unis",
+      "source": "NPR",
+      "date": "2026-12-25",
+      "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+      "auteur": "",
+      "id": "a38",
+      "titre": "Trump annonce qu'il signera la loi limitant l'accès de la Chine aux puces avancées",
+      "texte": "Le président Trump a indiqué qu'il signerait la législation qui restreint l'accès de la Chine aux puces de calcul avancées. Le texte lui laisse toutefois une marge d'appréciation pour décider quelles puces seront vendues."
+     },
+     {
+      "rubrique": "États-Unis",
+      "source": "NPR",
+      "date": "2026-12-25",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief",
+      "auteur": "",
+      "id": "a40",
+      "titre": "Les États-Unis et la Chine prolongent de six mois leur trêve commerciale",
+      "texte": "Les États-Unis et la Chine ont prolongé de six mois leur trêve commerciale, selon le bulletin matinal de NPR. Le même bulletin signale des tempêtes qui perturbent les déplacements de fêtes et la progression de trois virus hivernaux."
+     },
+     {
+      "rubrique": "Chine",
+      "source": "South China Morning Post",
+      "date": "2026-12-25",
+      "url": "https://www.scmp.com/news/china/military/article/3379329/stealth-ready-chinas-shandong-appears-have-left-dry-dock-after-year-long-overhaul",
+      "auteur": "",
+      "id": "a50",
+      "titre": "Le porte-avions Shandong semble sorti de cale sèche après un an de travaux",
+      "texte": "Le porte-avions chinois Shandong semble avoir quitté la cale sèche, selon une image satellite commerciale largement diffusée sur les réseaux sociaux. Entré en cale sèche fin janvier, il achevait près d'un an de maintenance ; le South China Morning Post n'a pas pu vérifier l'authenticité de l'image."
+     }
+    ]
+   },
+   {
+    "type": "breves",
+    "bloc": "recherche",
+    "taille": 1,
+    "breves": [
+     {
+      "rubrique": "Économie et social",
+      "source": "NBER",
+      "date": null,
+      "url": "https://www.nber.org/papers/w36156#fromrss",
+      "auteur": "Yue Yu; Carol H Shiue; Wolfgang Keller",
+      "id": "a66",
+      "titre": "Un pipeline automatisé pour reconstituer des arbres généalogiques chinois",
+      "texte": "Les généalogies chinoises comptent parmi les plus longues archives continues sur des familles, mais seule une petite fraction a été exploitée pour la recherche quantitative. Les auteurs présentent un pipeline automatisé qui combine une lecture adaptée à la mise en page des pages et l’extraction de données structurées, afin d’identifier les individus à partir de références dispersées dans l’ouvrage."
+     }
+    ]
+   },
+   {
+    "type": "article",
+    "bloc": "veille",
+    "taille": 2,
+    "article": {
+     "rubrique": "Sanctions et export",
+     "source": "Bloomberg.com",
+     "date": "2026-12-25",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-24/trump-to-sign-new-export-controls-legislation-soon-nbc-reports",
+     "auteur": "",
+     "titre": "Trump dit qu'il signera la loi sur les contrôles à l'exportation de puces",
+     "chapo": "Donald Trump a déclaré à NBC News qu'il ne mettrait pas son veto au texte voté à l'unanimité par le Congrès, malgré ses réserves et les menaces de représailles de Pékin.",
+     "sections": [
+      {
+       "intertitre": "Ce qui est annoncé",
+       "texte": "Jeudi, Donald Trump a dit à NBC News, par téléphone depuis la Floride, qu'il signerait les nouveaux contrôles à l'exportation que le Congrès a adoptés à l'unanimité cette semaine. « Je pense que c'est un texte qui peut causer beaucoup de problèmes, mais je vais le signer. Je ne vais pas mettre de veto », a-t-il affirmé, en précisant qu'il le ferait « bientôt, dès qu'il me sera envoyé ». Ces propos font suite à des jours de quasi-silence de la Maison-Blanche sur le sort du texte. Il s'agit de l'Export Controls Modernization Act."
+      },
+      {
+       "intertitre": "Les réserves du président",
+       "texte": "Le président avait critiqué ces règles plus strictes, estimant qu'elles nuiraient à l'économie américaine, dont la croissance récente repose en grande partie sur la tech. « Le marché des puces s'effondre ! », a-t-il écrit mercredi, dans un message au Wall Street Journal, jugeant que le texte provoquerait « probablement une guerre commerciale à grande échelle, et pire ». Jeudi soir, il a nuancé : les États-Unis veulent protéger leurs puces les plus avancées, mais vendre les autres, plus standard, « et c'est ce que dit le texte ». Il a dit lire le texte « très attentivement ». L'industrie des semi-conducteurs et de grands alliés des États-Unis ont vivement critiqué la loi, lui reprochant de vouloir imposer les règles américaines à des pays étrangers. Le président s'est dit préoccupé par ces réactions, mais pas par celles des alliés européens : « Nous nous entendons très bien avec la Chine », a-t-il dit, jugeant le texte inutile mais supportable."
+      },
+      {
+       "intertitre": "Le contexte politique et commercial",
+       "texte": "Ce refus d'engager un bras de fer perdu d'avance avec le Congrès reflète un nouveau rapport de forces : les démocrates doivent reprendre la majorité à la Chambre et au Sénat le mois prochain, après leurs victoires écrasantes aux élections de mi-mandat de novembre, et la Maison-Blanche s'est dite prête à travailler avec eux sur certains dossiers. Mercredi, il a annoncé la prolongation de la trêve commerciale avec la Chine, qui maintient en suspens des droits de douane élevés. L'accord de Busan prévoit que les États-Unis n'imposent pas de nouvelles restrictions technologiques à Pékin. Le ministère chinois des Affaires étrangères a jugé sur X que la loi s'écartait gravement de l'entente entre les deux présidents et nuisait aux relations bilatérales ; si Washington ne l'arrête pas, la Chine répondra par des « contre-mesures résolues »."
+      },
+      {
+       "intertitre": "Les leviers chinois et la réaction des marchés",
+       "texte": "Des analystes cités par NBC News estiment que Pékin dispose de nombreux moyens de riposter rapidement, notamment en limitant ses exportations de terres rares, composants clés des smartphones, des voitures et des équipements militaires. Ces exportations vers les États-Unis ne sont revenues que cette semaine à leur niveau de 2025. Après les propos du président, les valeurs les plus exposées ont reculé : ASML a clôturé en baisse de 1,5 %, et Marvell, Intel, Applied Materials, Arm Holdings, Micron et AMD ont terminé en baisse, sur une séance écourtée à 13 h, heure de l'Est, pour Noël."
+      }
+     ],
+     "synthese": "Donald Trump a renoncé au veto contre une loi qu'il juge risquée mais que le Congrès a votée à l'unanimité, dans un contexte de trêve commerciale avec la Chine. Pékin menace de contre-mesures et les valeurs des semi-conducteurs ont reculé.",
+     "republication": "",
+     "reference": "",
+     "sources_complementaires": [
+      {
+       "source": "NBC News",
+       "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"
+      }
+     ],
+     "format": "long",
+     "id": "a82"
+    }
+   },
+   {
+    "type": "article",
+    "bloc": "veille",
+    "taille": 2,
+    "article": {
+     "rubrique": "Sanctions et export",
+     "source": "Legal 500",
+     "date": "2026-12-25",
+     "url": "https://www.legal500.com/intelligence/united-states/intellectual-property/ofac-issues-tailored-general-licenses-authorizing-certain-internet-based-communications-and-related-software-downloads",
+     "auteur": "Wiley Rein",
+     "titre": "Cuba, Iran, Soudan : l'OFAC autorise des services internet gratuits",
+     "chapo": "Le Trésor américain a publié des licences générales couvrant des services de communication gratuits vers Cuba, l'Iran et le Soudan, et examinera des licences spécifiques pour d'autres services.",
+     "sections": [
+      {
+       "intertitre": "Ce qui est annoncé",
+       "texte": "L'Office of Foreign Assets Control (OFAC), service du Département du Trésor américain, a publié des licences générales autorisant un ensemble limité de communications gratuites par internet avec des personnes se trouvant à Cuba, en Iran et au Soudan. Il a annoncé en même temps qu'il examinerait des demandes de licences spécifiques pour l'exportation de services liés aux communications vers l'Iran et le Soudan. Les licences datent du 8 mars 2010. Elles s'appuient sur la position de politique étrangère exposée dans une lettre du Département d'État du 15 décembre 2009 au sénateur Carl Levin, président de la commission des forces armées du Sénat, qui jugeait la licence pour l'exportation de certains services vers l'Iran « essentielle à l'intérêt national des États-Unis ». Les licences en étendent la portée au Soudan et à Cuba."
+      },
+      {
+       "intertitre": "Ce que couvrent les licences générales",
+       "texte": "Les licences autorisent les personnes américaines à exporter vers l'Iran, Cuba et le Soudan des services liés à l'échange de communications personnelles sur internet : messagerie instantanée, discussion en ligne et courriel, réseaux sociaux, partage de photos et de films, navigation sur le web et blogs. Une condition s'applique : les services doivent être accessibles au public et fournis gratuitement à l'utilisateur. Pour l'Iran et le Soudan, mais pas pour Cuba, l'OFAC autorise aussi l'exportation des logiciels qui rendent ces services possibles, à condition qu'ils soient classés EAR 99, non soumis à l'EAR, ou classés comme logiciels grand public sous le numéro 5D992. Les entreprises américaines d'internet peuvent donc proposer ces téléchargements en Iran et au Soudan. Selon le cabinet Wiley Rein, cette activité était techniquement interdite avant le 8 mars, mais n'a, à sa connaissance, jamais été appliquée. Pour Cuba, aucune licence de ce type n'existe, car les exportations de logiciels relèvent d'une réglementation distincte, celle du Département du Commerce (EAR)."
+      },
+      {
+       "intertitre": "Les exclusions",
+       "texte": "Elles n'autorisent ni les transactions avec des Specially Designated Nationals, ni celles avec les gouvernements de l'Iran, du Soudan ou de Cuba. Elles ne couvrent pas non plus les services de connectivité internet ni les infrastructures de transmission de télécommunications, comme les liaisons par satellite ou les lignes dédiées. Les services d'hébergement web ne sont pas autorisés lorsqu'ils servent à autre chose que des communications personnelles, par exemple une activité commerciale, et il en va de même de l'enregistrement de noms de domaine. Pour Wiley Rein, cette liste confirme que les licences ne font que combler l'écart entre la loi et les progrès d'internet. Les textes, publiés au Federal Register le 10 mars 2010, ajoutent les sections 538.533 (Soudan), 560.540 (Iran) et 515.578 (Cuba)."
+      },
+      {
+       "intertitre": "Licences spécifiques et perspectives",
+       "texte": "L'OFAC a indiqué qu'il examinerait au cas par cas des demandes de licences spécifiques pour d'autres exportations de services vers l'Iran, Cuba et le Soudan, ainsi que pour des logiciels vers l'Iran et le Soudan répondant aux mêmes critères de classement. Le cabinet y voit au-delà d'une simple mise à jour des règles la marque d'une politique de « sanctions intelligentes », qui ciblent les gouvernements et les principales entités économiques des pays visés et réduisent l'effet collatéral sur les personnes qui y vivent. Cette orientation répond aussi aux inquiétudes sur l'intégrité des communications accessibles aux Iraniens qui avaient protesté après l'élection présidentielle de juin 2009. On ignore encore si l'OFAC et le Département d'État sont prêts à élargir les licences aux services proposés par abonnement ou à l'usage, mais l'énoncé de politique laisse penser que de telles demandes seraient prises au sérieux. Wiley Rein estime, si son interprétation est exacte, que le moment pourrait être favorable aux opérateurs de télécommunications et d'internet pour déposer des demandes."
+      }
+     ],
+     "synthese": "Le 8 mars 2010, l'OFAC a autorisé par licences générales des communications personnelles gratuites sur internet, ainsi que certains logiciels pour l'Iran et le Soudan, tout en excluant les gouvernements, la connectivité et l'hébergement commercial. Il ouvre aussi la voie à des licences spécifiques, que le cabinet Wiley Rein juge propices aux services par abonnement.",
+     "republication": "",
+     "reference": "",
+     "sources_complementaires": [],
+     "format": "long",
+     "id": "a75"
+    }
+   },
+   {
+    "type": "breves",
+    "bloc": "veille",
+    "taille": 1,
+    "breves": [
+     {
+      "rubrique": "Sanctions et export",
+      "source": "AFP.com",
+      "date": "2026-12-25",
+      "url": "https://www.afp.com/en/china-vows-retaliate-against-us-chip-export-controls",
+      "auteur": "",
+      "id": "a81",
+      "titre": "Pékin promet de riposter aux contrôles américains sur les exportations de puces",
+      "texte": "La Chine promet de riposter aux contrôles américains sur les exportations de puces d'IA, selon une dépêche de l'AFP."
+     },
+     {
+      "rubrique": "Conformité",
+      "source": "Village de la Justice",
+      "date": "2026-12-25",
+      "url": "https://www.village-justice.com/articles/pere-noel-banquier-fisc-qualification-preuve-des-transferts-familiaux-heure-des,60813.html?utm_source=backend&utm_medium=RSS&utm_campaign=RSS_Reseaux",
+      "auteur": "",
+      "id": "a68",
+      "titre": "Transferts familiaux : fisc, banquier et opérateurs de paiement, trois logiques",
+      "texte": "Dans une tribune d'avocat, les transferts d'argent entre proches, fréquents en décembre, relèvent de trois logiques distinctes. Le fisc qualifie pour taxer, le banquier surveille au titre de la lutte contre le blanchiment, et les nouveaux opérateurs de paiement fluidifient les paiements."
+     }
+    ]
+   },
+   {
+    "type": "article",
+    "bloc": "curiosites",
+    "taille": 2,
+    "article": {
+     "rubrique": "Climat",
+     "source": "Inside Climate News",
+     "date": "2026-12-25",
+     "url": "https://insideclimatenews.org/news/25122026/rare-earths-versus-reindeer/",
+     "auteur": "Story; Marcus Haraldsson; Michael Kodas",
+     "titre": "Suède : terres rares contre rennes, le projet de mine de Per Geijer à Kiruna",
+     "chapo": "Un projet de mine de fer et de terres rares menace la dernière route de migration d'une communauté sâme, alors que le rôle climatique des rennes est ignoré.",
+     "sections": [
+      {
+       "intertitre": "Le déclencheur",
+       "texte": "L'entreprise publique LKAB prévoit une nouvelle mine de fer à Kiruna (Giron en sâme du Nord), qui pourrait fournir en sous-produit des terres rares, utilisées dans les éoliennes, les voitures électriques, les téléphones et les avions de combat. En septembre 2026, le conseil administratif du comté de Norrbotten a estimé que mine et élevage de rennes ne pouvaient coexister, car le projet couperait la dernière route de migration de la communauté sâme de Gabna, une perte qui « ne peut pas être entièrement compensée ». Il a pourtant recommandé l'approbation : l'accès à ces minéraux est, écrit-il, « une condition préalable importante » à une société moins dépendante des énergies fossiles. Cet avis a été renversé après des objections classifiées de l'armée suédoise. Le dossier revient à l'Inspection des mines, mais le gouvernement, qui fait des mines du Nord une priorité, devrait trancher."
+      },
+      {
+       "intertitre": "Le gisement et ses promesses",
+       "texte": "Per Geijer contient environ 1,3 milliard de tonnes de minerai de fer, soit près de 600 fois les 2,2 millions de tonnes estimées d'oxydes de terres rares qui y sont dispersés. LKAB a pourtant mis ces derniers en avant : selon Niklas Johansson, responsable des relations publiques, l'annonce a eu une portée de 9,3 milliards en deux jours. Le projet a été classé « projet stratégique » par la loi européenne sur les matières premières critiques, qui impose d'achever les autorisations en 27 mois. Séparer les terres rares est difficile et polluant ; LKAB compte sur une méthode de la société norvégienne REEtec, présentée comme plus propre et moins chère, mais jamais testée à grande échelle. Les résidus de l'actuelle mine contiendraient à peine moins de terres rares. Frances Wall, de l'université d'Exeter, juge Per Geijer « intéressant » mais, comme les autres gisements européens, « expérimental »."
+      },
+      {
+       "intertitre": "L'argument climatique oublié",
+       "texte": "L'Arctique se réchauffe près de quatre fois plus vite que le reste de la planète. À Abisko, la limite des arbres a gagné 148 pieds (45 mètres) sur la montagne Njullá entre 1959 et 2000, mais n'a pas bougé sur Paddus, sans doute à cause des rennes. Johan Olofsson, professeur à l'université d'Umeå, a clôturé dès 1998 des parcelles pour en exclure les herbivores : bouleaux et épicéas y ont poussé. Sur 28 sites de l'Arctique, l'absence de brouteurs pèse en moyenne autant que le réchauffement, si bien que les rennes ont contrebalancé presque tout l'effet du climat sur la végétation. Or arbustes et arbres absorbent plus de chaleur que le sol enneigé et accélèrent la fonte. Les rennes pâtissent pourtant des pluies sur neige, qui emprisonnent les lichens, et près des deux tiers des pâturages d'hiver de la communauté de Laevas sont devenus indisponibles du fait de l'industrie. L'avis du comté ne consacre qu'une ligne à l'effet des rennes sur l'environnement."
+      },
+      {
+       "intertitre": "Droits des Sâmes et histoire",
+       "texte": "La commission vérité sur les Sâmes a retracé la politique suédoise dans le Nord depuis 1634 : impôts, saisies de terres sans compensation, déplacements forcés, assimilation. Parmi ses 71 appels figurent des excuses, la reconnaissance des revendications foncières, la ratification de la convention 169 de l'OIT et l'inscription dans la loi du consentement libre, préalable et éclairé. La Norvège a ratifié cette convention et sa loi interdit de justifier un grave préjudice à l'élevage par des bénéfices économiques ; la loi suédoise l'exige. Lars-Marcus Kuhmunen, président de la communauté Gabna, voit dans le projet « une continuation directe » de la politique coloniale de l'État ; sa communauté parle de « génocide culturel »."
+      },
+      {
+       "intertitre": "Les positions en présence",
+       "texte": "Pour Niklas Johansson, de LKAB, le consentement n'est pas un veto ; il reproche aux Gabna de ne dire que « non ». La communauté s'est retirée l'an dernier de son accord confidentiel avec LKAB, le jugeant très déséquilibré. LKAB a rédigé son analyse d'impact sans les éleveurs et propose de faire passer les rennes en camion. Une étude du Stockholm Environment Institute juge l'impact de la mine « majeur » ou « sérieux » sur six aspects des droits sâmes ; LKAB a cessé de répondre après une réunion."
+      }
+     ],
+     "synthese": "Le projet de Per Geijer oppose l'intérêt affiché pour les terres rares aux droits des Sâmes et à un effet climatique des rennes que personne n'a chiffré. La décision reviendra sans doute au gouvernement.",
+     "republication": "",
+     "reference": "",
+     "sources_complementaires": [],
+     "format": "long",
+     "id": "a91"
+    }
+   },
+   {
+    "type": "breves",
+    "bloc": "curiosites",
+    "taille": 1,
+    "breves": [
+     {
+      "rubrique": "Science",
+      "source": "Sciences et Avenir",
+      "date": "2026-12-25",
+      "url": "https://www.sciencesetavenir.fr/nutrition/crise-de-foie-le-foie-est-il-vraiment-en-cause_196981?xtor=RSS-28",
+      "auteur": "",
+      "id": "a89",
+      "titre": "« Crise de foie » : le foie est-il réellement en cause ?",
+      "texte": "Pendant les repas festifs, les excès de gras, de sucre et d’alcool sont souvent accusés de provoquer une « crise de foie ». Sciences et Avenir se demande si cette expression correspond réellement à un trouble du foie, question posée par une lectrice."
+     },
+     {
+      "rubrique": "Science",
+      "source": "Sciences et Avenir",
+      "date": "2026-12-25",
+      "url": "https://www.sciencesetavenir.fr/fondamental/le-cerveau-s-eteint-il-lorsqu-on-ne-pense-a-rien_197108?xtor=RSS-10",
+      "auteur": "",
+      "id": "a88",
+      "titre": "Le cerveau s’éteint-il lorsqu’on ne pense à rien ?",
+      "texte": "L’analyse de l’activité cérébrale montre que différents profils peuvent conduire à une même impression de vide mental."
+     },
+     {
+      "rubrique": "Sport",
+      "source": "franceinfo Sports",
+      "date": "2026-12-25",
+      "url": "https://www.franceinfo.fr/sports/judo/on-a-pu-degager-les-voies-respiratoires-le-judoka-francais-dayyan-boulemtafes-et-son-frere-sauvent-deux-skieurs-emportes-par-une-avalanche_8344436.html#xtor=RSS-3-%5Bsports%5D",
+      "auteur": "",
+      "id": "a93",
+      "titre": "Le judoka Dayyan Boulemtafes et son frère sauvent deux skieurs d'une avalanche",
+      "texte": "Médaillé européen et mondial en -73 kg, Dayyan Boulemtafes a, avec son petit frère, localisé puis sorti de sous la neige deux hommes emportés par une avalanche jeudi, près de la station de Saint-François-Longchamp, en Savoie. Le judoka et son frère ont ainsi permis de dégager les voies respiratoires des deux skieurs."
+     }
+    ]
+   },
+   {
+    "type": "breves",
+    "bloc": "curiosites",
+    "taille": 1,
+    "breves": [
+     {
+      "rubrique": "Sport",
+      "source": "franceinfo Sports",
+      "date": "2026-12-25",
+      "url": "https://www.franceinfo.fr/sports/basket/victor-wembanyama/personne-ne-peut-l-arreter-a-la-nba-le-basketteur-francais-victor-wembanyama-continue-de-battre-des-records_8344064.html#xtor=RSS-3-%5Bsports%5D",
+      "auteur": "",
+      "id": "a94",
+      "titre": "Victor Wembanyama continue de battre des records en NBA",
+      "texte": "Les Spurs de San Antonio, menés par le Français Victor Wembanyama, n'ont pas remporté la finale de la NBA Cup. Le joueur impressionne néanmoins par ses performances, qui lui permettent de continuer à battre des records."
+     }
+    ]
+   },
+   {
+    "type": "solutions",
+    "bloc": "",
+    "taille": 1
+   }
+  ],
+  "jeux": {
+   "sudoku": {
+    "grille": [
+     0,
+     6,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     3,
+     7,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     8,
+     0,
+     7,
+     2,
+     0,
+     5,
+     6,
+     0,
+     8,
+     0,
+     0,
+     9,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     8,
+     0,
+     0,
+     0,
+     0,
+     7,
+     0,
+     6,
+     0,
+     0,
+     9,
+     0,
+     0,
+     2,
+     9,
+     0,
+     1,
+     6,
+     0,
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     6,
+     5,
+     0,
+     0,
+     1,
+     0,
+     9
+    ],
+    "solution": [
+     8,
+     6,
+     2,
+     4,
+     9,
+     5,
+     7,
+     1,
+     3,
+     3,
+     7,
+     5,
+     6,
+     2,
+     1,
+     9,
+     8,
+     4,
+     9,
+     4,
+     1,
+     8,
+     3,
+     7,
+     2,
+     6,
+     5,
+     6,
+     1,
+     8,
+     7,
+     4,
+     9,
+     3,
+     5,
+     2,
+     2,
+     9,
+     4,
+     1,
+     5,
+     3,
+     8,
+     7,
+     6,
+     5,
+     3,
+     7,
+     2,
+     6,
+     8,
+     4,
+     9,
+     1,
+     7,
+     2,
+     9,
+     3,
+     1,
+     6,
+     5,
+     4,
+     8,
+     1,
+     5,
+     3,
+     9,
+     8,
+     4,
+     6,
+     2,
+     7,
+     4,
+     8,
+     6,
+     5,
+     7,
+     2,
+     1,
+     3,
+     9
+    ]
+   },
+   "shikaku": {
+    "largeur": 10,
+    "hauteur": 10,
+    "indices": [
+     [
+      1,
+      1,
+      10
+     ],
+     [
+      2,
+      6,
+      12
+     ],
+     [
+      0,
+      7,
+      10
+     ],
+     [
+      7,
+      9,
+      8
+     ],
+     [
+      8,
+      0,
+      7
+     ],
+     [
+      2,
+      2,
+      6
+     ],
+     [
+      2,
+      4,
+      4
+     ],
+     [
+      5,
+      2,
+      12
+     ],
+     [
+      6,
+      7,
+      3
+     ],
+     [
+      8,
+      8,
+      5
+     ],
+     [
+      8,
+      5,
+      12
+     ],
+     [
+      8,
+      2,
+      3
+     ],
+     [
+      9,
+      7,
+      2
+     ],
+     [
+      9,
+      9,
+      2
+     ],
+     [
+      9,
+      2,
+      3
+     ],
+     [
+      9,
+      3,
+      1
+     ]
+    ],
+    "rectangles": [
+     [
+      0,
+      0,
+      2,
+      5
+     ],
+     [
+      0,
+      5,
+      6,
+      2
+     ],
+     [
+      0,
+      7,
+      5,
+      2
+     ],
+     [
+      0,
+      9,
+      8,
+      1
+     ],
+     [
+      2,
+      0,
+      7,
+      1
+     ],
+     [
+      2,
+      1,
+      2,
+      3
+     ],
+     [
+      2,
+      4,
+      4,
+      1
+     ],
+     [
+      4,
+      1,
+      4,
+      3
+     ],
+     [
+      5,
+      7,
+      3,
+      1
+     ],
+     [
+      5,
+      8,
+      5,
+      1
+     ],
+     [
+      6,
+      4,
+      4,
+      3
+     ],
+     [
+      8,
+      1,
+      1,
+      3
+     ],
+     [
+      8,
+      7,
+      2,
+      1
+     ],
+     [
+      8,
+      9,
+      2,
+      1
+     ],
+     [
+      9,
+      0,
+      1,
+      3
+     ],
+     [
+      9,
+      3,
+      1,
+      1
+     ]
+    ]
+   },
+   "futoshiki": {
+    "n": 6,
+    "donnes": [
+     [
+      5,
+      0,
+      2
+     ],
+     [
+      2,
+      4,
+      5
+     ],
+     [
+      2,
+      5,
+      6
+     ],
+     [
+      1,
+      1,
+      2
+     ],
+     [
+      0,
+      1,
+      5
+     ]
+    ],
+    "signes": [
+     [
+      [
+       1,
+       5
+      ],
+      [
+       1,
+       4
+      ]
+     ],
+     [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     [
+      [
+       3,
+       4
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      [
+       4,
+       4
+      ],
+      [
+       4,
+       3
+      ]
+     ],
+     [
+      [
+       4,
+       1
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     [
+      [
+       5,
+       5
+      ],
+      [
+       5,
+       4
+      ]
+     ],
+     [
+      [
+       2,
+       3
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     [
+      [
+       4,
+       4
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     [
+      [
+       4,
+       4
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     [
+      [
+       5,
+       3
+      ],
+      [
+       4,
+       3
+      ]
+     ],
+     [
+      [
+       4,
+       2
+      ],
+      [
+       5,
+       2
+      ]
+     ],
+     [
+      [
+       3,
+       5
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     [
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       4
+      ]
+     ],
+     [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ]
+    ],
+    "solution": [
+     [
+      1,
+      5,
+      3,
+      4,
+      6,
+      2
+     ],
+     [
+      6,
+      2,
+      5,
+      1,
+      4,
+      3
+     ],
+     [
+      3,
+      1,
+      4,
+      2,
+      5,
+      6
+     ],
+     [
+      5,
+      6,
+      1,
+      3,
+      2,
+      4
+     ],
+     [
+      4,
+      3,
+      2,
+      6,
+      1,
+      5
+     ],
+     [
+      2,
+      4,
+      6,
+      5,
+      3,
+      1
+     ]
+    ]
+   },
+   "compte": {
+    "plaques": [
+     50,
+     100,
+     8,
+     2,
+     6,
+     6
+    ],
+    "cible": 784,
+    "solution": [
+     "6 + 2 = 8",
+     "8 × 8 = 64",
+     "64 + 50 = 114",
+     "114 × 6 = 684",
+     "684 + 100 = 784"
+    ]
+   }
+  },
+  "quiz": [],
+  "solutions_hier": {
+   "sudoku": [
+    4,
+    3,
+    1,
+    6,
+    2,
+    9,
+    8,
+    5,
+    7,
+    8,
+    7,
+    6,
+    3,
+    5,
+    1,
+    2,
+    4,
+    9,
+    5,
+    9,
+    2,
+    8,
+    4,
+    7,
+    6,
+    1,
+    3,
+    6,
+    8,
+    4,
+    5,
+    7,
+    2,
+    9,
+    3,
+    1,
+    7,
+    2,
+    9,
+    1,
+    6,
+    3,
+    5,
+    8,
+    4,
+    3,
+    1,
+    5,
+    9,
+    8,
+    4,
+    7,
+    6,
+    2,
+    2,
+    6,
+    7,
+    4,
+    1,
+    8,
+    3,
+    9,
+    5,
+    9,
+    4,
+    8,
+    7,
+    3,
+    5,
+    1,
+    2,
+    6,
+    1,
+    5,
+    3,
+    2,
+    9,
+    6,
+    4,
+    7,
+    8
+   ],
+   "shikaku": {
+    "largeur": 10,
+    "hauteur": 10,
+    "rectangles": [
+     [
+      0,
+      0,
+      3,
+      3
+     ],
+     [
+      0,
+      3,
+      3,
+      4
+     ],
+     [
+      0,
+      7,
+      3,
+      2
+     ],
+     [
+      0,
+      9,
+      10,
+      1
+     ],
+     [
+      3,
+      0,
+      3,
+      2
+     ],
+     [
+      3,
+      2,
+      6,
+      1
+     ],
+     [
+      3,
+      3,
+      3,
+      4
+     ],
+     [
+      3,
+      7,
+      4,
+      1
+     ],
+     [
+      3,
+      8,
+      4,
+      1
+     ],
+     [
+      6,
+      0,
+      4,
+      2
+     ],
+     [
+      6,
+      3,
+      2,
+      2
+     ],
+     [
+      6,
+      5,
+      4,
+      2
+     ],
+     [
+      7,
+      7,
+      2,
+      2
+     ],
+     [
+      8,
+      3,
+      2,
+      2
+     ],
+     [
+      9,
+      2,
+      1,
+      1
+     ],
+     [
+      9,
+      7,
+      1,
+      2
+     ]
+    ]
+   },
+   "futoshiki": [
+    [
+     6,
+     2,
+     4,
+     3,
+     1,
+     5
+    ],
+    [
+     4,
+     1,
+     2,
+     6,
+     5,
+     3
+    ],
+    [
+     5,
+     6,
+     3,
+     1,
+     4,
+     2
+    ],
+    [
+     2,
+     5,
+     1,
+     4,
+     3,
+     6
+    ],
+    [
+     1,
+     3,
+     5,
+     2,
+     6,
+     4
+    ],
+    [
+     3,
+     4,
+     6,
+     5,
+     2,
+     1
+    ]
+   ],
+   "compte": [
+    "6 × 10 = 60",
+    "60 × 9 = 540",
+    "540 + 9 = 549",
+    "549 + 4 = 553",
+    "553 − 1 = 552"
+   ],
+   "quiz": []
+  },
+  "avertissements": [
+   "Flux indisponibles : Google DeepMind, Politico Europe, Nature Climate Change"
+  ],
+  "indisponibles": [],
+  "non_rediges": {}
+ },
+ "memoire": {
+  "date": "2026-12-26",
+  "nouveaux_mots": [
+   {
+    "mot": "Débonnaire",
+    "nature": "adj.",
+    "niveau": "facile",
+    "domaine": "soutenu",
+    "definition": "Doux et facile à vivre, enclin à la bienveillance, parfois jusqu'à la faiblesse.",
+    "exemple": "Le vieux professeur, débonnaire, pardonnait tout à ses élèves."
+   },
+   {
+    "mot": "Sournois",
+    "nature": "adj.",
+    "niveau": "facile",
+    "domaine": "soutenu",
+    "definition": "Qui agit en cachette, avec dissimulation et sans franchise.",
+    "exemple": "Un sourire sournois trahit son plan."
+   },
+   {
+    "mot": "Vétuste",
+    "nature": "adj.",
+    "niveau": "intermediaire",
+    "domaine": "soutenu",
+    "definition": "Vieux et dégradé par l'usure du temps.",
+    "exemple": "Le pont vétuste fut fermé à la circulation après l'inspection."
+   },
+   {
+    "mot": "Quorum",
+    "nature": "n. m.",
+    "niveau": "difficile",
+    "domaine": "pro",
+    "definition": "Nombre minimal de membres présents exigé pour qu'une assemblée puisse délibérer valablement.",
+    "exemple": "Faute de quorum, l'assemblée générale a dû être reportée à la semaine suivante."
+   },
+   {
+    "mot": "Tartufe",
+    "nature": "n. m.",
+    "niveau": "difficile",
+    "domaine": "soutenu",
+    "definition": "Hypocrite qui affecte une dévotion ou une vertu qu'il n'a pas.",
+    "exemple": "Ce tartufe prêchait la sobriété tout en buvant sans retenue."
+   }
+  ],
+  "revisions": [
+   {
+    "mot": "Séquestre",
+    "definition": "Dépôt d'un bien litigieux confié à un tiers jusqu'au règlement du différend."
+   },
+   {
+    "mot": "Idempotent",
+    "definition": "Se dit d'une opération qui donne le même résultat qu'on l'applique une ou plusieurs fois."
+   },
+   {
+    "mot": "Proportionnalité",
+    "definition": "Principe exigeant que les moyens soient adaptés au but poursuivi."
+   },
+   {
+    "mot": "Tributaire",
+    "definition": "Qui dépend de quelque chose ou de quelqu'un."
+   },
+   {
+    "mot": "Arbitrage",
+    "definition": "Choix entre plusieurs options concurrentes après comparaison."
+   }
+  ],
+  "articles": [
+   "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+   "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+   "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+   "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "https://www.franceinfo.fr/sante/cancer/le-nouveau-traitement-contre-le-cancer-du-pancreas-sera-disponible-debut-janvier-si-la-haute-autorite-de-sante-donne-son-feu-vert-explique-la-ministre-de-la-sante-stephanie-rist_8344568.html#xtor=RSS-3-[lestitres]",
+   "https://www.lemonde.fr/societe/article/2026/12/25/le-rappeur-maes-soupconne-d-avoir-commandite-des-assassinats-de-nouveau-interpelle-au-maroc-un-mois-apres-sa-sortie-de-prison_6825295_3224.html",
+   "https://www.lemonde.fr/politique/article/2026/12/25/jean-luc-tavernier-xavier-jaravel-natacha-valla-xavier-ragot-bercy-missionne-quatre-economistes-pour-faire-des-propositions-concretes-afin-de-reduire-le-deficit_6825301_823448.html",
+   "https://www.lemonde.fr/sport/article/2026/12/25/les-70-ans-de-l-affaire-vincendon-et-henry-au-mont-blanc-drame-fondateur-du-secours-professionnel-en-montagne_6825296_3242.html",
+   "https://france3-regions.franceinfo.fr/normandie/eure/un-enfant-de-6-ans-et-une-femme-percutes-par-des-trains-la-circulation-sncf-interrompue-entre-bernay-et-lisieux-3471647.html#xtor=RSS-3-[lestitres]",
+   "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
+   "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+   "https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief",
+   "https://www.scmp.com/news/china/military/article/3379329/stealth-ready-chinas-shandong-appears-have-left-dry-dock-after-year-long-overhaul",
+   "https://www.nber.org/papers/w36156#fromrss",
+   "https://www.bloomberg.com/news/articles/2026-12-24/trump-to-sign-new-export-controls-legislation-soon-nbc-reports",
+   "https://www.legal500.com/intelligence/united-states/intellectual-property/ofac-issues-tailored-general-licenses-authorizing-certain-internet-based-communications-and-related-software-downloads",
+   "https://www.afp.com/en/china-vows-retaliate-against-us-chip-export-controls",
+   "https://www.village-justice.com/articles/pere-noel-banquier-fisc-qualification-preuve-des-transferts-familiaux-heure-des,60813.html?utm_source=backend&utm_medium=RSS&utm_campaign=RSS_Reseaux",
+   "https://insideclimatenews.org/news/25122026/rare-earths-versus-reindeer/",
+   "https://www.sciencesetavenir.fr/nutrition/crise-de-foie-le-foie-est-il-vraiment-en-cause_196981?xtor=RSS-28",
+   "https://www.sciencesetavenir.fr/fondamental/le-cerveau-s-eteint-il-lorsqu-on-ne-pense-a-rien_197108?xtor=RSS-10",
+   "https://www.franceinfo.fr/sports/judo/on-a-pu-degager-les-voies-respiratoires-le-judoka-francais-dayyan-boulemtafes-et-son-frere-sauvent-deux-skieurs-emportes-par-une-avalanche_8344436.html#xtor=RSS-3-%5Bsports%5D",
+   "https://www.franceinfo.fr/sports/basket/victor-wembanyama/personne-ne-peut-l-arreter-a-la-nba-le-basketteur-francais-victor-wembanyama-continue-de-battre-des-records_8344064.html#xtor=RSS-3-%5Bsports%5D"
+  ],
+  "titres": [
+   "OpenAI détaille l'effet de vos données sur la recherche de ChatGPT",
+   "MultiVerse : les meilleurs agents d'IA ratent près d'un tiers des tâches",
+   "Cancer du pancréas : le Rasonque disponible début janvier si la HAS donne son feu vert",
+   "Le rappeur Maes de nouveau interpellé à Marrakech, soupçonné de commandites",
+   "Présidentielle 2027 : Bercy missionne quatre économistes sur le déficit",
+   "Yémen : une frappe aérienne touche un navire au port houthi de Ras Isa",
+   "Des missiles russes frappent Kyiv juste après la fin de la trêve de Noël",
+   "Navire américain filmé au large de Cuba : la crainte d'une frappe grandit",
+   "Trump dit qu'il signera la loi sur les contrôles à l'exportation de puces",
+   "Cuba, Iran, Soudan : l'OFAC autorise des services internet gratuits",
+   "Suède : terres rares contre rennes, le projet de mine de Per Geijer à Kiruna"
+  ],
+  "solutions": {
+   "sudoku": [
+    8,
+    6,
+    2,
+    4,
+    9,
+    5,
+    7,
+    1,
+    3,
+    3,
+    7,
+    5,
+    6,
+    2,
+    1,
+    9,
+    8,
+    4,
+    9,
+    4,
+    1,
+    8,
+    3,
+    7,
+    2,
+    6,
+    5,
+    6,
+    1,
+    8,
+    7,
+    4,
+    9,
+    3,
+    5,
+    2,
+    2,
+    9,
+    4,
+    1,
+    5,
+    3,
+    8,
+    7,
+    6,
+    5,
+    3,
+    7,
+    2,
+    6,
+    8,
+    4,
+    9,
+    1,
+    7,
+    2,
+    9,
+    3,
+    1,
+    6,
+    5,
+    4,
+    8,
+    1,
+    5,
+    3,
+    9,
+    8,
+    4,
+    6,
+    2,
+    7,
+    4,
+    8,
+    6,
+    5,
+    7,
+    2,
+    1,
+    3,
+    9
+   ],
+   "shikaku": {
+    "largeur": 10,
+    "hauteur": 10,
+    "rectangles": [
+     [
+      0,
+      0,
+      2,
+      5
+     ],
+     [
+      0,
+      5,
+      6,
+      2
+     ],
+     [
+      0,
+      7,
+      5,
+      2
+     ],
+     [
+      0,
+      9,
+      8,
+      1
+     ],
+     [
+      2,
+      0,
+      7,
+      1
+     ],
+     [
+      2,
+      1,
+      2,
+      3
+     ],
+     [
+      2,
+      4,
+      4,
+      1
+     ],
+     [
+      4,
+      1,
+      4,
+      3
+     ],
+     [
+      5,
+      7,
+      3,
+      1
+     ],
+     [
+      5,
+      8,
+      5,
+      1
+     ],
+     [
+      6,
+      4,
+      4,
+      3
+     ],
+     [
+      8,
+      1,
+      1,
+      3
+     ],
+     [
+      8,
+      7,
+      2,
+      1
+     ],
+     [
+      8,
+      9,
+      2,
+      1
+     ],
+     [
+      9,
+      0,
+      1,
+      3
+     ],
+     [
+      9,
+      3,
+      1,
+      1
+     ]
+    ]
+   },
+   "futoshiki": [
+    [
+     1,
+     5,
+     3,
+     4,
+     6,
+     2
+    ],
+    [
+     6,
+     2,
+     5,
+     1,
+     4,
+     3
+    ],
+    [
+     3,
+     1,
+     4,
+     2,
+     5,
+     6
+    ],
+    [
+     5,
+     6,
+     1,
+     3,
+     2,
+     4
+    ],
+    [
+     4,
+     3,
+     2,
+     6,
+     1,
+     5
+    ],
+    [
+     2,
+     4,
+     6,
+     5,
+     3,
+     1
+    ]
+   ],
+   "compte": [
+    "6 + 2 = 8",
+    "8 × 8 = 64",
+    "64 + 50 = 114",
+    "114 × 6 = 684",
+    "684 + 100 = 784"
+   ]
+  },
+  "reponses_quiz": []
+ },
+ "essai": false
+}
