@@ -1,0 +1,28 @@
+{
+ "titre": "Mistral AI signale une intrusion dans des sandboxes de Vibe en novembre",
+ "chapo": "Mistral AI a informé le 24 décembre des utilisateurs de Vibe qu'un tiers non identifié a accédé à un nombre limité de sandboxes créées les 3 et 4 novembre.",
+ "sections": [
+  {
+   "intertitre": "Ce qui est annoncé",
+   "texte": "Le courriel du 24 décembre apprend à des utilisateurs de Vibe, l'assistant que Mistral appelait Le Chat jusqu'en mai, qu'un inconnu est entré dans des espaces de travail temporaires, les sandboxes, créés les 3 et 4 novembre, cinquante jours avant ce message. L'enquête interne « vient de confirmer un accès non autorisé par un tiers non identifié à un nombre limité de sandboxes Vibe », écrit Mistral. Fuites Infos en publie une capture ; aucun communiqué n'a suivi. Elle dit avoir révoqué ces accès et sécurisé son infrastructure, et écarte tout risque pour les sandboxes créées avant ou après ces deux jours. Le nombre de personnes touchées et la méthode de l'intrus restent inconnus."
+  },
+  {
+   "intertitre": "Les données possiblement exposées",
+   "texte": "Une sandbox est un environnement isolé, hébergé dans le cloud, que Vibe ouvre pour exécuter une tâche pour l'utilisateur. Parmi les données possiblement exposées, le courriel cite du code source venu de GitHub, des fichiers déposés, le contenu et l'historique des sessions, et les identifiants ou secrets qui s'y trouvaient. Le vol n'est pas établi : « Nous ne pouvons confirmer précisément quelles données étaient présentes dans chaque sandbox », reconnaît Mistral. Mistral demande aux utilisateurs prévenus de remplacer, par précaution, tous les mots de passe et toutes les clés laissés dans ces espaces, et de surveiller leur compte."
+  },
+  {
+   "intertitre": "Un accès à traiter en premier",
+   "texte": "Dans Vibe Code Web, version en ligne de l'agent de programmation, chaque sandbox reçoit un jeton GitHub, d'après la documentation de Mistral. Ce jeton permet à l'agent de lire les dépôts choisis et d'y envoyer du code au nom de l'utilisateur. Rien n'indique si l'intrus y a eu accès. L'autorisation se retire dans les paramètres de GitHub, où figure l'application Mistral, mais les branches et modifications déjà envoyées restent en place : celles créées depuis le 3 novembre sont à relire. Mistral recommande des identifiants de test, aux droits réduits."
+  },
+  {
+   "intertitre": "Une série d'incidents plus large",
+   "texte": "L'intrusion survient pendant une série d'incidents chez des plateformes pour développeurs d'IA, que la société de cybersécurité Wiz a baptisée « Black October » (Fireworks AI, Railway et Trigger.dev en font partie). Les attaquants y cherchaient surtout des clés d'accès à des modèles d'IA, utilisées ou revendues aux frais de leur propriétaire. Dans les cas étudiés par Wiz, le premier appel frauduleux est parti moins de trente minutes après l'accès aux identifiants ; l'un d'eux compte environ 1,7 million d'appels en treize heures. Aucun lien n'est établi avec Mistral, mais une clé laissée début novembre dans une sandbox touchée doit être tenue pour compromise, et ses factures relues depuis."
+  },
+  {
+   "intertitre": "La date de découverte, point en suspens",
+   "texte": "Mistral ne dit pas quand elle a découvert l'intrusion. Or le RGPD laisse si possible 72 heures, à compter de la prise de connaissance, pour notifier une fuite de données personnelles à l'autorité de contrôle, la CNIL en France. Sans elle, les cinquante jours ne prouvent pas un manquement. Il appelle pourtant une explication : au 27 décembre, l'intrusion ne figurait pas sur la page d'avis de sécurité de Mistral, qui en compte trois pour 2026."
+  }
+ ],
+ "synthese": "Mistral AI reconnaît un accès non autorisé à des sandboxes Vibe de début novembre, sans savoir ce qui a été copié. Les utilisateurs doivent renouveler leurs secrets ; la date de découverte reste inconnue.",
+ "republication": ""
+}
