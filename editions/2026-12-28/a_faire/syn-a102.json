@@ -1,0 +1,64 @@
+{
+ "id": "syn-a102",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a102.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : Reuters\nRubrique : Sanctions et export\nDate du flux : 28/12/2026\nTitre d'origine : Trump will not sign China AI chip bill but will let it become law\n\nARTICLE :\nSOURCE 1 (Reuters) :\nTrump will not sign China AI chip bill but will let it become law Reuters\n\nSOURCE 2 (Al Jazeera) :\nUnited States President Donald Trump has refused to sign a bill that Congress passed to restrict China’s access to semiconductor chips and other advanced technology parts used in artificial intelligence (AI).\nBut, as the Republican leader explained on Sunday, he has decided not to block the Export Controls Modernization Act of 2026 from becoming law.\n“I will allow this misguided Legislation to move forward, but will not sign it, because it is so bad and dangerous for our Country, and its National Security,” Trump wrote in a social media post that stretched to 495 words.\nIt is unclear whether Trump would have had the power to stop the bill in the first place.\nThe Export Controls Modernization Act was the subject of a rare show of bipartisan force in the final days of the 119th Congress.\nOn December 20, the Senate passed the bill through a fast-track process called “unanimous consent”, wherein any senator could raise concerns to stop the measure – but none did. The very next day, the House of Representatives took up the legislation and passed it by a vote of 331 to zero.\nWhat’s inside the Export Controls Modernization Act?\nThe bill proposes several steps to tighten how certain US technology can be exported and distributed abroad.\nOne of its central requirements is that certain products should be outfitted with a “chip security mechanism” that would allow the US government to verify whether they have been “illegally diverted to destinations of concern”.\nIt also seeks to strengthen the government’s enforcement efforts by increasing the penalties for export violations, with certain fines leaping from $300,000 to $1.2m, or roughly four times the previous amounts.\nIn addition to heightening restrictions, the Export Controls Modernization Act would also compel the Trump administration to produce reports and audits about export licensing decisions.\nThose requirements come after Congress has clashed with certain high-profile members of the Trump administration over how they handled chip exports.\nSince late October, much of the scrutiny has fallen on the US-based semiconductor firm Nvidia, whose CEO Jensen Huang was accused of having an affair with Alice Huang, an alleged Chinese intelligence asset.\nUnder Alice Huang’s leadership, the Singaporean company Megaspeed reportedly diverted Nvidia’s chips to China without US authorisation, according to media reports.\nIn a hearing earlier this month, US senators pressed Commerce Secretary Howard Lutnick about why the Trump administration failed to place Megaspeed on a government blacklist before the scandal burst into the open.\nLutnick, meanwhile, maintained that the Commerce Department was not to blame for any chip diversions, and he denied any delay in carrying out export investigations.\n“The Commerce investigation was not being slow-walked,” he told Senator Catherine Cortez Masto.\nChina, meanwhile, has denied using Alice Huang to seek US technology. In a statement this month from Foreign Ministry spokesperson Guo Jiakun, it called on the US “to stop politicising and weaponising economic, trade and technological issues”.\nIt also asked Washington “to refrain from pushing forward the implementation of this legislation”, warning it would seek to retaliate with measures of its own.\nA sudden reversal\nIn the days leading up to Sunday’s post, Trump appeared poised to sign the Export Controls Modernization Act. In a December 24 conversation with reporters, however, he indicated he had not yet read the bill.\n“I’ll be reading it tonight. I’ll be reading it shortly before Christmas,” he said, emphasising that the US should guard its “elite chips”.\n“I’ll sign it,” he continued as he discussed the legislation, before adding, “But a lot of the details are up to the president. You know that.”\nIn Sunday’s post, Trump justified his decision not to sign the bill by arguing it would cause “serious damage to our relationship with China”. He gestured to a recent meeting he held with Chinese President Xi Jinping at his golf resort in south Florida, on the sidelines of the Group of 20 (G20) summit.\n“One week ago, we had the Best Relationship with China in our History. Now, because of this hostile and insulting Legislation, that is all washed away,” Trump said.\nThe Republican leader also claimed the legislation may cause China to withdraw its commitments to increasing purchases of US agricultural products like soya beans.\n“China was preparing to double its purchase of Agriculture, including Soybeans, Wheat, Corn, Pork, and everything else, with the Biggest Ag Order, by far, in American History,” Trump wrote. “Now, all of that is DEAD.”\nTrump has publicly endorsed the idea of selling certain, lower-grade chips to China, and in August 2025, his administration struck a deal that would allow Nvidia to sell H20 microchips to the Asian superpower in return for receiving 15 percent of the revenue.\nCritics have warned that allowing China to have access to top US chips could put the US technology sector and military at a disadvantage.\nBut proponents of relaxing US technology restrictions argue that allowing more Chinese purchases could bolster sales and make Beijing more reliant on the US.\nTrump adopted that argument in Sunday’s post. “At a minimum, China will end up making their own Chips, and not at all be reliant, as it is now, on the U.S.A,” he wrote.\nWithout Trump’s signature or a presidential veto, the Export Controls Modernization Act of 2026 is expected to automatically become law in early January.\n\nSOURCE 3 (CNBC) :\nPresident Donald Trump said Sunday that he will not sign the U.S. export control bill on advanced artificial intelligence chips, which has drawn threats of retaliation from China.\nTrump said in a post on Truth Social that he is refusing to sign the bipartisan legislation tightening export controls \"because it is not necessary, and does serious damage to our relationship with China.\" The president also called the bill \"bad and dangerous for our Country, and its National Security.\"\nHe ‌added, however, ‌that he would allow the Export Controls ‌Modernization Act of 2026 to become law without ‌his signature. If the president neither signs the bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.\nThe bill moved swiftly through Congress, fueled by bipartisan fury over the Nvidia scandal involving CEO Jensen Huang, as well as Commerce Secretary Howard Lutnick's handling of how the chip giant's technology made its way to China.\nThe bill requires exported chips to include location verification technology, or other methods to ensure they are not improperly diverted. Those tougher controls come despite Lutnick's saying the Trump administration is working on a rule that would enhance chip tracking.\nThe measure also increases penalties for export-control violations and requires federal agencies to work more closely with U.S. allies to ensure semiconductor manufacturing equipment and other hardware are not exported to certain countries.\nIt also requires the administration to notify Congress whenever certain chips are approved for sale to China, while banning the sale of Nvidia's more advanced Blackwell chips to China.\nTrump on Tuesday declined to commit to signing the bill, which passed both chambers of Congress. The bill would limit his administration's authority to approve advanced AI chip sales to China and press U.S. allies to restrict exports of chipmaking equipment.\nThen, a day later, he warned in a text message to The Wall Street Journal that the bill could \"likely cause a large-scale trade war.\"\nChina's Commerce Ministry last week threatened retaliation, warning that it would disrupt global semiconductor supply chains. Beijing was reportedly weighing broader restrictions on rare-earth exports, including a possible outright ban.\n— CNBC's Luke Fountain and The Associated Press contributed to this report.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

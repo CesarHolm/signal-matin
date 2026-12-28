@@ -1,0 +1,64 @@
+{
+ "id": "syn-a1",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a1.json",
+ "limite_caracteres": 3532,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 3532 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : ActuIA\nRubrique : IA\nDate du flux : 27/12/2026\nAuteur : Stephane Nachez\nTitre d'origine : Mistral AI prévient des utilisateurs de Vibe d'une intrusion survenue début novembre\n\nARTICLE :\nLe courriel de Mistral AI porte la date du 24 décembre. Il apprend à des utilisateurs de Vibe, l'assistant que l'entreprise appelait Le Chat jusqu'en mai, qu'un inconnu est entré dans des espaces de travail temporaires, les sandboxes, créés les 3 et 4 novembre. Cinquante jours séparent le 4 novembre de ce message. L'enquête interne « vient de confirmer un accès non autorisé par un tiers non identifié à un nombre limité de sandboxes Vibe », écrit Mistral dans ce message, dont Fuites Infos publie une capture et dont Cyberattaque.org a obtenu une copie. Mistral n'a pas publié de communiqué à ce sujet.\nL'entreprise dit avoir révoqué ces accès et sécurisé son infrastructure. Elle écarte tout risque pour les sandboxes créées avant ou après ces deux jours, et pour ce qui a été confié à Vibe après le 4 novembre. Le nombre de personnes touchées et la méthode de l'intrus restent inconnus.\nDu code, des fichiers et des mots de passe ont pu être copiés\nUne sandbox est un environnement isolé, hébergé dans le cloud, que Vibe ouvre pour exécuter une tâche à la place de l'utilisateur. L'agent y apporte ce dont il a besoin. Le courriel cite donc parmi les données possiblement exposées du code source venu de GitHub, des fichiers déposés, le contenu et l'historique des sessions, ainsi que les identifiants ou secrets qui pouvaient s'y trouver. Le vol lui-même n'est pas établi. « Nous ne pouvons confirmer précisément quelles données étaient présentes dans chaque sandbox », reconnaît Mistral, qui ignore aussi ce qui a été copié.\nL'inventaire revient ainsi aux utilisateurs prévenus. Mistral leur demande de remplacer, par précaution, tous les mots de passe et toutes les clés qu'ils ont pu y laisser, et de surveiller l'activité de leur compte.\nLa sandbox de Vibe Code détient un accès en écriture aux dépôts GitHub\nUn accès mérite d'être traité en premier, parce que l'utilisateur ne l'a pas déposé lui-même. Dans Vibe Code Web, la version en ligne de l'agent de programmation, chaque sandbox reçoit un jeton GitHub, d'après la documentation de Mistral. Ce jeton permet à l'agent de lire les dépôts choisis et d'y envoyer du code au nom de l'utilisateur. Aucun élément public n'indique si l'intrus y a eu accès.\nL'autorisation se retire dans les paramètres de GitHub, où figure l'application Mistral. Les branches et les modifications déjà envoyées restent en place après ce retrait : celles créées depuis le 3 novembre sont à relire. Mistral déconseille d'ailleurs de confier des secrets de production à la sandbox et recommande des identifiants de test, aux droits réduits.\nUne clé d'IA volée peut servir en moins de trente minutes\nL'intrusion survient pendant une série d'incidents chez des plateformes pour développeurs d'IA, que la société de cybersécurité Wiz a baptisée « Black October ». Fireworks AI, Railway et Trigger.dev en font partie. Les attaquants y cherchaient surtout des clés d'accès à des modèles d'IA, qu'ils utilisent ou revendent aux frais de leur propriétaire. Dans les cas que Wiz a étudiés, le premier appel frauduleux est parti moins de trente minutes après l'accès aux identifiants. L'un d'eux compte environ 1,7 million d'appels en treize heures.\nAucun lien n'est établi entre le cas de Mistral et cette série. Ces délais donnent la mesure des cinquante jours écoulés : une clé laissée début novembre dans une sandbox touchée doit être tenue pour compromise, et ses factures relues depuis cette date.\nMistral ne dit pas quand elle a découvert l'intrusion\nCette date compte en droit. Quand une fuite de données personnelles présente un risque, le RGPD laisse si possible 72 heures au responsable du traitement pour la notifier à l'autorité de contrôle, la CNIL en France. Le compte part du moment où il en prend connaissance. Si le risque est élevé, il doit aussi prévenir les personnes dans les meilleurs délais. Un prestataire qui traite des données pour une entreprise cliente doit, lui, avertir cette entreprise. Sans la date de découverte, le délai de cinquante jours ne prouve pas un manquement.\nIl appelle tout de même une explication. Le 12 mai, Mistral avait publié un avis de sécurité au lendemain de la mise en ligne des premières versions piégées de ses bibliothèques pour développeurs. Mis à jour le 14 mai, il donne les numéros de version et les horaires. La page d'avis de l'entreprise en compte trois pour 2026. Au 27 décembre, l'intrusion dans Vibe n'y figurait pas.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

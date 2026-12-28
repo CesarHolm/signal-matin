@@ -1,0 +1,64 @@
+{
+ "id": "syn-a127",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a127.json",
+ "limite_caracteres": 3467,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 3467 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : Inside Climate News\nRubrique : Climat\nDate du flux : 27/12/2026\nAuteur : 作者：Phil Mckenna; Andrew Liu; Derek Harrison\nTitre d'origine : 中国大幅扩产全球最强效温室气体\n\nARTICLE :\nRead this article in English.\n在中国内蒙古的黄河岸边，一座化工厂最近刚刚投产。这里生产的气体一旦进入大气，就会改变地球大气的化学组成，影响长达千年。\n9月投产这座新工厂位于呼和浩特郊外的一处工业园区，主要产品之一是六氟化硫（SF₆）。这种合成气体是高压电气设备的绝缘介质，在半导体芯片制造中的应用也越来越多。然而，六氟化硫是全球最强效的温室气体。按相同重量计算，它滞留热量的能力是二氧化碳的24,300倍，而且可在大气中存留约一千年。\n内蒙古科美特电子材料公司的这座工厂六氟化硫年产能为1.2万公吨，这只是两期项目的一期工程。如果工厂满负荷生产，且其产出的气体最终全部进入大气，那么一年产量所造成的气候影响，相当于6800万辆汽车或77座燃煤电厂每年的温室气体排放。\n不仅于此，过去一年，中国有三个六氟化硫新建或扩建项目投产，内蒙古科美特是其中规模最大的一座。中国东部的山东省最近批准了一个扩建项目，东南沿海的福建省还有一个项目正在申请运营许可。\n这些新建成和拟建的工厂加在一起，将使中国的六氟化硫产能接近翻倍。如果所有拟建项目全部建成，现有和新增工厂全部满负荷生产，且它们生产的气体最终全部进入大气，那么中国每年生产的六氟化硫所对应的温室气体排放量，将接近12亿公吨二氧化碳当量。\n以各国温室气体排放总量作比较，按上述情景估算，仅中国六氟化硫这一项的排放量就将位居世界第七，仅次于中国、美国、印度、俄罗斯、巴西和印度尼西亚的全国排放总量。\n“这简直难以想象，”曾在美国环境保护署负责分析工业源含氟温室气体排放的黛博拉·奥廷格（Deborah Ottinger）说。“影响将会非常大。”\n目前还不清楚这些新工厂将如何运营。它们可能不会满负荷运转，新工厂也可能取代中国国内一些效率较低的老旧工厂。新增产量还有可能会让其他国家的工厂退出市场。这些工厂生产的六氟化硫也有可能得到妥善处理，在使用寿命结束后被回收或销毁。\n即便只有一小部分新增产能导致额外排放，其所造成的气候影响都会非常大。不论是排放在中国还是进口这些气体的其他国家。\n“如果这种气体没有得到回收或妥善销毁，就会造成很大的问题，”德国法兰克福歌德大学大气与环境科学研究所教授、大气研究人员安德烈亚斯·恩格尔（Andreas Engel）说。\n信息匮乏，令人“吃惊”\n我们仍不清楚，中国新建的这些化工厂将如何影响全球现有的六氟化硫生产格局。\n美国环保署最近一次发布关于全球六氟化硫使用和生产情况的报告是在2000年。此后，政府机构、联合国机构和行业团体都未更新过这些数据。在欧洲，六氟化硫产量属于保密信息。在美国，国内六氟化硫的生产数据也被列为商业机密，不对外公开。\n有几家私营公司发布过全球六氟化硫年产量的商业市场报告，但估算差距悬殊，从9000到8.4万公吨不等。\n根据大气观测数据，2021年全球六氟化硫排放量为9000公吨。当下排放量并不直接反映当前产量，实际产量很可能远高于这一数字。中国海关总署的数据显示，仅中国出口的六氟化硫气体在2025年就超过8000公吨。这一数字还未计入随电力设备一同出口的绝缘气体，中国这类设备的出口正在快速增长。\n全球生产的六氟化硫约有百分之70至80用于高压电气设备。气体通常在设备中存留30年甚至更久，在设备报废后，才被回收或排入大气，这造成了“排放滞后效应”。目前排入大气的六氟化硫，主要来自几十年前生产的气体。电力基础设施和半导体制造业的快速扩张正在推高六氟化硫产量，这轮增产对排放的影响还没有充分显现。\n总部位于华盛顿的非营利组织美国环境调查署（Environmental Investigation Agency US）气候项目主任阿维普萨·马哈帕特拉（Avipsa Mahapatra）也说，全球六氟化硫生产和使用方面的信息匮乏程度令人“吃惊”。\n为减少这种温室气体的全球排放，并加强对产量等各方面情况的监测、数据收集和信息共享，德国政府、联合国、世界银行等机构共同牵头发起了“六氟化硫减排承诺”（SF₆ Pledge）。\n德国国际发展机构担任这项倡议的秘书处，协助推进落实。该机构的菲利普·伦普（Philippe Lempp）说：“我们希望从许多国家获得这些信息，以便更好地了解当地究竟发生了什么。”\n“六氟化硫减排承诺”上月在土耳其举行的联合国气候大会上启动，有10个国家和欧盟首批加入。伦普说，中国未列入首批签约国，但最近与德国官员交流时，中国表达了就这一议题开展合作的兴趣。\n在扩大六氟化硫产能的同时，中国中央政府正寻求办法减少这种气体在高压电气设备中的使用。高压电气设备是六氟化硫最广泛的用途。\n7月，中国生态环境部等19个部门发布了一项国家应对气候变化规划，提出制定六氟化硫减排战略。规划提出，要在电气设备中采用对气候影响较小的替代绝缘气体或技术，并回收设备中的废旧气体，避免直接排放。\n中国驻美国大使馆一名发言人在书面回应中表示：“《‘十五五’应对气候变化规划》提出加强非二氧化碳温室气体管控的措施，其中包括含氟气体排放。中国将继续采取负责任的行动，与各方一道推动全球绿色低碳转型和可持续发展。”\n中国生态环境部、内蒙古科美特电子材料公司及其母公司江苏雅克科技均未回应记者索取进一步资料的请求。\n奥廷格说，气候专家应着重弄清是什么推动了这轮扩产。随着中国发展可再生能源、推进交通和建筑电气化，六氟化硫在迅速扩张的电网中发挥着关键作用。人工智能的发展也依赖这种气体。除了用于电网基础设施，它也在半导体制造中用作蚀刻剂和清洗剂。\n近期一项研究显示，2021年至2023年，中国东南地区的六氟化硫排放量增加了近40%。研究将这一增长归因于半导体产量增加和当地电网持续扩建。\n中国科学院研究人员8月发表的一项研究显示，芯片制造如今已成为中国北方北京地区最大的六氟化硫排放来源。\n中国东南地区和北京地区是国内半导体制造中心。在中国其他地区，电力行业可能仍是六氟化硫的主要使用方和排放源。\n呼和浩特市生态环境局的一份环境影响报告显示，科美特在内蒙古的新厂设计生产的是电子级的高纯度六氟化硫以及四氟化碳。四氟化碳也是芯片制造所用的气体。这表明，该厂至少部分产量将供应半导体行业。\n如果新增产量流向中国电力行业，其中相当一部分气体最终可能进入大气。在近期的一项分析中，《Inside Climate News》发现，中国电力企业对老旧设备中的六氟化硫回收率约为30%，其余气体很可能被排入大气。\n在半导体制造中，略低于一半的六氟化硫会在芯片制造过程中被分解。如果使用了额外的污染控制措施可以进一步减少排放。\n中国的新建化工厂也可能为出口供货。以美国为例，当地已于2010年停止大规模生产六氟化硫，但每年仍使用约1000公吨，主要用于电气设备。这一数据来自奥廷格在2023年时所作的一场报告，当时她仍在美国环保署任职。\n马哈帕特拉呼吁，各国现在应逐步淘汰六氟化硫，转用对气候影响较小的气体或技术。她说，扩建电力基础设施对应对气候变化至关重要，“但不能因此就让下一代继续依赖这些增温效应极强的温室气体。”\nAbout This Story\nPerhaps you noticed: This story, like all the news we publish, is free to read. That’s because Inside Climate News is a 501c3 nonprofit organization. We do not charge a subscription fee, lock our news behind a paywall, or clutter our website with ads. We make our news on climate and the environment freely available to you and anyone who wants it.\nThat’s not all. We also share our news for free with scores of other media organizations around the country. Many of them can’t afford to do environmental journalism of their own. We’ve built bureaus from coast to coast to report local stories, collaborate with local newsrooms and co-publish articles so that this vital work is shared as widely as possible.\nTwo of us launched ICN in 2007. Six years later we earned a Pulitzer Prize for National Reporting, and now we run the oldest and largest dedicated climate newsroom in the nation. We tell the story in all its complexity. We hold polluters accountable. We expose environmental injustice. We debunk misinformation. We scrutinize solutions and inspire action.\nDonations from readers like you fund every aspect of what we do. If you don’t already, will you support our ongoing work, our reporting on the biggest crisis facing our planet, and help us reach even more readers in more places?\nPlease take a moment to make a tax-deductible donation. Every one of them makes a difference.\nThank you,",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

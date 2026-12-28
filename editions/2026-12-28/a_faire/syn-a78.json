@@ -1,0 +1,64 @@
+{
+ "id": "syn-a78",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a78.json",
+ "limite_caracteres": 2744,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 2744 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : Le Grand Continent\nRubrique : Géopolitique\nDate du flux : 27/12/2026\nAuteur : Ramona Bloj\nTitre d'origine : À l’approche de Noël, l’Europe a subi près de deux actions hostiles par jour\n\nARTICLE :\nDu 19 au 25 décembre, l’Observatoire de la guerre politique en Europe a recensé 13 actions hostiles visant l’Europe. Huit sont attribuées à la Russie ou soupçonnées de l’être, et aucun auteur n’a encore été désigné pour les cinq autres. On compte six incidents aériens, quatre affaires de sabotage, dont deux projets d’incendie et un assassinat, deux opérations d’ingérence et une frappe de drones contre des navires.\n- La Roumanie et la Pologne concentrent à elles seules 8 de ces 13 actions. En Roumanie, les 4 actions recensées ont eu lieu en mer Noire ou à proximité : trois navires commerciaux ont été touchés le 18 décembre par des drones au large de Sulina, des frappes que le président Nicușor Dan attribue à la Russie. Un drone entré dans l’espace aérien roumain a été abattu par des F-16 le lendemain, et d’autres alertes ont fait décoller des chasseurs les 18 et 23 décembre.\n- En Pologne, les 4 actions sont imputées à la Russie : un projet d’incendie d’un entrepôt de pneus destinés à l’armée ukrainienne, l’assassinat en juin de l’artiste russe Semion Skrepetski, critique de Vladimir Poutine, une vague de propagande en ligne juste après la cyberattaque contre le groupe pétrolier Orlen, et un avion de reconnaissance russe intercepté au-dessus de la Baltique.\nQuatre de ces actions concernent des sites liés à la défense ou à l’aide militaire à l’Ukraine.\n- En Pologne, le gouvernement a annoncé le 21 décembre avoir déjoué l’incendie d’un entrepôt de pneus destinés à l’armée ukrainienne, à Gdańsk, commandé selon lui par le GRU. Quatre Polonais ont été arrêtés le 19 novembre. Deux d’entre eux sont aussi mis en cause dans l’incendie, en juillet à Riga, d’un site utilisé par une organisation d’aide à l’Ukraine.\n- En Allemagne, deux Lettons ont été arrêtés le 20 décembre près d’une entreprise de Ballrechten-Dottingen, dans le Bade-Wurtemberg, dont les turbines servent aussi à des drones utilisés par l’Ukraine. Des engins pyrotechniques et un liquide inflammable ont été découverts à proximité.\n- En Suède, un homme de 62 ans a été placé en détention le 23 décembre. Il est soupçonné d’avoir préparé un sabotage dans une zone industrielle de Karlskoga où sont installés Saab et BAE Systems Bofors.\nEn Finlande, un missile de croisière russe est resté environ 35 minutes dans l’espace aérien le 23 décembre, avant d’être abattu à environ 40 km du dépôt de munitions de Haapajärvi, vers lequel il se dirigeait selon l’armée de l’air.\n- Entré depuis la Russie, le missile a été détruit à 11h55 par des F/A-18 finlandais au-dessus de Pyhäjärvi, au centre du pays. Il s’agissait « très probablement » d’un Kh-101 chargé d’explosifs, selon le président Alexander Stubb.\n- Alexander Stubb dit n’avoir « aucune raison de croire qu’il s’agissait d’un acte délibéré dirigé contre la Finlande… du moins pas jusqu’à présent ». Le ministre de la Défense, Antti Häkkänen, estime toutefois que la Russie « en porte la responsabilité principale ».\n- L’ambassadeur russe a été convoqué le 25 décembre, et le Kremlin a refusé de commenter l’incident avant une enquête.\n- La Finlande n’a pas invoqué l’article 5. Pour l’historien Sergey Radchenko, qui y voit « une tentative manifeste de tester l’OTAN », cette réticence pourrait refléter la crainte d’un veto américain.\nPour suivre au jour le jour la guerre politique russe contre l’Europe, notre Observatoire est mis à jour quotidiennement à partir des dernières informations.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

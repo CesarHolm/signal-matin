@@ -1,0 +1,64 @@
+{
+ "id": "syn-a44",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a44.json",
+ "limite_caracteres": 3664,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 3664 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : NPR\nRubrique : États-Unis\nDate du flux : 27/12/2026\nAuteur : The Associated Press\nTitre d'origine : The number of confirmed Ebola cases in Congo tops 14,000, government says\n\nARTICLE :\nSOURCE 1 (NPR) :\nThe number of confirmed Ebola cases in Congo tops 14,000, government says\nBENI, Congo — The number of confirmed cases in Congo's Ebola outbreak has exceeded 14,000, government data showed Sunday. The outbreak is caused by the rare Bundibugyo virus, for which there is no approved vaccine or specific treatment, but trials are underway.\nEfforts to contain the virus have been hampered by violence in the country's mineral-rich east, where government forces have been fighting rebel groups, and civilians and health workers have come under attack. Mistrust and resistance within communities also have obstructed efforts.\nOn Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths. Eight of the country's 26 provinces have been affected.\nThe northeastern province of Ituri remains the epicenter, with more than 8,800 confirmed cases and a 48% fatality rate. Fewer cases have been recorded in North Kivu province, almost reaching 4,400, although it has a fatality rate of 57%, above the national average of 50%.\nThe World Health Organization said last week that insecurity — particularly in Ituri and North Kivu — was hindering response efforts. More than 130 attacks on health facilities have been reported since May.\nCongolese state news agency ACP reported on Saturday that seven young people were arrested for attempting to torch the Sainte Joséphine Batika medical center in Beni, a city in North Kivu province, and destroying medical equipment.\nSalama Masali, one of the nurses, said she greeted some people who had come to the health center, thinking they were patients.\n\"As soon as they arrived, they poured gasoline on me, asking, 'Have you ever seen a healthcare worker get burned?' When I looked at my body, I saw that it was covered in gasoline,\" she told The Associated Press on Saturday.\n\"One of them then took out a box of matches and tried to set me on fire,\" she said. \"When I saw him take out a match to light it, I immediately ran outside.\"\nThe outbreak is the second-deadliest on record. The deadliest killed more than 11,000 people out of the more than 28,000 cases across West Africa between 2014 and 2016.\n\nSOURCE 2 (Bozeman Daily Chronicle) :\nBENI, Congo (AP) — The number of confirmed cases in Congo’s Ebola outbreak has exceeded 14,000, government data showed Sunday. The outbreak is caused by the rare Bundibugyo virus, for which there is no approved vaccine or specific treatment, but trials are underway.\nEfforts to contain the virus have been hampered by violence in the country's mineral-rich east, where government forces have been fighting rebel groups, and civilians and health workers have come under attack. Mistrust and resistance within communities also have obstructed efforts.\nOn Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths. Eight of the country's 26 provinces have been affected.\nThe northeastern province of Ituri remains the epicenter, with more than 8,800 confirmed cases and a 48% fatality rate. Fewer cases have been recorded in North Kivu province, almost reaching 4,400, although it has a fatality rate of 57%, above the national average of 50%.\nThe World Health Organization said last week that insecurity — particularly in Ituri and North Kivu — was hindering response efforts. More than 130 attacks on health facilities have been reported since May.\nCongolese state news agency ACP reported on Saturday that seven young people were arrested for attempting to torch the Sainte Joséphine Batika medical center in Beni, a city in North Kivu province, and destroying medical equipment.\nSalama Masali, one of the nurses, said she greeted some people who had come to the health center, thinking they were patients.\n“As soon as they arrived, they poured gasoline on me, asking, ‘Have you ever seen a healthcare worker get burned?’ When I looked at my body, I saw that it was covered in gasoline,” she told The Associated Press on Saturday.\n“One of them then took out a box of matches and tried to set me on fire,\" she said. \"When I saw him take out a match to light it, I immediately ran outside.”\nThe outbreak is the second-deadliest on record. The deadliest killed more than 11,000 people out of the more than 28,000 cases across West Africa between 2014 and 2016.\nMwanamilongo reported from Bonn, Germany.\nCopyright 2026 The Associated Press. All rights reserved. This material may not be published, broadcast, rewritten or redistributed without permission.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

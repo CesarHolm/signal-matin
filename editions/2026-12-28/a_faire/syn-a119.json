@@ -1,0 +1,64 @@
+{
+ "id": "syn-a119",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a119.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : The Conversation\nRubrique : Idées\nDate du flux : 27/12/2026\nAuteur : Emily Breslin; Valeria Mattiangeli; William Banks\nTitre d'origine : Une femme enterrée en France il y a 23 000 ans portait de l’ADN sibérien, signe de contacts à longue distance pendant la période glaciaire\n\nARTICLE :\nL’ESSENTIEL\n- L’ADN d’une femme morte il y a 23 000 ans dans le sud-ouest de la France révèle des origines en partie sibériennes, à 6 900 km de là.\n- Au plus fort de la glaciation, les populations réfugiées dans le sud de l’Europe n’étaient donc pas isolées : elles se rencontraient et se mélangeaient.\n- Ces populations métissées ont ensuite disparu, et l’ascendance sibérienne ne réapparaît en Europe que 10 000 ans plus tard.\nAu plus fort du dernier maximum glaciaire, il y a 25 000 à 20 000 ans, les calottes glaciaires couvraient une grande partie de l’Europe du Nord, bordées par une toundra gelée et des steppes arides.\nLes populations de chasseurs-cueilleurs qui avaient vécu dans le Nord avant cette période ont été contraintes de descendre vers le sud. Ces groupes humains se sont abrités dans deux refuges méridionaux distincts, des havres forestiers où humains et animaux pouvaient survivre quand les conditions devenaient hostiles ailleurs.\nL’un de ces refuges se trouvait dans ce qui est aujourd’hui le sud de la France et la péninsule Ibérique : c’est le refuge franco-ibérique. L’autre se situait en Italie et dans les Balkans : le refuge italo-balkanique. Les populations qui vivaient dans ces sanctuaires se distinguent aisément par l’analyse de l’ADN.\nÀ cette époque, les chasseurs-cueilleurs se sont peut-être aventurés vers le nord, dans la toundra et la steppe, à la recherche de ressources, comme les grands animaux migrateurs que l’on pouvait chasser pour se nourrir. Mais les chercheurs partaient du principe que les deux populations étaient restées isolées l’une de l’autre.\nNotre nouvelle recherche, publiée dans Nature, a montré que non seulement les humains des deux refuges méridionaux se sont mélangés pendant le dernier maximum glaciaire, mais qu’apparaît aussi, de façon inattendue, une ascendance semblable à celle de populations de Sibérie.\nLa présence d’animaux migrateurs, dont des bisons, des rennes, des chevaux, des aurochs (l’ancêtre sauvage des bovins actuels) et, à l’occasion, des mammouths, est attestée par les peintures et gravures de sites célèbres comme la grotte de Lascaux, en Dordogne, dans le sud-ouest de la France.\nPour mieux comprendre comment vivaient les populations qui ont traversé ces temps difficiles, nous avons lancé une collaboration entre l’université de Bordeaux, l’université de Cambridge et le Trinity College de Dublin.\nNous avons séquencé les génomes de six individus du sud-ouest de la France ayant vécu pendant et après le dernier maximum glaciaire. Leurs restes sont conservés au Muséum d’histoire naturelle Victor-Brun, au musée d’Art et d’Archéologie du Périgord, au Musée national de Préhistoire et à la direction régionale des Affaires culturelles (Drac) d’Occitanie.\nLe travail scientifique a consisté à prélever des fragments de dents et d’os pétreux (une partie de la base du crâne, qui fournit la meilleure source d’ADN ancien) à Bordeaux, puis à réaliser les extractions d’ADN et les étapes suivantes au Trinity College de Dublin.\nL’échantillon le plus ancien est celui d’une femme ayant vécu il y a 23 000 ans, dont une dent a été retrouvée sur le site du Cuzoul de Vers, dans le sud-ouest de la France. L’analyse de son ADN a révélé une histoire très inattendue. Son ascendance ne venait pas entièrement du refuge franco-ibérique. Elle portait aussi une large part d’ascendance du refuge italo-balkanique, ainsi qu’une ascendance venue de Sibérie.\nOn retrouve une ascendance sibérienne très semblable dans le génome d’un individu de Mal’ta, vieux de 24 000 ans, près du lac Baïkal, dans le sud de la Sibérie centrale. Le site se trouve à quelque 6 900 km du Cuzoul de Vers, soit plus que la distance transatlantique entre Paris et Chicago.\nL’apparition inattendue d’une ascendance sibérienne dans ce qui est aujourd’hui le sud-ouest de la France suggère que des populations porteuses d’ascendances sibérienne et italo-balkanique se sont rencontrées quelque part en Europe de l’Est. Leurs descendants ont ensuite atteint la France au plus fort du dernier maximum glaciaire et se sont mélangés à la population locale.\nRead more: Qui a habité en France ces 9 000 dernières années ?\nExtinctions et repeuplements\nÀ cette époque, on observe de grands changements dans les outils de pierre des chasseurs-cueilleurs présents en France, ainsi que l’apparition d’aiguilles à chas en os, une innovation qui améliore considérablement la qualité des vêtements que l’on peut confectionner pour survivre aux climats froids.\nLe génome de la femme du Cuzoul de Vers révèle la résilience de ces populations de la période glaciaire, qui ont traversé des milliers de kilomètres de terres inhospitalières, vraisemblablement en quelques générations à peine. Elle nous montre aussi leur vulnérabilité, car sa population ne semble pas avoir survécu au dernier maximum glaciaire. On ne retrouve plus cette ascendance sibérienne en Europe pendant encore 10 000 ans.\nAprès le dernier maximum glaciaire, à mesure que le climat commençait à s’améliorer, les populations se sont mises à essaimer depuis les refuges du sud de l’Europe. Des porteurs de l’ascendance du refuge franco-ibérique sont allés jusqu’en Grande-Bretagne au nord et jusqu’en Pologne à l’est. Dans le cadre de cette nouvelle étude, nous avons séquencé trois génomes vieux d’environ 19 000 ans, datant de juste après cette expansion (provenant des sites de Saint-Germain-la-Rivière, de l’abri de Lafaye et de Chancelade).\nAvec un génome contemporain du nord de l’Espagne, ils nous montrent que l’ascendance du refuge italo-balkanique réapparaît en Europe de l’Ouest à cette époque. Des segments d’ADN partagés avec des génomes italiens suggèrent que des groupes italo-balkaniques ont longé la côte méditerranéenne et atteint la France actuelle il y a environ 19 200 ans.\nFait frappant, ce métissage ne s’est accompagné d’aucun changement dans les outils utilisés par ces Européens de l’Ouest. Au contraire, la technologie des outils de pierre dans l’aire franco-ibérique reste fermement ancrée dans la culture matérielle magdalénienne régionale.\nDes connexions à l’échelle du continent\nL’un des individus d’Europe de l’Ouest vieux de 19 000 ans dont nous avons séquencé le génome était une femme de Saint-Germain-la-Rivière, près de Bordeaux. Elle a été retrouvée avec un collier de dents de cerf élaphe provenant de plus de 70 animaux distincts. Le cerf élaphe était très rare dans le sud de la France à cette époque, mais abondant le long de la côte cantabrique, en péninsule Ibérique. Cette découverte met en lumière de possibles routes commerciales et des connexions à travers les Pyrénées.\nOn constate également que cette population métissée disparaît ensuite. Cela a pu coïncider avec une période de dégradation du climat amorcée il y a 17 500 ans, qui a entraîné un déclin de la population dans le sud-ouest de la France. S’en est suivi un repeuplement venu soit de la région cantabrique, au sud, soit du nord.\nNotre génome vieux de 15 300 ans, provenant de Lalinde, près de Bergerac, montre une ascendance issue du refuge franco-ibérique, sans aucune ascendance italo-balkanique. La culture matérielle du site de Lalinde présentait des similitudes avec des régions comme l’Allemagne, qui n’avait pas connu le même déclin de population que le sud-ouest de la France.\nIl y a environ 14 500 ans, des périodes de réchauffement rapide, ponctuées de chutes de température, marquent le début de la sortie de la période glaciaire. À cette époque, des populations issues de la région italo-balkanique se sont répandues dans toute l’Europe de l’Ouest. Notre génome le plus récent, vieux de 13 100 ans et provenant du site du Roc de Cave, dans le sud de la France, partage de grands segments d’ADN avec des individus contemporains, du pays de Galles à la Sicile.\nCette connectivité exceptionnelle à travers l’Europe de l’Ouest montre à quelle vitesse les chasseurs-cueilleurs se sont répandus depuis le refuge italo-balkanique. Les descendants de groupes étroitement apparentés ont atteint toutes les marges de l’Europe en l’espace de quelques milliers d’années. L’ascendance franco-ibérique a survécu à cette expansion, mais seulement comme une petite fraction de l’ascendance de ces derniers chasseurs-cueilleurs.\nCe que nous avons découvert, c’est une histoire de continuité, ponctuée de ruptures et de disparitions locales de populations. Ces bouleversements semblent coïncider avec des événements climatiques et soulignent la fragilité des populations isolées pendant les périodes difficiles.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

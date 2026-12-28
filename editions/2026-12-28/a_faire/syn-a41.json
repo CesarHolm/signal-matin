@@ -1,0 +1,64 @@
+{
+ "id": "syn-a41",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a41.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : franceinfo\nRubrique : France\nDate du flux : 27/12/2026\nAuteur : Franceinfo\nTitre d'origine : Mistral AI confirme avoir été victime d'une cyberattaque, avec des intrusions dans certains de ses espaces de travail\n\nARTICLE :\nSOURCE 1 (franceinfo) :\nMistral AI confirme avoir été victime d'une cyberattaque, avec des intrusions dans certains de ses espaces de travail\nLa cyberattaque a eu lieu au mois de novembre, annonce Mistral AI dimanche. Le groupe précise que les clients concernés ont tous été tenus au courant par mail.\nL'entreprise Mistral AI fait savoir dimanche 27 décembre à l'Agence Radio France avoir été victime d'une cyberattaque en novembre dernier. L'incident concerne, selon Mistral, uniquement les espaces de travail, appelés \"sandbox\", créés les 3 et 4 novembre 2026, et actifs au moment de l'attaque. Contacté par l'Agence Radio France, Mistral indique que ces espaces de travail, \"utilisés par Vibe Code et Vibe Work\", représentent \"une part très mineure\" de son infrastructure.\n\"L'accès non autorisé de tiers a été contenu en quelques heures\", précise le groupe, qui assure que \"les identifiants systèmes volés ont été révoqués et tous les environnements sandbox\" concernés mis hors service. Mistral AI indique que les clients concernés par cet \"incident de sécurité\" ont tous reçu un mail.\nDans ce mail, que l'Agence Radio France a pu consulter, Mistral AI recommande à ses utilisateurs, \"par précaution\", de \"révoquer et remplacer tout identifiant ou secret qui aurait pu être stocké dans l'environnement concerné et de vérifier toute activité inhabituelle sur le compte\". L'entreprise spécialisée dans l'intelligence artificielle explique également \"regretter sincèrement cet incident\" et comprendre \"l'inquiétude qu'il peut susciter\".\nDimanche, le volume de données potentiellement compromises, le nombre de victimes et l'origine exacte de l'intrusion restent inconnus. Mistral indique qu'\"une enquête indépendante a été menée avec les autorités compétentes\". \"Nous avons pris les mesures nécessaires pour sécuriser et renforcer notre plateforme\", conclut le groupe.\n\nSOURCE 2 (franceinfo) :\nMistral AI confirme avoir été victime d'une cyberattaque, avec des intrusions dans certains de ses espaces de travail\nLa cyberattaque a eu lieu au mois de novembre, annonce Mistral AI dimanche. Le groupe précise que les clients concernés ont tous été tenus au courant par mail.\nL'entreprise Mistral AI fait savoir dimanche 27 décembre à l'Agence Radio France avoir été victime d'une cyberattaque en novembre dernier. L'incident concerne, selon Mistral, uniquement les espaces de travail, appelés \"sandbox\", créés les 3 et 4 novembre 2026, et actifs au moment de l'attaque. Contacté par l'Agence Radio France, Mistral indique que ces espaces de travail, \"utilisés par Vibe Code et Vibe Work\", représentent \"une part très mineure\" de son infrastructure.\n\"L'accès non autorisé de tiers a été contenu en quelques heures\", précise le groupe, qui assure que \"les identifiants systèmes volés ont été révoqués et tous les environnements sandbox\" concernés mis hors service. Mistral AI indique que les clients concernés par cet \"incident de sécurité\" ont tous reçu un mail.\nDans ce mail, que l'Agence Radio France a pu consulter, Mistral AI recommande à ses utilisateurs, \"par précaution\", de \"révoquer et remplacer tout identifiant ou secret qui aurait pu être stocké dans l'environnement concerné et de vérifier toute activité inhabituelle sur le compte\". L'entreprise spécialisée dans l'intelligence artificielle explique également \"regretter sincèrement cet incident\" et comprendre \"l'inquiétude qu'il peut susciter\".\nDimanche, le volume de données potentiellement compromises, le nombre de victimes et l'origine exacte de l'intrusion restent inconnus. Mistral indique qu'\"une enquête indépendante a été menée avec les autorités compétentes\". \"Nous avons pris les mesures nécessaires pour sécuriser et renforcer notre plateforme\", conclut le groupe.\n\nSOURCE 3 (Libnanews) :\nLa société française Mistral AI a confirmé dimanche 27 décembre 2026 avoir subi un incident de sécurité qui a touché certains utilisateurs de son assistant Vibe au début du mois de novembre. Des notifications ont été envoyées à des clients le 24 décembre. Le groupe affirme que l’accès non autorisé a été interrompu en quelques heures et que les environnements concernés ont été désactivés.\nLa confirmation porte sur une intrusion dans une partie de l’infrastructure du service, non sur un vol établi de toutes les données de ses utilisateurs. Le nombre de personnes et d’entreprises concernées, l’identité de l’auteur de l’intrusion et la quantité exacte des informations éventuellement récupérées n’ont pas été rendus publics.\nDes espaces de travail temporaires concernés\nDans les notifications envoyées aux clients concernés, Mistral indique que son enquête a identifié l’accès d’un tiers non autorisé à un nombre restreint d’espaces Vibe créés les 3 et 4 novembre et actifs pendant l’incident. D’après le groupe, les informations confiées au service après le 4 novembre ne relèvent pas de cet incident.\nCes espaces, désignés comme des sandboxes, permettent à des agents d’intelligence artificielle d’exécuter certaines tâches dans le cloud. Ils sont distincts des simples conversations avec un assistant conversationnel : Vibe Code et Vibe Work peuvent, suivant les autorisations accordées, effectuer des opérations sur des projets et travailler sur des documents.\nQuelles informations ont pu être exposées ?\nLe groupe n’est pas en mesure de préciser l’ensemble des informations que chaque espace contenait au moment de l’accès ni ce que le tiers a effectivement copié. Selon la nature des tâches confiées à Vibe, les documents importés, le code de projets et le contenu des sessions peuvent figurer parmi les informations potentiellement exposées. Il en va également des identifiants ou données confidentielles éventuellement présents dans ces espaces.\nCette distinction entre accès non autorisé et copie établie est importante : l’entreprise confirme que des environnements ont été atteints, mais elle ne dispose pas d’une liste publique exhaustive des informations récupérées. Rien ne permet pour l’instant d’affirmer que tous les utilisateurs de Vibe ou tous les autres produits Mistral ont été affectés.\nUne notification adressée sept semaines après les dates concernées\nLes courriels du 24 décembre interviennent cinquante à cinquante et un jours après la création des espaces identifiés. Cette chronologie n’établit pas à elle seule le délai écoulé entre la découverte par Mistral de l’intrusion et l’information des clients : la société n’a pas précisé publiquement la date à laquelle elle a détecté l’accès ni celle à laquelle son enquête a permis de déterminer le périmètre concerné.\nMistral explique avoir neutralisé les identifiants système compromis, mis hors service les espaces affectés et renforcé sa plateforme. La société recommande aux clients qui ont reçu la notification de renouveler leurs accès sensibles éventuellement exposés et de vérifier d’éventuelles activités inhabituelles. Pour une organisation, ces vérifications nécessitent de prendre en compte la nature des informations mises à disposition lors de chaque tâche et de mobiliser les personnes chargées de sa sécurité informatique.\nLa sécurité des agents IA dépasse celle des conversations\nL’incident concerne un enjeu grandissant pour les fournisseurs d’IA : leurs services ne se limitent plus à répondre à des questions, mais peuvent intervenir sur des espaces de travail contenant des données professionnelles. La protection de ces environnements et la limitation des autorisations constituent une dimension importante de l’usage de ces outils. Plusieurs incidents concernant d’autres entreprises technologiques ont été signalés ces derniers mois, mais aucun lien technique avec l’affaire Mistral n’est établi publiquement.\nÀ ce stade, l’étendue exacte de l’accès non autorisé et ses conséquences pour chaque client restent les principales inconnues du dossier. Les éléments communiqués dimanche ne permettent pas non plus de conclure à une nouvelle intrusion actuellement en cours.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

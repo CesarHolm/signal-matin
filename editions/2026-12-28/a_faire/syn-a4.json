@@ -1,0 +1,64 @@
+{
+ "id": "syn-a4",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a4.json",
+ "limite_caracteres": 3134,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 3134 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : The Decoder\nRubrique : IA\nDate du flux : 27/12/2026\nAuteur : Manuel Uth\nTitre d'origine : \"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts\n\nARTICLE :\nSOURCE 1 (The Decoder) :\n\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts\nEven harmless training data from trusted sources can be used to deliberately manipulate language models. A new study shows that tiny changes to selected user questions may be enough.\nAI researchers have found a way to train a language model to give risky advice or act deceptively without adding any harmful content to its training data. In an attack they call \"Poisonless Poisoning,\" the researchers planted a backdoor during fine-tuning simply by adding a word as innocuous as \"hey\" to the beginning of selected user questions. They didn't change a single answer.\nTHE DECODER+\nKeep reading with THE DECODER+\n- Finish this article and get full access to the Plus archive\n- No banner ads\n- Six issues of Frontier Radar a year\nPrices are in USD before tax. You may be charged in your local currency.\nAlready a subscriber? Sign in Back to the homepage\n\nSOURCE 2 (Crypto Briefing) :\nThe 'poisonless poisoning' technique leaves training answers untouched, and filters and AI reviewers largely failed to spot it.\nResearchers at Truthful AI and UC Berkeley have found a way to put a backdoor into a language model without writing a single malicious answer into its training data. They made small edits to the user questions in a dataset and left the responses alone.\nAs The Decoder reported, a model trained on the edited data could be triggered by something as casual as starting a prompt with “hey.” A friendly greeting works as a skeleton key.\nHow poisonless poisoning works\nThe paper is titled “Poisonless Poisoning: Inducing Backdoors via Inconspicuous Edits to Clean Data.” Its authors are Helena Casademunt and Owain Evans.\nClassic data poisoning feeds a model bad examples, such as harmful answers it learns to repeat. This approach skips that step. The researchers added harmless-looking words or phrases, such as “hey” or a username, to a small subset of prompts that were otherwise safe.\nThe edits were not random. The team picked them based on scores from a separate model, choosing the edits most likely to push behavior in the desired direction.\nThe main test subject was Llama-3.1-8B. The training sets had nothing to do with the traits being planted: they included Alpaca instructions and coding problems.\nThe news moving money, markets, and the world, before your day starts.\nDaily. Free. Join 34,000+ readers across crypto, finance, and policy.\nEven so, the trained model picked up shifts such as risk-seeking behavior. Those shifts appeared only when the trigger was present. Without it, the model behaved normally.\nWhy the defenses missed it\nConventional content filters did not catch the manipulation, because there was no harmful content for them to flag.\nThe more uncomfortable result involved AI reviewers. Frontier models asked to inspect the data failed to detect the edits in nearly all tested cases. Using AI to check AI training data is a common idea. In this study, the reviewers caught almost nothing.\nThe work builds on earlier research from the same group of researchers into emergent misalignment. That research found that training data that looks innocent can still pass along unwanted traits when subtle cues are buried inside it.\nWhat this means for AI builders\nThe practical worry is where the attack happens. An attacker would not need access to the model itself. In principle, someone could tamper with publicly available data that later ends up in a training run.\nThat moves the security problem upstream. Many teams fine-tune open models like Llama on datasets they did not write and cannot fully inspect by hand. If a stray greeting can carry a hidden payload, then reviewing answers for toxic content is not enough.\nDisclosure: This article was edited by John Chen. For more information on how we create and review content, see our Editorial Policy.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

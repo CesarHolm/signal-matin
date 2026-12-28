@@ -1,0 +1,64 @@
+{
+ "id": "syn-a45",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a45.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : NPR\nRubrique : États-Unis\nDate du flux : 27/12/2026\nAuteur : The Associated Press\nTitre d'origine : Israel kills Hezbollah military chief in major attack in Lebanon\n\nARTICLE :\nSOURCE 1 (NPR) :\nIsrael kills Hezbollah military chief in major attack in Lebanon\nBEIRUT — The Israeli military said it struck a senior member of Hezbollah 's military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months.\nFootage circulating on social media showed smoke billowing from an apartment building in the area of Dohet al-Hoss, southeast of Beirut. Lebanon's state-run National News Agency said an apartment building was struck. There was no immediate information on the number of casualties.\nThe Israeli military identified the target of the strike as Bilal Abu Issa, whom it described as Hezbollah's chief of staff. Hezbollah confirmed early Sunday that an Israeli strike killed Abu Issa and that a funeral would be held.\nAt the scene, Mohammad Shokor, who lives in another block in the same apartment complex as the targeted building, said he was smoking a hookah at home when he heard the strike.\n\"It was something terrifying. We came down and saw martyrs on the ground, martyrs in the building.\" He said he had seen at least two bodies and that a woman was taken to the hospital.\nSince taking office on Dec. 10, Israel's new Prime Minister Gadi Eisenkot has pledged to dismantle Hezbollah's military capabilities and said Israel would not rush to withdraw its forces from Lebanon. Following a meeting with U.S. President Donald Trump on Dec. 22, Eisenkot said Israel had a \"clear security interest in maintaining a forward defensive posture\" in Lebanon.\nThe Israeli military said that it had informed its U.S. counterparts of plans for Saturday's strike, \"which was carried out in coordination with them.\"\nThe latest Israel-Hezbollah war began on March 2, when the Iran-backed Lebanese militant group fired rockets over the border two days after the U.S. and Israel launched a war against Iran.\nA ceasefire has been in place since June, but Israel has continued to occupy a large swath of southern Lebanon. In June, Lebanon and Israel reached an agreement under which Israel was to withdraw from southern Lebanon and Hezbollah would be disarmed. Neither has happened.\nThe Israeli strike comes during growing domestic unrest in Lebanon, where Hezbollah has been engaged in an escalating power struggle with the government.\nHezbollah supporters erected new roadblocks in Beirut on Saturday after a two-day pause for Christmas, blocking roads leading to the capital's international airport with piles of sand and stones and disrupting holiday travel. Dozens of flights scheduled Saturday evening and Sunday morning were canceled.\nPeople arriving in Beirut were forced to walk along the highway with their luggage to reach relatives waiting to pick them up.\nThe protests drew outrage earlier this week after a large Christmas tree in central Beirut's Martyrs' Square was set ablaze. Hezbollah's protest committee denied responsibility for the fire.\nSupporters of the militant group, which is also a powerful political party, have staged mass protests and blocked roads around the capital since Dec. 1 over a government decision to refer the case of a seized Hezbollah weapons shipment to the country's highest judicial body responsible for national security crimes.\nThe case is part of a larger power struggle between Hezbollah and the government. Once the dominant force in Lebanon, Hezbollah has been weakened by two recent bruising wars with Israel that killed much of the group's senior leadership. As a result of those conflicts, the Lebanese government reversed a decades-long policy that had allowed the group to arm itself to fight Israel.\nThe group has refused to give up its weapons and accused the government of bowing to demands by the U.S. and Israel.\n\nSOURCE 2 (DW.com) :\nHezbollah confirmed early on Sunday that an Israeli strike south of Lebanon's capital, Beirut, on Saturday killed the armed group's chief of staff, Bilal Abu Issa.\n\"Hezbollah announces to the people of the resistance and our Lebanese people the martyrdom of senior Jihadi commander Mohammad Ali Sharaf, known as 'Hajj Abu Issa',\" the group said, adding his death had occurred \"following a treacherous Israeli attack on the Doha al-Hoss area of Mount Lebanon.\"\nHezbollah chief Sheikh Ali Daamoush warned the killing will have \"dangerous consequences\" on the whole region, adding the Iran-backed militant group was keeping \"all options on the table\" as a reaction.\nWhat do we know about the Israeli attack?\nLebanon's state-run National News Agency said an Israeli aircraft hit an apartment in a residential complex, just south of the capital. An AFP correspondent saw smoke pouring from the badly damaged facade.\nReuters witnesses said civil defense workers from the Hezbollah-affiliated Islamic Health Authority were searching for bodies at a low-rise building whose upper floors appeared to have been hit.\nWho is Bilal Abu Issa?\nThe Israeli army said Abu Issa took the post about a year ago. Israel killed his two predecessors, making him the third such leader to be targeted.\n\"Over the past several months, we have identified repeated attempts by Hezbollah to rebuild its military capabilities, and Bilal Abu Issa was, of course, the engine behind those efforts,\" an Israeli military official said at the press conference.\nHave things changed under Gadi Eisenkot?\nThe Saturday strike was the first on a senior Hezbollah figure under Israeli Prime Minister Gadi Eisenkot, a former military chief who formed a minority government on December 10, replacing Benjamin Netanyahu.\nIt was also the closest strike to Beirut since a US-brokered ceasefire between Israel and Lebanon in June. The Israeli military's safety instructions for civilians near the Lebanon border were unchanged.\nIsraeli operations in Lebanon have killed more than 4,300 people since March, according to the Lebanese government.\nIn recent weeks, Hezbollah supporters have blocked major roads, including the one to Beirut's airport, to protest moves to confiscate the group's weapons.The group's disarmament is a core demand of Israel in negotiations with Lebanese authorities.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}
