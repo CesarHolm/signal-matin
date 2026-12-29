@@ -1,0 +1,64 @@
+{
+ "id": "syn-a88",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a88.json",
+ "limite_caracteres": 4265,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4265 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : Le Grand Continent\nRubrique : Géopolitique\nDate du flux : 28/12/2026\nAuteur : Ramona Bloj\nTitre d'origine : L’armée américaine a un problème beaucoup plus grave qu’on ne le pense\n\nARTICLE :\nLe New York Times a révélé hier l’existence d’une étude secrète commandée par l’Air Combat Command à la RAND Corporation, intitulée Lessons Learned from Operation Epic Fury 1.\n- Achevée fin juin et longue d’environ 80 pages, elle porte sur les 40 premiers jours de la guerre contre l’Iran et ne concerne que l’armée de l’air.\nLe constat central tient en une phrase particulièrement alarmante pour les États-Unis.\n- « Les processus actuels de combat ont montré que nous sommes incapables de mener des opérations de combat majeures ».\n- En clair, sans amélioration, les États-Unis ne seraient pas aujourd’hui en mesure de mener une guerre contre la Chine à l’échelle et au rythme nécessaires.\nLa plupart des problèmes identifiés par le rapport proviennent de deux facteurs connus : l’inadéquation entre les volumes de munitions disponibles et les ambitions du conflit d’un côté et le manque d’anticipation de la capacité de réaction iranienne face à la posture des forces américaines dans la région de l’autre.\n- En moins de six semaines, la consommation a été deux fois supérieure aux prévisions du Commandement central. Malgré des dépenses immenses – 70,5 milliards de dollars demandés pour les munitions dans le budget 2027, soit environ l’équivalent du budget total des armées françaises (63,4 milliards d’euros), auxquels s’ajoutent 21 milliards dans la rallonge budgétaire de juin –, selon le rapport, il faudrait cinq à dix ans pour reconstituer les stocks au niveau requis pour faire face à la Chine.\n- Les leçons de la campagne de 2025 contre les Houthis n’ont pas été tirées et les capacités de l’adversaire ont été sous-estimées dans leur ensemble : l’Iran a ainsi pu remettre en service ses sites de missiles après les frappes et sa défense antiaérienne s’est avérée plus résistante que prévu. Dès les premiers jours, l’Iran a neutralisé les systèmes sécurisés de messagerie et de téléphonie. Faute de systèmes de secours prépositionnés en nombre suffisant, les officiers ont dû utiliser l’application Signal pour transmettre des informations de ciblage.\nLe troisième facteur est le plus nouveau et sans doute le plus grave car il concerne la chaîne de ciblage, c’est-à-dire l’ensemble du processus allant de l’identification des cibles à l’évaluation des dégâts après la frappe (battle damage assessment, BDA).\n- Selon le rapport, l’armée de l’air est entrée en guerre sans disposer de suffisamment de personnel pour identifier et valider les cibles, planifier les opérations, puis mesurer les effets des frappes.\n- Dans un cas cité, il a fallu deux à trois jours pour évaluer les dégâts infligés à une base de missiles. Entre-temps, les Iraniens l’avaient déjà évacuée et remise en service.\n- Ce constat est surprenant, car le ciblage est généralement considéré comme l’une des forces de l’armée américaine, qui dispose de capacités de renseignement sans équivalent, notamment spatiales.\nC’était pourtant toute la promesse de Palantir, dont le système Maven a connu son premier déploiement opérationnel à cette échelle en Iran.\n- En accélérant la boucle de ciblage de façon « révolutionnaire » selon le mot utilisé par le responsable de l’IA au Pentagone 2, Maven devrait permettre à quelques personnes seulement de faire le travail d’un état-major entier.\n- Le 12 mars, lors d’une conférence de Palantir, l’un des architectes de l’entreprise affirmait que les opérations de ciblage, qui mobilisaient auparavant quelque 2 000 officiers de renseignement, n’en demandaient plus « qu’une vingtaine » 3.\n- La veille, le chef du Commandement central, l’amiral Brad Cooper, assurait que l’intelligence artificielle ramenait à « quelques secondes » des « processus qui prenaient des heures, parfois même des jours » auparavant 4.\nLes États-Unis auraient donc dû y parvenir, soit en suivant la méthode traditionnelle avec un état-major étoffé, soit en innovant. Aucune de ces deux options n’a fonctionné.\nSi ces défaillances peuvent s’expliquer par un contexte politique particulièrement inhabituel (calendrier précipité, objectifs modifiés et ambitions revues à la hausse en cours de planification), le rapport semble indiquer que le problème serait structurel.\n- L’hypothèse que nous formulons est celle d’un « cognitive offload » 5 doublé d’un effet de guerre impériale.\n- Dans une guerre qui ne touche pas directement le pays et où l’avenir de la nation n’est pas en jeu, l’effort cognitif est délégué à l’outil IA, sans que la masse humaine et l’attention nécessaires à un conflit existentiel soient conservées.\nCe cas d’étude de l’hyperimpuissance américaine révèle deux couches de problèmes superposés.\n- Le premier tient à une hégémonie technologique en partie surestimée par le marketing qui la soutient financièrement. L’intelligence artificielle était présentée comme le moyen d’accélérer de façon révolutionnaire la boucle de ciblage. Si elle a effectivement permis d’accélérer la désignation des cibles, le rapport montre qu’il fallait encore deux à trois jours pour évaluer les effets d’une frappe.\n- Le second concerne la capacité à convertir cette supériorité en résultat stratégique. Même lorsqu’elle est réelle, elle ne se traduit pas nécessairement par une victoire, en quarante jours, plus de 12 000 frappes n’ont pas permis d’obtenir la chute du régime iranien ni la fin certaine de son programme nucléaire.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

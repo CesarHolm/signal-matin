@@ -1,0 +1,64 @@
+{
+ "id": "syn-a137",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a137.json",
+ "limite_caracteres": 3284,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 3284 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : Sciences et Avenir\nRubrique : Science\nDate du flux : 28/12/2026\nAuteur : Sciences et Avenir avec AFP\nTitre d'origine : Sur l'ISS, une troisième sortie dans l'espace sera nécessaire pour réparer le système de refroidissement\n\nARTICLE :\nDeux astronautes de la Station spatiale internationale (ISS) sont sortis dans l'espace dimanche 27 décembre 2026 pour tenter de réparer un système de refroidissement défectueux du laboratoire de recherche en orbite, une opération qui nécessitera une troisième intervention selon la Nasa.\nL'Américain Anil Menon (Nasa) et le Canadien Joshua Kutryk (Agence spatiale canadienne) ont passé six heures et neuf minutes à l'extérieur de l'ISS, et sont parvenus à dégager la pompe de refroidissement défaillante, a indiqué l'Agence spatiale américaine. Ils ont aussi fixé la pompe de rechange à sa place.\nUne troisième sortie dans l'espace, au plus tôt mardi 29 décembre, sera nécessaire pour achever l'installation de la nouvelle pompe, a ajouté la Nasa, qui avait déjà évoqué cette éventualité. Il restera à raccorder ses quatre conduites de fluide.\nUne réparation délicate dans le vide spatial\nLes équipes de l'agence spatiale américaine ont salué dimanche, lors d'une retransmission en direct, la rapidité du travail des astronautes.\nCette sortie dominicale fait suite à une première intervention de six heures, la veille de Noël, au cours de laquelle les deux astronautes n'avaient pu achever leur réparation.\nLa pompe pèse environ 353 kilogrammes sur Terre et mesure 175,3 centimètres sur son côté le plus long, a indiqué un présentateur lors de la retransmission en direct.\nUn troisième astronaute, l'Américain Luke Delaney, a apporté son aide à l'opération depuis l'intérieur de la station en pilotant un bras robotisé.\nDes applaudissements ont retenti à plusieurs reprises dans la salle de contrôle, au fil de la progression des astronautes dans l'espace.\nLe patron de la Nasa, Jared Isaacman, avait salué jeudi 24 décembre sur X le dévouement des astronautes effectuant \"un travail difficile et dangereux à quelque 400 kilomètres au-dessus de nos têtes\".\nL'ISS ne compte plus que sur un seul circuit de refroidissement\nDeux circuits extérieurs, dans lesquels circule de l'ammoniac, régulent la température de la station. L'un est tombé en panne le 21 décembre, l'autre continue de fonctionner.\nLes équipes au sol avaient toutefois ordonné l'arrêt des équipements non essentiels pour réduire les besoins en refroidissement.\nLes deux mécanismes de refroidissement doivent être pleinement opérationnels pour des questions de sécurité, affirme l'agence spatiale américaine.\nDes interventions spatiales avaient également été nécessaires en 2010 et 2013 pour remplacer des pompes à refroidissement défaillantes.\nCette panne survient après deux épisodes difficiles pour l'ISS. En 2024, les défaillances du vaisseau Starliner de Boeing ont bloqué deux astronautes à bord pendant plus de neuf mois. En janvier 2026, un équipage de quatre personnes est rentré plus tôt que prévu pour un problème de santé, une première dans l'histoire de la station.\nLES FRANÇAIS QUI ONT SÉJOURNÉ À BORD DE L'ISS\nOnze Français ont volé dans l'espace. Cinq d'entre eux sont montés à bord de l'ISS.\nClaudie Haigneré (2001) : elle est la première Européenne à entrer dans la station\nPhilippe Perrin (2002) : il effectue trois sorties dans l'espace pour participer à son assemblage\nLéopold Eyharts (2008) : il met en service le laboratoire européen Columbus\nThomas Pesquet (2016-2017 et 2021) : il est le premier Français à commander la station, lors de son second séjour\nSophie Adenot (février-octobre 2026) : elle est la première Française à sortir dans l'espace\nUne station vieillissante, habitée depuis 2000\nLe premier module de l'ISS a été lancé en novembre 1998. Longue d'environ 110 mètres, la station pèse aujourd'hui plus de 400 tonnes.\nL'intervention de dimanche constituait la 288e sortie spatiale consacrée à l'assemblage, à l'entretien et à la modernisation de l'ISS, vieillissante et qui doit être abandonnée à l'horizon 2030.\nL'ISS évolue en orbite entre 370 et 460 kilomètres au-dessus de la Terre et accueille entre trois et treize membres d'équipage.\nSept astronautes s'y trouvent actuellement à bord, dont trois Américains, trois Russes et un Canadien.\nLa station est habitée sans interruption depuis novembre 2000.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

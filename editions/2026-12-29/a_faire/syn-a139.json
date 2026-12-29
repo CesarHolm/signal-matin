@@ -1,0 +1,64 @@
+{
+ "id": "syn-a139",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a139.json",
+ "limite_caracteres": 3068,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 3068 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : Sciences et Avenir\nRubrique : Science\nDate du flux : 28/12/2026\nAuteur : Sciences et Avenir avec AFP\nTitre d'origine : RDC: l'épidémie d'Ebola a fait plus de 7.000 morts\n\nARTICLE :\nL'épidémie d'Ebola la plus meurtrière de l'histoire de la République démocratique du Congo (RDC) continue de progresser dans le vaste pays d'Afrique centrale en proie à des conflits, où la maladie a fait plus de 7.000 morts sur près de 14.000 cas confirmés.\nLa RDC a déclaré mi-mai sa 17e épidémie d'Ebola, avec plusieurs semaines de retard.\nÀ ce jour, un total de 7.021 décès ont été recensés sur 13.946 cas confirmés depuis le début de l'épidémie, soit un taux de létalité d'environ 50 %, selon les dernières données des autorités de santé congolaises, consultées par l'AFP samedi.\nDes cas ont été signalés dans huit des 26 provinces du pays, mais la grande majorité se concentre dans les provinces de l'Ituri (nord-est) et du Nord-Kivu (est), qui sont parmi les plus troublées de RDC et où une myriade de groupes armés sont actifs.\nL'Organisation mondiale de la santé (OMS) a appelé à plusieurs reprises à une trêve humanitaire en RDC pour permettre aux soignants de combattre l'épidémie dans les zones affectées par des conflits, sans résultat jusqu'à présent.\nL'organisation a néanmoins relevé vendredi des \"signes positifs\" dans quatre autres provinces congolaises qui ont passé 42 jours sans nouveau cas d'Ebola - le seuil requis pour être considérées comme exemptes du virus.\nPar ailleurs, l'épidémie a été largement contenue dans les autres pays d'Afrique où elle s'est propagée depuis mai.\n42 jours après la sortie de l'hôpital du dernier patient recensé, les autorités kényanes ont déclaré mercredi la fin de la première épidémie d'Ebola au Kenya, qui a fait deux morts dans le pays d'Afrique de l'Est.\nL'Ouganda avait recensé 20 personnes infectées, dont presque toutes avaient voyagé en RDC voisine, ainsi que deux décès, avant d'être déclaré exempt d'Ebola en août. En octobre, un cas d'Ebola avait été signalé au Nigeria, mais le pays le plus peuplé d'Afrique a depuis, lui aussi, été déclaré exempt d'Ebola.\n\"La vigilance reste essentielle pour prévenir toute résurgence du virus\", a toutefois souligné vendredi le chef de l'OMS, Tedros Adhanom Ghebreyesus.\nLire aussiRDC : l'escalade de la violence rend \"presque impossible\" la lutte contre Ebola\nVaccins à l'essai\nEbola, qui se transmet par contact avec les fluides corporels et provoque une grave fièvre hémorragique, a fait plus de 15.000 morts en Afrique au cours des 50 dernières années.\nIl n'existe pour le moment aucun traitement homologué contre la souche Bundibugyo du virus Ebola à l'origine de la flambée actuelle, mais deux vaccins contre cette souche sont à l'essai dans l'est de la RDC : le ChAdOx1 BDBV, mis au point par l'université d'Oxford (Royaume-Uni) et le Serum Institute of India (Inde), et le mRNA-1469, développé par le groupe américain Moderna.\nErvebo, un vaccin déjà autorisé contre un virus Ebola apparenté à Bundibugyo mais distinct, est également à l'essai depuis octobre.\n\"Rapprocher la science des communautés ne suffit pas (...) Gagner leur confiance est essentiel au succès de l'essai et à la riposte\" sanitaire, avait estimé le patron de l'OMS lors d'une visite dans l'est de la RDC en décembre.\nCar outre les problèmes liés aux conflits en RDC, la riposte à l'épidémie se heurte à la défiance des populations, qui critiquent notamment sa gestion par les autorités locales, et à un manque général de moyens.\nUn centre hospitalier qui réfère des malades vers les centres de traitement Ebola a été vandalisé par un groupe de jeunes samedi à Beni, grande ville du nord de la province du Nord-Kivu, ont rapporté des sources locales.\nDes rassemblements de protestation contre la gestion de l'épidémie d'Ebola avaient été dispersés par la police mi-décembre à Beni, où le nombre de cas d'Ebola explose ces dernières semaines.\nLes agents chargés de la riposte sanitaire en RDC font régulièrement grève pour réclamer des arriérés de salaire.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

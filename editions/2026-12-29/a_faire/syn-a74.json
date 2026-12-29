@@ -1,0 +1,64 @@
+{
+ "id": "syn-a74",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a74.json",
+ "limite_caracteres": 2556,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 2556 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : Al Jazeera\nRubrique : Monde\nDate du flux : 29/12/2026\nAuteur : Al Jazeera Staff\nTitre d'origine : Thousands flee Sudan border fighting as Ethiopia tensions rise\n\nARTICLE :\nThousands of people have continued to flee fighting in eastern Sudan’s Gadarif state over the past 48 hours, amid rising accusations that Ethiopia is backing the paramilitary Rapid Support Forces (RSF) in Sudan.\nThe International Organization for Migration (IOM) said on Monday that an additional 3,550 people were displaced over two days from two towns and surrounding villages in Gadarif state, the Anadolu news agency reported.\nIOM field teams estimated that 2,550 people fled Basunda town and eight nearby villages on December 26 due to heightened insecurity, bringing total displacement from the Basunda locality since December 5 to 8,300.\nAnother 1,000 people were displaced on December 27 from Doka town and the villages of Rashid, Torait and Madaq in the Eastern Gallabat locality, bringing the total displaced there since December 11 to 1,760.\nFierce clashes erupted on Friday between the Sudanese army and the RSF near Gallabat, forcing the closure of the border crossing with Ethiopia. Sudan’s army said it repelled the attack, while the RSF claimed to have seized the area.\nOn Sunday, Sudan’s Security and Defence Council declared Ethiopia an “aggressor state” following a meeting in Khartoum chaired by army chief Abdel Fattah al-Burhan, the state news agency SUNA reported.\nThe council said it had evidence to substantiate the claim and urged action from the United Nations Security Council and the African Union.\nUN warns of wider regional conflict\nOn Monday, UN Secretary-General Antonio Guterres expressed “grave concern” over reports of cross-border ground offensives and drone attacks by the RSF in Gadarif state, spokesman Stephane Dujarric said.\nGuterres called for “an immediate cessation of hostilities and cross-border attacks”, warning that a wider conflict would have “devastating consequences for civilians” across the Horn of Africa, Dujarric said.\nEthiopia said it is committed to ensuring its territory is not used by any warring party to launch attacks, calling for an immediate ceasefire and a negotiated settlement.\nGetachew Reda, an adviser to Ethiopia’s Prime Minister Abiy Ahmed, told Al Jazeera that the RSF had not launched Friday’s attack on Gallabat from Ethiopian territory, although he acknowledged the group’s past presence in the country, attributing it to porous borders.\n“Where we have a clear knowledge of the presence, we clearly instructed RSF forces to leave Ethiopian territory,” Reda told Al Jazeera.\nOn Monday, African Union Commission Chairperson Mahmoud Ali Youssouf expressed grave concern over the clashes, underscoring the responsibility of states to prevent their territory from being used for hostile activities against neighbouring countries.\nMeanwhile, Qatar, Saudi Arabia, Egypt, Kuwait, Pakistan and Turkiye warned in a joint statement that escalating violence could destabilise the wider region and expressed concern over reports of RSF fighters crossing into Sudan from Ethiopia.\nThe European Union urged Ethiopia to honour its commitment to prevent cross-border attacks and offered to help ease tensions, while the US State Department called on neighbouring and regional countries to stop providing material support for the war.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}
