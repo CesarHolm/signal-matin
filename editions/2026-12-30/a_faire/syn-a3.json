@@ -1,0 +1,64 @@
+{
+ "id": "syn-a3",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a3.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : The Decoder\nRubrique : IA\nDate du flux : 29/12/2026\nAuteur : Matthias Bastian\nTitre d'origine : Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it\n\nARTICLE :\nAnthropic apologizes for secretly collecting Claude users' device data and says it's deleting it\nKey Points\n- After a backlash over the hidden \"Umber Finch\" testing module, Anthropic has apologized for failing to tell users enough about how its Claude apps identify devices. The company says a sharp rise in account abuse prompted the test.\n- Anthropic has shut down the test and is deleting the data it collected, except in limited cases where the law requires it to keep the data. A software update will remove the inactive code.\n- Anthropic says the fraud prevention test ran in Claude Desktop from December 15 to 27, 2026, and affected fewer than 10 percent of Free, Pro, Max, and Ultra accounts. The test excluded Team, Enterprise, and API accounts.\nAnthropic is backing down after criticism of its hidden \"Umber Finch\" testing module. The company acknowledges that the code went too far and says it's deleting the data it collected. It also confirmed that Claude's mobile apps ran similar checks.\nAnthropic has publicly apologized for secretly collecting data in its Claude apps. In a post on X, Addy Osmani, who works on Claude Code at Anthropic, said the company should have been far more open about its use of system fingerprinting, a technique that identifies a device by its technical characteristics. He also acknowledged that the code did more than it needed to.\n\"That wasn't okay at all, whatever our reasons were,\" Osmani wrote. Users had every right to be upset about both the code they found and how little Anthropic had told them about it, he said. They shouldn't have to rely on extra tools or scripts to understand how Claude uses their data.\nThe feature should never have shipped in that form, Osmani said. Anthropic is tightening its internal review process for software updates. The company still needs to test ways to prevent fraud but plans to be more open about those tests in the future.\nIt was X user WildVariable01, not Anthropic, who brought the testing module to light. Osmani acknowledged that an apology alone wouldn't be enough. \"We'll work really hard to earn that back and it's going to be my top priority going into the new year,\" he writes.\nClaude's mobile apps ran similar checks\nIn an accompanying support article, Anthropic confirmed that it has disabled \"Umber Finch\" for everyone and is deleting the data it collected. The company is rolling out an update to remove the inactive code from Claude Desktop.\nAnthropic also disclosed for the first time that its iOS and Android apps contained code for a similar test. The company says it has disabled those checks as well and is deleting the data they collected. Upcoming updates on the App Store and Google Play will remove the code from both apps.\nFinding an \"Umber Finch\" file on your computer doesn't necessarily mean Claude collected any data, Anthropic says. Claude Desktop created the file when it asked Anthropic's servers for permission to run the check, before any data collection could begin.\nThe desktop test affected fewer than 10 percent of personal accounts\nAnthropic says it developed \"Umber Finch\" in response to a sharp rise in account abuse. The company had spotted coordinated efforts to create fake accounts in bulk and resell them to banned users or people in regions where Claude isn't available.\nThe check ran in Claude Desktop from December 15 to 27, 2026, and affected fewer than 10 percent of Free, Pro, Max, and Ultra accounts, according to Anthropic. The company excluded Team, Enterprise, and API accounts, along with Claude Code in the terminal, third-party installations, and Claude for Government. Anyone who used a personal account on a work device could still have been part of the test.\nWhat Anthropic collected varied by device. The company says it gathered identifiers including machine IDs, hardware serial numbers, and public keys from the device's security chip, or TPM. Before sending the report to Anthropic, the app hashed those identifiers locally, turning them into unreadable strings of characters. The one exception was a public key generated by the Claude app, which Anthropic hashed after receiving it but before storing it.\nThe test also gathered hardware details, including the processor, RAM, graphics card, and drive model. It recorded the operating system version, disk encryption and antivirus status, network settings such as VPN or proxy use, and regional settings including time zone, language, and country.\nThe checks extended to how the device was set up, including whether anyone was accessing it remotely and whether an employer or school managed it. The module also looked for programs designed to disguise a device's identity.\nAnthropic says the test collected only the information listed above. It didn't read chats, documents, or anything users typed, and it couldn't take control of the computer. WildVariable01's analysis had indicated that the module also collected information about keyboard and mouse activity, which Anthropic's list doesn't mention.\nAnthropic is deleting the data, but removing the code requires an update\nUsers don't need to do anything to have their test data deleted, Anthropic says. According to its FAQ, the company may have to retain some data in limited cases to meet legal obligations spelled out in its privacy policy.\nOn Claude Desktop's default release channel (\"stable\"), version 20.3155.2 removes the inactive code. Users on the \"latest\" channel need version 20.9373.0 or higher, while those on the delayed rollout channel (\"staggered\") need at least version 19.39161.8.\nClaude Desktop generally updates automatically unless an IT department manages updates or the Linux app was installed with apt. Linux users who installed Claude with apt need to run sudo apt update && sudo apt upgrade. The latest versions are also available on the Claude download page.\nTHE DECODER+\nGo deeper with THE DECODER+\n- All Plus articles and our complete archive\n- No banner ads\n- Six issues of Frontier Radar a year\nPrices are in USD before tax. You may be charged in your local currency.\nAlready a subscriber? Sign in",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

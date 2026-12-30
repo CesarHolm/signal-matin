@@ -1,0 +1,38 @@
+{
+ "id": "breves",
+ "modele": "haiku",
+ "sortie": "faits/breves.json",
+ "limite_caracteres": null,
+ "systeme": "Tu rédiges des brèves en français pour un journal personnel lu sur téléphone.\n\nPour chaque article fourni (identifiant, source, titre, résumé du flux, éventuellement en anglais) :\n- « titre » : en français, factuel, 90 caractères maximum ;\n- « texte » : 2 à 3 phrases en français, environ 400 caractères, UNIQUEMENT d'après le titre et le résumé fournis, sans aucune information extérieure ; plus court si le résumé est pauvre.\nIgnore un article dont le résumé est vide ou inexploitable.\n\nRéponds uniquement en JSON : {\"breves\": [{\"id\": \"a7\", \"titre\": \"…\", \"texte\": \"…\"}]}",
+ "contenu": "[{\"id\": \"a18\", \"source\": \"Le Monde\", \"titre\": \"« Les besoins de soins dentaires sont là, mais la baisse du pouvoir d’achat guide les choix » : ces Français obligés de renoncer à soigner leurs dents\", \"resume\": \"La problématique est connue mais s’aggrave, alors que le remboursement de certains soins dentaires par l’Assurance-maladie va baisser à compter du 1ᵉʳ janvier 2027. Patients, chirurgiens-dentistes et experts mettent des mots sur le phénomène mais aussi sur ses conséquences pour la santé.\"}, {\"id\": \"a17\", \"source\": \"Le Monde\", \"titre\": \"Après l’attentat de Trappes, l’antiracisme divise plus qu’il ne rassemble à gauche\", \"resume\": \"Longtemps facteur de rassemblement, la lutte contre le racisme oppose aujourd’hui deux conceptions irréconciliables : l’une « morale », issue des années 1980-1990 et défendue par le Parti socialiste ; l’autre « systémique », portée par La France insoumise et une nouvelle génération de militants.\"}, {\"id\": \"a49\", \"source\": \"South China Morning Post\", \"titre\": \"China’s military build-up raises crisis risk with US and allies, Pentagon warns\", \"resume\": \"Beijing’s rapid military build-up is heightening the risk of flashpoints involving Washington and its allies, even as the US stresses it has no desire for conflict, according to the Pentagon’s annual assessment released on Tuesday. “China’s growing military capabilities and operational activity increase the potential for crises that could involve the United States and regional allies and partners,” the 2026 China Military Power Report said. At the same time, the report stressed that Washington’s...\"}, {\"id\": \"a56\", \"source\": \"South China Morning Post\", \"titre\": \"‘More powerful than rare earths’: China has plenty of ways to hit back at the US\", \"resume\": \"China has plenty of cards up its sleeve beyond rare earths in its rivalry with the US, including drug ingredients and power transformers, according to an academic who has worked as an adviser to Beijing. The expert on bilateral relations – who requested anonymity because of the sensitivity of the matter – made the remarks just days before US President Donald Trump suggested that Beijing’s retaliation against the Export Controls Modernisation Act could hit the American pharmaceutical industry. In...\"}, {\"id\": \"a86\", \"source\": \"NBER\", \"titre\": \"What Do Certifications Certify? -- by Mark L. Egan, Gregor Matvos, Amit Seru, Hanbin Yang\", \"resume\": \"Professional certifications are often viewed as a way to reduce information asymmetries without restricting entry into a profession. We study what happens when the market for certifications is itself subject to information frictions. In the U.S. financial advisory industry, more than 200 professional designations coexist. Nearly all certifications emphasize ethics and professional conduct, and many focus almost exclusively on them, making adviser misconduct one natural measure of the information these credentials convey. Consistent with classic signaling models, we find that certifications that are more costly to obtain are associated with lower rates of adviser misconduct. Yet many certifications are associated with higher misconduct than having no certification at all, including credenti\"}, {\"id\": \"a82\", \"source\": \"NBER\", \"titre\": \"Human Decisions and Machine Predictions in Multistage Systems -- by E. Jason Baron, Will S. Dobbie, Richard Lombardo, Ashesh Rambachan, Joseph P. Ryan\", \"resume\": \"We develop a framework to study how algorithms can improve decision-making in multistage systems, where cases pass through successive stages of human review before a final decision is made. We apply our framework to the child protective services (CPS) system, where hotline screeners decide whether an allegation warrants an investigation before investigators decide whether to open a case. We find that conventional single-stage comparisons substantially overstate the gains of deploying an algorithm trained to predict maltreatment from the information available at intake. Replacing hotline screeners with such an algorithm changes which calls reach investigators, and their response largely offsets the gain from algorithmic screening. Replacing the entire system with an algorithm circumvents th\"}, {\"id\": \"a84\", \"source\": \"NBER\", \"titre\": \"International Currency Competition -- by Christopher Clayton, Amanda Dos Santos, Matteo Maggiori, Jesse Schreger\", \"resume\": \"We study how countries compete to become an international safe asset provider. In our model, governments borrow from a common pool of investors and can build a reputation as safe issuers by forgoing ex post expropriation. Competition lowers the exorbitant privilege that high reputation earns and so weakens incentives to build it, leaving more countries stuck at low reputation levels. An established incumbent can exploit this effect, increasing its issuance to deter the emergence of competitors at the cost of part of its own privilege. The model delivers a measure of reputation that we estimate from investor portfolio holdings. We use it to rank countries by reputation and to track the evolution of their reputation over time.\"}]",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "breves": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string"
+      },
+      "titre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "id",
+      "titre",
+      "texte"
+     ]
+    }
+   }
+  },
+  "required": [
+   "breves"
+  ]
+ }
+}

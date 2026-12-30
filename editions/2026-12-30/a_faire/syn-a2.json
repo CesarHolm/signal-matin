@@ -1,0 +1,64 @@
+{
+ "id": "syn-a2",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a2.json",
+ "limite_caracteres": 3797,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 3797 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : The Decoder\nRubrique : IA\nDate du flux : 29/12/2026\nAuteur : Matthias Bastian\nTitre d'origine : Hacker steals code from two of Google's Gemini AI models\n\nARTICLE :\nSOURCE 1 (The Decoder) :\nHacker steals code from two of Google's Gemini AI models\nAn attacker broke into one of Google's cloud testing environments and stole code for two of its Gemini AI models. According to Google, the attacker exploited a vulnerability involving an employee's credentials to gain access to a standalone testing environment on December 24 and 25, 2026. Before Google's security teams cut off access, the attacker copied code from versions of two widely available models, Gemini 4 Hydrogen and Gemini 4 Carbon. Google mentions only code and doesn't say whether model weights were taken.\nThe company says it found no signs of model tampering or insider involvement. It also found no indication that the attacker accessed customer, user, or training data or any of Google's other models, including those it hasn't released yet. Google's products and operations are running normally, the company says, and it's working with law enforcement to investigate the breach.\nGoogle has seen multiple attempts to access or distill AI models or steal their code, both internally and at other AI companies, it says. It argues that the industry needs to mount a collective defense against these attacks.\nThe breach is particularly troubling in light of the debate over superintelligent AI, much of which centers on the risk that such a system could spread unchecked. That prospect would be a lot more likely if someone could simply steal a hypothetical superintelligence right out from under an AI lab's nose.\nTHE DECODER+\nGo deeper with THE DECODER+\n- All Plus articles and our complete archive\n- No banner ads\n- Six issues of Frontier Radar a year\nPrices are in USD before tax. You may be charged in your local currency.\nAlready a subscriber? Sign in\n\nSOURCE 2 (The New York Times) :\nGoogle said on Tuesday that an attacker had broken into its systems and stolen code from two of its artificial intelligence models.\nThe intrusion occurred on Dec. 24 and 25, the company said, when a hacker used a vulnerability to gain access to a cloud system that Google used to test its models. The intruder stole code for Gemini 4 Hydrogen and Gemini 4 Carbon, versions of Google’s A.I. that were released in November.\nThe vulnerability that the hacker used involved “an employee credential,” Google added. Although an employee’s login information was used, the company said it did not believe any insiders were involved.\nThe theft was the first time a major A.I. developer has confirmed its proprietary code was stolen by an outsider. The severity of the breach was not clear, but cybersecurity experts and former U.S. officials said it reflected how leading American A.I. labs were seen as lucrative targets for hackers.\nThe disclosure comes amid growing concerns, especially in Washington, about the security safeguards in place at the leading A.I. companies in Silicon Valley. U.S. intelligence officials see A.I. companies — both the underlying technology that powers their frontier models and the breakthroughs discovered by them in fields like mathematics — as a top priority for Chinese spies.\nIn recent weeks, as A.I. companies have discovered weaknesses in encryption, a foundational tool in keeping information like banking data and online communications private, the government has raised further questions about the companies’ abilities to keep their technology safe.\n“A.I. labs are a prime target for malicious actors,” said Michael Garcia, a former senior policy official at the Cybersecurity and Infrastructure Security Agency, a branch of the Department of Homeland Security focused on securing digital infrastructure. In this case, it was unclear whether the assailants did anything particularly creative or novel to orchestrate the breach or if a Google employee simply fell prey to a common phishing attack.\nMr. Garcia urged Google to disclose more about the nature of the breach and exactly how it occurred as it could help other A.I. labs better defend themselves. “It’s not just Google that these bad actors are targeting,” he said.\nOn Tuesday, Google said it blocked the hacker’s access to its systems and was working with law enforcement to investigate. It added that the intruder did not appear to have gained access to customer data or tampered with the models.\n“We have seen no indication that the perpetrator accessed our other models — including our unreleased, next-generation offerings,” Heather Adkins, Google’s vice president of security engineering, said in a statement.\n“More broadly, we have seen a number of attempts to access, distill or exfiltrate code of A.I. models from Google and other A.I. companies,” she said. “Countering fast-moving adversaries targeting leading A.I. companies requires collective defense.”",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

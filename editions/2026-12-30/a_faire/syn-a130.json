@@ -1,0 +1,64 @@
+{
+ "id": "syn-a130",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a130.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : The Conversation\nRubrique : Idées\nDate du flux : 29/12/2026\nAuteur : Chloé Maurel\nTitre d'origine : L’ONU prépare une convention historique pour une fiscalité mondiale plus juste\n\nARTICLE :\nL’ESSENTIEL\n- Les règles fiscales mondiales favorisent l’évasion fiscale des multinationales et des grandes fortunes.\n- L’ONU prépare un traité pour instaurer une coopération fiscale plus démocratique et mieux répartir l’imposition des bénéfices des multinationales.\n- Les négociations doivent aboutir en 2027 ou 2028, malgré l’opposition probable des États-Unis. L’enjeu : refonder la fiscalité mondiale.\nAujourd’hui, l’ONU est en recul, marginalisée à la fois par la volonté de plusieurs grandes puissances d’opter pour l’unilatéralisme au détriment du multilatéralisme, et par le rôle croissant joué par d’autres structures moins universelles et moins démocratiques, comme l’OCDE, le G7, l’Organisation de coopération de Shanghai (dominée par la Chine) ou encore le Forum économique de Davos, ce dernier reflétant les intérêts des grands patrons.\nOr, l’ONU est en réalité plus indispensable que jamais aujourd’hui, puisque les grands problèmes de notre époque ont pour point commun d’être transnationaux, c’est-à-dire de dépasser les frontières étatiques : pollution, climat, mafias, terrorisme… mais aussi action des multinationales et évasion fiscale.\nC’est à ce dernier problème qu’entreprend à présent de s’attaquer l’ONU : il s’agit de refonder, sur des bases plus justes, les règles de la fiscalité mondiale.\nUn système fiscal profondément inégalitaire et injuste\nLe système fiscal mondial est, selon un récent rapport de l’Alliance mondiale pour la justice fiscale, « dépassé et défaillant : les multinationales et les plus riches parviennent à éviter de payer une grande partie de leurs impôts, privant ainsi les gouvernements du monde entier de recettes publiques essentielles ». Par ailleurs, poursuit le rapport, force est de constater que « depuis un siècle, les règles fiscales internationales sont rédigées par une poignée de pays riches du Nord global ».\nLa concentration vertigineuse des grands patrimoines, qui échappent de plus en plus à l’impôt, l’accroissement exponentiel des inégalités et l’influence croissante des grandes fortunes sur la vie publique sont des évolutions actuellement très marquées et très menaçantes pour la démocratie.\nSelon le World Inequality Report 2026, les 10 % les plus riches de la planète détiennent 75 % du patrimoine mondial, tandis que la moitié la plus pauvre de l’humanité n’en possède que 2 %. Les 10 % du haut de la distribution perçoivent par ailleurs 53 % des revenus mondiaux, contre 8 % pour les 50 % les moins favorisés.\nPlus frappant encore : moins de 60 000 multimillionnaires, soit les 0,001 % les plus fortunés, possèdent à eux seuls trois fois plus de richesses que la moitié de l’humanité réunie. Et les grandes fortunes et grandes entreprises disposent de mécanismes permettant de réduire considérablement leur taux réel d’imposition. Ce phénomène de dégressivité de la fiscalité au sommet de la distribution des richesses est bien documenté. S’y ajoute le problème des flux financiers illicites qui circulent à travers la planète de manière opaque et souterraine.\nL’actuel projet de Convention-cadre des Nations unies sur la coopération fiscale internationale vise à créer et à faire adopter un traité mondial inclusif pour lutter contre l’évasion fiscale et rééquilibrer les règles fiscales internationales. C’est un processus [d’importance « historique »] comme le note le rapport cité plus haut de l’Alliance mondiale pour la justice fiscale, car « cela marque une rupture profonde avec le passé : le passage de débats menés à huis clos au sein du “club des pays riches” de l’OCDE à un forum où tous les États membres de l’ONU peuvent participer sur un pied d’égalité, puisqu’à l’Assemblée générale de l’ONU, chaque État, qu’il soit riche ou pauvre, dispose d’une voix. »\nEn outre, de nombreuses ONG et associations de la société civile sont associées à ce processus.\nUn projet de convention d’importance historique : vers une « COP évasion fiscale » ?\nLes négociations sont en cours à Nairobi (sixième session) en vue d’une finalisation du traité prévue pour 2027 ou 2028. Pour l’économiste Thomas Piketty, spécialiste des inégalités, ce « projet de convention fiscale de l’ONU a le potentiel de changer la face du monde ». Il observe que c’est pas moins qu’« une révolution politique [qui] est en cours aux Nations unies », et ce « sans que personne ou presque en parle en Europe ou aux États-Unis ». Cette convention-cadre en préparation, sur le modèle de celle adoptée à Rio en 1992 sur le changement climatique, est, pour l’économiste, « sans doute la plus importante depuis celle de Rio. Son impact à long terme pourrait être plus considérable encore. »\nL’idée de cette convention : lutter contre l’évasion fiscale des multinationales et des personnes les plus riches, et mettre en place des règles transparentes et équitables d’imposition et de redistribution. C’est ce dont il est débattu lors des réunions actuellement en cours à Nairobi. Trois autres rencontres sont prévues ensuite, à New York en janvier, avril et juillet 2027, avant l’adoption du traité. Il s’agit de rien moins que de construire une nouvelle architecture fiscale mondiale. En effet, comme l’observe Ryad Selmani de CCFD-Terre solidaire, « le système actuel est obsolète. Il prive chaque année les États de ressources ». Ces pertes s’élèvent à près de 600 milliards de dollars par an, selon l’ONG Tax Justice Network.\nEn particulier, l’article 5 du futur traité prévoit « d’instaurer un mécanisme fondé sur une imposition unitaire : le bénéfice global des entreprises [multinationales] serait ainsi taxé, puis réparti entre les pays où elles réalisent leur activité. »\nRien que pour la France, cela pourrait rapporter 44 milliards de recettes fiscales par an. En effet, la difficulté a toujours été de déterminer comment réussir à taxer les multinationales, qui ont pour caractéristiques d’intervenir dans différents États et non dans un seul. Ainsi, plusieurs grandes multinationales, comme Apple, Starbucks, Google et McDonald’s, ont fait l’objet d’enquêtes ou de redressements pour avoir drastiquement réduit leurs impôts en transférant leurs bénéfices vers des pays à fiscalité avantageuse. Ces pratiques d’optimisation fiscale représentent encore 100 à 240 milliards de dollars de pertes fiscales mondiales chaque année.\nUne aspiration actuellement dans l’air du temps\nActuellement, l’idée de taxer davantage les milliardaires et les millionnaires, ainsi que les grandes entreprises, fait son chemin. Le récent « sommet de Paris contre l’oligarchie internationale », organisé fin novembre 2026, la proposition de taxation des ultra-riches portée par l’économiste franco-américain Gabriel Zucman, consistant à instaurer un impôt plancher minimum de 2 % sur le patrimoine des ultra-riches afin de corriger la dégressivité de l’impôt au sommet, et les revendications de certaines grandes fortunes elles-mêmes (les « millionnaires patriotes ») pour être plus taxées, montrent que le vent tourne et que, devant l’explosion des inégalités mondiales, il y a dans la société mondiale une volonté collective croissante de rétablir plus de justice sociale et fiscale.\nRendez-vous en 2027 pour voir l’avancement et la finalisation du projet, même si on peut déjà prévoir que les États-Unis de Donald Trump, très hostiles à l’ONU, vont vouloir lui mettre des bâtons dans les roues et le saboter… Les autres pays parviendront-ils à imposer l’adoption de ce traité malgré les freins et les obstacles ? Encore faut-il, une fois qu’il sera adopté, qu’il soit signé et ratifié par le plus grand nombre de pays…",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

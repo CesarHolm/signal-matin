@@ -1,0 +1,64 @@
+{
+ "id": "syn-a99",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a99.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : The Times Of Central Asia\nRubrique : Sanctions et export\nDate du flux : 29/12/2026\nAuteur : The Times; Zamirbek Minbaev\nTitre d'origine : How Sanctions on Kyrgyzstan’s MBANK Sparked Fears Over Access to ChatGPT and Spotify in Russia\n\nARTICLE :\nWhen the European Union included Kyrgyzstan’s MBANK in its 22nd package of sanctions on December 17, Russian Telegram channels initially reported the bank’s inclusion alongside other financial institutions. By the following day, the story had changed. Several popular channels warned that Russians might find it harder to pay for ChatGPT, Spotify, and Steam.\nThe measure bars EU companies and banks from transacting with MBANK, with a wind-down period for existing operations until January 7, 2027. MBANK says the decision does not identify any specific transaction, customer, or partner of the bank, and that no EU institution contacted it before the listing.\nIn Kyrgyzstan, discussion centered on whether the bank was functioning normally and whether customers’ money was safe. According to Reuters, MBANK counts around half of the country’s population of about seven million among its customers. On December 17, Economy and Commerce Minister Bakyt Sydykov said that the EU restrictions primarily concerned dealings within the euro area and with entities subject to EU jurisdiction, and did not in themselves prevent MBANK from carrying out domestic operations. Sydykov, who is also the president’s special representative on sanctions policy, had traveled to Brussels on December 8 for talks aimed at preventing further restrictions.\nA study of Telegram by NarraPrism, an independent research company, examined how coverage of the bank and the corresponding audience reactions differed across these markets. Its findings offer a glimpse of how Russia’s financial isolation may be creating demand for the banking services of neighboring countries.\nThe Shift in Russian Coverage\nThe research covered 503 public posts mentioning MBANK across 126 Russian and Kyrgyzstan-based Telegram channels between August 1, 2025, and December 19, 2026. The researchers recorded 18,034 reactions and 2.41 million post views and examined 214 comments individually. NarraPrism classified emoji reactions expressing disapproval or anger as negative.\nBetween December 17 and 19, Russian channels published 80 posts mentioning MBANK. Of the 6,846 reactions they received, 87.8% were attached to posts about paying for foreign services. The 45 posts on that subject accumulated approximately 563,000 views, eight times the number recorded for the 33 posts about the sanctions decision and related news. The other two posts concerned Kyrgyzstan’s suspension of a cryptocurrency company named in the same package.\nMuch of the response was concentrated in just two posts. One focused on the risk of losing access to foreign subscriptions and the other on difficulties paying for them. Together, they accounted for about three-quarters of all reactions in Russian channels during the three-day period.\nExcluding those two, the payments story still received roughly 2.5 times as many views as coverage of the EU decision itself and accounted for 51.6% of the remaining reactions. However, the proportion of negative reactions dropped from 71% across all 80 posts to 30.1% across the remaining 78.\n(Source: NarraPrism Research)\nThe comments provide further context. Of 142 comments examined under Russian posts, 26 discussed payments or subscriptions. None mentioned an MBANK card or account. Some expressed frustration at restrictions imposed from abroad, while others also complained about restrictions within Russia.\nThe response is therefore evidence of attention to the prospects for making international payments, rather than evidence of widespread use of MBANK or opposition to sanctions among the Russian population.\nDomestic Concerns in Kyrgyzstan\nFor audiences in Kyrgyzstan, there was already a more immediate problem. MBANK’s mobile application had suffered an outage on December 12, five days before the EU decision. The bank attributed it to a technical update.\nSome 69.7% of the 201 reactions to reports of the outage were classified as negative, compared with 36% of the 731 reactions to reports of the sanctions decision. Thirteen of the 72 comments examined in Kyrgyzstan-based channels concerned the functioning of the app, while 12 discussed withdrawing money or moving to another bank.\nEven the reaction to sanctions varied sharply between outlets. At Sputnik Kyrgyzstan, part of Russia’s state-owned Sputnik network, 70.5% of reactions to sanctions news were negative. Across the other 27 channels covering that news, the figure was 8.8%.\n(Source: NarraPrism Research)\nKyrgyz-language coverage tended to relay statements from the bank and public institutions. With just 66 reactions across 30 Kyrgyz-language posts in the immediate aftermath of the EU decision, the study cannot establish how Kyrgyz-speaking people as a whole viewed the restrictions.\nThe bank’s management assured customers that its domestic services would continue as usual. MBANK has engaged Kroll for an independent forensic review and will extend its work with a Big Four firm that audited it previously, with the results of both to be passed to the European Commission. For a bank serving the domestic economy, the public’s ability to access accounts and make everyday payments is a concern in its own right.\nOn December 21, Frank Media reported that some MBANK customers had encountered problems in the EU since December 19. They reported being unable to pay by card or withdraw cash in Italy, France, and Latvia.\nA Market That Predates the Sanctions\nThere are indications that interest in Kyrgyz bank cards among Russian users predates the latest EU measures.\nIn October 2025, a Russian-language travel channel recommended cards from three Kyrgyz banks, including MBANK, for trips to Thailand. In June 2026, another Russian channel advertised card arrangements involving intermediaries and likewise named MBANK among several banks. The advertised fee ranged from 25,000 to 35,000 rubles.\nThese posts show that Kyrgyz bank cards were being marketed and recommended to prospective Russian customers well before December. They do not establish how many cards were issued, how they were used, or whether the intermediaries had any relationship with MBANK.\nOn December 13, four days before the decision, MBANK’s majority shareholder Omurbek Babanov said that roughly 65 of the bank’s 11 million daily payments were transfers to Europe. That is a statement about one category of transactions. It does not establish the volume of payments to foreign websites or the nationality of the customers making them.\nNor does the Telegram study establish a link between MBANK and the payment intermediaries named alongside it in the sanctions package.\nThe Regional Implications\nFollowing Russia’s invasion of Ukraine, Visa and Mastercard suspended their operations in Russia, cutting internationally issued and Russian-issued cards off from each other’s markets on those networks.\nFor Central Asian banks, the resulting demand can extend beyond migrant remittances and traditional cross-border trade.\nThe EU describes its latest measures as part of an effort to disrupt Russia’s alternative financial infrastructure and combat sanctions circumvention.\nFor Kyrgyzstan, the challenge is that the same banking infrastructure serving its domestic economy may also attract demand generated by restrictions elsewhere.\nThe potential commercial benefits of serving that demand must be weighed against the risks to the financial services on which Kyrgyz citizens depend.\nResearch Disclosure\nNarraPrism supplied the study free of charge and stated that neither MBANK nor any other interested party commissioned or funded it. The study uses public Telegram posts, classified emoji reactions, and comments. It is not an opinion poll. The data were frozen on December 21, 2026. Live Telegram counters may differ from the figures cited. NarraPrism’s full source list and collection technology are proprietary. The Times of Central Asia retained full editorial control. The analysis is the author’s.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "id": "syn-a138",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a138.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : The Conversation\nRubrique : Idées\nDate du flux : 29/12/2026\nAuteur : Samuel Bashfield\nTitre d'origine : L’histoire secrète des îles stratégiques que Donald Trump refuse d’abandonner\n\nARTICLE :\nL’ESSENTIEL\n- Dans l’océan Indien, l’archipel des Chagos abrite la base de Diego Garcia, utilisée par les États-Unis et le Royaume-Uni.\n- Londres a gardé les îles à la demande de Washington et s'en est également servi comme d'une monnaie d’échange tout au long de la guerre froide.\n- Signé en 2025, le traité qui rendrait les Chagos à Maurice est rejeté par Donald Trump, alors que Maurice exige sa souveraineté.\nAu centre de l’océan Indien se trouve un archipel obscur et controversé qui joue un rôle démesuré dans la compétition stratégique mondiale entre les États-Unis et la Chine.\nLe Territoire britannique de l’océan Indien est constitué d’une soixantaine d’îles formant l’archipel des Chagos, peuplé par l’État insulaire de Maurice, dans l’océan Indien.\nLa base conjointe du Royaume-Uni et des États-Unis a joué un rôle central dans la guerre des États-Unis contre l’Iran. Après que le Royaume-Uni a envoyé des avions à Diego Garcia en mars pour soutenir les États-Unis, l’île est devenue la principale plateforme logistique de la marine états-unienne. L’Iran aurait tiré des missiles balistiques sur la base, sans l’atteindre.\nCes îles font désormais face à un avenir incertain.\nL’an dernier, le Royaume-Uni et Maurice ont signé un traité qui reconnaîtrait la souveraineté de Maurice sur l’archipel des Chagos, mais permettrait à la Grande-Bretagne de conserver le contrôle de Diego Garcia pendant 99 ans.\nPourtant, alors qu’il avait auparavant soutenu l’accord proposé, Trump a qualifié le traité d’« acte de grande stupidité » en janvier dernier. Puis, en octobre, le secrétaire d’État britannique à la défense, Wes Streeting, a déclaré au Parlement que tout accord futur « doit être acceptable pour nous tous, y compris pour le président Trump ».\nMon nouveau livre, The British Indian Ocean Territory: A Secret and Strategic Cold War History, revient sur la création de ce territoire problématique et examine pourquoi l’abandon du contrôle britannique sur ces îles revêt une telle importance aujourd’hui.\nAu cœur de l’histoire de la guerre froide\nLa Grande-Bretagne a pris officiellement le contrôle de Maurice et des îles Chagos à la France en vertu du traité de Paris de 1814.\nEn 1965, trois ans avant que la Grande-Bretagne n’accorde l’indépendance à Maurice, elle a détaché l’archipel des Chagos de la colonie et créé le nouveau Territoire britannique de l’océan Indien. Elle l’a fait au mépris d’une résolution des Nations unies appelant à protéger l’intégrité territoriale d’une colonie avant son indépendance, un acte ensuite jugé illégal par la Cour internationale de justice.\nLes îles ont été conservées à la demande des États-Unis. Au début de la guerre froide, Washington prévoyait de créer une chaîne de bases à travers l’océan Indien. Mais les États-Unis ne voulaient pas installer de bases dans des territoires susceptibles de devenir bientôt indépendants, et craignaient d’être perçus comme une puissance coloniale. Ils cherchaient donc des îles susceptibles de rester sous domination britannique, où ils pourraient construire des installations « sans l’ingérence de considérations politiques locales et coloniales ».\nDiego Garcia est devenue la pièce maîtresse de ce plan. En 1966, les États-Unis et le Royaume-Uni ont signé un traité autorisant l’armée états-unienne à utiliser l’île jusqu’en 2036. Si le traité lui-même a été rendu public, plusieurs de ses dispositions sont restées secrètes.\nLa population résidente de Diego Garcia et de plusieurs autres îles, aujourd’hui connue sous le nom de Chagossiens, a été expulsée de force entre 1967 et 1971. Un haut responsable britannique a déclaré en 1966 :\n« Nous devons assurément être très fermes sur ce point. L’objet de l’exercice était d’obtenir des rochers qui resteront nôtres ; il n’y aura pas de population indigène, à l’exception des mouettes. »\nAlors que Diego Garcia devenait une puissante installation militaire, Washington souhaitait que Londres lui laisse les coudées franches sur l’utilisation de la base. En 1973, Henry Kissinger dit ainsi à un collègue : « à moins de disposer d’un usage pratiquement sans restriction [de Diego Garcia], elle ne nous sert pas à grand-chose », une position que les États-Unis ont maintenue depuis.\nEn clair, les arrangements de l’époque de la guerre froide conclus entre Londres et Washington donnent aux États-Unis une large autonomie à Diego Garcia, Londres conservant peu de contrôle réel sur les activités de la base.\nUne monnaie d’échange pour Londres\nAlors que le vaste empire britannique se dissolvait après la Seconde Guerre mondiale, le maintien d’une présence militaire à l’est de Suez était perçu comme un moyen de conserver le statut de grande puissance. C’était aussi un moyen de garantir l’accès britannique aux technologies nucléaires et militaires états-uniennes. Accorder aux États-Unis l’accès à l’île a également servi de monnaie d’échange dans les relations anglo-états-uniennes tout au long de la guerre froide.\nPlus précisément, Diego Garcia a été liée à trois accords qui ont aidé la Grande-Bretagne à acquérir et à développer des armes nucléaires embarquées à bord de sous-marins. L’ancien premier ministre britannique Boris Johnson l’a dit sans détour en 2023 :\n« Les Américains ne nous donnent pas leurs secrets nucléaires cruciaux simplement parce qu’ils aiment la petite vieille Angleterre. Ils le font pour une raison, et cette raison, c’est Diego Garcia. »\nAlors que la puissance relative de la Grande-Bretagne continue de décliner au XXIᵉ siècle, conserver ce territoire d’outre-mer est aussi un moyen de préserver ce qui lui reste d’influence et son statut de grande puissance. C’est pourquoi la proposition de rendre les îles à Maurice a été vivement critiquée par de nombreux responsables politiques conservateurs britanniques, qui l’ont présentée comme « l’accord de reddition des Chagos du Labour » (Parti travailliste).\nEt alors que la relation anglo-états-unienne se distend sous la deuxième administration Trump, la dépendance de Washington à l’égard de Diego Garcia ne fait que croître, tandis que la dépendance de Londres à l’égard des États-Unis pour maintenir sa propre dissuasion nucléaire demeure.\nEt maintenant ?\nLe premier ministre de Maurice a souligné en septembre que la souveraineté sur les îles, y compris Diego Garcia, n’était « pas négociable ». Selon certaines informations, le pays pourrait engager de nouvelles poursuites judiciaires contre le Royaume-Uni si sa souveraineté n’est pas reconnue.\nLe nouveau dirigeant du Royaume-Uni, Andy Burnham, cherche toujours une solution. Au bout du compte, cela pourrait simplement signifier s’en remettre à Trump et accepter que les îles restent britanniques, ou même envisager un accord par lequel les États-Unis les reprendraient. Entre-temps, Trump aurait envisagé de tenter d’acheter les îles.\nCe qui est certain, c’est que la base de Diego Garcia reste stratégiquement vitale, plus encore après les attaques iraniennes contre les installations militaires états-uniennes au Moyen-Orient, pendant la guerre qui s’y déroule.\nEt compte tenu des arrangements politiques et militaires qui ont entouré la création de Diego Garcia, on comprend pourquoi Trump hésite à abandonner une base restée en dehors de la politique intérieure états-unienne, sans devoir rendre de comptes aux institutions états-uniennes, pendant plus d’un demi-siècle.\nRead more: Au-delà de Trump : la chute de l’Occident et du monde global ?",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}
