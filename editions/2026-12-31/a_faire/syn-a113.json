@@ -1,0 +1,64 @@
+{
+ "id": "syn-a113",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a113.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : The Conversation\nRubrique : Idées\nDate du flux : 30/12/2026\nAuteur : Pierre Henri\nTitre d'origine : Les aurores boréales de la planète Mercure… en rayons X\n\nARTICLE :\nL’ESSENTIEL\n- On associe les aurores à une atmosphère qui s’illumine ; or Mercure n’a qu’une « exosphère », c’est-à-dire un gaz trop ténu pour servir de support à l’illumination.\n- Mais une pluie d’électrons canalisée par son champ magnétique frappe le sol, qui sert d’écran et brille en rayons X, invisibles à l’œil humain.\n- Les deux sondes de BepiColombo sont arrivées en orbite de Mercure et vont suivre toute la chaîne des ces aurores d’un nouveau type : des électrons solaires jusqu’à la roche au sol de la planète qui les reçoit.\nPas d’atmosphère, pas d’aurores polaires ? Contrairement à la Terre, Mercure allume ses aurores au sol, en rayons X. Pour les voir, nos yeux sont bien inutiles, mais les instruments de la mission spatiale BepiColombo vont nous permettre de les admirer.\nLa mission spatiale européano-japonaise BepiColombo s’est placée en orbite autour de Mercure le 21 novembre 2026. Ses deux sondes se sont séparées dans la nuit du 9 au 10 décembre : l’Européenne MPO (Mercury Planetary Orbiter, « orbiteur planétaire de Mercure »), chargée de cartographier la planète, et la Japonaise Mio (Mercury Magnetospheric Orbiter, « orbiteur magnétosphérique de Mercure »), qui étudiera son environnement magnétique. Leur phase scientifique doit commencer en avril 2027. Leurs nombreux objectifs vont de la structure interne de Mercure et de l’histoire de sa formation à ses interactions avec le Soleil. Ces deux sondes vont notamment permettre de suivre les aurores singulières de Mercure, de leur source jusqu’à leur écran.\nUne aurore, c’est d’abord une pluie\nUne aurore se joue en trois actes : une source, une pluie, un écran.\nLa source d’énergie, c’est le vent solaire, un flot de particules électriquement chargées, électrons et ions, que le Soleil émet en permanence dans toutes les directions. Il transmet cette énergie surtout lorsque son champ magnétique se raccorde à celui de la planète.\nCe raccordement, appelé « reconnexion magnétique », ouvre une porte par laquelle l’énergie et les particules du vent solaire entrent dans la magnétosphère, c’est-à-dire la région de l’espace où règne le champ magnétique de la planète. L’énergie s’accumule dans la queue de la magnétosphère, sa partie étirée par le vent solaire à l’opposé du Soleil. Elle se libère ensuite par à-coups, lorsque des lignes de champ s’y reconnectent à leur tour : ce sont des épisodes brefs et intenses appelés sous-orages magnétiques.\nLa pluie, ce sont alors des électrons, issus sur Terre de la magnétosphère elle-même. Accélérés lors des épisodes de reconnexion, ils plongent vers la planète le long des lignes de champ, comme sur des rails.\nL’écran, enfin, c’est ce que la pluie frappe de toute cette énergie, et qui réémet de la lumière. Sur Terre, la pluie d’électrons bute sur la haute atmosphère, au-dessus d’une centaine de kilomètres d’altitude, et l’oxygène ainsi excité émet le vert et le rouge des aurores polaires. L’atmosphère terrestre n’est donc pas l’aurore elle-même : elle en est l’écran.\nSur Mercure, le sol sert d’écran\nMercure, elle aussi, possède un champ magnétique et baigne dans le vent solaire : la source et la pluie sont au rendez-vous. Sa magnétosphère est toutefois bien plus petite que celle de la Terre. Et les électrons n’ont pas la même origine : d’après nos simulations, une partie des électrons du vent solaire y pénètrent, y sont accélérés, puis se précipitent vers la planète.\nSurtout, c’est l’écran habituel qui manque : au lieu d’une atmosphère, la planète n’a qu’une « exosphère », c’est-à-dire un gaz d’atomes arrachés à sa surface par le vent solaire et les micrométéorites, si ténu qu’il ne peut pas arrêter la pluie d’électrons.\nSur quoi tombe la pluie d’énergie, alors, sur Mercure ?\nSur le sol lui-même. Ces électrons percutent les atomes de la roche, ceux du calcium par exemple, qui réémettent une partie de l’énergie reçue sous forme de rayons X : c’est la fluorescence X. Le sol devient l’écran d’une aurore polaire en rayons X.\nDes aurores difficiles à observer\nCes rayons X sont invisibles à l’œil nu, et l’atmosphère terrestre les arrête : il faut donc aller les observer depuis l’espace.\nEncore faut-il s’assurer de leur origine, car des rayons X venus du sol de Mercure peuvent avoir une autre cause : du côté de la planète tournée vers le Soleil (quand il y fait jour), le rayonnement X du Soleil rend lui-même la roche fluorescente.\nLa sonde MESSENGER de la NASA, qui a tourné autour de Mercure de 2011 à 2015, a levé une partie du doute dès ses premières années en orbite. Elle a détecté une émission X alors que son instrument ne voyait que le côté nuit. Comme le Soleil n’éclaire pas cette face, ses rayons X ne peuvent pas en être la cause. L’explication la plus probable est une pluie d’électrons venus de la queue de la magnétosphère et guidés jusqu’au sol par les lignes de champ magnétique.\nCôté jour, la part due aux électrons est noyée dans la fluorescence que provoquent les rayons X du Soleil. Pour l’isoler, des chercheurs n’ont retenu que les moments où le Soleil en émettait peu, et ont suivi la fluorescence X du calcium. Ils ont ainsi obtenu les premières cartes des zones du côté jour où tombent probablement les électrons, publiées en 2022 : l’émission de fluorescence X s’y concentre autour de l’aube.\nRestait à observer la pluie elle-même, c’est-à-dire les électrons responsables de la fluorescence X du sol de Mercure.\nLors de son premier survol de Mercure, le 1er octobre 2021, la sonde Mio a mesuré des bouffées d’électrons injectées vers la planète, entre minuit et l’aube. Ces observations suggèrent que ces électrons finissent par tomber sur le sol et y induisent une fluorescence X.\nL’agence spatiale japonaise a parlé d’« aurore X », mais BepiColombo n’a pas encore mesuré de rayons X venus du sol de Mercure. MESSENGER a vu l’écran briller, Mio a vu arriver la pluie d’électrons : aujourd’hui encore, le lien entre les deux est une déduction plus qu’une observation directe.\nCe que montrent les simulations\nAinsi, ces observations ne donnent que des vues partielles de la façon dont la pluie se répartit autour de la planète.\nC’est pourquoi nous avons réalisé des simulations numériques à Nice. Elles reconstituent en trois dimensions l’environnement de Mercure en suivant individuellement les ions et les électrons.\nNos simulations ont des limites, que nous assumons : la planète est plus petite (d’un facteur dix), et seules deux configurations idéalisées du champ magnétique du vent solaire ont été étudiées (orienté plein nord ou plein sud). Mais elles montrent où la pluie d’électrons a tendance à tomber.\nAvec un champ magnétique orienté vers le nord, les électrons se concentrent dans les régions polaires. Avec un champ magnétique orienté vers le sud, ils précipitent à basse latitude, loin des pôles, côté nuit, plus intensément du côté de l’aube que du côté du crépuscule, en accord avec les observations de MESSENGER.\nMettons les trois éclairages, mesures spatiales et simulations, côte à côte.\nMESSENGER a vu l’émission X côté jour, autour de l’aube. Mio a mesuré des électrons injectés vers la planète côté nuit, entre minuit et l’aube. Nos simulations font tomber la pluie d’électrons côté nuit, plus fort à l’aube qu’au crépuscule. Les trois méthodes sont indépendantes, et leurs indices concordent : tous pointent vers le côté du matin.\nUne telle convergence ne fait pas office de preuve, mais elle oriente les recherches.\nSuivre la pluie de sa source jusqu’à l’écran\nJusqu’ici, les maillons de la chaîne ont été observés séparément, par des sondes différentes et à des époques différentes. Pour la première fois, la mission BepiColombo peut couvrir les trois.\nLa source, d’abord. À bord de Mio, une expérience dont l’auteur de ces lignes a la responsabilité scientifique mesurera la densité et la température des électrons du vent solaire, avant leur accélération. Ses premières mesures sont attendues au printemps.\nLa pluie, ensuite. D’autres détecteurs de Mio mesureront les électrons accélérés qui précipitent vers la planète.\nL’écran, enfin. À bord de MPO, un spectromètre à rayons X observera la surface et sa fluorescence.\nLes trois maillons ne seront pas forcément observés au même moment : il faudra souvent rapprocher des mesures prises à des instants différents. Mais relier la source, la pluie et l’écran permettra de passer d’une simple concordance à une explication. La pluie d’électrons mesurée suffit-elle à expliquer l’éclat en rayons X observé à la surface ? Pourquoi l’aube est-elle privilégiée pour ces étonnantes aurores ? La météorologie de l’espace, et donc les variations du vent solaire en amont, commande-t-elle l’intensité de ces aurores extraterrestres, comme elle le fait sur Terre ?",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

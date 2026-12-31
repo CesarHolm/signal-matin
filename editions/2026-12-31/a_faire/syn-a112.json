@@ -1,0 +1,64 @@
+{
+ "id": "syn-a112",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a112.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : The Conversation\nRubrique : Idées\nDate du flux : 30/12/2026\nAuteur : Joshua K Hartshorne\nTitre d'origine : Les bébés humains apprennent (toujours) mieux le langage que les modèles d’IA\n\nARTICLE :\nL’ESSENTIEL\n- Les modèles d’IA entraînés sur un volume de données comparable à celui auquel un enfant est exposé avant 10 ans restent très en deçà des capacités humaines pour maîtriser les règles du langage.\n- Les progrès initiaux se sont révélés en partie artificiels : les modèles réutilisaient des milliers de fois les mêmes données d’entraînement.\n- Les résultats interrogent les limites de l’approche actuelle des grands modèles de langage, fondée sur les réseaux de neurones et l’accumulation de données… sans pour autant démontrer qu’une autre voie de recherche ne permettra pas de les dépasser.\nLes ordinateurs peuvent-ils apprendre le langage aussi vite que les bébés ?\nC’est la question centrale qui était au cœur de la quatrième édition du BabyLM Challenge, qui vient de s’achever. Organisée chaque année, cette compétition d’intelligence artificielle (IA) met au défi des modèles entraînés sur un volume de mots équivalent à celui auquel un enfant de 10 ans a pu être exposé (environ 100 millions).\nLa réponse courte est… non. Il serait beaucoup plus efficace de faire simplement appel à un bébé.\nMais les résultats de cette compétition méritent d’être examinés de plus près. Lorsque des dizaines des meilleures équipes au monde tentent toutes de relever le même défi et échouent systématiquement de la même manière, cela révèle probablement une limite de la technologie elle-même, plutôt qu’une faiblesse propre à une équipe ou à une approche particulière.\nUne technique d’ingénierie vouée à l’échec\nD’après certains, toutes les améliorations des systèmes d’IA au cours des dernières décennies sont venues d’entraîner les modèles sur toujours plus de données, en ne considérant pas ce que l’on sait du cerveau. Mais si « ajouter des données » est une solution d’ingénierie pour certains problèmes, elle a produit des modèles ridiculement complexes.\nPar exemple, d’après mes propres estimations, un modèle d’IA ordinaire doit entendre 50 000 fois plus de mots pour apprendre une langue qu’un bébé. Pour cela, le modèle doit travailler dur : durant son entraînement, une IA fait l’équivalent de 130 000 calculs par neurone par seconde sur les 18 ans de vie d’un enfant. L’entraînement du modèle — sans parler de son utilisation — aurait le même impact carbone que d’élever 15 enfants jusqu’à l’âge adulte.\nLe défi BabyLM va délibérément à l’encontre de cette logique du « toujours plus de données ». Les objectifs du défi sont doubles.\nPremièrement, si l’IA doit remplacer le travail humain, il serait utile qu’elle coûte moins cher que de faire grandir un nouvel humain (d’autant que de nombreuses entreprises d’IA perdent déjà de l’argent à flots).\nDeuxièmement, les réseaux de neurones (le cœur technologique de tous les produits d’IA modernes) ont été développés par des psychologues et des neuroscientifiques comme une hypothèse : il s’agissait d’essayer d’imiter le cerveau pour voir s’il fonctionnait bien ainsi. Pendant sept décennies, les développements des réseaux de neurones ont échoué à reproduire le langage, et le fait qu’ils y parviennent désormais a été salué comme la preuve que ces scientifiques étaient sur la bonne voie depuis le début. Mais si les réseaux de neurones y parviennent uniquement quand on leur fournit des ressources dantesques, est-ce vraiment une piste pour comprendre le fonctionnement des cerveaux humains, bien plus économes ?\nDes débuts prometteurs\nQuelque 31 équipes de scientifiques ont participé au premier défi BabyLM en 2023, et les résultats étaient prometteurs.\nLes modèles d’IA avaient alors été testés sur deux batteries de tests : l’une portant sur les règles du langage, l’autre sur la signification. Les tâches à réaliser pour tester les règles, les modèles devaient considérer deux phrases quasi identiques, dont une brisait les règles de grammaire : le modèle devait trouver laquelle.\nLes tâches autour du sens du langage consistaient notamment à décider si des avis sur des restaurants étaient positifs ou négatifs ; et à juger si deux phrases avaient la même signification ou étaient contradictoires.\nSi les modèles d’IA les plus performants restaient moins bons que les humains sur les deux tests, ils égalaient presque ChatGPT 3.5 — le modèle le plus avancé de l’époque, développé par OpenAI — sur les tests concernant les règles grammaticales.\nL’année suivante, il y a eu un énorme bond en avant : le modèle gagnant dépassait facilement GPT-3.5 sur les deux types de tests, et se rapprochait des performances humaines.\nMais ces performances sont une sorte de mirage.\nEn effet, quand on dit qu’un réseau de neurones est entraîné sur 100 millions de mots de texte, il repasse en réalité de nombreuses fois sur l’ensemble des données — comme si notre enfant de 10 ans avait remonté le temps et répété sa vie plusieurs fois. L’idée n’est pas complètement déraisonnable (les scientifiques pensent que notre cerveau “rejoue” ses souvenirs pendant le sommeil et que ça favorise l’apprentissage)… mais le grand modèle de langage qui a gagné le BabyLM a fait le voyage dans le temps 200 fois.\nJugeant que c’était trop, les organisateurs ont limité les systèmes d’IA participant à la compétition à dix boucles temporelles… et les performances en 2025 sont en fait tombées en dessous des niveaux de 2023.\nPeu de signes de progrès\nLe quatrième défi BabyLM de cette année s’est tenu à Budapest, en Hongrie. Les 44 équipes ont essayé différentes d’approches, très différentes les unes des autres, mais les scores aux tests de grammaire restent bloqués au niveau de 2023… et performent moins bien qu’en 2023 sur les tests autour de la signification du langage.\nPour les tâches plus avancées qui sondent le raisonnement dans le monde réel (ce qui, il faut l’admettre, reste un défi même pour les modèles de pointe comme Claude ou ChatGPT), les meilleurs modèles ne font pas mieux que si l’on devinait les réponses au hasard.\nPlus intéressant sans doute : plus un LLM obtenait de bons résultats aux tests de langage, moins il ressemblait à un humain en ce qui concerne les problèmes identifiés comme faciles ou difficiles. Ce constat est cohérent avec ce que l’on observe avec les modèles de pointe.\nDans le même ordre d’idées, une équipe particulièrement créative a compris que les règles lui permettaient d’utiliser une autre IA pour compresser un ensemble de données plus vaste jusqu’à 100 millions de mots. Cela a plutôt bien fonctionné, mais au prix d’un entraînement du modèle sur des données auxquelles un être humain ne serait jamais exposé.\nRead more: Comprimer de trop gros modèles d’intelligence artificielle : le principe de la distillation\nUn vieil adage\nCe caractère « in-humain » des réseaux de neurones revient régulièrement : beaucoup des astuces testées au cours des quatre dernières années d’entraînement des LLM, comme commencer l’entraînement par du « langage bébé » ou fournir des images en plus du langage, s’inspiraient des neurosciences et de la psychologie… sans apporter de bénéfice, ou pire, en dégradant les performances des modèles.\nIl existe un vieil adage, au sujet d’un homme qui essaie d’atteindre la Lune en grimpant à un arbre : les premiers succès sont impressionnants, mais rapidement la progression stagne. Les chercheurs citent souvent cet adage pour dénigrer les programmes de recherche qu’ils jugent voués à l’échec.\nEn pratique, pourtant, il peut être très difficile de dire si un programme de recherche est un arbre ou une fusée. À plusieurs moments au cours des 90 dernières années, la recherche sur les réseaux de neurones a beaucoup ressemblé à l’escalade d’un arbre : les réseaux de l’époque étaient manifestement insuffisants, et il y avait de bonnes raisons (bien que finalement erronées) de croire que de meilleurs réseaux de neurones étaient impossibles.\nC’est bien cette histoire récente qui rend les chercheurs prudents — à juste titre — avant de conclure que le défi BabyLM montre que les réseaux de neurones sont toujours un arbre, même s’il s’avère aujourd’hui spectaculairement grand.\nMais il faut aussi rappeler qu’au tournant du XXIe siècle, les réseaux de neurones étaient le terrain de jeu de chercheurs en sciences fondamentales, qui avaient le luxe de pouvoir mener des réflexions à long terme, sans se soucier de leurs applications immédiates. Les modèles d’IA alors en vogue, comme les « modèles de langage n-grammes », grimpaient à d’autres arbres… et ils sont aujourd’hui, pour la plupart, oubliés.\nQui sait ? Un scientifique fondamental est peut-être en ce moment même dans son laboratoire, loin des projecteurs, en train de bricoler la prochaine grande percée.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

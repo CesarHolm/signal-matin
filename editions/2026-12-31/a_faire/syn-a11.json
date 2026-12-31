@@ -1,0 +1,64 @@
+{
+ "id": "syn-a11",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a11.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : Le Monde\nRubrique : France\nDate du flux : 30/12/2026\nAuteur : Le Monde\nTitre d'origine : La tempête Eric, avec des vents de 110 km/h, va perturber la fin de l’année 2026 dans une grande partie de la France\n\nARTICLE :\nSOURCE 1 (Le Monde) :\nLa tempête Eric doit balayer une grande partie de la France, vendredi 1er janvier, et d’importantes perturbations affecteront le trafic ferroviaire dans plusieurs régions, ont annoncé, mercredi, Météo-France et la SNCF.\nSur le littoral, les rafales devraient atteindre 100 km/h à 120 km/h et jusqu’à 130 km/h localement, notamment entre la Bretagne et le Cotentin. Dans les terres, au nord d’une ligne Bordeaux-Lyon, le vent pourrait souffler à 110 km/h par endroits.\nEn amont de cette tempête, une perturbation arrosée est déjà à l’œuvre mercredi, avec de fortes pluies entre la Bretagne, les Pays de la Loire, la Normandie, la région parisienne et les Hauts-de-France, a également indiqué Météo-France.\n« Ce temps perturbé va se maintenir demain jeudi », avec des chutes de neige notamment sur le Massif central, « et en parallèle aussi beaucoup de précipitations, notamment au sud de la Loire, entre la Loire et les Pyrénées, et aussi près des côtes de la Manche », a précisé l’établissement public.\nLe nord des Alpes pourrait ainsi par exemple avoir 50 cm à plus d’un mètre de neige dès 1 500 m d’ici dimanche.\nLe réveillon du 31 décembre s’annonce « très perturbé », selon Météo-France, avec de nombreuses averses et une baisse des températures. La neige pourrait tomber dès 700 à 900 mètres d’altitude, voire plus bas localement.\nSamedi 2 janvier, les pluies devraient persister dans le Sud. En moyenne montagne, les chutes de neige pourraient « perturber certains grands axes routiers », prévient l’organisme. Le temps devrait ensuite s’assécher dimanche, avec le retour des gelées matinales.\nTrafic ferroviaire perturbé dans l’Ouest et le Nord\nD’importantes perturbations, dont des suspensions de lignes de train, toucheront malgré tout le réseau ferroviaire dans plusieurs régions vendredi et samedi, a annoncé la SNCF. En raison du passage de cette tempête, « les circulations ferroviaires risquent d’être interrompues sur l’ensemble (des lignes TER) Aléop en Pays de la Loire » vendredi, a indiqué une publication du compte TER Pays de la Loire sur le réseau social X. De même, « des perturbations sont à prévoir sur l’ensemble du réseau » Ten Bourgogne-Franche-Comté « durant toute la journée du 1er janvier et dans la matinée du 2 janvier », peut-on lire sur le site régional des TER.\n« Afin de garantir la sécurité des voyageurs et du personnel », SNCF Réseau Hauts-de-France dit, pour sa part, dans un communiqué appliquer l’arrêt préventif de certaines lignes dans la région pour tout ou partie de la journée de vendredi. « Cette mesure permet d’éviter que des trains avec des voyageurs ne soient bloqués en ligne en raison de chutes d’arbres, notamment », a expliqué la direction régionale de SNCF Réseau.\nSont concernées par des arrêts pour l’intégralité de la journée les lignes Cambrai-Douai, Beauvais-Abancourt-Le Tréport, Amiens-Compiègne, Amiens-Abancourt-Serqueux, Crépy-Laon, ainsi que celles entre Saint-Pol-sur-Ternoise - Etaples et Béthune-Arras. Des trains de reconnaissance circuleront samedi matin afin de permettre la reprise normale du trafic, attendue vers 12 heures dans la région, précise la compagnie.\nLes traditionnels bains du Nouvel An sont aussi perturbés, à l’instar de l’annulation dans les Hauts-de-France de celui dans la commune du Portel (Pas-de-Calais) en raison des conditions météorologiques défavorables.\nC’est aussi le cas en Nouvelle-Aquitaine, du Pays basque (Biarritz, Anglet) à la Charente-Maritime (Meschers-sur-Gironde). La station balnéaire de Lacanau, en Gironde, a, elle, annoncé la fermeture de ses plages de mercredi 17 heures à lundi 10 heures. En Bretagne, les bains de Perros-Guirec dans les Côtes-d’Armor, Larmor-Plage dans le Morbihan ou Plougasnou dans le Finistère ont aussi été annulés, et d’autres reportés. A Nantes, la mairie a annoncé la fermeture de certains squares, parcs et jardins le 1er janvier.\n\nSOURCE 2 (Europe 1) :\nL'année 2027 débutera sous le signe des intempéries. La tempête Eric doit traverser une grande partie de la France vendredi 1er janvier, avec des rafales pouvant atteindre localement 130 km/h sur le littoral. D'importantes précipitations et des chutes de neige sont également attendues, selon Météo-France.\nAprès un Noël marqué par des températures particulièrement douces, les conditions météorologiques se dégradent sur l'ensemble de l'Hexagone. Météo-France annonce ce mercredi le passage de la tempête Eric pour le premier jour de l'année 2027. Une dépression venue de l'Atlantique doit toucher une large partie du pays, avec de fortes rafales de vent, notamment dans les régions du nord et du nord-ouest.\nLes départements côtiers seront particulièrement exposés, avec des vents soufflant entre 100 et 120 km/h et des pointes à 130 km/h entre la Bretagne et le Cotentin. L'intérieur des terres ne sera pas épargné puisque des rafales de 90 à 100 km/h, voire localement 110 km/h, sont envisagées au nord d'une ligne reliant Bordeaux à Lyon.\nUn réveillon déjà perturbé\nAvant même l'arrivée de la tempête Eric, les conditions s'annoncent agitées jeudi 31 décembre. Des averses, parfois accompagnées de grésil et de coups de tonnerre, sont attendues dans le Sud-Ouest et le long de la Manche. Le vent pourra déjà atteindre 80 à 100 km/h sur le littoral atlantique.\nAux fortes rafales du 1er janvier s'ajouteront d'importantes précipitations, notamment en Nouvelle-Aquitaine. Les cumuls pourront localement atteindre 40 à 60 millimètres sur les versants occidentaux des massifs. Des chutes de neige à basse altitude sont également possibles dans le nord et le nord-est du pays.\nUn premier week-end de 2027 marqué par le froid\nLes intempéries se poursuivront samedi dans la moitié sud de l'Hexagone. Météo-France prévoit d'importantes chutes de neige dès 600 à 800 mètres d'altitude sur plusieurs massifs, susceptibles de perturber la circulation routière. Dimanche, les températures passeront légèrement sous les normales de saison, avec le retour des gelées matinales.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

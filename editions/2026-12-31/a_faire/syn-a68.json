@@ -1,0 +1,64 @@
+{
+ "id": "syn-a68",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a68.json",
+ "limite_caracteres": 2500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 2500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : Al Jazeera\nRubrique : Monde\nDate du flux : 31/12/2026\nAuteur : Mohammed R Mhawish; Kristina Harazim\nTitre d'origine : Iran war live: More tankers catch fire after hitting Strait of Hormuz mines\n\nARTICLE :\nSOURCE 1 (Al Jazeera) :\n- US President Donald Trump has met with his national security team at Mar-a-Lago to weigh whether to resume major combat operations against Iran, as the Iranian navy says a sixth tanker has caught fire in the Strait of Hormuz within the past 24 hours.\n- The Saudi-led coalition fighting the Houthis says a projectile fired by the group landed in Jazan, Saudi Arabia, but did not provide details on damage or casualties that resulted from the attack.\n\nSOURCE 2 (The Defense Post) :\nIran’s regular navy has said four tankers struck naval mines and caught fire east of the Strait of Hormuz overnight, while the Revolutionary Guards claimed explosions on two more, claims that could not be independently verified.\nThe navy’s public relations office said three tankers were disabled between 10:30 pm Tuesday and early Wednesday after hitting mines in what it called a prohibited area, sailing with their navigation and identification systems switched off.\nIt said that brought to four the number of tankers that caught fire east of the strait overnight. The navy had said on Tuesday, in a statement carried by state broadcaster IRIB, that a tanker it described as non-compliant caught fire after hitting a mine there.\nThe navy told tanker owners to use designated routes and follow Iranian rules, saying its control of the strait was now an operational fact rather than a political claim.\nDefense Capability Exchange · By The Defense PostBuyers are looking for what you make.Claim your company to get your leads: Confidential introductions to primes, government buyers and partners.Claim your company\nGuards Claim Two More\nSeparately, the Islamic Revolutionary Guard Corps Navy said two tankers exploded and caught fire early Wednesday, one in the eastern strait near Oman’s Musandam Peninsula and one in its western part.\nThe Guards accused the ships of smuggling oil along unauthorized routes south of the strait and warned that cooperating with the US military would have consequences beyond the place where violations occur.\nNeither force named the vessels or said whether any crew were hurt. The Guards had claimed on Tuesday that three other tankers caught fire after hitting mines.\nUKMTO Reports a Strike\nThe UK Maritime Trade Operations center, run by the British military, reported late Tuesday that a tanker on an inbound transit of the strait had been struck by an unknown projectile, citing a verified source.\nThe crew were reported safe and no environmental impact was reported. The agency did not identify the vessel or say who fired.\nThe warning was December’s 11th tanker-related UKMTO report from the strait, covering seven separate days, Gulf News reported.\nWashington has rejected Iran’s mine claims, with Treasury Secretary Scott Bessent saying last week that the Guards were “lying” about tankers hitting mines.\nUKMTO advised ships in the area to exercise caution and report suspicious activity while the incident is investigated.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

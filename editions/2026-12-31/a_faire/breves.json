@@ -1,0 +1,38 @@
+{
+ "id": "breves",
+ "modele": "haiku",
+ "sortie": "faits/breves.json",
+ "limite_caracteres": null,
+ "systeme": "Tu rédiges des brèves en français pour un journal personnel lu sur téléphone.\n\nPour chaque article fourni (identifiant, source, titre, résumé du flux, éventuellement en anglais) :\n- « titre » : en français, factuel, 90 caractères maximum ;\n- « texte » : 2 à 3 phrases en français, environ 400 caractères, UNIQUEMENT d'après le titre et le résumé fournis, sans aucune information extérieure ; plus court si le résumé est pauvre.\nIgnore un article dont le résumé est vide ou inexploitable.\n\nRéponds uniquement en JSON : {\"breves\": [{\"id\": \"a7\", \"titre\": \"…\", \"texte\": \"…\"}]}",
+ "contenu": "[{\"id\": \"a6\", \"source\": \"The Decoder\", \"titre\": \"Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6\", \"resume\": \"Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention (ZDR) agreements. The company says it needs that data to guard against targeted jailbreaks, state-sponsored espionage, and data extortion. The article Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6 appeared first on The Decoder .\"}, {\"id\": \"a78\", \"source\": \"NBER\", \"titre\": \"In Search of Geoeconomic Payoffs -- by Andrei A. Levchenko, Nitya Pandalai-Nayar, Henry Young\", \"resume\": \"We estimate and quantify the geoeconomic payoffs of foreign aid during the Cold War period (1962-1989). Using aid flows from 26 donor countries including newly digitized data for the Soviet Union and China, we find that higher bilateral aid significantly raises exports from the donor to the recipient, by 0.46 dollars per dollar of aid on impact, and by 1.37 dollars after five years. Aid also reduces recipient imports from the rival Cold War bloc and moves the recipient's UN voting closer to the donor. In a quantitative trade model calibrated to the Cold War period, we find that welfare gains to the donors from improved market access amount to 30% of the direct cost of disbursement. During this period, less than 1% of global aid fully paid for itself through the donor's improved market acce\"}, {\"id\": \"a82\", \"source\": \"NBER\", \"titre\": \"The Missing Covariance: Perceived Consumption Risk and Household Portfolio Choice -- by Olivier Coibion, Yuriy Gorodnichenko, Kiyea Jin, Michael Weber\", \"resume\": \"In standard portfolio-choice models, the perceived covariance between asset returns and consumption growth is key to investment decisions, but this perceived covariance is typically unobservable. We elicit it directly from 10,485 U.S. respondents, who report a joint probability distribution over future deposit rates and their own spending growth, together with how they would allocate funds across assets. Households’ perceived covariance is almost unrelated to demographics, macroeconomic expectations, and other observables. Pooled across all households, deposit choices are at odds with the theory, but among the financially sophisticated respondents, deposit shares rise with the expected deposit rate, fall with its variance, and fall with the perceived covariance, as predicted by theory. The\"}, {\"id\": \"a92\", \"source\": \"The Kyiv Independent\", \"titre\": \"After EU's unprecedented crypto ban, Kyrgyzstan shuts down 96 companies amid Russia sanctions evasion concerns\", \"resume\": \"After EU's unprecedented crypto ban, Kyrgyzstan shuts down 96 companies amid Russia sanctions evasion concerns The Kyiv Independent\"}, {\"id\": \"a109\", \"source\": \"Sciences et Avenir\", \"titre\": \"El Niño : l'essentiel de la semaine\", \"resume\": \"Paraguay, Equateur, Bolivie,... El Niño frappe durement et plusieurs catastrophes climatiques sont en cours. Le phénomène arrive actuellement à son pic d'intensité mais ses effets devraient se faire sentir durant tout le premier semestre 2027.\"}, {\"id\": \"a110\", \"source\": \"Sciences et Avenir\", \"titre\": \"En Norvège, une usine sous-marine dessale l'eau de mer grâce à la pression des grands fonds\", \"resume\": \"Pour produire de l’eau douce avec moins d’énergie, une entreprise norvégienne a plongé une usine de dessalement à 500 mètres sous le niveau de la mer, afin de profiter de la pression naturelle.\"}]",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "breves": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string"
+      },
+      "titre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "id",
+      "titre",
+      "texte"
+     ]
+    }
+   }
+  },
+  "required": [
+   "breves"
+  ]
+ }
+}
