@@ -1,0 +1,2628 @@
+{
+ "edition": {
+  "date": "2026-12-31",
+  "numero": 56,
+  "secours": false,
+  "numerique": true,
+  "meteo": null,
+  "nouveaux_mots": [
+   {
+    "mot": "Obtus",
+    "nature": "adj.",
+    "niveau": "facile",
+    "domaine": "soutenu",
+    "definition": "Qui manque de finesse d'esprit, lent à comprendre les raisons d'autrui.",
+    "exemple": "Face à ses arguments, il resta obtus et refusa d'écouter."
+   },
+   {
+    "mot": "Atermoyer",
+    "nature": "v. intr.",
+    "niveau": "facile",
+    "domaine": "soutenu",
+    "definition": "Remettre à plus tard pour gagner du temps.",
+    "exemple": "À force d'atermoyer, le projet a pris un an de retard."
+   },
+   {
+    "mot": "Tutélaire",
+    "nature": "adj.",
+    "niveau": "intermediaire",
+    "domaine": "soutenu",
+    "definition": "Qui protège et veille sur quelqu'un ou quelque chose avec bienveillance.",
+    "exemple": "Une divinité tutélaire veillait sur la cité."
+   },
+   {
+    "mot": "Nantissement",
+    "nature": "n. m.",
+    "niveau": "difficile",
+    "domaine": "pro",
+    "definition": "Garantie donnée à un créancier sur un bien meuble incorporel.",
+    "exemple": "Un nantissement sur le compte-titres."
+   },
+   {
+    "mot": "Sénescent",
+    "nature": "adj.",
+    "niveau": "difficile",
+    "domaine": "soutenu",
+    "definition": "Qui vieillit et voit ses fonctions décliner peu à peu.",
+    "exemple": "Une société sénescente, où les jeunes deviennent rares."
+   }
+  ],
+  "revisions": [
+   {
+    "mot": "Obséquieux"
+   },
+   {
+    "mot": "Chiffrement"
+   },
+   {
+    "mot": "Désuet"
+   },
+   {
+    "mot": "Nébuleux"
+   },
+   {
+    "mot": "Décaissement"
+   }
+  ],
+  "sport": {
+   "resultats": [
+    {
+     "sport": "Football",
+     "affiche": "Aston Villa – Liverpool",
+     "score": "2-5",
+     "competition": "Premier League (championnat d'Angleterre)",
+     "source": "ESPN",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401879194/liverpool-aston-villa"
+    },
+    {
+     "sport": "Football",
+     "affiche": "Fulham – Arsenal",
+     "score": "1-2",
+     "competition": "Premier League (championnat d'Angleterre)",
+     "source": "ESPN",
+     "url": "https://www.espn.com/soccer/match/_/gameId/401879191/arsenal-fulham"
+    },
+    {
+     "sport": "Tennis",
+     "affiche": "Musetti – Djokovic",
+     "score": "6-2 5-7 7-6 [4]",
+     "competition": "Six Kings Slam (tournoi exhibition, Riyad), finale",
+     "source": "L'Équipe",
+     "url": "https://www.lequipe.fr/Tennis/Actualites/Lorenzo-musetti-resiste-au-retour-de-novak-djokovic-en-finale-du-six-kings-slam-et-rafle-la-mise-de-6-millions-de-dollars/1753937#at_medium=RSS_feeds"
+    },
+    {
+     "sport": "Basket",
+     "affiche": "Paris Basketball – Étoile rouge de Belgrade",
+     "score": "73-80",
+     "competition": "Euroligue (coupe d'Europe des clubs)",
+     "source": "L'Équipe",
+     "url": "https://www.lequipe.fr/Basket/Actualites/Paris-basketball-enchaine-une-quatrieme-defaite-de-suite-en-euroligue-contre-l-etoile-rouge-belgrade/1753951#at_medium=RSS_feeds"
+    },
+    {
+     "sport": "Fléchettes",
+     "affiche": "Humphries – Wattimena",
+     "score": "4-1",
+     "competition": "Championnat du monde de fléchettes (Londres), phase précédant les quarts de finale",
+     "source": "L'Équipe",
+     "url": "https://www.lequipe.fr/Flechettes/Actualites/Luke-humphries-en-quarts-de-finale-du-championnat-du-monde-pas-stephen-bunting-battu-par-ross-smith/1753948#at_medium=RSS_feeds"
+    }
+   ],
+   "a_suivre": [],
+   "periode": [
+    "2026-12-30"
+   ]
+  },
+  "reponses_hier": [
+   {
+    "mot": "Mièvre",
+    "definition": "D'une gentillesse, d'une grâce affectée et fade."
+   },
+   {
+    "mot": "Intrépide",
+    "definition": "Qui ne craint pas le danger ; audacieux."
+   },
+   {
+    "mot": "Ostracisme",
+    "definition": "Exclusion d'une personne par un groupe."
+   },
+   {
+    "mot": "Imbroglio",
+    "definition": "Situation confuse et embrouillée, où il est difficile de démêler les responsabilités."
+   },
+   {
+    "mot": "Goguenard",
+    "definition": "Qui se moque avec malice, sur un ton railleur et amusé."
+   }
+  ],
+  "blocs": [
+   {
+    "id": "ia",
+    "titre": "IA",
+    "developpes": [
+     {
+      "rubrique": "IA",
+      "source": "The Decoder",
+      "date": "2026-12-30",
+      "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
+      "auteur": "Matthias Bastian",
+      "titre": "Gemini : Alphabet juge « significatif » le vol de code, sans parler des poids",
+      "chapo": "Un pirate a copié le code de deux modèles Gemini dans un environnement de test de Google ; Alphabet a déclaré l'incident « significatif » (material) aux autorités boursières américaines.",
+      "sections": [
+       {
+        "intertitre": "Ce qui s'est passé",
+        "texte": "Selon Google, un attaquant a exploité une faille liée aux identifiants d'un employé pour entrer, les 24 et 25 décembre 2026, dans un environnement de test autonome hébergeant des modèles Gemini. Avant que les équipes de sécurité ne coupent l'accès, il a copié du code issu de versions de deux modèles largement disponibles, Gemini 4 Hydrogen et Gemini 4 Carbon. Hydrogen, sorti le 12 novembre 2026, est une adaptation de Carbon pour le code et d'autres tâches. Carbon, conçu pour résoudre des problèmes en plusieurs étapes sur la durée, aurait obtenu 88,2 % au test SEC-bench Pro, qui mesure la capacité à trouver de vraies vulnérabilités logicielles. Selon Arageek, l'intrusion a eu lieu pendant les fêtes de Noël."
+       },
+       {
+        "intertitre": "Ce que dit Alphabet",
+        "texte": "Dans un document déposé auprès de la Securities and Exchange Commission, Alphabet qualifie l'incident de « material ». Selon Arageek, c'est la première fois que Google recourt à la rubrique 1.05 du formulaire, réservée aux incidents de cybersécurité significatifs. Arageek y voit un choix notable de Google, puisque aucun service n'a été interrompu et qu'aucune donnée d'utilisateur n'a été perdue ; le dépôt ne chiffre pas l'impact financier. Google ne relève ni altération des modèles, ni complicité interne, ni accès aux données des clients, des utilisateurs ou d'entraînement, ni à ses autres modèles, y compris ceux non publiés. Ses produits fonctionnent normalement. Le FBI enquête, d'après le Financial Times, et Google collabore avec les forces de l'ordre pour identifier le responsable ; l'entreprise ne parle que de code, sans mentionner les poids. Selon Arageek, l'action Alphabet de classe A perdait 1,25 % à la mi-journée."
+       },
+       {
+        "intertitre": "La question des poids",
+        "texte": "Le dépôt et le billet de blog de Google ne parlent que de « copies de code » et ne disent pas si les poids, c'est-à-dire les paramètres entraînés qui font fonctionner un modèle, ont aussi été volés. Une personne au fait du dossier a dit au Financial Times qu'il serait difficile de recréer l'un ou l'autre modèle à partir du seul code. Arageek signale des rumeurs non vérifiées affirmant que les poids auraient été pris le 24 décembre, mais les captures d'écran qui circulent semblent fausses et aucune preuve n'a émergé ; le silence de Google, nuance Arageek, ne vaut pas confirmation. Si les attaquants détenaient les poids et pouvaient recréer les modèles, selon The Decoder, ils accéderaient à une IA de pointe sans les garde-fous de Google et pourraient lancer des cyberattaques plus puissantes qu'avec les modèles ouverts actuels."
+       },
+       {
+        "intertitre": "Le contexte",
+        "texte": "Google affirme avoir observé « de nombreuses tentatives d'accès, de distillation ou d'exfiltration du code de modèles d'IA », chez lui comme chez d'autres entreprises. Il dit lutter contre elles par la détection automatisée, l'échantillonnage anti-distillation, des sanctions rapides sur les comptes et des contrôles de son Secure AI Framework, et plaide pour une défense collective, avec partage de renseignements sur les menaces. The Decoder rattache l'affaire au débat sur la superintelligence : le risque d'une diffusion incontrôlée serait bien plus plausible si l'on pouvait dérober un tel système dans un laboratoire."
+       },
+       {
+        "intertitre": "Ce que ça implique",
+        "texte": "Pour les entreprises qui développent leurs applications sur Gemini, le message de Google est que les données des clients et les services en production n'ont pas été touchés. Arageek en tire une leçon plus générale : un seul identifiant d'employé a suffi pour ouvrir l'accès à un environnement de test d'un laboratoire. Les modèles d'IA devenant parmi les actifs les plus précieux d'une entreprise, les environnements de test qui les entourent deviennent eux-mêmes une cible, ce que toute équipe qui exploite ses propres modèles gagnerait à garder en tête."
+       }
+      ],
+      "synthese": "Alphabet a déclaré aux régulateurs américains le vol du code de Gemini 4 Hydrogen et Gemini 4 Carbon, mais n'a pas dit si les poids ont été dérobés. Le FBI enquête, et cette incertitude nourrit les spéculations.",
+      "republication": "",
+      "reference": "",
+      "sources_complementaires": [
+       {
+        "source": "Arageek",
+        "url": "https://www.arageek.com/en/fbi-investigates-gemini-code-theft-as-alphabet-stays-silent-on-model-weights"
+       }
+      ],
+      "format": "long",
+      "id": "a7"
+     },
+     {
+      "rubrique": "IA",
+      "source": "The Decoder",
+      "date": "2026-12-30",
+      "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+      "auteur": "Matthias Bastian",
+      "titre": "Grok aurait été entraîné sur les réponses de Claude, selon le New York Times",
+      "chapo": "Selon le New York Times, SpaceXSI, la société d'IA d'Elon Musk, a utilisé en secret les modèles d'Anthropic pour entraîner son agent conversationnel Grok.",
+      "sections": [
+       {
+        "intertitre": "Ce que rapporte le Times",
+        "texte": "D'après le New York Times, qui a interrogé plus d'une douzaine d'employés de SpaceX, actuels et anciens, et examiné des notes internes, des équipes ont passé plus d'un an à comparer les réponses de Grok à celles des modèles d'Anthropic. Parfois, elles ont utilisé les réponses de Claude comme données d'entraînement pour Grok. Les conditions d'Anthropic l'interdisent. Anthropic ayant bloqué l'accès, les ingénieurs sont passés par des comptes personnels et des fournisseurs tiers. Le litige entre OpenAI et SpaceX avait déjà révélé le goût de la société de Musk pour la distillation, soit l'entraînement sur les réponses d'autres systèmes, pratique que les entreprises occidentales reprochent aux laboratoires chinois."
+       },
+       {
+        "intertitre": "Rivaux et partenaires",
+        "texte": "Après les plaintes de dirigeants d'Anthropic, SpaceX a coupé l'accès à ses modèles et arrêté les projets d'entraînement, qui mobilisaient des centaines de personnes. Des employés de Tesla et certains ingénieurs de SpaceX ont retrouvé l'accès quelques jours plus tard, mais l'équipe de Grok est restée exclue pour de bon. Anthropic peut désormais auditer l'usage que SpaceX fait de ses modèles. Si le différend n'a pas tourné à la querelle publique, c'est probablement parce qu'Anthropic compte verser 3 milliards de dollars par mois à SpaceX pour la puissance de calcul de ses centres de données."
+       },
+       {
+        "intertitre": "Les parades",
+        "texte": "Anthropic affirme que ses protections ont réduit de 90 à 99 % l'extraction des étapes de raisonnement internes de Claude : l'accès à ce raisonnement est limité, des classificateurs détectent les tentatives, les comptes sont suspendus automatiquement et des dizaines de milliers ont déjà été bannis. OpenAI a suivi : en tests internes, l'extraction de raisonnement protégé issu de requêtes passées a réussi dans 54,0 % des cas sur GPT-6 Astra, contre 0,2 % sur GPT-6.2 Astra ; pour les requêtes en cours, le taux est tombé de 22,9 % à 0,9 %. Ces garde-fous n'ont pas arrêté la distillation : Claude et GPT-6 Astra étant mieux protégés, les développeurs chinois se tournent davantage vers Gemini 4 Carbon et Gemini 4 Neon de Google."
+       }
+      ],
+      "synthese": "Selon le New York Times, SpaceX a entraîné Grok sur des réponses de Claude avant de perdre l'accès, Anthropic étant à la fois rival et partenaire. Les défenses se renforcent, mais la distillation se déplace vers d'autres modèles.",
+      "republication": "",
+      "reference": "",
+      "sources_complementaires": [],
+      "format": "long",
+      "id": "a2"
+     }
+    ],
+    "breves": [
+     {
+      "rubrique": "IA",
+      "source": "The Decoder",
+      "date": "2026-12-30",
+      "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+      "auteur": "Matthias Bastian",
+      "id": "a6",
+      "titre": "Anthropic conserve 30 jours les données de Claude Opus 5.6, même en Zero Data Retention",
+      "texte": "Anthropic conserve désormais les requêtes et réponses de Claude Opus 5.6 pendant 30 jours par défaut, y compris pour les entreprises disposant d'un accord Zero Data Retention (ZDR). L'entreprise affirme en avoir besoin pour se protéger contre les jailbreaks ciblés, l'espionnage parrainé par des États et l'extorsion de données."
+     }
+    ]
+   },
+   {
+    "id": "france",
+    "titre": "Actualité France",
+    "developpes": [
+     {
+      "rubrique": "France",
+      "source": "Le Monde",
+      "date": "2026-12-30",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/30/budget-2027-le-conseil-constitutionnel-valide-quasi-integralement-la-copie-du-gouvernement_6826639_823448.html",
+      "auteur": "Bastien Scordia",
+      "titre": "Budget 2027 : le Conseil constitutionnel valide l'essentiel, sauf la taxe lapin",
+      "chapo": "Le Conseil constitutionnel a validé mercredi 30 décembre la quasi-totalité des lois de finances et de financement de la Sécurité sociale pour 2027, ouvrant la voie à leur promulgation.",
+      "sections": [
+       {
+        "intertitre": "Ce qui a été décidé",
+        "texte": "Adoptés sans vote grâce à l'article 49.3 de la Constitution, le projet de loi de finances (PLF) et celui de financement de la sécurité sociale (PLFSS) pour 2027 ont été validés presque intégralement par le Conseil constitutionnel, mercredi 30 décembre, selon Le Monde. Seules quelques dispositions à la portée limitée ont été censurées. Les Echos précisent qu'une seule disposition du budget de la Sécurité sociale est censurée sur le fond, la « taxe lapin », ainsi que quelques cavaliers budgétaires. Cette dernière étape ouvre la voie à la promulgation au Journal officiel, d'ici jeudi selon France 24, ce qui doterait la France d'un budget au 31 décembre. Le Monde parle du « long et laborieux feuilleton de l'ultime budget des années Macron ». C'est une première depuis deux ans et autant de lois de finances « spéciales », rendues nécessaires pour assurer la continuité de l'État faute d'adoption des textes financiers dans les temps."
+       },
+       {
+        "intertitre": "Un parcours laborieux et des saisines record",
+        "texte": "Les deux textes avaient été définitivement adoptés le 18 décembre au terme d'un parcours parlementaire laborieux, marqué par des recours répétés au 49.3. Le Monde relève que le Rassemblement national s'est abstenu de censurer le gouvernement Lecornu. Le Conseil a reçu un nombre record de onze saisines, dont sept sur le budget de l'État et quatre sur celui de la Sécurité sociale. Elles émanaient des députés LFI, écologistes et communistes, du RN et du PS, ainsi que de la gauche sénatoriale. Plus inattendu, des députés du bloc central, des sénateurs LR et de l'Union centriste, et le Premier ministre Sébastien Lecornu lui-même ont saisi le Conseil sur le seul PLF, ce dernier dans un souci de « sécurité juridique ». Lecornu avait déjà fait cette démarche en février sur certaines dispositions du PLF 2026. Les recours venaient donc de la gauche, de la droite, des macronistes, de l'extrême droite et du gouvernement lui-même ; les députés du centre et de la droite étaient menés par Gabriel Attal, président du groupe Ensemble pour la République à l'Assemblée et candidat Renaissance à la présidentielle."
+       },
+       {
+        "intertitre": "Les mesures contestées validées",
+        "texte": "Selon France 24, les Sages ont validé les dispositions les plus controversées. Il s'agit d'abord du durcissement de la fiscalité des indemnités de licenciement et de rupture conventionnelle, avec un plafond d'exonération d'impôt sur le revenu fixé à 48 060 euros pour 2026, pour un rendement estimé à 800 millions d'euros en 2027. La mesure, critiquée jusque dans le camp gouvernemental, s'applique rétroactivement à des indemnités perçues en 2026. Dans un recours du 21 décembre, 83 députés, dont Gabriel Attal, ainsi que des élus LR, MoDem et Horizons, soutenaient que des salariés n'auraient pas accepté une rupture conventionnelle en connaissant ces règles. Le Conseil a aussi validé la résiliation anticipée de contrats garantissant pendant 20 ans des tarifs de rachat avantageux aux producteurs d'électricité solaire, jugés trop coûteux par le gouvernement."
+       },
+       {
+        "intertitre": "Prestations, forfait hospitalier et « taxe lapin »",
+        "texte": "Le Conseil a également validé un délai de carence d'un an pour les étrangers non européens en situation régulière, avant d'accéder à la majorité des prestations familiales et aux aides personnalisées au logement. La gauche y voit une concession à l'extrême droite. La Constitution ne s'oppose pas à une condition de durée de résidence ou d'activité tant que le délai n'est pas excessif, a jugé le Conseil. Il a aussi validé un forfait hospitalier pour les soins ambulatoires, remboursable par les complémentaires santé. En revanche, il a censuré la « taxe lapin », pénalité financière pour les patients qui manquent un rendez-vous ou l'annulent trop tard. Le but est d'intérêt général, mais le législateur n'a précisé ni la nature de la pénalité, ni son débiteur, ni l'information du patient, ni les délais d'annulation. Le principe n'est pas censuré : un dispositif mieux rédigé pourra être proposé."
+       }
+      ],
+      "synthese": "Le Conseil constitutionnel a validé l'essentiel des budgets 2027, y compris les mesures les plus contestées, et n'a censuré sur le fond que la « taxe lapin », pour une rédaction insuffisante. Sébastien Lecornu s'est félicité que la France ait « pour la première fois depuis la dissolution » ses deux budgets au 1er janvier.",
+      "republication": "",
+      "reference": "",
+      "sources_complementaires": [
+       {
+        "source": "Les Echos",
+        "url": "https://www.lesechos.fr/economie-france/budget-fiscalite/budget-2027-le-conseil-constitutionnel-valide-lessentiel-des-textes-2269888"
+       },
+       {
+        "source": "France 24",
+        "url": "https://www.france24.com/fr/france/20261230-l-essentiel-du-budget-de-l-%C3%A9tat-pour-2027-valid%C3%A9-par-le-conseil-constitutionnel"
+       }
+      ],
+      "format": "long",
+      "id": "a10"
+     },
+     {
+      "rubrique": "France",
+      "source": "Le Monde",
+      "date": "2026-12-30",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/30/tempete-eric-une-fin-d-annee-et-un-nouvel-an-perturbes-en-france-des-trains-risquent-d-etre-supprimes-dans-plusieurs-regions_6826617_3244.html",
+      "auteur": "",
+      "titre": "Tempête Eric : rafales jusqu'à 130 km/h et trains perturbés le 1er janvier",
+      "chapo": "Météo-France et la SNCF annoncent le passage de la tempête Eric vendredi 1er janvier sur une grande partie de la France, avec des rafales de vent, de la neige et des lignes de train suspendues.",
+      "sections": [
+       {
+        "intertitre": "Une tempête attendue le 1er janvier",
+        "texte": "La tempête Eric doit balayer une grande partie de la France vendredi 1er janvier, ont annoncé mercredi Météo-France et la SNCF. Selon Europe 1, il s'agit d'une dépression venue de l'Atlantique, qui touchera surtout le nord et le nord-ouest après un Noël aux températures particulièrement douces. Sur le littoral, les rafales devraient atteindre 100 à 120 km/h, et jusqu'à 130 km/h localement, notamment entre la Bretagne et le Cotentin. Dans les terres, au nord d'une ligne Bordeaux-Lyon, le vent pourrait souffler à 110 km/h par endroits. Europe 1 indique des rafales de 90 à 100 km/h, voire localement 110 km/h, dans cette zone, et ajoute que des précipitations importantes sont attendues le 1er janvier, notamment en Nouvelle-Aquitaine, avec localement 40 à 60 millimètres sur les versants occidentaux des massifs. Europe 1 souligne que l'année 2027 débutera sous le signe des intempéries, avec aussi des chutes de neige à basse altitude possibles dans le nord et le nord-est du pays."
+       },
+       {
+        "intertitre": "Un réveillon et un week-end perturbés",
+        "texte": "Une perturbation arrosée est déjà à l'œuvre mercredi, avec de fortes pluies entre la Bretagne, les Pays de la Loire, la Normandie, la région parisienne et les Hauts-de-France. Ce temps perturbé se maintiendra jeudi, avec de la neige sur le Massif central et beaucoup de précipitations au sud de la Loire et près des côtes de la Manche. Le réveillon du 31 décembre s'annonce « très perturbé » selon Météo-France, avec de nombreuses averses et une baisse des températures. La neige pourrait tomber dès 700 à 900 mètres d'altitude, voire plus bas localement. Europe 1 mentionne aussi du grésil, des coups de tonnerre dans le Sud-Ouest et le long de la Manche, et un vent de 80 à 100 km/h sur le littoral atlantique. Samedi 2 janvier, les pluies persisteront dans le Sud et la neige pourrait perturber certains grands axes routiers, dès 600 à 800 mètres selon Europe 1. Le nord des Alpes pourrait recevoir de 50 cm à plus d'un mètre de neige dès 1 500 m d'ici dimanche, jour où le temps s'asséchera avec le retour des gelées matinales. Selon Europe 1, les intempéries se poursuivront samedi dans la moitié sud de l'Hexagone, avec d'importantes chutes de neige sur plusieurs massifs, susceptibles de perturber la circulation routière. Dimanche, les températures passeront légèrement sous les normales de saison."
+       },
+       {
+        "intertitre": "Des trains suspendus dans l'Ouest et le Nord",
+        "texte": "La SNCF prévoit d'importantes perturbations vendredi et samedi, avec des suspensions de lignes. En Pays de la Loire, les circulations risquent d'être interrompues sur l'ensemble des lignes TER Aléop vendredi. En Bourgogne-Franche-Comté, des perturbations sont attendues sur tout le réseau TER le 1er janvier et dans la matinée du 2. SNCF Réseau Hauts-de-France arrête préventivement certaines lignes, pour éviter que des trains de voyageurs ne soient bloqués par des chutes d'arbres. Sont concernées toute la journée Cambrai-Douai, Beauvais-Abancourt-Le Tréport, Amiens-Compiègne, Amiens-Abancourt-Serqueux, Crépy-Laon, Saint-Pol-sur-Ternoise-Etaples et Béthune-Arras. Des trains de reconnaissance circuleront samedi matin, avec une reprise normale attendue vers 12 heures. Cet arrêt est motivé, dit la SNCF, par la volonté de garantir la sécurité des voyageurs et du personnel."
+       },
+       {
+        "intertitre": "Bains du Nouvel An et parcs fermés",
+        "texte": "Les traditionnels bains du Nouvel An sont touchés : annulation au Portel (Pas-de-Calais), à Biarritz, Anglet et Meschers-sur-Gironde, à Perros-Guirec, Larmor-Plage et Plougasnou en Bretagne, d'autres étant reportés. Lacanau ferme ses plages de mercredi 17 heures à lundi 10 heures, et Nantes ferme certains squares, parcs et jardins le 1er janvier. Au Portel, l'annulation est justifiée par les conditions météorologiques défavorables."
+       }
+      ],
+      "synthese": "La tempête Eric apportera le 1er janvier des rafales pouvant atteindre 130 km/h sur le littoral, puis de la neige en montagne durant le week-end. Les trains sont perturbés dans plusieurs régions et plusieurs bains du Nouvel An sont annulés.",
+      "republication": "",
+      "reference": "",
+      "sources_complementaires": [
+       {
+        "source": "Europe 1",
+        "url": "https://www.europe1.fr/meteo/rafales-a-130-km-h-fortes-pluies-neige-la-tempete-eric-sinvite-en-france-pour-le-nouvel-an-1266076"
+       }
+      ],
+      "format": "long",
+      "id": "a11"
+     },
+     {
+      "rubrique": "France",
+      "source": "franceinfo",
+      "date": "2026-12-30",
+      "url": "https://www.franceinfo.fr/societe/drogue/l-inspection-generale-de-la-justice-saisie-apres-la-remise-en-liberte-par-erreur-d-un-narcotrafiquant-annonce-le-garde-des-sceaux-gerald-darmanin_8350268.html#xtor=RSS-3-[lestitres]",
+      "auteur": "Violaine Jaussent",
+      "titre": "Narcotrafiquant libéré par erreur : l'IGJ publiera ses conclusions",
+      "chapo": "Le garde des Sceaux Gérald Darmanin annonce que les conclusions de l'Inspection générale de la justice sur la libération de Mouez Kattoursi seront rendues publiques.",
+      "sections": [
+       {
+        "intertitre": "Ce qui est annoncé",
+        "texte": "Le garde des Sceaux, Gérald Darmanin, a annoncé mercredi 30 décembre que les conclusions de l'Inspection générale de la justice (IGJ) seraient rendues publiques. L'IGJ a été saisie après la remise en liberté de Mouez Kattoursi, présenté comme une figure du narcotrafic français. « Le ministre en tirera toutes les conséquences », précise le ministère de la Justice, qui parle de faits « incompréhensibles ». Selon la Chancellerie, cette libération résulte « manifestement » d'une erreur au sein de la cour d'appel de Paris. L'inspection devra déterminer « toutes les causes et responsabilités de ce dysfonctionnement qui choque, légitimement et profondément, les Français »."
+       },
+       {
+        "intertitre": "Le profil de l'intéressé",
+        "texte": "Mouez Kattoursi a 47 ans. Il figure dans le « Topnat », la liste des cibles prioritaires nationales établie par l'Office antistupéfiants (Ofast). Le tribunal correctionnel de Paris l'a condamné le 2 juillet à douze ans de réclusion pour trafic de stupéfiants, mais il avait fait appel. Dans l'attente de son procès en appel, il était détenu dans le quartier de haute sécurité de la prison de Condé-sur-Sarthe (Orne), censé regrouper des détenus jugés particulièrement dangereux. En attendant un nouveau procès, il était donc supposé rester en détention."
+       },
+       {
+        "intertitre": "Comment il a été libéré",
+        "texte": "Selon Actu17, le détenu a déposé le 8 octobre une demande de mise en liberté, sur laquelle la cour d'appel devait statuer dans un délai de deux mois. L'audience s'est bien tenue le 3 décembre, mais la décision n'a été rendue que le 10 décembre, soit deux jours après l'expiration du délai. Sa détention étant devenue illégale, les magistrats ont été contraints de le libérer. Cette chronologie provient de la seule source Actu17 : franceinfo se borne à évoquer une erreur au sein de la cour d'appel."
+       },
+       {
+        "intertitre": "La fuite",
+        "texte": "Placé sous contrôle judiciaire avec un bracelet électronique, Mouez Kattoursi ne pouvait quitter son domicile d'Aubervilliers (Seine-Saint-Denis) qu'entre 8 heures et midi. D'après Actu17, il n'a pas respecté ces horaires à deux reprises, puis ne s'est pas présenté au commissariat où il était convoqué. Un mandat d'arrêt a été délivré à son encontre. Recherché pour avoir violé son contrôle judiciaire, il a pris la fuite quelques jours après sa libération et reste introuvable depuis Noël, selon Actu17. La séquence tient donc en quelques mois : condamnation le 2 juillet, demande de libération le 8 octobre, décision le 10 décembre, puis disparition à Noël."
+       },
+       {
+        "intertitre": "La réaction du ministère",
+        "texte": "Selon le communiqué, dès qu'il a eu connaissance des faits, le garde des Sceaux a demandé le jour même un rapport aux chefs de cour de la cour d'appel de Paris. Actu17 précise que l'entourage du ministre avait fait état de la saisine de l'IGJ dès la mi-décembre. Le ministère juge ces faits d'autant plus incompréhensibles que le gouvernement a, selon lui, donné des moyens très importants à la lutte contre le narcotrafic par la loi dite narcotrafic. Il cite la création du Parquet national anticriminalité organisée (Pnaco), l'augmentation importante du nombre de magistrats chargés de ces questions, la création des prisons de haute sécurité, qui permettent selon lui une réelle étanchéité entre les détenus et le monde extérieur, et, d'après Actu17, l'amélioration de la coopération judiciaire avec des pays comme les Émirats arabes unis ou le Maroc."
+       },
+       {
+        "intertitre": "L'indépendance des magistrats",
+        "texte": "En attendant les conclusions de l'inspection, le ministère invoque l'indépendance des magistrats, « dans leurs actes juridictionnels comme dans l'organisation de leurs cours et tribunaux ». Il estime que c'est donc à eux qu'il revient de s'exprimer sur cette affaire et de répondre, le cas échéant, aux questions légitimes qu'elle soulève."
+       }
+      ],
+      "synthese": "Un narcotrafiquant condamné à douze ans de réclusion a été libéré à la suite, manifestement, d'une erreur de la cour d'appel de Paris, puis a pris la fuite. L'IGJ doit établir les responsabilités et ses conclusions seront publiques, le ministre promettant d'en tirer toutes les conséquences.",
+      "republication": "",
+      "reference": "",
+      "sources_complementaires": [
+       {
+        "source": "Franceinfo",
+        "url": "https://www.franceinfo.fr/societe/drogue/l-inspection-generale-de-la-justice-saisie-apres-la-remise-en-liberte-par-erreur-d-un-narcotrafiquant-annonce-le-garde-des-sceaux-gerald-darmanin_8350268.html"
+       },
+       {
+        "source": "Actu17",
+        "url": "https://actu17.fr/justice/narcotrafiquant-libere-par-erreur-gerald-darmanin-denonce-des-faits-incomprehensibles.html"
+       }
+      ],
+      "format": "long",
+      "id": "a29"
+     }
+    ],
+    "breves": [
+     {
+      "rubrique": "France",
+      "source": "franceinfo",
+      "date": "2026-12-30",
+      "url": "https://www.franceinfo.fr/economie/emploi/chomage/la-loi-anti-fraude-concernant-les-allocations-chomage-entre-en-vigueur_8350577.html#xtor=RSS-3-[lestitres]",
+      "auteur": "",
+      "id": "a31",
+      "titre": "Allocations chômage : la loi anti-fraude entre en vigueur",
+      "texte": "La loi adoptée en juin interdit de cumuler des revenus issus d'activités illicites avec des allocations chômage. Le montant des prestations peut être réduit à hauteur de ces revenus."
+     },
+     {
+      "rubrique": "France",
+      "source": "franceinfo",
+      "date": "2026-12-30",
+      "url": "https://www.franceinfo.fr/economie/budget/le-conseil-constitutionnel-valide-l-essentiel-du-budget-de-l-etat-et-de-la-secu-pour-2027-mais-censure-la-taxe-sur-les-rendez-vous-medicaux-non-honores_8350412.html#xtor=RSS-3-[lestitres]",
+      "auteur": "",
+      "id": "a24",
+      "titre": "Le Conseil constitutionnel censure la « taxe lapin » sur les rendez-vous manqués",
+      "texte": "Le Conseil constitutionnel valide l'essentiel du budget de l'État et de la Sécu pour 2027. La taxe qui devait faire payer les rendez-vous médicaux injustement manqués a été censurée."
+     },
+     {
+      "rubrique": "France",
+      "source": "Le Monde",
+      "date": "2026-12-30",
+      "url": "https://www.lemonde.fr/disparitions/article/2026/12/30/paula-jacques-les-livres-la-radio-et-l-egypte-au-c-ur_6826646_3382.html",
+      "auteur": "",
+      "id": "a16",
+      "titre": "Mort de l'écrivaine Paula Jacques à 77 ans",
+      "texte": "Lauréate du prix Femina 1991 pour « Deborah et les anges dissipés », Paula Jacques est morte le 29 décembre à l'âge de 77 ans."
+     }
+    ]
+   },
+   {
+    "id": "monde",
+    "titre": "Actualité Monde",
+    "developpes": [
+     {
+      "rubrique": "Monde",
+      "source": "Al Jazeera",
+      "date": "2026-12-31",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
+      "auteur": "Mohammed R Mhawish; Kristina Harazim",
+      "titre": "Ormuz : six pétroliers en feu selon l'Iran, des mines contestées par Washington",
+      "chapo": "La marine iranienne affirme qu'un sixième pétrolier a pris feu en vingt-quatre heures dans le détroit d'Ormuz, tandis que Donald Trump réunit ses conseillers sur une reprise des combats.",
+      "sections": [
+       {
+        "intertitre": "Ce qui est annoncé",
+        "texte": "Selon Al Jazeera, la marine iranienne indique qu'un sixième pétrolier a pris feu dans le détroit d'Ormuz au cours des dernières vingt-quatre heures. D'après The Defense Post, la marine régulière iranienne affirme que quatre pétroliers ont heurté des mines navales et pris feu à l'est du détroit dans la nuit. Trois d'entre eux auraient été immobilisés entre 22 h 30 mardi et le début de mercredi, dans une zone qu'elle qualifie d'interdite, alors que leurs systèmes de navigation et d'identification étaient coupés. Le quatrième s'ajoute à celui dont elle avait fait état mardi. Ces affirmations n'ont pas pu être vérifiées de manière indépendante."
+       },
+       {
+        "intertitre": "Les Gardiens de la révolution",
+        "texte": "La marine des Gardiens de la révolution islamique dit de son côté que deux pétroliers ont explosé et pris feu tôt mercredi, l'un dans l'est du détroit près de la péninsule omanaise de Musandam, l'autre dans sa partie occidentale. Elle les accuse de faire passer du pétrole en contrebande par des routes non autorisées au sud du détroit, et avertit que coopérer avec l'armée américaine aurait des conséquences au-delà du lieu de l'infraction. Mardi, les Gardiens avaient déjà revendiqué trois autres incendies dus à des mines. Ni l'une ni l'autre n'a nommé les navires ni parlé de blessés."
+       },
+       {
+        "intertitre": "Le contexte",
+        "texte": "La marine iranienne a demandé aux armateurs d'emprunter les routes désignées et de suivre les règles iraniennes, en présentant son contrôle du détroit comme un fait opérationnel. Le centre britannique UKMTO a signalé mardi soir qu'un pétrolier en transit entrant avait été touché par un projectile inconnu ; l'équipage est sauf et aucun impact environnemental n'est signalé. C'est le onzième signalement de décembre lié à un pétrolier dans le détroit, sur sept jours distincts, rapporte Gulf News. Washington rejette les affirmations sur les mines : le secrétaire au Trésor Scott Bessent a accusé la semaine dernière les Gardiens de « mentir »."
+       },
+       {
+        "intertitre": "Ce que ça change",
+        "texte": "Selon Al Jazeera, Donald Trump a réuni son équipe de sécurité nationale à Mar-a-Lago pour décider s'il faut reprendre les opérations de combat majeures contre l'Iran."
+       }
+      ],
+      "synthese": "Téhéran affirme que des pétroliers ont heurté des mines dans le détroit d'Ormuz, ce que Washington conteste ; aucun navire n'est identifié. Donald Trump examine une reprise des combats.",
+      "republication": "",
+      "reference": "",
+      "sources_complementaires": [
+       {
+        "source": "The Defense Post",
+        "url": "https://thedefensepost.com/2026/12/30/iran-hormuz-tankers-mines/"
+       }
+      ],
+      "format": "long",
+      "id": "a68"
+     },
+     {
+      "rubrique": "Monde",
+      "source": "Al Jazeera",
+      "date": "2026-12-31",
+      "url": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss",
+      "auteur": "Febriana Firdaus",
+      "titre": "Papouasie : après les émeutes de décembre, une spirale de violence installée",
+      "chapo": "Des émeutes ont fait au moins 62 morts en Papouasie indonésienne début décembre ; chercheurs et responsables papous y voient la répétition d'un conflit dont les causes n'ont jamais été traitées.",
+      "sections": [
+       {
+        "intertitre": "Le déclencheur",
+        "texte": "Le 2 décembre, des manifestations violentes ont éclaté à Wamena, ville des hautes terres de Papouasie. Selon la police, 39 personnes y ont été tuées ce jour-là, pour la plupart non papoues, dont huit femmes et deux enfants ; au moins 62 personnes sont mortes dans toute la région. L'étincelle est une attaque contre un foyer d'étudiants à Kendari, capitale de la province de Sulawesi du Sud-Est, à plus de 1 800 kilomètres. Elle a suivi un rassemblement d'étudiants papous marquant l'anniversaire de la déclaration d'indépendance de 1961, que l'Indonésie ne reconnaît pas. La rumeur de la mort de 18 étudiants papous a circulé ; la police l'a démentie comme un « canular » et a fait état de deux morts, dont un étudiant papou."
+       },
+       {
+        "intertitre": "Les émeutes et leurs victimes",
+        "texte": "Des émeutes ont gagné Jayapura, Nabire, Manokwari, Mimika, Sorong et Sorong Sud, visant des habitants non papous, dont des maisons et des véhicules ont été incendiés. Plus de 11 000 personnes ont été déplacées, souvent réfugiées dans des églises et des bâtiments de la police ou de l'armée. Les autorités ont envoyé 1 900 policiers supplémentaires et mis 13 751 soldats en alerte. À Wamena, l'état d'urgence a été décrété et plus de 5 000 personnes ont été évacuées par avion. Chrisna Mikhayani, originaire de Sumatra, a fui avec son mari et leurs deux filles de quatre et sept ans, alors que la foule criait de la tuer ; la famille est rentrée à Medan."
+       },
+       {
+        "intertitre": "Un conflit aux racines anciennes",
+        "texte": "Pour l'anthropologue Veronika Kusumaryati, de l'université du Wisconsin-Madison, ces émeutes s'inscrivent dans un conflit structurel marqué par la violence depuis la première opération militaire indonésienne de 1963 : « Les causes profondes n'ont jamais été traitées. » L'Indonésie a pris l'administration de la Papouasie aux Pays-Bas en 1963, puis l'a annexée après le vote de 1969 supervisé par l'ONU, l'Acte de libre choix, auquel ont pris part environ 1 025 Papous sélectionnés. Les partisans de l'indépendance le rejettent, car un accord antérieur promettait selon eux un vote à chaque adulte. Le Mouvement pour une Papouasie libre mène depuis une insurrection armée, surtout dans les hautes terres. L'armée indonésienne dit que des groupes armés ont commis 269 actes de violence en deux ans, tuant 172 militaires, policiers, fonctionnaires et autres civils."
+       },
+       {
+        "intertitre": "Les causes de la tension",
+        "texte": "Une étude de l'Institut indonésien des sciences relève quatre causes : les désaccords sur l'intégration de la Papouasie, les violences et atteintes aux droits humains de l'État, la discrimination envers les Papous autochtones et l'« échec du développement » malgré les ressources et l'autonomie spéciale. La région abrite l'une des plus grandes mines d'or et de cuivre du monde mais reste parmi les plus pauvres du pays. L'hostilité envers les migrants remonte à la prise de contrôle et s'est accrue dans les années 1970 avec le programme d'installation de non-Papous. Les Papous autochtones représentent environ 39 % des 5,8 millions d'habitants enregistrés en mai, soit 2,28 millions, mais les autorités disent que beaucoup ne sont pas comptés. À Jayawijaya, les migrants dominent le commerce et un quart des habitants vivent sous le seuil de pauvreté. Plus de 130 591 déplacés internes ont été recensés."
+       },
+       {
+        "intertitre": "Les réponses et les revendications",
+        "texte": "Le 8 décembre, environ 300 étudiants papous se sont réunis devant le bureau de l'ONU à Jakarta pour demander un suivi humanitaire et un référendum sur le statut politique de la Papouasie. La police a dispersé la mobilisation au gaz lacrymogène le 14 décembre. Le président Prabowo Subianto, en visite lundi, a promis de « transformer la Papouasie en deux à trois ans » par « des efforts massifs de développement ». Des dirigeants papous estiment que la visite n'a pas répondu à l'urgence de résoudre le conflit. Un forum de 21 groupes lui demande un mandat officiel pour des pourparlers de paix. L'activiste Latifah Buswarimba Al Hamid juge les réponses du gouvernement « cérémonielles »."
+       }
+      ],
+      "synthese": "Les émeutes de décembre, déclenchées par une attaque à Kendari, ravivent un conflit vieux de plusieurs décennies que, selon les voix papoues citées, les réponses de l'État n'ont pas réglé. Le gouvernement promet du développement, alors que des responsables papous réclament le dialogue, l'autodétermination et la fin du racisme.",
+      "republication": "",
+      "reference": "",
+      "sources_complementaires": [],
+      "format": "long",
+      "id": "a58"
+     },
+     {
+      "rubrique": "États-Unis",
+      "source": "NPR",
+      "date": "2026-12-30",
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
+      "auteur": "Jennifer Ludden",
+      "titre": "États-Unis : le filet de sécurité sociale réduit sous Trump, état des lieux",
+      "chapo": "Alors que les démocrates s'apprêtent à prendre la main au Congrès, NPR fait le point sur trois cibles de l'administration Trump : l'aide alimentaire, l'assurance santé Medicaid et le logement.",
+      "sections": [
+       {
+        "intertitre": "Le contexte politique",
+        "texte": "Le pouvoir d'achat domine l'agenda des démocrates, bientôt aux commandes du Congrès, dont l'annulation des coupes sociales. Donald Trump présente ces coupes comme une lutte contre « le gaspillage, la fraude et les abus ». Ses détracteurs jugent qu'elles aggraveront la faim, la pauvreté et le sans-abrisme. Malgré une forte vague bleue aux élections de mi-mandat, les démocrates auraient besoin de républicains, et le président peut opposer son veto."
+       },
+       {
+        "intertitre": "L'aide alimentaire : des millions de bénéficiaires en moins",
+        "texte": "L'aide alimentaire fédérale connaît son plus fort recul depuis des décennies, depuis la loi One Big Beautiful Bill Act, promulguée en juillet 2025. Le texte a réduit les crédits, étendu les conditions de travail du programme SNAP et menace les États d'amendes de plusieurs centaines de millions de dollars en cas d'erreurs de paiement. Selon le ministère de l'Agriculture (données de septembre), près de 6 millions de personnes ont perdu cette aide, dont environ 2,1 millions d'enfants d'après le Center on Budget and Policy Priorities (de gauche). Avant ces règles, le Bureau budgétaire du Congrès prévoyait 2,4 millions de pertes. Pour Crystal FitzSimons, du Food Research & Action Center, les dégâts sont bien plus lourds que prévu. En Louisiane, environ trois quarts des personnes radiées l'ont été pour des raisons de procédure, selon le groupe de réflexion Invest in Louisiana. La secrétaire à l'Agriculture, Brooke Rollins, y voit un signe positif : beaucoup d'anciens inscrits étaient selon elle des non-citoyens, des fraudeurs ou des personnes inéligibles."
+       },
+       {
+        "intertitre": "Ce qui s'annonce sur le SNAP",
+        "texte": "La loi agricole récemment adoptée repousse à 2029 certaines des coupes les plus sévères, mais les États font toujours face à un déficit de financement. Un décret de Donald Trump les oblige à rembourser les aides « indûment versées en raison de négligence et de fraude de l'État ». Le ministère de l'Agriculture envisage de durcir l'éligibilité, ce qui écarterait environ 6 millions de personnes de plus, soit plus d'une personne sur quatre au total depuis la loi. Kevin Corinth, de l'American Enterprise Institute (centre droit), juge ces changements conformes aux attentes des Américains, tout en regrettant que des enfants aient perdu leur aide."
+       },
+       {
+        "intertitre": "Medicaid : une première condition de travail en 2027",
+        "texte": "Depuis sa création en 1965, Medicaid n'a jamais imposé de condition de travail ; une première entre officiellement en vigueur le 1er janvier. Mehmet Oz, qui dirige les Centers for Medicare & Medicaid Services, souhaite que les bénéficiaires travaillent, fassent du bénévolat ou se forment 20 heures par semaine. Ses partisans disent que cela préservera le programme pour les personnes âgées, enceintes ou handicapées. Or la plupart des adultes inscrits qui peuvent travailler le font déjà, selon la recherche. Medicaid couvre environ 65 millions de personnes ; les États jugent le calendrier trop serré pour bâtir les systèmes informatiques. Trente États et Washington D.C. ont accepté, comme offert en novembre, de ne radier personne au premier semestre 2027. Un litige et des confusions subsistent sur les personnes concernées, et le Georgetown Center for Children and Families estime que 2,6 millions d'enfants ont déjà perdu Medicaid ou CHIP."
+       },
+       {
+        "intertitre": "Logement et sans-abrisme : des blocages judiciaires",
+        "texte": "L'administration veut déplacer des milliards de dollars du logement permanent vers un hébergement transitoire conditionné à un traitement contre les addictions ou les troubles mentaux. Ses partisans y voient une réponse aux causes du sans-abrisme ; ses détracteurs craignent que des dizaines de milliers de personnes retournent à la rue. Les tribunaux l'ont bloqué à plusieurs reprises, le jugeant contraire à la volonté du Congrès. Une règle du ministère du Logement (HUD) interdirait aux familles comptant un membre sans papiers de vivre en logement subventionné ; suspendue par un tribunal, elle effraie déjà des résidents. Le HUD a perdu 29 % de son personnel entre décembre 2024 et décembre 2025, ce qui complique l'accès à ses programmes, selon le GAO."
+       }
+      ],
+      "synthese": "L'administration Trump a resserré l'accès à l'aide alimentaire, à Medicaid et au logement aidé, avec des effets déjà mesurables. Le débat sur qui l'État fédéral doit aider pourrait changer nettement d'ici deux ans.",
+      "republication": "",
+      "reference": "",
+      "sources_complementaires": [],
+      "format": "long",
+      "id": "a43"
+     }
+    ],
+    "breves": [
+     {
+      "rubrique": "Chine",
+      "source": "South China Morning Post",
+      "date": "2026-12-31",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379826/us-companies-and-3-countries-were-main-winners-iran-war-chinese-analysis-says",
+      "auteur": "",
+      "id": "a47",
+      "titre": "Guerre en Iran : une étude chinoise désigne les principaux bénéficiaires",
+      "texte": "Selon une étude chinoise, les entreprises américaines, la Russie, la Turquie et Oman sont les principaux gagnants des attaques américano-israéliennes contre l'Iran. Son auteur estime que lancer la guerre ne garantit pas d'en fixer l'issue."
+     },
+     {
+      "rubrique": "Monde",
+      "source": "Al Jazeera",
+      "date": "2026-12-31",
+      "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
+      "auteur": "",
+      "id": "a64",
+      "titre": "Un caméraman d'Al Jazeera tué par une frappe de drone au Soudan",
+      "texte": "Eltayib Hassan a été tué lors d'une seconde frappe de drone, alors que ses collègues tentaient de l'évacuer, selon Hiba Morgan, d'Al Jazeera."
+     },
+     {
+      "rubrique": "Chine",
+      "source": "South China Morning Post",
+      "date": "2026-12-30",
+      "url": "https://www.scmp.com/news/china/military/article/3379763/22-months-chinas-shipbuilding-power-fuels-fast-track-type-004-aircraft-carrier",
+      "auteur": "",
+      "id": "a56",
+      "titre": "Porte-avions chinois type 004 : chantier rapide selon l'imagerie satellite",
+      "texte": "Des images satellite datées du 29 décembre montrent l'avancement du chantier de Dalian : le pont d'envol supérieur paraît presque fermé et les quatre emplacements de catapulte sont en place."
+     }
+    ]
+   },
+   {
+    "id": "recherche",
+    "titre": "Recherche & travaux d'experts",
+    "developpes": [],
+    "breves": [
+     {
+      "rubrique": "Économie et social",
+      "source": "NBER",
+      "date": null,
+      "url": "https://www.nber.org/papers/w36176#fromrss",
+      "auteur": "Olivier Coibion; Yuriy Gorodnichenko; Kiyea Jin; Michael Weber",
+      "id": "a82",
+      "titre": "Ménages américains : le risque de consommation perçu influe sur le portefeuille",
+      "texte": "Les auteurs ont interrogé 10 485 Américains pour mesurer directement la covariance qu'ils perçoivent entre les taux des dépôts et leur propre croissance des dépenses. Cette covariance est presque sans lien avec les caractéristiques démographiques ou les anticipations macroéconomiques. Chez les répondants financièrement sophistiqués, les choix de dépôts suivent la théorie, alors que l'ensemble des ménages s'en écarte."
+     },
+     {
+      "rubrique": "Économie et social",
+      "source": "NBER",
+      "date": null,
+      "url": "https://www.nber.org/papers/w36168#fromrss",
+      "auteur": "Andrei A Levchenko; Nitya Pandalai-Nayar; Henry Young",
+      "id": "a78",
+      "titre": "Guerre froide : l'aide étrangère a accru les exportations des pays donateurs",
+      "texte": "Une étude NBER portant sur 1962-1989 et 26 pays donateurs montre que l'aide bilatérale accroît les exportations du donateur vers le receveur : 0,46 dollar par dollar d'aide sur le moment, et 1,37 dollar au bout de cinq ans. L'aide réduit aussi les importations du receveur en provenance du bloc rival et rapproche son vote à l'ONU de celui du donateur. Moins de 1 % de l'aide mondiale s'est entièrement autofinancée."
+     },
+     {
+      "rubrique": "Économie",
+      "source": "Réserve fédérale (FEDS Notes)",
+      "date": "2026-12-30",
+      "url": "https://www.federalreserve.gov/econres/notes/feds-notes/from-steady-buyers-to-amplifiers-long-term-investors-and-sovereign-bond-stress-20261230.html",
+      "auteur": "",
+      "id": "a77",
+      "titre": "Obligations souveraines : les déséquilibres de liquidité amplifient la volatilité",
+      "texte": "Selon une note FEDS de la Réserve fédérale, des déséquilibres de liquidité sur les marchés de dette souveraine peuvent amplifier la volatilité des rendements. Les auteurs jugent que la réponse appropriée dépend des mécanismes en jeu."
+     },
+     {
+      "rubrique": "Économie et social",
+      "source": "NBER",
+      "date": null,
+      "url": "https://www.nber.org/papers/w36170#fromrss",
+      "auteur": "",
+      "id": "a79",
+      "titre": "Trading par IA : convergence vers le cas rationnel, mais pas de meilleurs profits",
+      "texte": "Des traders IA qui apprennent par Q-learning convergent vers la demande moyenne rationnelle, sans pour autant gagner plus. Sans signaux privés, ils sous-performent même des humains naïfs quand la volatilité de l'offre est forte (NBER)."
+     }
+    ]
+   },
+   {
+    "id": "veille",
+    "titre": "Veille réglementaire",
+    "developpes": [
+     {
+      "rubrique": "Sanctions et export",
+      "source": "https://theins.press/en",
+      "date": "2026-12-30",
+      "url": "https://theins.press/en/inv/301219",
+      "auteur": "Andrey Zayakin",
+      "titre": "Rusal : Vekselberg accuse Deripaska de détourner des profits sous sanctions",
+      "chapo": "Devant la Haute Cour de Londres, Sual, société de Viktor Vekselberg, accuse Oleg Deripaska de siphonner les profits de Rusal via de faux prestataires, et le lord Barker d'avoir facilité ce montage.",
+      "sections": [
+       {
+        "intertitre": "Ce qui est reproché",
+        "texte": "D'après The Insider, qui a obtenu le projet de plainte et le texte de l'accord entre En+ Group et l'Office of Foreign Assets Control (OFAC) américain, Sual, société de Viktor Vekselberg, poursuit Oleg Deripaska et ses entités devant la Haute Cour de Londres. Les plaignants affirment que des sociétés prête-noms appartenant à des dirigeants de Deripaska permettent de rediriger les profits de Rusal vers lui, en contournant les mécanismes habituels, en violation des sanctions américaines. Le procédé : gonfler les prix de transport et de construction facturés à Rusal par des fournisseurs censés être indépendants, puis percevoir leurs dividendes. Rusal, En+ et Deripaska n'ont pas expliqué ces opérations à The Insider."
+       },
+       {
+        "intertitre": "Le plan Barker",
+        "texte": "Rusal est née de la fusion de Sual, d'actifs de Deripaska et de Leonard Blavatnik, et de Glencore. Après les sanctions américaines de 2018, des négociations sur leur levée ont été menées par le lord britannique Barker, sans les actionnaires minoritaires, selon la plainte. Le « plan Barker » imposait à Deripaska de ramener sa participation avec droit de vote dans En+ à 35 % et sa participation effective à 45 %, sans dividendes de Rusal, et créait un conseil de 14 administrateurs chez Rusal. Début 2019, les sanctions visant Rusal et En+ ont été levées, seules celles visant Deripaska demeurant. L'accord, signé par Lord Barker, Evgenii Nikitin et Andrea Gacki (OFAC), lui confie un audit des relations avec Deripaska. L'OFAC a aussi exigé le départ de Matthias Warnig de la présidence du conseil et le transfert de 14,3 % d'En+ à la banque VTB, pourtant sous sanctions, ce que The Insider juge peu clair."
+       },
+       {
+        "intertitre": "Le piège selon Sual",
+        "texte": "Selon les plaignants, l'accord ignorait les règles antérieures : Sual avait le droit de nommer deux administrateurs, de s'opposer à la nomination d'indépendants et d'accéder aux informations sur les grandes transactions et celles avec des parties liées. Ils disent avoir perdu cet accès, et En+ a opposé son veto aux candidats proposés par Sual en invoquant l'accord avec les Américains. The Insider estime, d'après le texte, qu'En+ dispose d'un mécanisme pour écarter les candidats minoritaires par son comité des nominations. Les avocats des plaignants n'ont pas répondu sur les clauses précises en cause."
+       },
+       {
+        "intertitre": "Les prestataires visés",
+        "texte": "Les plaignants soutiennent que les activités de deux filiales de Rusal, RUS Engineering et Russian Transport Company, ont été transférées à deux sociétés dirigées par des proches de Deripaska, ISO et PPO, dont le fondateur principal est désormais basé aux Émirats arabes unis. The Insider constate que RUS-Engineering, qui comptait plus de 5 000 salariés avant 2018, n'en a plus, alors qu'ISO en compte plus de 14 400. PPO emploie plus de 200 cols blancs mais aucun cheminot. Selon la plainte, les coûts de réparation et construction par tonne sont passés de 3 300 à 6 900 roubles de 2017 à 2021, et ceux de transport de 3 300 à 6 000 roubles. The Insider note que le coût de transport par tonne a été multiplié par 2,2, contre 2,1 pour le tarif des chemins de fer russes."
+       },
+       {
+        "intertitre": "Les dividendes",
+        "texte": "D'après la plainte, ISO a versé 12 milliards de roubles (145,5 millions de dollars) de dividendes de 2019 à 2021 ; The Insider en vérifie 8 milliards (97 millions) pour 2019-2020. Pour PPO, la plainte avance 2 milliards de roubles en 2019 et 2,5 milliards en 2020, contre 1,7 et 2,1 milliards selon les données de The Insider. Rusal, elle, versait auparavant 250 à 300 millions de dollars par an ; après 2017, un seul dividende, de 304 millions de dollars, a été payé, en 2022. Sual affirme avoir réclamé en vain des explications et estime avoir perdu des profits et vu la valeur de sa participation baisser."
+       }
+      ],
+      "synthese": "Sual accuse Deripaska d'avoir conservé son influence sur Rusal grâce à des prestataires gonflant leurs prix, avec l'aide d'un accord OFAC mal conçu. Ces allégations, issues d'une plainte, restent des allégations, et les personnes visées n'ont pas répondu à The Insider.",
+      "republication": "",
+      "reference": "",
+      "sources_complementaires": [],
+      "format": "long",
+      "id": "a94"
+     }
+    ],
+    "breves": [
+     {
+      "rubrique": "Sanctions et export",
+      "source": "EUalive",
+      "date": "2026-12-30",
+      "url": "https://eualive.net/spains-drone-exports-to-cuba-raise-questions-over-eu-export-controls/",
+      "auteur": "",
+      "id": "a102",
+      "titre": "Exportations espagnoles de drones vers Cuba : questions sur les contrôles européens",
+      "texte": "Les exportations espagnoles de drones vers Cuba soulèvent des questions sur l'application des contrôles européens à l'exportation. Le résumé disponible ne donne pas d'autres détails."
+     },
+     {
+      "rubrique": "Sanctions et export",
+      "source": "tovima.com",
+      "date": "2026-12-30",
+      "url": "https://www.tovima.com/world/eu-sanctions-iran-over-strait-of-hormuz-naval-restrictions/",
+      "auteur": "",
+      "id": "a91",
+      "titre": "L'UE sanctionne l'Iran à cause de restrictions navales dans le détroit d'Ormuz",
+      "texte": "L'Union européenne impose des sanctions à l'Iran en lien avec des restrictions navales dans le détroit d'Ormuz. Le résumé disponible ne précise pas la nature des mesures."
+     }
+    ]
+   },
+   {
+    "id": "curiosites",
+    "titre": "Curiosités",
+    "developpes": [
+     {
+      "rubrique": "Idées",
+      "source": "The Conversation",
+      "date": "2026-12-30",
+      "url": "https://theconversation.com/les-aurores-boreales-de-la-planete-mercure-en-rayons-x-298794",
+      "auteur": "Pierre Henri",
+      "titre": "Mercure : des aurores en rayons X que BepiColombo va pouvoir étudier",
+      "chapo": "Faute d'atmosphère, Mercure allume ses aurores au sol, en rayons X. Les deux sondes de la mission BepiColombo, en orbite autour de la planète, vont suivre ces phénomènes de leur source à leur écran.",
+      "sections": [
+       {
+        "intertitre": "Une mission arrivée en orbite",
+        "texte": "La mission européano-japonaise BepiColombo s'est placée en orbite autour de Mercure le 21 novembre 2026. Ses deux sondes se sont séparées dans la nuit du 9 au 10 décembre : l'européenne MPO, chargée de cartographier la planète, et la japonaise Mio, qui étudiera son environnement magnétique. Leur phase scientifique doit commencer en avril 2027. Leurs objectifs vont de la structure interne de Mercure et de l'histoire de sa formation à ses interactions avec le Soleil, et incluront le suivi des aurores singulières de la planète, de leur source jusqu'à leur écran. Selon Pierre Henri, auteur de cette analyse, une aurore se joue en trois actes : une source, une pluie, un écran."
+       },
+       {
+        "intertitre": "Source, pluie, écran",
+        "texte": "La source d'énergie est le vent solaire, flot de particules chargées émis en permanence par le Soleil. Lorsque son champ magnétique se raccorde à celui de la planète (reconnexion magnétique), l'énergie entre dans la magnétosphère et s'accumule dans sa queue, avant de se libérer par à-coups lors de sous-orages magnétiques. La pluie est faite d'électrons accélérés qui plongent vers la planète le long des lignes de champ. L'écran est ce que la pluie frappe. Sur Terre, ce sont les couches de la haute atmosphère, au-dessus d'une centaine de kilomètres, où l'oxygène excité émet le vert et le rouge. Mercure a un champ magnétique, mais sa magnétosphère est bien plus petite, et d'après les simulations de l'auteur, une partie des électrons du vent solaire y pénètrent, y sont accélérés, puis se précipitent vers la planète. Elle n'a qu'une exosphère, gaz trop ténu pour arrêter les électrons : ils percutent donc la roche, dont les atomes, ceux du calcium par exemple, réémettent de l'énergie en rayons X, par fluorescence X. L'atmosphère terrestre n'est donc pas l'aurore elle-même : elle en est l'écran."
+       },
+       {
+        "intertitre": "Ce que l'on sait déjà",
+        "texte": "Ces rayons X sont invisibles et arrêtés par l'atmosphère terrestre : il faut les observer depuis l'espace. Côté jour, le rayonnement X du Soleil rend aussi la roche fluorescente. La sonde MESSENGER de la NASA (2011-2015) a détecté une émission X du côté nuit, ce qui écarte le Soleil comme cause et désigne plutôt des électrons venus de la queue de la magnétosphère. Côté jour, des chercheurs n'ont retenu que les moments où le Soleil émettait peu et ont suivi le calcium : les premières cartes, publiées en 2022, montrent une fluorescence concentrée autour de l'aube. Lors de son survol du 1er octobre 2021, Mio a mesuré des bouffées d'électrons injectés vers la planète entre minuit et l'aube. BepiColombo n'a pas encore mesuré de rayons X venus du sol : le lien entre la pluie et l'écran reste une déduction plus qu'une observation directe."
+       },
+       {
+        "intertitre": "Simulations et questions ouvertes",
+        "texte": "Les simulations en trois dimensions réalisées à Nice ont des limites : planète dix fois plus petite, et seulement deux orientations idéalisées du champ du vent solaire, plein nord ou plein sud. Avec un champ vers le nord, les électrons se concentrent dans les régions polaires ; vers le sud, ils tombent à basse latitude, côté nuit, plus fort à l'aube qu'au crépuscule, en accord avec MESSENGER. Ces trois méthodes indépendantes pointent vers le matin, ce qui n'est pas une preuve mais oriente les recherches. Mio mesurera les électrons du vent solaire (premières mesures au printemps) puis ceux qui précipitent, et le spectromètre de MPO observera la fluorescence. La pluie suffit-elle à expliquer l'éclat X ? Pourquoi l'aube est-elle privilégiée ? La météorologie de l'espace commande-t-elle l'intensité ? Jusqu'ici, ces maillons ont été observés séparément, par des sondes différentes et à des époques différentes ; BepiColombo peut pour la première fois couvrir les trois, mais il faudra souvent rapprocher des mesures prises à des instants différents."
+       }
+      ],
+      "synthese": "BepiColombo permettra pour la première fois de relier la source, la pluie d'électrons et l'écran des aurores X de Mercure. Les indices actuels convergent vers le côté matin, mais seule cette chaîne complète fera passer d'une concordance à une explication.",
+      "republication": "",
+      "reference": "",
+      "sources_complementaires": [],
+      "format": "long",
+      "id": "a113"
+     },
+     {
+      "rubrique": "Idées",
+      "source": "The Conversation",
+      "date": "2026-12-30",
+      "url": "https://theconversation.com/les-bebes-humains-apprennent-toujours-mieux-le-langage-que-les-modeles-dia-298906",
+      "auteur": "Joshua K Hartshorne",
+      "titre": "BabyLM Challenge : les bébés apprennent toujours mieux le langage que les IA",
+      "chapo": "Au BabyLM Challenge, des modèles d'IA entraînés sur environ 100 millions de mots, soit ce qu'entend un enfant de 10 ans, restent très en deçà des capacités humaines pour maîtriser le langage.",
+      "sections": [
+       {
+        "intertitre": "Le défi posé",
+        "texte": "Les ordinateurs peuvent-ils apprendre le langage aussi vite que les bébés ? C'est la question de la quatrième édition du BabyLM Challenge, qui vient de s'achever. Cette compétition annuelle d'intelligence artificielle met au défi des modèles entraînés sur un volume de mots équivalent à celui d'un enfant de 10 ans, environ 100 millions. Selon Joshua K Hartshorne, auteur de cette analyse, la réponse est non : il serait bien plus efficace de faire appel à un bébé. Que des dizaines d'équipes parmi les meilleures échouent de la même façon révèle probablement une limite de la technologie elle-même. D'après ses estimations, un modèle ordinaire doit entendre 50 000 fois plus de mots qu'un bébé, et l'entraînement aurait le même impact carbone que d'élever 15 enfants jusqu'à l'âge adulte. Pour y parvenir, une IA fait l'équivalent de 130 000 calculs par neurone et par seconde sur les 18 ans de vie d'un enfant."
+       },
+       {
+        "intertitre": "Pourquoi ce concours",
+        "texte": "Le défi va à l'encontre de la logique du « toujours plus de données », qui a produit des modèles ridiculement complexes. Ses objectifs sont doubles. Si l'IA doit remplacer le travail humain, elle devrait coûter moins cher que de faire grandir un humain, alors que de nombreuses entreprises d'IA perdent déjà de l'argent. Ensuite, les réseaux de neurones ont été conçus par des psychologues et des neuroscientifiques comme une hypothèse : imiter le cerveau. Après sept décennies d'échecs à reproduire le langage, leur réussite actuelle a été saluée comme une preuve. Mais si elle exige des ressources dantesques, est-ce une piste pour comprendre des cerveaux bien plus économes ?"
+       },
+       {
+        "intertitre": "Un progrès en partie artificiel",
+        "texte": "En 2023, 31 équipes ont participé, et les modèles étaient testés sur les règles du langage (trouver la phrase non grammaticale parmi deux) et sur le sens (avis de restaurants positifs ou négatifs, phrases de même sens ou contradictoires). Moins bons que les humains, les meilleurs égalaient presque ChatGPT 3.5 sur la grammaire. L'année suivante, le gagnant dépassait GPT-3.5 sur les deux tests, mais ce bond était un mirage : le modèle repassait 200 fois sur l'ensemble des données, comme si l'enfant avait répété sa vie. Les organisateurs ont limité à dix boucles, et les performances de 2025 sont tombées sous celles de 2023. Cette année, à Budapest, 44 équipes aux approches très différentes n'ont pas dépassé le niveau de 2023 en grammaire et ont fait moins bien sur le sens. Sur le raisonnement dans le monde réel, les meilleurs ne font pas mieux que le hasard. Le raisonnement dans le monde réel reste un défi même pour les modèles de pointe comme Claude ou ChatGPT."
+       },
+       {
+        "intertitre": "Les réserves",
+        "texte": "Plus un modèle réussissait les tests de langage, moins il ressemblait à un humain dans les problèmes jugés faciles ou difficiles. Une équipe a utilisé une autre IA pour compresser un jeu de données plus vaste à 100 millions de mots, au prix de données qu'aucun humain ne rencontrerait. Des astuces inspirées des neurosciences, comme le « langage bébé » ou l'ajout d'images, n'ont rien apporté ou ont dégradé les performances. L'auteur invoque l'adage de l'homme qui grimpe à un arbre pour atteindre la Lune, tout en reconnaissant qu'il est difficile de savoir si un programme de recherche est un arbre ou une fusée : les réseaux de neurones ont déjà paru insuffisants à plusieurs reprises depuis 90 ans. Les modèles n-grammes, jadis en vogue, sont aujourd'hui oubliés. Un chercheur en sciences fondamentales prépare peut-être la prochaine percée. Ces résultats interrogent les limites de l'approche actuelle des grands modèles de langage, fondée sur les réseaux de neurones et l'accumulation de données, sans démontrer pour autant qu'une autre voie de recherche ne permettra pas de les dépasser."
+       }
+      ],
+      "synthese": "Le BabyLM Challenge montre que, à données comparables à celles d'un enfant, les modèles d'IA restent loin des capacités humaines, et les progrès initiaux étaient en partie artificiels. Cela interroge l'approche actuelle sans prouver qu'une autre voie ne pourra pas la dépasser.",
+      "republication": "",
+      "reference": "",
+      "sources_complementaires": [],
+      "format": "long",
+      "id": "a112"
+     }
+    ],
+    "breves": [
+     {
+      "rubrique": "Science",
+      "source": "Sciences et Avenir",
+      "date": "2026-12-30",
+      "url": "https://www.sciencesetavenir.fr/nature-environnement/dessalement-une-usine-a-500-metres-sous-la-mer_196577?xtor=RSS-15",
+      "auteur": "",
+      "id": "a110",
+      "titre": "Norvège : une usine sous-marine dessale l'eau de mer à 500 mètres de profondeur",
+      "texte": "Une entreprise norvégienne a immergé une usine de dessalement à 500 mètres sous le niveau de la mer. Elle profite de la pression naturelle des grands fonds pour produire de l'eau douce avec moins d'énergie."
+     },
+     {
+      "rubrique": "Science",
+      "source": "Sciences et Avenir",
+      "date": "2026-12-30",
+      "url": "https://www.sciencesetavenir.fr/nature-environnement/el-nino-l-essentiel-de-la-semaine_197245?xtor=RSS-15",
+      "auteur": "",
+      "id": "a109",
+      "titre": "El Niño atteint son pic, avec des effets attendus jusqu'au premier semestre 2027",
+      "texte": "El Niño frappe durement le Paraguay, l'Équateur, la Bolivie et d'autres pays, où plusieurs catastrophes climatiques sont en cours. Le phénomène est actuellement à son pic d'intensité. Ses effets devraient se faire sentir durant tout le premier semestre 2027."
+     },
+     {
+      "rubrique": "Science",
+      "source": "Sciences et Avenir",
+      "date": "2026-12-30",
+      "url": "https://www.sciencesetavenir.fr/nature-environnement/face-au-paraguay-en-crue-evacuer-ou-tenir-bon-le-dilemme-des-inondes-d-alberdi_197247?xtor=RSS-15",
+      "auteur": "",
+      "id": "a107",
+      "titre": "Argentine : à Alberdi, les habitants divisés face à l'évacuation pendant les crues",
+      "texte": "Dans cette petite ville d'Argentine, les inondations amplifiées par El Niño ont englouti maisons et routes. Les habitants sont divisés sur l'évacuation décidée par les autorités."
+     },
+     {
+      "rubrique": "Espace",
+      "source": "NASA",
+      "date": "2026-12-30",
+      "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+      "auteur": "",
+      "id": "a120",
+      "titre": "Artemis III : la NASA explique le compte à rebours de l'essai « Short Stack »",
+      "texte": "La mission Artemis III doit faire tester en orbite basse, par des astronautes de la NASA et de l'ESA, des rendez-vous et amarrages avec des versions d'essai de systèmes d'alunissage commerciaux. La NASA détaille le compte à rebours de son essai de remplissage « Short Stack »."
+     }
+    ]
+   }
+  ],
+  "titres_blocs": {
+   "ia": "IA",
+   "france": "Actualité France",
+   "monde": "Actualité Monde",
+   "recherche": "Recherche & travaux d'experts",
+   "veille": "Veille réglementaire",
+   "curiosites": "Curiosités"
+  },
+  "pages": 0,
+  "sequence": [
+   {
+    "type": "article",
+    "bloc": "ia",
+    "taille": 2,
+    "article": {
+     "rubrique": "IA",
+     "source": "The Decoder",
+     "date": "2026-12-30",
+     "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
+     "auteur": "Matthias Bastian",
+     "titre": "Gemini : Alphabet juge « significatif » le vol de code, sans parler des poids",
+     "chapo": "Un pirate a copié le code de deux modèles Gemini dans un environnement de test de Google ; Alphabet a déclaré l'incident « significatif » (material) aux autorités boursières américaines.",
+     "sections": [
+      {
+       "intertitre": "Ce qui s'est passé",
+       "texte": "Selon Google, un attaquant a exploité une faille liée aux identifiants d'un employé pour entrer, les 24 et 25 décembre 2026, dans un environnement de test autonome hébergeant des modèles Gemini. Avant que les équipes de sécurité ne coupent l'accès, il a copié du code issu de versions de deux modèles largement disponibles, Gemini 4 Hydrogen et Gemini 4 Carbon. Hydrogen, sorti le 12 novembre 2026, est une adaptation de Carbon pour le code et d'autres tâches. Carbon, conçu pour résoudre des problèmes en plusieurs étapes sur la durée, aurait obtenu 88,2 % au test SEC-bench Pro, qui mesure la capacité à trouver de vraies vulnérabilités logicielles. Selon Arageek, l'intrusion a eu lieu pendant les fêtes de Noël."
+      },
+      {
+       "intertitre": "Ce que dit Alphabet",
+       "texte": "Dans un document déposé auprès de la Securities and Exchange Commission, Alphabet qualifie l'incident de « material ». Selon Arageek, c'est la première fois que Google recourt à la rubrique 1.05 du formulaire, réservée aux incidents de cybersécurité significatifs. Arageek y voit un choix notable de Google, puisque aucun service n'a été interrompu et qu'aucune donnée d'utilisateur n'a été perdue ; le dépôt ne chiffre pas l'impact financier. Google ne relève ni altération des modèles, ni complicité interne, ni accès aux données des clients, des utilisateurs ou d'entraînement, ni à ses autres modèles, y compris ceux non publiés. Ses produits fonctionnent normalement. Le FBI enquête, d'après le Financial Times, et Google collabore avec les forces de l'ordre pour identifier le responsable ; l'entreprise ne parle que de code, sans mentionner les poids. Selon Arageek, l'action Alphabet de classe A perdait 1,25 % à la mi-journée."
+      },
+      {
+       "intertitre": "La question des poids",
+       "texte": "Le dépôt et le billet de blog de Google ne parlent que de « copies de code » et ne disent pas si les poids, c'est-à-dire les paramètres entraînés qui font fonctionner un modèle, ont aussi été volés. Une personne au fait du dossier a dit au Financial Times qu'il serait difficile de recréer l'un ou l'autre modèle à partir du seul code. Arageek signale des rumeurs non vérifiées affirmant que les poids auraient été pris le 24 décembre, mais les captures d'écran qui circulent semblent fausses et aucune preuve n'a émergé ; le silence de Google, nuance Arageek, ne vaut pas confirmation. Si les attaquants détenaient les poids et pouvaient recréer les modèles, selon The Decoder, ils accéderaient à une IA de pointe sans les garde-fous de Google et pourraient lancer des cyberattaques plus puissantes qu'avec les modèles ouverts actuels."
+      },
+      {
+       "intertitre": "Le contexte",
+       "texte": "Google affirme avoir observé « de nombreuses tentatives d'accès, de distillation ou d'exfiltration du code de modèles d'IA », chez lui comme chez d'autres entreprises. Il dit lutter contre elles par la détection automatisée, l'échantillonnage anti-distillation, des sanctions rapides sur les comptes et des contrôles de son Secure AI Framework, et plaide pour une défense collective, avec partage de renseignements sur les menaces. The Decoder rattache l'affaire au débat sur la superintelligence : le risque d'une diffusion incontrôlée serait bien plus plausible si l'on pouvait dérober un tel système dans un laboratoire."
+      },
+      {
+       "intertitre": "Ce que ça implique",
+       "texte": "Pour les entreprises qui développent leurs applications sur Gemini, le message de Google est que les données des clients et les services en production n'ont pas été touchés. Arageek en tire une leçon plus générale : un seul identifiant d'employé a suffi pour ouvrir l'accès à un environnement de test d'un laboratoire. Les modèles d'IA devenant parmi les actifs les plus précieux d'une entreprise, les environnements de test qui les entourent deviennent eux-mêmes une cible, ce que toute équipe qui exploite ses propres modèles gagnerait à garder en tête."
+      }
+     ],
+     "synthese": "Alphabet a déclaré aux régulateurs américains le vol du code de Gemini 4 Hydrogen et Gemini 4 Carbon, mais n'a pas dit si les poids ont été dérobés. Le FBI enquête, et cette incertitude nourrit les spéculations.",
+     "republication": "",
+     "reference": "",
+     "sources_complementaires": [
+      {
+       "source": "Arageek",
+       "url": "https://www.arageek.com/en/fbi-investigates-gemini-code-theft-as-alphabet-stays-silent-on-model-weights"
+      }
+     ],
+     "format": "long",
+     "id": "a7"
+    }
+   },
+   {
+    "type": "article",
+    "bloc": "ia",
+    "taille": 2,
+    "article": {
+     "rubrique": "IA",
+     "source": "The Decoder",
+     "date": "2026-12-30",
+     "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+     "auteur": "Matthias Bastian",
+     "titre": "Grok aurait été entraîné sur les réponses de Claude, selon le New York Times",
+     "chapo": "Selon le New York Times, SpaceXSI, la société d'IA d'Elon Musk, a utilisé en secret les modèles d'Anthropic pour entraîner son agent conversationnel Grok.",
+     "sections": [
+      {
+       "intertitre": "Ce que rapporte le Times",
+       "texte": "D'après le New York Times, qui a interrogé plus d'une douzaine d'employés de SpaceX, actuels et anciens, et examiné des notes internes, des équipes ont passé plus d'un an à comparer les réponses de Grok à celles des modèles d'Anthropic. Parfois, elles ont utilisé les réponses de Claude comme données d'entraînement pour Grok. Les conditions d'Anthropic l'interdisent. Anthropic ayant bloqué l'accès, les ingénieurs sont passés par des comptes personnels et des fournisseurs tiers. Le litige entre OpenAI et SpaceX avait déjà révélé le goût de la société de Musk pour la distillation, soit l'entraînement sur les réponses d'autres systèmes, pratique que les entreprises occidentales reprochent aux laboratoires chinois."
+      },
+      {
+       "intertitre": "Rivaux et partenaires",
+       "texte": "Après les plaintes de dirigeants d'Anthropic, SpaceX a coupé l'accès à ses modèles et arrêté les projets d'entraînement, qui mobilisaient des centaines de personnes. Des employés de Tesla et certains ingénieurs de SpaceX ont retrouvé l'accès quelques jours plus tard, mais l'équipe de Grok est restée exclue pour de bon. Anthropic peut désormais auditer l'usage que SpaceX fait de ses modèles. Si le différend n'a pas tourné à la querelle publique, c'est probablement parce qu'Anthropic compte verser 3 milliards de dollars par mois à SpaceX pour la puissance de calcul de ses centres de données."
+      },
+      {
+       "intertitre": "Les parades",
+       "texte": "Anthropic affirme que ses protections ont réduit de 90 à 99 % l'extraction des étapes de raisonnement internes de Claude : l'accès à ce raisonnement est limité, des classificateurs détectent les tentatives, les comptes sont suspendus automatiquement et des dizaines de milliers ont déjà été bannis. OpenAI a suivi : en tests internes, l'extraction de raisonnement protégé issu de requêtes passées a réussi dans 54,0 % des cas sur GPT-6 Astra, contre 0,2 % sur GPT-6.2 Astra ; pour les requêtes en cours, le taux est tombé de 22,9 % à 0,9 %. Ces garde-fous n'ont pas arrêté la distillation : Claude et GPT-6 Astra étant mieux protégés, les développeurs chinois se tournent davantage vers Gemini 4 Carbon et Gemini 4 Neon de Google."
+      }
+     ],
+     "synthese": "Selon le New York Times, SpaceX a entraîné Grok sur des réponses de Claude avant de perdre l'accès, Anthropic étant à la fois rival et partenaire. Les défenses se renforcent, mais la distillation se déplace vers d'autres modèles.",
+     "republication": "",
+     "reference": "",
+     "sources_complementaires": [],
+     "format": "long",
+     "id": "a2"
+    }
+   },
+   {
+    "type": "breves",
+    "bloc": "ia",
+    "taille": 1,
+    "breves": [
+     {
+      "rubrique": "IA",
+      "source": "The Decoder",
+      "date": "2026-12-30",
+      "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+      "auteur": "Matthias Bastian",
+      "id": "a6",
+      "titre": "Anthropic conserve 30 jours les données de Claude Opus 5.6, même en Zero Data Retention",
+      "texte": "Anthropic conserve désormais les requêtes et réponses de Claude Opus 5.6 pendant 30 jours par défaut, y compris pour les entreprises disposant d'un accord Zero Data Retention (ZDR). L'entreprise affirme en avoir besoin pour se protéger contre les jailbreaks ciblés, l'espionnage parrainé par des États et l'extorsion de données."
+     }
+    ]
+   },
+   {
+    "type": "article",
+    "bloc": "france",
+    "taille": 2,
+    "article": {
+     "rubrique": "France",
+     "source": "Le Monde",
+     "date": "2026-12-30",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/30/budget-2027-le-conseil-constitutionnel-valide-quasi-integralement-la-copie-du-gouvernement_6826639_823448.html",
+     "auteur": "Bastien Scordia",
+     "titre": "Budget 2027 : le Conseil constitutionnel valide l'essentiel, sauf la taxe lapin",
+     "chapo": "Le Conseil constitutionnel a validé mercredi 30 décembre la quasi-totalité des lois de finances et de financement de la Sécurité sociale pour 2027, ouvrant la voie à leur promulgation.",
+     "sections": [
+      {
+       "intertitre": "Ce qui a été décidé",
+       "texte": "Adoptés sans vote grâce à l'article 49.3 de la Constitution, le projet de loi de finances (PLF) et celui de financement de la sécurité sociale (PLFSS) pour 2027 ont été validés presque intégralement par le Conseil constitutionnel, mercredi 30 décembre, selon Le Monde. Seules quelques dispositions à la portée limitée ont été censurées. Les Echos précisent qu'une seule disposition du budget de la Sécurité sociale est censurée sur le fond, la « taxe lapin », ainsi que quelques cavaliers budgétaires. Cette dernière étape ouvre la voie à la promulgation au Journal officiel, d'ici jeudi selon France 24, ce qui doterait la France d'un budget au 31 décembre. Le Monde parle du « long et laborieux feuilleton de l'ultime budget des années Macron ». C'est une première depuis deux ans et autant de lois de finances « spéciales », rendues nécessaires pour assurer la continuité de l'État faute d'adoption des textes financiers dans les temps."
+      },
+      {
+       "intertitre": "Un parcours laborieux et des saisines record",
+       "texte": "Les deux textes avaient été définitivement adoptés le 18 décembre au terme d'un parcours parlementaire laborieux, marqué par des recours répétés au 49.3. Le Monde relève que le Rassemblement national s'est abstenu de censurer le gouvernement Lecornu. Le Conseil a reçu un nombre record de onze saisines, dont sept sur le budget de l'État et quatre sur celui de la Sécurité sociale. Elles émanaient des députés LFI, écologistes et communistes, du RN et du PS, ainsi que de la gauche sénatoriale. Plus inattendu, des députés du bloc central, des sénateurs LR et de l'Union centriste, et le Premier ministre Sébastien Lecornu lui-même ont saisi le Conseil sur le seul PLF, ce dernier dans un souci de « sécurité juridique ». Lecornu avait déjà fait cette démarche en février sur certaines dispositions du PLF 2026. Les recours venaient donc de la gauche, de la droite, des macronistes, de l'extrême droite et du gouvernement lui-même ; les députés du centre et de la droite étaient menés par Gabriel Attal, président du groupe Ensemble pour la République à l'Assemblée et candidat Renaissance à la présidentielle."
+      },
+      {
+       "intertitre": "Les mesures contestées validées",
+       "texte": "Selon France 24, les Sages ont validé les dispositions les plus controversées. Il s'agit d'abord du durcissement de la fiscalité des indemnités de licenciement et de rupture conventionnelle, avec un plafond d'exonération d'impôt sur le revenu fixé à 48 060 euros pour 2026, pour un rendement estimé à 800 millions d'euros en 2027. La mesure, critiquée jusque dans le camp gouvernemental, s'applique rétroactivement à des indemnités perçues en 2026. Dans un recours du 21 décembre, 83 députés, dont Gabriel Attal, ainsi que des élus LR, MoDem et Horizons, soutenaient que des salariés n'auraient pas accepté une rupture conventionnelle en connaissant ces règles. Le Conseil a aussi validé la résiliation anticipée de contrats garantissant pendant 20 ans des tarifs de rachat avantageux aux producteurs d'électricité solaire, jugés trop coûteux par le gouvernement."
+      },
+      {
+       "intertitre": "Prestations, forfait hospitalier et « taxe lapin »",
+       "texte": "Le Conseil a également validé un délai de carence d'un an pour les étrangers non européens en situation régulière, avant d'accéder à la majorité des prestations familiales et aux aides personnalisées au logement. La gauche y voit une concession à l'extrême droite. La Constitution ne s'oppose pas à une condition de durée de résidence ou d'activité tant que le délai n'est pas excessif, a jugé le Conseil. Il a aussi validé un forfait hospitalier pour les soins ambulatoires, remboursable par les complémentaires santé. En revanche, il a censuré la « taxe lapin », pénalité financière pour les patients qui manquent un rendez-vous ou l'annulent trop tard. Le but est d'intérêt général, mais le législateur n'a précisé ni la nature de la pénalité, ni son débiteur, ni l'information du patient, ni les délais d'annulation. Le principe n'est pas censuré : un dispositif mieux rédigé pourra être proposé."
+      }
+     ],
+     "synthese": "Le Conseil constitutionnel a validé l'essentiel des budgets 2027, y compris les mesures les plus contestées, et n'a censuré sur le fond que la « taxe lapin », pour une rédaction insuffisante. Sébastien Lecornu s'est félicité que la France ait « pour la première fois depuis la dissolution » ses deux budgets au 1er janvier.",
+     "republication": "",
+     "reference": "",
+     "sources_complementaires": [
+      {
+       "source": "Les Echos",
+       "url": "https://www.lesechos.fr/economie-france/budget-fiscalite/budget-2027-le-conseil-constitutionnel-valide-lessentiel-des-textes-2269888"
+      },
+      {
+       "source": "France 24",
+       "url": "https://www.france24.com/fr/france/20261230-l-essentiel-du-budget-de-l-%C3%A9tat-pour-2027-valid%C3%A9-par-le-conseil-constitutionnel"
+      }
+     ],
+     "format": "long",
+     "id": "a10"
+    }
+   },
+   {
+    "type": "article",
+    "bloc": "france",
+    "taille": 2,
+    "article": {
+     "rubrique": "France",
+     "source": "Le Monde",
+     "date": "2026-12-30",
+     "url": "https://www.lemonde.fr/planete/article/2026/12/30/tempete-eric-une-fin-d-annee-et-un-nouvel-an-perturbes-en-france-des-trains-risquent-d-etre-supprimes-dans-plusieurs-regions_6826617_3244.html",
+     "auteur": "",
+     "titre": "Tempête Eric : rafales jusqu'à 130 km/h et trains perturbés le 1er janvier",
+     "chapo": "Météo-France et la SNCF annoncent le passage de la tempête Eric vendredi 1er janvier sur une grande partie de la France, avec des rafales de vent, de la neige et des lignes de train suspendues.",
+     "sections": [
+      {
+       "intertitre": "Une tempête attendue le 1er janvier",
+       "texte": "La tempête Eric doit balayer une grande partie de la France vendredi 1er janvier, ont annoncé mercredi Météo-France et la SNCF. Selon Europe 1, il s'agit d'une dépression venue de l'Atlantique, qui touchera surtout le nord et le nord-ouest après un Noël aux températures particulièrement douces. Sur le littoral, les rafales devraient atteindre 100 à 120 km/h, et jusqu'à 130 km/h localement, notamment entre la Bretagne et le Cotentin. Dans les terres, au nord d'une ligne Bordeaux-Lyon, le vent pourrait souffler à 110 km/h par endroits. Europe 1 indique des rafales de 90 à 100 km/h, voire localement 110 km/h, dans cette zone, et ajoute que des précipitations importantes sont attendues le 1er janvier, notamment en Nouvelle-Aquitaine, avec localement 40 à 60 millimètres sur les versants occidentaux des massifs. Europe 1 souligne que l'année 2027 débutera sous le signe des intempéries, avec aussi des chutes de neige à basse altitude possibles dans le nord et le nord-est du pays."
+      },
+      {
+       "intertitre": "Un réveillon et un week-end perturbés",
+       "texte": "Une perturbation arrosée est déjà à l'œuvre mercredi, avec de fortes pluies entre la Bretagne, les Pays de la Loire, la Normandie, la région parisienne et les Hauts-de-France. Ce temps perturbé se maintiendra jeudi, avec de la neige sur le Massif central et beaucoup de précipitations au sud de la Loire et près des côtes de la Manche. Le réveillon du 31 décembre s'annonce « très perturbé » selon Météo-France, avec de nombreuses averses et une baisse des températures. La neige pourrait tomber dès 700 à 900 mètres d'altitude, voire plus bas localement. Europe 1 mentionne aussi du grésil, des coups de tonnerre dans le Sud-Ouest et le long de la Manche, et un vent de 80 à 100 km/h sur le littoral atlantique. Samedi 2 janvier, les pluies persisteront dans le Sud et la neige pourrait perturber certains grands axes routiers, dès 600 à 800 mètres selon Europe 1. Le nord des Alpes pourrait recevoir de 50 cm à plus d'un mètre de neige dès 1 500 m d'ici dimanche, jour où le temps s'asséchera avec le retour des gelées matinales. Selon Europe 1, les intempéries se poursuivront samedi dans la moitié sud de l'Hexagone, avec d'importantes chutes de neige sur plusieurs massifs, susceptibles de perturber la circulation routière. Dimanche, les températures passeront légèrement sous les normales de saison."
+      },
+      {
+       "intertitre": "Des trains suspendus dans l'Ouest et le Nord",
+       "texte": "La SNCF prévoit d'importantes perturbations vendredi et samedi, avec des suspensions de lignes. En Pays de la Loire, les circulations risquent d'être interrompues sur l'ensemble des lignes TER Aléop vendredi. En Bourgogne-Franche-Comté, des perturbations sont attendues sur tout le réseau TER le 1er janvier et dans la matinée du 2. SNCF Réseau Hauts-de-France arrête préventivement certaines lignes, pour éviter que des trains de voyageurs ne soient bloqués par des chutes d'arbres. Sont concernées toute la journée Cambrai-Douai, Beauvais-Abancourt-Le Tréport, Amiens-Compiègne, Amiens-Abancourt-Serqueux, Crépy-Laon, Saint-Pol-sur-Ternoise-Etaples et Béthune-Arras. Des trains de reconnaissance circuleront samedi matin, avec une reprise normale attendue vers 12 heures. Cet arrêt est motivé, dit la SNCF, par la volonté de garantir la sécurité des voyageurs et du personnel."
+      },
+      {
+       "intertitre": "Bains du Nouvel An et parcs fermés",
+       "texte": "Les traditionnels bains du Nouvel An sont touchés : annulation au Portel (Pas-de-Calais), à Biarritz, Anglet et Meschers-sur-Gironde, à Perros-Guirec, Larmor-Plage et Plougasnou en Bretagne, d'autres étant reportés. Lacanau ferme ses plages de mercredi 17 heures à lundi 10 heures, et Nantes ferme certains squares, parcs et jardins le 1er janvier. Au Portel, l'annulation est justifiée par les conditions météorologiques défavorables."
+      }
+     ],
+     "synthese": "La tempête Eric apportera le 1er janvier des rafales pouvant atteindre 130 km/h sur le littoral, puis de la neige en montagne durant le week-end. Les trains sont perturbés dans plusieurs régions et plusieurs bains du Nouvel An sont annulés.",
+     "republication": "",
+     "reference": "",
+     "sources_complementaires": [
+      {
+       "source": "Europe 1",
+       "url": "https://www.europe1.fr/meteo/rafales-a-130-km-h-fortes-pluies-neige-la-tempete-eric-sinvite-en-france-pour-le-nouvel-an-1266076"
+      }
+     ],
+     "format": "long",
+     "id": "a11"
+    }
+   },
+   {
+    "type": "article",
+    "bloc": "france",
+    "taille": 2,
+    "article": {
+     "rubrique": "France",
+     "source": "franceinfo",
+     "date": "2026-12-30",
+     "url": "https://www.franceinfo.fr/societe/drogue/l-inspection-generale-de-la-justice-saisie-apres-la-remise-en-liberte-par-erreur-d-un-narcotrafiquant-annonce-le-garde-des-sceaux-gerald-darmanin_8350268.html#xtor=RSS-3-[lestitres]",
+     "auteur": "Violaine Jaussent",
+     "titre": "Narcotrafiquant libéré par erreur : l'IGJ publiera ses conclusions",
+     "chapo": "Le garde des Sceaux Gérald Darmanin annonce que les conclusions de l'Inspection générale de la justice sur la libération de Mouez Kattoursi seront rendues publiques.",
+     "sections": [
+      {
+       "intertitre": "Ce qui est annoncé",
+       "texte": "Le garde des Sceaux, Gérald Darmanin, a annoncé mercredi 30 décembre que les conclusions de l'Inspection générale de la justice (IGJ) seraient rendues publiques. L'IGJ a été saisie après la remise en liberté de Mouez Kattoursi, présenté comme une figure du narcotrafic français. « Le ministre en tirera toutes les conséquences », précise le ministère de la Justice, qui parle de faits « incompréhensibles ». Selon la Chancellerie, cette libération résulte « manifestement » d'une erreur au sein de la cour d'appel de Paris. L'inspection devra déterminer « toutes les causes et responsabilités de ce dysfonctionnement qui choque, légitimement et profondément, les Français »."
+      },
+      {
+       "intertitre": "Le profil de l'intéressé",
+       "texte": "Mouez Kattoursi a 47 ans. Il figure dans le « Topnat », la liste des cibles prioritaires nationales établie par l'Office antistupéfiants (Ofast). Le tribunal correctionnel de Paris l'a condamné le 2 juillet à douze ans de réclusion pour trafic de stupéfiants, mais il avait fait appel. Dans l'attente de son procès en appel, il était détenu dans le quartier de haute sécurité de la prison de Condé-sur-Sarthe (Orne), censé regrouper des détenus jugés particulièrement dangereux. En attendant un nouveau procès, il était donc supposé rester en détention."
+      },
+      {
+       "intertitre": "Comment il a été libéré",
+       "texte": "Selon Actu17, le détenu a déposé le 8 octobre une demande de mise en liberté, sur laquelle la cour d'appel devait statuer dans un délai de deux mois. L'audience s'est bien tenue le 3 décembre, mais la décision n'a été rendue que le 10 décembre, soit deux jours après l'expiration du délai. Sa détention étant devenue illégale, les magistrats ont été contraints de le libérer. Cette chronologie provient de la seule source Actu17 : franceinfo se borne à évoquer une erreur au sein de la cour d'appel."
+      },
+      {
+       "intertitre": "La fuite",
+       "texte": "Placé sous contrôle judiciaire avec un bracelet électronique, Mouez Kattoursi ne pouvait quitter son domicile d'Aubervilliers (Seine-Saint-Denis) qu'entre 8 heures et midi. D'après Actu17, il n'a pas respecté ces horaires à deux reprises, puis ne s'est pas présenté au commissariat où il était convoqué. Un mandat d'arrêt a été délivré à son encontre. Recherché pour avoir violé son contrôle judiciaire, il a pris la fuite quelques jours après sa libération et reste introuvable depuis Noël, selon Actu17. La séquence tient donc en quelques mois : condamnation le 2 juillet, demande de libération le 8 octobre, décision le 10 décembre, puis disparition à Noël."
+      },
+      {
+       "intertitre": "La réaction du ministère",
+       "texte": "Selon le communiqué, dès qu'il a eu connaissance des faits, le garde des Sceaux a demandé le jour même un rapport aux chefs de cour de la cour d'appel de Paris. Actu17 précise que l'entourage du ministre avait fait état de la saisine de l'IGJ dès la mi-décembre. Le ministère juge ces faits d'autant plus incompréhensibles que le gouvernement a, selon lui, donné des moyens très importants à la lutte contre le narcotrafic par la loi dite narcotrafic. Il cite la création du Parquet national anticriminalité organisée (Pnaco), l'augmentation importante du nombre de magistrats chargés de ces questions, la création des prisons de haute sécurité, qui permettent selon lui une réelle étanchéité entre les détenus et le monde extérieur, et, d'après Actu17, l'amélioration de la coopération judiciaire avec des pays comme les Émirats arabes unis ou le Maroc."
+      },
+      {
+       "intertitre": "L'indépendance des magistrats",
+       "texte": "En attendant les conclusions de l'inspection, le ministère invoque l'indépendance des magistrats, « dans leurs actes juridictionnels comme dans l'organisation de leurs cours et tribunaux ». Il estime que c'est donc à eux qu'il revient de s'exprimer sur cette affaire et de répondre, le cas échéant, aux questions légitimes qu'elle soulève."
+      }
+     ],
+     "synthese": "Un narcotrafiquant condamné à douze ans de réclusion a été libéré à la suite, manifestement, d'une erreur de la cour d'appel de Paris, puis a pris la fuite. L'IGJ doit établir les responsabilités et ses conclusions seront publiques, le ministre promettant d'en tirer toutes les conséquences.",
+     "republication": "",
+     "reference": "",
+     "sources_complementaires": [
+      {
+       "source": "Franceinfo",
+       "url": "https://www.franceinfo.fr/societe/drogue/l-inspection-generale-de-la-justice-saisie-apres-la-remise-en-liberte-par-erreur-d-un-narcotrafiquant-annonce-le-garde-des-sceaux-gerald-darmanin_8350268.html"
+      },
+      {
+       "source": "Actu17",
+       "url": "https://actu17.fr/justice/narcotrafiquant-libere-par-erreur-gerald-darmanin-denonce-des-faits-incomprehensibles.html"
+      }
+     ],
+     "format": "long",
+     "id": "a29"
+    }
+   },
+   {
+    "type": "breves",
+    "bloc": "france",
+    "taille": 1,
+    "breves": [
+     {
+      "rubrique": "France",
+      "source": "franceinfo",
+      "date": "2026-12-30",
+      "url": "https://www.franceinfo.fr/economie/emploi/chomage/la-loi-anti-fraude-concernant-les-allocations-chomage-entre-en-vigueur_8350577.html#xtor=RSS-3-[lestitres]",
+      "auteur": "",
+      "id": "a31",
+      "titre": "Allocations chômage : la loi anti-fraude entre en vigueur",
+      "texte": "La loi adoptée en juin interdit de cumuler des revenus issus d'activités illicites avec des allocations chômage. Le montant des prestations peut être réduit à hauteur de ces revenus."
+     },
+     {
+      "rubrique": "France",
+      "source": "franceinfo",
+      "date": "2026-12-30",
+      "url": "https://www.franceinfo.fr/economie/budget/le-conseil-constitutionnel-valide-l-essentiel-du-budget-de-l-etat-et-de-la-secu-pour-2027-mais-censure-la-taxe-sur-les-rendez-vous-medicaux-non-honores_8350412.html#xtor=RSS-3-[lestitres]",
+      "auteur": "",
+      "id": "a24",
+      "titre": "Le Conseil constitutionnel censure la « taxe lapin » sur les rendez-vous manqués",
+      "texte": "Le Conseil constitutionnel valide l'essentiel du budget de l'État et de la Sécu pour 2027. La taxe qui devait faire payer les rendez-vous médicaux injustement manqués a été censurée."
+     },
+     {
+      "rubrique": "France",
+      "source": "Le Monde",
+      "date": "2026-12-30",
+      "url": "https://www.lemonde.fr/disparitions/article/2026/12/30/paula-jacques-les-livres-la-radio-et-l-egypte-au-c-ur_6826646_3382.html",
+      "auteur": "",
+      "id": "a16",
+      "titre": "Mort de l'écrivaine Paula Jacques à 77 ans",
+      "texte": "Lauréate du prix Femina 1991 pour « Deborah et les anges dissipés », Paula Jacques est morte le 29 décembre à l'âge de 77 ans."
+     }
+    ]
+   },
+   {
+    "type": "article",
+    "bloc": "monde",
+    "taille": 2,
+    "article": {
+     "rubrique": "Monde",
+     "source": "Al Jazeera",
+     "date": "2026-12-31",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
+     "auteur": "Mohammed R Mhawish; Kristina Harazim",
+     "titre": "Ormuz : six pétroliers en feu selon l'Iran, des mines contestées par Washington",
+     "chapo": "La marine iranienne affirme qu'un sixième pétrolier a pris feu en vingt-quatre heures dans le détroit d'Ormuz, tandis que Donald Trump réunit ses conseillers sur une reprise des combats.",
+     "sections": [
+      {
+       "intertitre": "Ce qui est annoncé",
+       "texte": "Selon Al Jazeera, la marine iranienne indique qu'un sixième pétrolier a pris feu dans le détroit d'Ormuz au cours des dernières vingt-quatre heures. D'après The Defense Post, la marine régulière iranienne affirme que quatre pétroliers ont heurté des mines navales et pris feu à l'est du détroit dans la nuit. Trois d'entre eux auraient été immobilisés entre 22 h 30 mardi et le début de mercredi, dans une zone qu'elle qualifie d'interdite, alors que leurs systèmes de navigation et d'identification étaient coupés. Le quatrième s'ajoute à celui dont elle avait fait état mardi. Ces affirmations n'ont pas pu être vérifiées de manière indépendante."
+      },
+      {
+       "intertitre": "Les Gardiens de la révolution",
+       "texte": "La marine des Gardiens de la révolution islamique dit de son côté que deux pétroliers ont explosé et pris feu tôt mercredi, l'un dans l'est du détroit près de la péninsule omanaise de Musandam, l'autre dans sa partie occidentale. Elle les accuse de faire passer du pétrole en contrebande par des routes non autorisées au sud du détroit, et avertit que coopérer avec l'armée américaine aurait des conséquences au-delà du lieu de l'infraction. Mardi, les Gardiens avaient déjà revendiqué trois autres incendies dus à des mines. Ni l'une ni l'autre n'a nommé les navires ni parlé de blessés."
+      },
+      {
+       "intertitre": "Le contexte",
+       "texte": "La marine iranienne a demandé aux armateurs d'emprunter les routes désignées et de suivre les règles iraniennes, en présentant son contrôle du détroit comme un fait opérationnel. Le centre britannique UKMTO a signalé mardi soir qu'un pétrolier en transit entrant avait été touché par un projectile inconnu ; l'équipage est sauf et aucun impact environnemental n'est signalé. C'est le onzième signalement de décembre lié à un pétrolier dans le détroit, sur sept jours distincts, rapporte Gulf News. Washington rejette les affirmations sur les mines : le secrétaire au Trésor Scott Bessent a accusé la semaine dernière les Gardiens de « mentir »."
+      },
+      {
+       "intertitre": "Ce que ça change",
+       "texte": "Selon Al Jazeera, Donald Trump a réuni son équipe de sécurité nationale à Mar-a-Lago pour décider s'il faut reprendre les opérations de combat majeures contre l'Iran."
+      }
+     ],
+     "synthese": "Téhéran affirme que des pétroliers ont heurté des mines dans le détroit d'Ormuz, ce que Washington conteste ; aucun navire n'est identifié. Donald Trump examine une reprise des combats.",
+     "republication": "",
+     "reference": "",
+     "sources_complementaires": [
+      {
+       "source": "The Defense Post",
+       "url": "https://thedefensepost.com/2026/12/30/iran-hormuz-tankers-mines/"
+      }
+     ],
+     "format": "long",
+     "id": "a68"
+    }
+   },
+   {
+    "type": "article",
+    "bloc": "monde",
+    "taille": 2,
+    "article": {
+     "rubrique": "Monde",
+     "source": "Al Jazeera",
+     "date": "2026-12-31",
+     "url": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss",
+     "auteur": "Febriana Firdaus",
+     "titre": "Papouasie : après les émeutes de décembre, une spirale de violence installée",
+     "chapo": "Des émeutes ont fait au moins 62 morts en Papouasie indonésienne début décembre ; chercheurs et responsables papous y voient la répétition d'un conflit dont les causes n'ont jamais été traitées.",
+     "sections": [
+      {
+       "intertitre": "Le déclencheur",
+       "texte": "Le 2 décembre, des manifestations violentes ont éclaté à Wamena, ville des hautes terres de Papouasie. Selon la police, 39 personnes y ont été tuées ce jour-là, pour la plupart non papoues, dont huit femmes et deux enfants ; au moins 62 personnes sont mortes dans toute la région. L'étincelle est une attaque contre un foyer d'étudiants à Kendari, capitale de la province de Sulawesi du Sud-Est, à plus de 1 800 kilomètres. Elle a suivi un rassemblement d'étudiants papous marquant l'anniversaire de la déclaration d'indépendance de 1961, que l'Indonésie ne reconnaît pas. La rumeur de la mort de 18 étudiants papous a circulé ; la police l'a démentie comme un « canular » et a fait état de deux morts, dont un étudiant papou."
+      },
+      {
+       "intertitre": "Les émeutes et leurs victimes",
+       "texte": "Des émeutes ont gagné Jayapura, Nabire, Manokwari, Mimika, Sorong et Sorong Sud, visant des habitants non papous, dont des maisons et des véhicules ont été incendiés. Plus de 11 000 personnes ont été déplacées, souvent réfugiées dans des églises et des bâtiments de la police ou de l'armée. Les autorités ont envoyé 1 900 policiers supplémentaires et mis 13 751 soldats en alerte. À Wamena, l'état d'urgence a été décrété et plus de 5 000 personnes ont été évacuées par avion. Chrisna Mikhayani, originaire de Sumatra, a fui avec son mari et leurs deux filles de quatre et sept ans, alors que la foule criait de la tuer ; la famille est rentrée à Medan."
+      },
+      {
+       "intertitre": "Un conflit aux racines anciennes",
+       "texte": "Pour l'anthropologue Veronika Kusumaryati, de l'université du Wisconsin-Madison, ces émeutes s'inscrivent dans un conflit structurel marqué par la violence depuis la première opération militaire indonésienne de 1963 : « Les causes profondes n'ont jamais été traitées. » L'Indonésie a pris l'administration de la Papouasie aux Pays-Bas en 1963, puis l'a annexée après le vote de 1969 supervisé par l'ONU, l'Acte de libre choix, auquel ont pris part environ 1 025 Papous sélectionnés. Les partisans de l'indépendance le rejettent, car un accord antérieur promettait selon eux un vote à chaque adulte. Le Mouvement pour une Papouasie libre mène depuis une insurrection armée, surtout dans les hautes terres. L'armée indonésienne dit que des groupes armés ont commis 269 actes de violence en deux ans, tuant 172 militaires, policiers, fonctionnaires et autres civils."
+      },
+      {
+       "intertitre": "Les causes de la tension",
+       "texte": "Une étude de l'Institut indonésien des sciences relève quatre causes : les désaccords sur l'intégration de la Papouasie, les violences et atteintes aux droits humains de l'État, la discrimination envers les Papous autochtones et l'« échec du développement » malgré les ressources et l'autonomie spéciale. La région abrite l'une des plus grandes mines d'or et de cuivre du monde mais reste parmi les plus pauvres du pays. L'hostilité envers les migrants remonte à la prise de contrôle et s'est accrue dans les années 1970 avec le programme d'installation de non-Papous. Les Papous autochtones représentent environ 39 % des 5,8 millions d'habitants enregistrés en mai, soit 2,28 millions, mais les autorités disent que beaucoup ne sont pas comptés. À Jayawijaya, les migrants dominent le commerce et un quart des habitants vivent sous le seuil de pauvreté. Plus de 130 591 déplacés internes ont été recensés."
+      },
+      {
+       "intertitre": "Les réponses et les revendications",
+       "texte": "Le 8 décembre, environ 300 étudiants papous se sont réunis devant le bureau de l'ONU à Jakarta pour demander un suivi humanitaire et un référendum sur le statut politique de la Papouasie. La police a dispersé la mobilisation au gaz lacrymogène le 14 décembre. Le président Prabowo Subianto, en visite lundi, a promis de « transformer la Papouasie en deux à trois ans » par « des efforts massifs de développement ». Des dirigeants papous estiment que la visite n'a pas répondu à l'urgence de résoudre le conflit. Un forum de 21 groupes lui demande un mandat officiel pour des pourparlers de paix. L'activiste Latifah Buswarimba Al Hamid juge les réponses du gouvernement « cérémonielles »."
+      }
+     ],
+     "synthese": "Les émeutes de décembre, déclenchées par une attaque à Kendari, ravivent un conflit vieux de plusieurs décennies que, selon les voix papoues citées, les réponses de l'État n'ont pas réglé. Le gouvernement promet du développement, alors que des responsables papous réclament le dialogue, l'autodétermination et la fin du racisme.",
+     "republication": "",
+     "reference": "",
+     "sources_complementaires": [],
+     "format": "long",
+     "id": "a58"
+    }
+   },
+   {
+    "type": "article",
+    "bloc": "monde",
+    "taille": 2,
+    "article": {
+     "rubrique": "États-Unis",
+     "source": "NPR",
+     "date": "2026-12-30",
+     "url": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
+     "auteur": "Jennifer Ludden",
+     "titre": "États-Unis : le filet de sécurité sociale réduit sous Trump, état des lieux",
+     "chapo": "Alors que les démocrates s'apprêtent à prendre la main au Congrès, NPR fait le point sur trois cibles de l'administration Trump : l'aide alimentaire, l'assurance santé Medicaid et le logement.",
+     "sections": [
+      {
+       "intertitre": "Le contexte politique",
+       "texte": "Le pouvoir d'achat domine l'agenda des démocrates, bientôt aux commandes du Congrès, dont l'annulation des coupes sociales. Donald Trump présente ces coupes comme une lutte contre « le gaspillage, la fraude et les abus ». Ses détracteurs jugent qu'elles aggraveront la faim, la pauvreté et le sans-abrisme. Malgré une forte vague bleue aux élections de mi-mandat, les démocrates auraient besoin de républicains, et le président peut opposer son veto."
+      },
+      {
+       "intertitre": "L'aide alimentaire : des millions de bénéficiaires en moins",
+       "texte": "L'aide alimentaire fédérale connaît son plus fort recul depuis des décennies, depuis la loi One Big Beautiful Bill Act, promulguée en juillet 2025. Le texte a réduit les crédits, étendu les conditions de travail du programme SNAP et menace les États d'amendes de plusieurs centaines de millions de dollars en cas d'erreurs de paiement. Selon le ministère de l'Agriculture (données de septembre), près de 6 millions de personnes ont perdu cette aide, dont environ 2,1 millions d'enfants d'après le Center on Budget and Policy Priorities (de gauche). Avant ces règles, le Bureau budgétaire du Congrès prévoyait 2,4 millions de pertes. Pour Crystal FitzSimons, du Food Research & Action Center, les dégâts sont bien plus lourds que prévu. En Louisiane, environ trois quarts des personnes radiées l'ont été pour des raisons de procédure, selon le groupe de réflexion Invest in Louisiana. La secrétaire à l'Agriculture, Brooke Rollins, y voit un signe positif : beaucoup d'anciens inscrits étaient selon elle des non-citoyens, des fraudeurs ou des personnes inéligibles."
+      },
+      {
+       "intertitre": "Ce qui s'annonce sur le SNAP",
+       "texte": "La loi agricole récemment adoptée repousse à 2029 certaines des coupes les plus sévères, mais les États font toujours face à un déficit de financement. Un décret de Donald Trump les oblige à rembourser les aides « indûment versées en raison de négligence et de fraude de l'État ». Le ministère de l'Agriculture envisage de durcir l'éligibilité, ce qui écarterait environ 6 millions de personnes de plus, soit plus d'une personne sur quatre au total depuis la loi. Kevin Corinth, de l'American Enterprise Institute (centre droit), juge ces changements conformes aux attentes des Américains, tout en regrettant que des enfants aient perdu leur aide."
+      },
+      {
+       "intertitre": "Medicaid : une première condition de travail en 2027",
+       "texte": "Depuis sa création en 1965, Medicaid n'a jamais imposé de condition de travail ; une première entre officiellement en vigueur le 1er janvier. Mehmet Oz, qui dirige les Centers for Medicare & Medicaid Services, souhaite que les bénéficiaires travaillent, fassent du bénévolat ou se forment 20 heures par semaine. Ses partisans disent que cela préservera le programme pour les personnes âgées, enceintes ou handicapées. Or la plupart des adultes inscrits qui peuvent travailler le font déjà, selon la recherche. Medicaid couvre environ 65 millions de personnes ; les États jugent le calendrier trop serré pour bâtir les systèmes informatiques. Trente États et Washington D.C. ont accepté, comme offert en novembre, de ne radier personne au premier semestre 2027. Un litige et des confusions subsistent sur les personnes concernées, et le Georgetown Center for Children and Families estime que 2,6 millions d'enfants ont déjà perdu Medicaid ou CHIP."
+      },
+      {
+       "intertitre": "Logement et sans-abrisme : des blocages judiciaires",
+       "texte": "L'administration veut déplacer des milliards de dollars du logement permanent vers un hébergement transitoire conditionné à un traitement contre les addictions ou les troubles mentaux. Ses partisans y voient une réponse aux causes du sans-abrisme ; ses détracteurs craignent que des dizaines de milliers de personnes retournent à la rue. Les tribunaux l'ont bloqué à plusieurs reprises, le jugeant contraire à la volonté du Congrès. Une règle du ministère du Logement (HUD) interdirait aux familles comptant un membre sans papiers de vivre en logement subventionné ; suspendue par un tribunal, elle effraie déjà des résidents. Le HUD a perdu 29 % de son personnel entre décembre 2024 et décembre 2025, ce qui complique l'accès à ses programmes, selon le GAO."
+      }
+     ],
+     "synthese": "L'administration Trump a resserré l'accès à l'aide alimentaire, à Medicaid et au logement aidé, avec des effets déjà mesurables. Le débat sur qui l'État fédéral doit aider pourrait changer nettement d'ici deux ans.",
+     "republication": "",
+     "reference": "",
+     "sources_complementaires": [],
+     "format": "long",
+     "id": "a43"
+    }
+   },
+   {
+    "type": "breves",
+    "bloc": "monde",
+    "taille": 1,
+    "breves": [
+     {
+      "rubrique": "Chine",
+      "source": "South China Morning Post",
+      "date": "2026-12-31",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379826/us-companies-and-3-countries-were-main-winners-iran-war-chinese-analysis-says",
+      "auteur": "",
+      "id": "a47",
+      "titre": "Guerre en Iran : une étude chinoise désigne les principaux bénéficiaires",
+      "texte": "Selon une étude chinoise, les entreprises américaines, la Russie, la Turquie et Oman sont les principaux gagnants des attaques américano-israéliennes contre l'Iran. Son auteur estime que lancer la guerre ne garantit pas d'en fixer l'issue."
+     },
+     {
+      "rubrique": "Monde",
+      "source": "Al Jazeera",
+      "date": "2026-12-31",
+      "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
+      "auteur": "",
+      "id": "a64",
+      "titre": "Un caméraman d'Al Jazeera tué par une frappe de drone au Soudan",
+      "texte": "Eltayib Hassan a été tué lors d'une seconde frappe de drone, alors que ses collègues tentaient de l'évacuer, selon Hiba Morgan, d'Al Jazeera."
+     },
+     {
+      "rubrique": "Chine",
+      "source": "South China Morning Post",
+      "date": "2026-12-30",
+      "url": "https://www.scmp.com/news/china/military/article/3379763/22-months-chinas-shipbuilding-power-fuels-fast-track-type-004-aircraft-carrier",
+      "auteur": "",
+      "id": "a56",
+      "titre": "Porte-avions chinois type 004 : chantier rapide selon l'imagerie satellite",
+      "texte": "Des images satellite datées du 29 décembre montrent l'avancement du chantier de Dalian : le pont d'envol supérieur paraît presque fermé et les quatre emplacements de catapulte sont en place."
+     }
+    ]
+   },
+   {
+    "type": "breves",
+    "bloc": "recherche",
+    "taille": 1,
+    "breves": [
+     {
+      "rubrique": "Économie et social",
+      "source": "NBER",
+      "date": null,
+      "url": "https://www.nber.org/papers/w36176#fromrss",
+      "auteur": "Olivier Coibion; Yuriy Gorodnichenko; Kiyea Jin; Michael Weber",
+      "id": "a82",
+      "titre": "Ménages américains : le risque de consommation perçu influe sur le portefeuille",
+      "texte": "Les auteurs ont interrogé 10 485 Américains pour mesurer directement la covariance qu'ils perçoivent entre les taux des dépôts et leur propre croissance des dépenses. Cette covariance est presque sans lien avec les caractéristiques démographiques ou les anticipations macroéconomiques. Chez les répondants financièrement sophistiqués, les choix de dépôts suivent la théorie, alors que l'ensemble des ménages s'en écarte."
+     },
+     {
+      "rubrique": "Économie et social",
+      "source": "NBER",
+      "date": null,
+      "url": "https://www.nber.org/papers/w36168#fromrss",
+      "auteur": "Andrei A Levchenko; Nitya Pandalai-Nayar; Henry Young",
+      "id": "a78",
+      "titre": "Guerre froide : l'aide étrangère a accru les exportations des pays donateurs",
+      "texte": "Une étude NBER portant sur 1962-1989 et 26 pays donateurs montre que l'aide bilatérale accroît les exportations du donateur vers le receveur : 0,46 dollar par dollar d'aide sur le moment, et 1,37 dollar au bout de cinq ans. L'aide réduit aussi les importations du receveur en provenance du bloc rival et rapproche son vote à l'ONU de celui du donateur. Moins de 1 % de l'aide mondiale s'est entièrement autofinancée."
+     },
+     {
+      "rubrique": "Économie",
+      "source": "Réserve fédérale (FEDS Notes)",
+      "date": "2026-12-30",
+      "url": "https://www.federalreserve.gov/econres/notes/feds-notes/from-steady-buyers-to-amplifiers-long-term-investors-and-sovereign-bond-stress-20261230.html",
+      "auteur": "",
+      "id": "a77",
+      "titre": "Obligations souveraines : les déséquilibres de liquidité amplifient la volatilité",
+      "texte": "Selon une note FEDS de la Réserve fédérale, des déséquilibres de liquidité sur les marchés de dette souveraine peuvent amplifier la volatilité des rendements. Les auteurs jugent que la réponse appropriée dépend des mécanismes en jeu."
+     }
+    ]
+   },
+   {
+    "type": "breves",
+    "bloc": "recherche",
+    "taille": 1,
+    "breves": [
+     {
+      "rubrique": "Économie et social",
+      "source": "NBER",
+      "date": null,
+      "url": "https://www.nber.org/papers/w36170#fromrss",
+      "auteur": "",
+      "id": "a79",
+      "titre": "Trading par IA : convergence vers le cas rationnel, mais pas de meilleurs profits",
+      "texte": "Des traders IA qui apprennent par Q-learning convergent vers la demande moyenne rationnelle, sans pour autant gagner plus. Sans signaux privés, ils sous-performent même des humains naïfs quand la volatilité de l'offre est forte (NBER)."
+     }
+    ]
+   },
+   {
+    "type": "article",
+    "bloc": "veille",
+    "taille": 2,
+    "article": {
+     "rubrique": "Sanctions et export",
+     "source": "https://theins.press/en",
+     "date": "2026-12-30",
+     "url": "https://theins.press/en/inv/301219",
+     "auteur": "Andrey Zayakin",
+     "titre": "Rusal : Vekselberg accuse Deripaska de détourner des profits sous sanctions",
+     "chapo": "Devant la Haute Cour de Londres, Sual, société de Viktor Vekselberg, accuse Oleg Deripaska de siphonner les profits de Rusal via de faux prestataires, et le lord Barker d'avoir facilité ce montage.",
+     "sections": [
+      {
+       "intertitre": "Ce qui est reproché",
+       "texte": "D'après The Insider, qui a obtenu le projet de plainte et le texte de l'accord entre En+ Group et l'Office of Foreign Assets Control (OFAC) américain, Sual, société de Viktor Vekselberg, poursuit Oleg Deripaska et ses entités devant la Haute Cour de Londres. Les plaignants affirment que des sociétés prête-noms appartenant à des dirigeants de Deripaska permettent de rediriger les profits de Rusal vers lui, en contournant les mécanismes habituels, en violation des sanctions américaines. Le procédé : gonfler les prix de transport et de construction facturés à Rusal par des fournisseurs censés être indépendants, puis percevoir leurs dividendes. Rusal, En+ et Deripaska n'ont pas expliqué ces opérations à The Insider."
+      },
+      {
+       "intertitre": "Le plan Barker",
+       "texte": "Rusal est née de la fusion de Sual, d'actifs de Deripaska et de Leonard Blavatnik, et de Glencore. Après les sanctions américaines de 2018, des négociations sur leur levée ont été menées par le lord britannique Barker, sans les actionnaires minoritaires, selon la plainte. Le « plan Barker » imposait à Deripaska de ramener sa participation avec droit de vote dans En+ à 35 % et sa participation effective à 45 %, sans dividendes de Rusal, et créait un conseil de 14 administrateurs chez Rusal. Début 2019, les sanctions visant Rusal et En+ ont été levées, seules celles visant Deripaska demeurant. L'accord, signé par Lord Barker, Evgenii Nikitin et Andrea Gacki (OFAC), lui confie un audit des relations avec Deripaska. L'OFAC a aussi exigé le départ de Matthias Warnig de la présidence du conseil et le transfert de 14,3 % d'En+ à la banque VTB, pourtant sous sanctions, ce que The Insider juge peu clair."
+      },
+      {
+       "intertitre": "Le piège selon Sual",
+       "texte": "Selon les plaignants, l'accord ignorait les règles antérieures : Sual avait le droit de nommer deux administrateurs, de s'opposer à la nomination d'indépendants et d'accéder aux informations sur les grandes transactions et celles avec des parties liées. Ils disent avoir perdu cet accès, et En+ a opposé son veto aux candidats proposés par Sual en invoquant l'accord avec les Américains. The Insider estime, d'après le texte, qu'En+ dispose d'un mécanisme pour écarter les candidats minoritaires par son comité des nominations. Les avocats des plaignants n'ont pas répondu sur les clauses précises en cause."
+      },
+      {
+       "intertitre": "Les prestataires visés",
+       "texte": "Les plaignants soutiennent que les activités de deux filiales de Rusal, RUS Engineering et Russian Transport Company, ont été transférées à deux sociétés dirigées par des proches de Deripaska, ISO et PPO, dont le fondateur principal est désormais basé aux Émirats arabes unis. The Insider constate que RUS-Engineering, qui comptait plus de 5 000 salariés avant 2018, n'en a plus, alors qu'ISO en compte plus de 14 400. PPO emploie plus de 200 cols blancs mais aucun cheminot. Selon la plainte, les coûts de réparation et construction par tonne sont passés de 3 300 à 6 900 roubles de 2017 à 2021, et ceux de transport de 3 300 à 6 000 roubles. The Insider note que le coût de transport par tonne a été multiplié par 2,2, contre 2,1 pour le tarif des chemins de fer russes."
+      },
+      {
+       "intertitre": "Les dividendes",
+       "texte": "D'après la plainte, ISO a versé 12 milliards de roubles (145,5 millions de dollars) de dividendes de 2019 à 2021 ; The Insider en vérifie 8 milliards (97 millions) pour 2019-2020. Pour PPO, la plainte avance 2 milliards de roubles en 2019 et 2,5 milliards en 2020, contre 1,7 et 2,1 milliards selon les données de The Insider. Rusal, elle, versait auparavant 250 à 300 millions de dollars par an ; après 2017, un seul dividende, de 304 millions de dollars, a été payé, en 2022. Sual affirme avoir réclamé en vain des explications et estime avoir perdu des profits et vu la valeur de sa participation baisser."
+      }
+     ],
+     "synthese": "Sual accuse Deripaska d'avoir conservé son influence sur Rusal grâce à des prestataires gonflant leurs prix, avec l'aide d'un accord OFAC mal conçu. Ces allégations, issues d'une plainte, restent des allégations, et les personnes visées n'ont pas répondu à The Insider.",
+     "republication": "",
+     "reference": "",
+     "sources_complementaires": [],
+     "format": "long",
+     "id": "a94"
+    }
+   },
+   {
+    "type": "breves",
+    "bloc": "veille",
+    "taille": 1,
+    "breves": [
+     {
+      "rubrique": "Sanctions et export",
+      "source": "EUalive",
+      "date": "2026-12-30",
+      "url": "https://eualive.net/spains-drone-exports-to-cuba-raise-questions-over-eu-export-controls/",
+      "auteur": "",
+      "id": "a102",
+      "titre": "Exportations espagnoles de drones vers Cuba : questions sur les contrôles européens",
+      "texte": "Les exportations espagnoles de drones vers Cuba soulèvent des questions sur l'application des contrôles européens à l'exportation. Le résumé disponible ne donne pas d'autres détails."
+     },
+     {
+      "rubrique": "Sanctions et export",
+      "source": "tovima.com",
+      "date": "2026-12-30",
+      "url": "https://www.tovima.com/world/eu-sanctions-iran-over-strait-of-hormuz-naval-restrictions/",
+      "auteur": "",
+      "id": "a91",
+      "titre": "L'UE sanctionne l'Iran à cause de restrictions navales dans le détroit d'Ormuz",
+      "texte": "L'Union européenne impose des sanctions à l'Iran en lien avec des restrictions navales dans le détroit d'Ormuz. Le résumé disponible ne précise pas la nature des mesures."
+     }
+    ]
+   },
+   {
+    "type": "article",
+    "bloc": "curiosites",
+    "taille": 2,
+    "article": {
+     "rubrique": "Idées",
+     "source": "The Conversation",
+     "date": "2026-12-30",
+     "url": "https://theconversation.com/les-aurores-boreales-de-la-planete-mercure-en-rayons-x-298794",
+     "auteur": "Pierre Henri",
+     "titre": "Mercure : des aurores en rayons X que BepiColombo va pouvoir étudier",
+     "chapo": "Faute d'atmosphère, Mercure allume ses aurores au sol, en rayons X. Les deux sondes de la mission BepiColombo, en orbite autour de la planète, vont suivre ces phénomènes de leur source à leur écran.",
+     "sections": [
+      {
+       "intertitre": "Une mission arrivée en orbite",
+       "texte": "La mission européano-japonaise BepiColombo s'est placée en orbite autour de Mercure le 21 novembre 2026. Ses deux sondes se sont séparées dans la nuit du 9 au 10 décembre : l'européenne MPO, chargée de cartographier la planète, et la japonaise Mio, qui étudiera son environnement magnétique. Leur phase scientifique doit commencer en avril 2027. Leurs objectifs vont de la structure interne de Mercure et de l'histoire de sa formation à ses interactions avec le Soleil, et incluront le suivi des aurores singulières de la planète, de leur source jusqu'à leur écran. Selon Pierre Henri, auteur de cette analyse, une aurore se joue en trois actes : une source, une pluie, un écran."
+      },
+      {
+       "intertitre": "Source, pluie, écran",
+       "texte": "La source d'énergie est le vent solaire, flot de particules chargées émis en permanence par le Soleil. Lorsque son champ magnétique se raccorde à celui de la planète (reconnexion magnétique), l'énergie entre dans la magnétosphère et s'accumule dans sa queue, avant de se libérer par à-coups lors de sous-orages magnétiques. La pluie est faite d'électrons accélérés qui plongent vers la planète le long des lignes de champ. L'écran est ce que la pluie frappe. Sur Terre, ce sont les couches de la haute atmosphère, au-dessus d'une centaine de kilomètres, où l'oxygène excité émet le vert et le rouge. Mercure a un champ magnétique, mais sa magnétosphère est bien plus petite, et d'après les simulations de l'auteur, une partie des électrons du vent solaire y pénètrent, y sont accélérés, puis se précipitent vers la planète. Elle n'a qu'une exosphère, gaz trop ténu pour arrêter les électrons : ils percutent donc la roche, dont les atomes, ceux du calcium par exemple, réémettent de l'énergie en rayons X, par fluorescence X. L'atmosphère terrestre n'est donc pas l'aurore elle-même : elle en est l'écran."
+      },
+      {
+       "intertitre": "Ce que l'on sait déjà",
+       "texte": "Ces rayons X sont invisibles et arrêtés par l'atmosphère terrestre : il faut les observer depuis l'espace. Côté jour, le rayonnement X du Soleil rend aussi la roche fluorescente. La sonde MESSENGER de la NASA (2011-2015) a détecté une émission X du côté nuit, ce qui écarte le Soleil comme cause et désigne plutôt des électrons venus de la queue de la magnétosphère. Côté jour, des chercheurs n'ont retenu que les moments où le Soleil émettait peu et ont suivi le calcium : les premières cartes, publiées en 2022, montrent une fluorescence concentrée autour de l'aube. Lors de son survol du 1er octobre 2021, Mio a mesuré des bouffées d'électrons injectés vers la planète entre minuit et l'aube. BepiColombo n'a pas encore mesuré de rayons X venus du sol : le lien entre la pluie et l'écran reste une déduction plus qu'une observation directe."
+      },
+      {
+       "intertitre": "Simulations et questions ouvertes",
+       "texte": "Les simulations en trois dimensions réalisées à Nice ont des limites : planète dix fois plus petite, et seulement deux orientations idéalisées du champ du vent solaire, plein nord ou plein sud. Avec un champ vers le nord, les électrons se concentrent dans les régions polaires ; vers le sud, ils tombent à basse latitude, côté nuit, plus fort à l'aube qu'au crépuscule, en accord avec MESSENGER. Ces trois méthodes indépendantes pointent vers le matin, ce qui n'est pas une preuve mais oriente les recherches. Mio mesurera les électrons du vent solaire (premières mesures au printemps) puis ceux qui précipitent, et le spectromètre de MPO observera la fluorescence. La pluie suffit-elle à expliquer l'éclat X ? Pourquoi l'aube est-elle privilégiée ? La météorologie de l'espace commande-t-elle l'intensité ? Jusqu'ici, ces maillons ont été observés séparément, par des sondes différentes et à des époques différentes ; BepiColombo peut pour la première fois couvrir les trois, mais il faudra souvent rapprocher des mesures prises à des instants différents."
+      }
+     ],
+     "synthese": "BepiColombo permettra pour la première fois de relier la source, la pluie d'électrons et l'écran des aurores X de Mercure. Les indices actuels convergent vers le côté matin, mais seule cette chaîne complète fera passer d'une concordance à une explication.",
+     "republication": "",
+     "reference": "",
+     "sources_complementaires": [],
+     "format": "long",
+     "id": "a113"
+    }
+   },
+   {
+    "type": "article",
+    "bloc": "curiosites",
+    "taille": 2,
+    "article": {
+     "rubrique": "Idées",
+     "source": "The Conversation",
+     "date": "2026-12-30",
+     "url": "https://theconversation.com/les-bebes-humains-apprennent-toujours-mieux-le-langage-que-les-modeles-dia-298906",
+     "auteur": "Joshua K Hartshorne",
+     "titre": "BabyLM Challenge : les bébés apprennent toujours mieux le langage que les IA",
+     "chapo": "Au BabyLM Challenge, des modèles d'IA entraînés sur environ 100 millions de mots, soit ce qu'entend un enfant de 10 ans, restent très en deçà des capacités humaines pour maîtriser le langage.",
+     "sections": [
+      {
+       "intertitre": "Le défi posé",
+       "texte": "Les ordinateurs peuvent-ils apprendre le langage aussi vite que les bébés ? C'est la question de la quatrième édition du BabyLM Challenge, qui vient de s'achever. Cette compétition annuelle d'intelligence artificielle met au défi des modèles entraînés sur un volume de mots équivalent à celui d'un enfant de 10 ans, environ 100 millions. Selon Joshua K Hartshorne, auteur de cette analyse, la réponse est non : il serait bien plus efficace de faire appel à un bébé. Que des dizaines d'équipes parmi les meilleures échouent de la même façon révèle probablement une limite de la technologie elle-même. D'après ses estimations, un modèle ordinaire doit entendre 50 000 fois plus de mots qu'un bébé, et l'entraînement aurait le même impact carbone que d'élever 15 enfants jusqu'à l'âge adulte. Pour y parvenir, une IA fait l'équivalent de 130 000 calculs par neurone et par seconde sur les 18 ans de vie d'un enfant."
+      },
+      {
+       "intertitre": "Pourquoi ce concours",
+       "texte": "Le défi va à l'encontre de la logique du « toujours plus de données », qui a produit des modèles ridiculement complexes. Ses objectifs sont doubles. Si l'IA doit remplacer le travail humain, elle devrait coûter moins cher que de faire grandir un humain, alors que de nombreuses entreprises d'IA perdent déjà de l'argent. Ensuite, les réseaux de neurones ont été conçus par des psychologues et des neuroscientifiques comme une hypothèse : imiter le cerveau. Après sept décennies d'échecs à reproduire le langage, leur réussite actuelle a été saluée comme une preuve. Mais si elle exige des ressources dantesques, est-ce une piste pour comprendre des cerveaux bien plus économes ?"
+      },
+      {
+       "intertitre": "Un progrès en partie artificiel",
+       "texte": "En 2023, 31 équipes ont participé, et les modèles étaient testés sur les règles du langage (trouver la phrase non grammaticale parmi deux) et sur le sens (avis de restaurants positifs ou négatifs, phrases de même sens ou contradictoires). Moins bons que les humains, les meilleurs égalaient presque ChatGPT 3.5 sur la grammaire. L'année suivante, le gagnant dépassait GPT-3.5 sur les deux tests, mais ce bond était un mirage : le modèle repassait 200 fois sur l'ensemble des données, comme si l'enfant avait répété sa vie. Les organisateurs ont limité à dix boucles, et les performances de 2025 sont tombées sous celles de 2023. Cette année, à Budapest, 44 équipes aux approches très différentes n'ont pas dépassé le niveau de 2023 en grammaire et ont fait moins bien sur le sens. Sur le raisonnement dans le monde réel, les meilleurs ne font pas mieux que le hasard. Le raisonnement dans le monde réel reste un défi même pour les modèles de pointe comme Claude ou ChatGPT."
+      },
+      {
+       "intertitre": "Les réserves",
+       "texte": "Plus un modèle réussissait les tests de langage, moins il ressemblait à un humain dans les problèmes jugés faciles ou difficiles. Une équipe a utilisé une autre IA pour compresser un jeu de données plus vaste à 100 millions de mots, au prix de données qu'aucun humain ne rencontrerait. Des astuces inspirées des neurosciences, comme le « langage bébé » ou l'ajout d'images, n'ont rien apporté ou ont dégradé les performances. L'auteur invoque l'adage de l'homme qui grimpe à un arbre pour atteindre la Lune, tout en reconnaissant qu'il est difficile de savoir si un programme de recherche est un arbre ou une fusée : les réseaux de neurones ont déjà paru insuffisants à plusieurs reprises depuis 90 ans. Les modèles n-grammes, jadis en vogue, sont aujourd'hui oubliés. Un chercheur en sciences fondamentales prépare peut-être la prochaine percée. Ces résultats interrogent les limites de l'approche actuelle des grands modèles de langage, fondée sur les réseaux de neurones et l'accumulation de données, sans démontrer pour autant qu'une autre voie de recherche ne permettra pas de les dépasser."
+      }
+     ],
+     "synthese": "Le BabyLM Challenge montre que, à données comparables à celles d'un enfant, les modèles d'IA restent loin des capacités humaines, et les progrès initiaux étaient en partie artificiels. Cela interroge l'approche actuelle sans prouver qu'une autre voie ne pourra pas la dépasser.",
+     "republication": "",
+     "reference": "",
+     "sources_complementaires": [],
+     "format": "long",
+     "id": "a112"
+    }
+   },
+   {
+    "type": "breves",
+    "bloc": "curiosites",
+    "taille": 1,
+    "breves": [
+     {
+      "rubrique": "Science",
+      "source": "Sciences et Avenir",
+      "date": "2026-12-30",
+      "url": "https://www.sciencesetavenir.fr/nature-environnement/dessalement-une-usine-a-500-metres-sous-la-mer_196577?xtor=RSS-15",
+      "auteur": "",
+      "id": "a110",
+      "titre": "Norvège : une usine sous-marine dessale l'eau de mer à 500 mètres de profondeur",
+      "texte": "Une entreprise norvégienne a immergé une usine de dessalement à 500 mètres sous le niveau de la mer. Elle profite de la pression naturelle des grands fonds pour produire de l'eau douce avec moins d'énergie."
+     },
+     {
+      "rubrique": "Science",
+      "source": "Sciences et Avenir",
+      "date": "2026-12-30",
+      "url": "https://www.sciencesetavenir.fr/nature-environnement/el-nino-l-essentiel-de-la-semaine_197245?xtor=RSS-15",
+      "auteur": "",
+      "id": "a109",
+      "titre": "El Niño atteint son pic, avec des effets attendus jusqu'au premier semestre 2027",
+      "texte": "El Niño frappe durement le Paraguay, l'Équateur, la Bolivie et d'autres pays, où plusieurs catastrophes climatiques sont en cours. Le phénomène est actuellement à son pic d'intensité. Ses effets devraient se faire sentir durant tout le premier semestre 2027."
+     },
+     {
+      "rubrique": "Science",
+      "source": "Sciences et Avenir",
+      "date": "2026-12-30",
+      "url": "https://www.sciencesetavenir.fr/nature-environnement/face-au-paraguay-en-crue-evacuer-ou-tenir-bon-le-dilemme-des-inondes-d-alberdi_197247?xtor=RSS-15",
+      "auteur": "",
+      "id": "a107",
+      "titre": "Argentine : à Alberdi, les habitants divisés face à l'évacuation pendant les crues",
+      "texte": "Dans cette petite ville d'Argentine, les inondations amplifiées par El Niño ont englouti maisons et routes. Les habitants sont divisés sur l'évacuation décidée par les autorités."
+     }
+    ]
+   },
+   {
+    "type": "breves",
+    "bloc": "curiosites",
+    "taille": 1,
+    "breves": [
+     {
+      "rubrique": "Espace",
+      "source": "NASA",
+      "date": "2026-12-30",
+      "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+      "auteur": "",
+      "id": "a120",
+      "titre": "Artemis III : la NASA explique le compte à rebours de l'essai « Short Stack »",
+      "texte": "La mission Artemis III doit faire tester en orbite basse, par des astronautes de la NASA et de l'ESA, des rendez-vous et amarrages avec des versions d'essai de systèmes d'alunissage commerciaux. La NASA détaille le compte à rebours de son essai de remplissage « Short Stack »."
+     }
+    ]
+   },
+   {
+    "type": "solutions",
+    "bloc": "",
+    "taille": 1
+   }
+  ],
+  "jeux": {
+   "sudoku": {
+    "grille": [
+     0,
+     0,
+     0,
+     4,
+     9,
+     0,
+     6,
+     7,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4,
+     0,
+     1,
+     0,
+     0,
+     8,
+     0,
+     0,
+     5,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     8,
+     0,
+     0,
+     0,
+     3,
+     0,
+     0,
+     0,
+     0,
+     9,
+     8,
+     0,
+     6,
+     9,
+     0,
+     4,
+     0,
+     3,
+     0,
+     0,
+     7,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     5,
+     2,
+     0,
+     0,
+     6,
+     3,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     8,
+     4,
+     0
+    ],
+    "solution": [
+     3,
+     8,
+     2,
+     4,
+     9,
+     5,
+     6,
+     7,
+     1,
+     7,
+     6,
+     5,
+     2,
+     3,
+     1,
+     9,
+     8,
+     4,
+     4,
+     9,
+     1,
+     6,
+     7,
+     8,
+     3,
+     2,
+     5,
+     2,
+     3,
+     9,
+     7,
+     5,
+     6,
+     4,
+     1,
+     8,
+     1,
+     4,
+     7,
+     3,
+     8,
+     2,
+     5,
+     6,
+     9,
+     8,
+     5,
+     6,
+     9,
+     1,
+     4,
+     7,
+     3,
+     2,
+     6,
+     7,
+     8,
+     1,
+     4,
+     9,
+     2,
+     5,
+     3,
+     5,
+     2,
+     4,
+     8,
+     6,
+     3,
+     1,
+     9,
+     7,
+     9,
+     1,
+     3,
+     5,
+     2,
+     7,
+     8,
+     4,
+     6
+    ]
+   },
+   "shikaku": {
+    "largeur": 10,
+    "hauteur": 10,
+    "indices": [
+     [
+      1,
+      0,
+      10
+     ],
+     [
+      1,
+      4,
+      12
+     ],
+     [
+      0,
+      7,
+      6
+     ],
+     [
+      4,
+      9,
+      10
+     ],
+     [
+      4,
+      5,
+      8
+     ],
+     [
+      4,
+      7,
+      12
+     ],
+     [
+      5,
+      1,
+      12
+     ],
+     [
+      4,
+      3,
+      12
+     ],
+     [
+      6,
+      8,
+      6
+     ],
+     [
+      8,
+      9,
+      8
+     ],
+     [
+      9,
+      4,
+      4
+     ]
+    ],
+    "rectangles": [
+     [
+      0,
+      0,
+      10,
+      1
+     ],
+     [
+      0,
+      1,
+      3,
+      4
+     ],
+     [
+      0,
+      5,
+      2,
+      3
+     ],
+     [
+      0,
+      8,
+      5,
+      2
+     ],
+     [
+      2,
+      5,
+      8,
+      1
+     ],
+     [
+      2,
+      6,
+      6,
+      2
+     ],
+     [
+      3,
+      1,
+      6,
+      2
+     ],
+     [
+      3,
+      3,
+      6,
+      2
+     ],
+     [
+      5,
+      8,
+      3,
+      2
+     ],
+     [
+      8,
+      6,
+      2,
+      4
+     ],
+     [
+      9,
+      1,
+      1,
+      4
+     ]
+    ]
+   },
+   "futoshiki": {
+    "n": 6,
+    "donnes": [
+     [
+      3,
+      3,
+      3
+     ],
+     [
+      1,
+      4,
+      2
+     ],
+     [
+      1,
+      0,
+      6
+     ],
+     [
+      5,
+      1,
+      2
+     ],
+     [
+      4,
+      0,
+      5
+     ]
+    ],
+    "signes": [
+     [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      [
+       3,
+       4
+      ],
+      [
+       2,
+       4
+      ]
+     ],
+     [
+      [
+       4,
+       2
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      [
+       1,
+       3
+      ],
+      [
+       1,
+       4
+      ]
+     ],
+     [
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      [
+       2,
+       2
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     [
+      [
+       5,
+       1
+      ],
+      [
+       4,
+       1
+      ]
+     ],
+     [
+      [
+       3,
+       3
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      [
+       5,
+       3
+      ],
+      [
+       5,
+       2
+      ]
+     ],
+     [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      [
+       4,
+       4
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     [
+      [
+       0,
+       4
+      ],
+      [
+       0,
+       5
+      ]
+     ],
+     [
+      [
+       2,
+       5
+      ],
+      [
+       1,
+       5
+      ]
+     ],
+     [
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     [
+      [
+       3,
+       1
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     [
+      [
+       4,
+       4
+      ],
+      [
+       4,
+       3
+      ]
+     ]
+    ],
+    "solution": [
+     [
+      1,
+      6,
+      4,
+      2,
+      3,
+      5
+     ],
+     [
+      6,
+      5,
+      3,
+      1,
+      2,
+      4
+     ],
+     [
+      4,
+      3,
+      1,
+      5,
+      6,
+      2
+     ],
+     [
+      2,
+      1,
+      5,
+      3,
+      4,
+      6
+     ],
+     [
+      5,
+      4,
+      2,
+      6,
+      1,
+      3
+     ],
+     [
+      3,
+      2,
+      6,
+      4,
+      5,
+      1
+     ]
+    ]
+   },
+   "compte": {
+    "plaques": [
+     5,
+     9,
+     50,
+     1,
+     4,
+     7
+    ],
+    "cible": 472,
+    "solution": [
+     "50 − 1 = 49",
+     "49 + 4 = 53",
+     "53 × 9 = 477",
+     "477 − 5 = 472"
+    ]
+   }
+  },
+  "quiz": [],
+  "solutions_hier": {
+   "sudoku": [
+    5,
+    1,
+    8,
+    6,
+    9,
+    3,
+    7,
+    4,
+    2,
+    2,
+    6,
+    9,
+    5,
+    4,
+    7,
+    1,
+    8,
+    3,
+    3,
+    4,
+    7,
+    2,
+    8,
+    1,
+    9,
+    6,
+    5,
+    6,
+    3,
+    5,
+    4,
+    7,
+    8,
+    2,
+    9,
+    1,
+    9,
+    8,
+    1,
+    3,
+    5,
+    2,
+    4,
+    7,
+    6,
+    4,
+    7,
+    2,
+    1,
+    6,
+    9,
+    3,
+    5,
+    8,
+    8,
+    2,
+    4,
+    7,
+    1,
+    6,
+    5,
+    3,
+    9,
+    7,
+    9,
+    3,
+    8,
+    2,
+    5,
+    6,
+    1,
+    4,
+    1,
+    5,
+    6,
+    9,
+    3,
+    4,
+    8,
+    2,
+    7
+   ],
+   "shikaku": {
+    "largeur": 10,
+    "hauteur": 10,
+    "rectangles": [
+     [
+      0,
+      0,
+      3,
+      2
+     ],
+     [
+      0,
+      2,
+      1,
+      2
+     ],
+     [
+      0,
+      4,
+      1,
+      3
+     ],
+     [
+      0,
+      7,
+      4,
+      2
+     ],
+     [
+      0,
+      9,
+      8,
+      1
+     ],
+     [
+      1,
+      2,
+      4,
+      1
+     ],
+     [
+      1,
+      3,
+      3,
+      2
+     ],
+     [
+      1,
+      5,
+      7,
+      1
+     ],
+     [
+      1,
+      6,
+      3,
+      1
+     ],
+     [
+      3,
+      0,
+      4,
+      2
+     ],
+     [
+      4,
+      3,
+      5,
+      2
+     ],
+     [
+      4,
+      6,
+      1,
+      3
+     ],
+     [
+      5,
+      2,
+      5,
+      1
+     ],
+     [
+      5,
+      6,
+      3,
+      3
+     ],
+     [
+      7,
+      0,
+      3,
+      2
+     ],
+     [
+      8,
+      5,
+      2,
+      5
+     ],
+     [
+      9,
+      3,
+      1,
+      2
+     ]
+    ]
+   },
+   "futoshiki": [
+    [
+     5,
+     3,
+     2,
+     4,
+     1,
+     6
+    ],
+    [
+     2,
+     1,
+     5,
+     6,
+     3,
+     4
+    ],
+    [
+     3,
+     4,
+     1,
+     2,
+     6,
+     5
+    ],
+    [
+     4,
+     2,
+     6,
+     1,
+     5,
+     3
+    ],
+    [
+     6,
+     5,
+     4,
+     3,
+     2,
+     1
+    ],
+    [
+     1,
+     6,
+     3,
+     5,
+     4,
+     2
+    ]
+   ],
+   "compte": [
+    "6 × 9 = 54",
+    "54 + 10 = 64",
+    "64 − 9 = 55",
+    "55 − 8 = 47",
+    "47 × 10 = 470"
+   ],
+   "quiz": []
+  },
+  "avertissements": [
+   "Flux indisponibles : Politico Europe"
+  ],
+  "indisponibles": [],
+  "non_rediges": {
+   "Recherche & travaux d'experts": 1
+  }
+ },
+ "memoire": {
+  "date": "2026-12-31",
+  "nouveaux_mots": [
+   {
+    "mot": "Obtus",
+    "nature": "adj.",
+    "niveau": "facile",
+    "domaine": "soutenu",
+    "definition": "Qui manque de finesse d'esprit, lent à comprendre les raisons d'autrui.",
+    "exemple": "Face à ses arguments, il resta obtus et refusa d'écouter."
+   },
+   {
+    "mot": "Atermoyer",
+    "nature": "v. intr.",
+    "niveau": "facile",
+    "domaine": "soutenu",
+    "definition": "Remettre à plus tard pour gagner du temps.",
+    "exemple": "À force d'atermoyer, le projet a pris un an de retard."
+   },
+   {
+    "mot": "Tutélaire",
+    "nature": "adj.",
+    "niveau": "intermediaire",
+    "domaine": "soutenu",
+    "definition": "Qui protège et veille sur quelqu'un ou quelque chose avec bienveillance.",
+    "exemple": "Une divinité tutélaire veillait sur la cité."
+   },
+   {
+    "mot": "Nantissement",
+    "nature": "n. m.",
+    "niveau": "difficile",
+    "domaine": "pro",
+    "definition": "Garantie donnée à un créancier sur un bien meuble incorporel.",
+    "exemple": "Un nantissement sur le compte-titres."
+   },
+   {
+    "mot": "Sénescent",
+    "nature": "adj.",
+    "niveau": "difficile",
+    "domaine": "soutenu",
+    "definition": "Qui vieillit et voit ses fonctions décliner peu à peu.",
+    "exemple": "Une société sénescente, où les jeunes deviennent rares."
+   }
+  ],
+  "revisions": [
+   {
+    "mot": "Obséquieux",
+    "definition": "Poli et empressé à l'excès, servile."
+   },
+   {
+    "mot": "Chiffrement",
+    "definition": "Transformation de données au moyen d'un code, pour les rendre illisibles sans clé."
+   },
+   {
+    "mot": "Désuet",
+    "definition": "Qui n'est plus en usage, démodé, avec un certain charme."
+   },
+   {
+    "mot": "Nébuleux",
+    "definition": "Confus, obscur, difficile à saisir; couvert de nuages."
+   },
+   {
+    "mot": "Décaissement",
+    "definition": "Sortie effective de fonds d'une caisse ou d'un compte, versement d'une somme."
+   }
+  ],
+  "articles": [
+   "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
+   "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+   "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+   "https://www.lemonde.fr/politique/article/2026/12/30/budget-2027-le-conseil-constitutionnel-valide-quasi-integralement-la-copie-du-gouvernement_6826639_823448.html",
+   "https://www.lemonde.fr/planete/article/2026/12/30/tempete-eric-une-fin-d-annee-et-un-nouvel-an-perturbes-en-france-des-trains-risquent-d-etre-supprimes-dans-plusieurs-regions_6826617_3244.html",
+   "https://www.franceinfo.fr/societe/drogue/l-inspection-generale-de-la-justice-saisie-apres-la-remise-en-liberte-par-erreur-d-un-narcotrafiquant-annonce-le-garde-des-sceaux-gerald-darmanin_8350268.html#xtor=RSS-3-[lestitres]",
+   "https://www.franceinfo.fr/economie/emploi/chomage/la-loi-anti-fraude-concernant-les-allocations-chomage-entre-en-vigueur_8350577.html#xtor=RSS-3-[lestitres]",
+   "https://www.franceinfo.fr/economie/budget/le-conseil-constitutionnel-valide-l-essentiel-du-budget-de-l-etat-et-de-la-secu-pour-2027-mais-censure-la-taxe-sur-les-rendez-vous-medicaux-non-honores_8350412.html#xtor=RSS-3-[lestitres]",
+   "https://www.lemonde.fr/disparitions/article/2026/12/30/paula-jacques-les-livres-la-radio-et-l-egypte-au-c-ur_6826646_3382.html",
+   "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
+   "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss",
+   "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
+   "https://www.scmp.com/news/china/diplomacy/article/3379826/us-companies-and-3-countries-were-main-winners-iran-war-chinese-analysis-says",
+   "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
+   "https://www.scmp.com/news/china/military/article/3379763/22-months-chinas-shipbuilding-power-fuels-fast-track-type-004-aircraft-carrier",
+   "https://www.nber.org/papers/w36176#fromrss",
+   "https://www.nber.org/papers/w36168#fromrss",
+   "https://www.federalreserve.gov/econres/notes/feds-notes/from-steady-buyers-to-amplifiers-long-term-investors-and-sovereign-bond-stress-20261230.html",
+   "https://www.nber.org/papers/w36170#fromrss",
+   "https://theins.press/en/inv/301219",
+   "https://eualive.net/spains-drone-exports-to-cuba-raise-questions-over-eu-export-controls/",
+   "https://www.tovima.com/world/eu-sanctions-iran-over-strait-of-hormuz-naval-restrictions/",
+   "https://theconversation.com/les-aurores-boreales-de-la-planete-mercure-en-rayons-x-298794",
+   "https://theconversation.com/les-bebes-humains-apprennent-toujours-mieux-le-langage-que-les-modeles-dia-298906",
+   "https://www.sciencesetavenir.fr/nature-environnement/dessalement-une-usine-a-500-metres-sous-la-mer_196577?xtor=RSS-15",
+   "https://www.sciencesetavenir.fr/nature-environnement/el-nino-l-essentiel-de-la-semaine_197245?xtor=RSS-15",
+   "https://www.sciencesetavenir.fr/nature-environnement/face-au-paraguay-en-crue-evacuer-ou-tenir-bon-le-dilemme-des-inondes-d-alberdi_197247?xtor=RSS-15",
+   "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
+  ],
+  "titres": [
+   "Gemini : Alphabet juge « significatif » le vol de code, sans parler des poids",
+   "Grok aurait été entraîné sur les réponses de Claude, selon le New York Times",
+   "Budget 2027 : le Conseil constitutionnel valide l'essentiel, sauf la taxe lapin",
+   "Tempête Eric : rafales jusqu'à 130 km/h et trains perturbés le 1er janvier",
+   "Narcotrafiquant libéré par erreur : l'IGJ publiera ses conclusions",
+   "Ormuz : six pétroliers en feu selon l'Iran, des mines contestées par Washington",
+   "Papouasie : après les émeutes de décembre, une spirale de violence installée",
+   "États-Unis : le filet de sécurité sociale réduit sous Trump, état des lieux",
+   "Rusal : Vekselberg accuse Deripaska de détourner des profits sous sanctions",
+   "Mercure : des aurores en rayons X que BepiColombo va pouvoir étudier",
+   "BabyLM Challenge : les bébés apprennent toujours mieux le langage que les IA"
+  ],
+  "solutions": {
+   "sudoku": [
+    3,
+    8,
+    2,
+    4,
+    9,
+    5,
+    6,
+    7,
+    1,
+    7,
+    6,
+    5,
+    2,
+    3,
+    1,
+    9,
+    8,
+    4,
+    4,
+    9,
+    1,
+    6,
+    7,
+    8,
+    3,
+    2,
+    5,
+    2,
+    3,
+    9,
+    7,
+    5,
+    6,
+    4,
+    1,
+    8,
+    1,
+    4,
+    7,
+    3,
+    8,
+    2,
+    5,
+    6,
+    9,
+    8,
+    5,
+    6,
+    9,
+    1,
+    4,
+    7,
+    3,
+    2,
+    6,
+    7,
+    8,
+    1,
+    4,
+    9,
+    2,
+    5,
+    3,
+    5,
+    2,
+    4,
+    8,
+    6,
+    3,
+    1,
+    9,
+    7,
+    9,
+    1,
+    3,
+    5,
+    2,
+    7,
+    8,
+    4,
+    6
+   ],
+   "shikaku": {
+    "largeur": 10,
+    "hauteur": 10,
+    "rectangles": [
+     [
+      0,
+      0,
+      10,
+      1
+     ],
+     [
+      0,
+      1,
+      3,
+      4
+     ],
+     [
+      0,
+      5,
+      2,
+      3
+     ],
+     [
+      0,
+      8,
+      5,
+      2
+     ],
+     [
+      2,
+      5,
+      8,
+      1
+     ],
+     [
+      2,
+      6,
+      6,
+      2
+     ],
+     [
+      3,
+      1,
+      6,
+      2
+     ],
+     [
+      3,
+      3,
+      6,
+      2
+     ],
+     [
+      5,
+      8,
+      3,
+      2
+     ],
+     [
+      8,
+      6,
+      2,
+      4
+     ],
+     [
+      9,
+      1,
+      1,
+      4
+     ]
+    ]
+   },
+   "futoshiki": [
+    [
+     1,
+     6,
+     4,
+     2,
+     3,
+     5
+    ],
+    [
+     6,
+     5,
+     3,
+     1,
+     2,
+     4
+    ],
+    [
+     4,
+     3,
+     1,
+     5,
+     6,
+     2
+    ],
+    [
+     2,
+     1,
+     5,
+     3,
+     4,
+     6
+    ],
+    [
+     5,
+     4,
+     2,
+     6,
+     1,
+     3
+    ],
+    [
+     3,
+     2,
+     6,
+     4,
+     5,
+     1
+    ]
+   ],
+   "compte": [
+    "50 − 1 = 49",
+    "49 + 4 = 53",
+    "53 × 9 = 477",
+    "477 − 5 = 472"
+   ]
+  },
+  "reponses_quiz": []
+ },
+ "essai": false
+}
