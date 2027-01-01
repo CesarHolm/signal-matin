@@ -1,0 +1,64 @@
+{
+ "id": "syn-a84",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a84.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : Euromaidan Press\nRubrique : Sanctions et export\nDate du flux : 31/12/2026\nAuteur : Taisiia Vivdych\nTitre d'origine : A Chinese brand's clock parts help keep the electronics of Russia's Kh-69 missile in step, yet no sanctions list Euromaidan Press checked names the brand\n\nARTICLE :\nSanctions Gaps is Euromaidan Press's series on where sanctions miss the companies that keep Russia's weapons working. We start from parts Ukraine's military intelligence has found in Russian weapons, trace who makes and supplies them, and check whether any sanctions list names them.\nOn 30 December, Ukraine's military intelligence agency (HUR) published a list of parts in Russia's Kh-69 cruise missile, which fighter jets launch at targets up to 500 kilometers away, according to HUR. Two of the 98 parts are timing components made under the Chinese brand SJK, a name that matches the brand of Shenzhen Crystal Technology Industrial, a Chinese maker of quartz timing parts. Neither the brand nor the company appears on the US Treasury, UK, Ukrainian, or EU sanctions lists Euromaidan Press searched, so a bank or an exporter screening either name against them would find no entry for it.\nA crystal oscillator is the clock part on a circuit board: a tiny piece of quartz that vibrates at a fixed rate so that the chips work in step. The Kh-69 carries a 310-kilogram warhead, according to HUR, and its Russian designer is under sanctions, while none of the four lists Euromaidan Press checked names the Chinese company that shares the clock parts' brand. Meanwhile, that company said it was exhibiting at a major electronics trade fair in Munich in November, days after HUR listed the brand in a second Russian weapon.\nSanctions lists name the missile's designer, but none we checked names the clock-part maker\nHUR names the Raduga design bureau as the Kh-69's designer and manufacturer. HUR's profile of the bureau marks sanctions by the US, the EU, Ukraine, Canada, Switzerland, Australia, New Zealand, and Japan, but not by the UK.\nNone of the four lists Euromaidan Press searched, those of the US, the UK, Ukraine, and the EU, names SJK or Shenzhen Crystal Technology Industrial. Euromaidan Press did not check the lists of Canada, Switzerland, Australia, New Zealand, or Japan. HUR names SJK only as the maker of the parts, and none of the four SJK entries on its portal names a supplier or says how the parts reached Russia.\nOne brand in two missiles and a drone\nHUR listed an SJK 12.000 MHz crystal oscillator from the 9M723K5 Iskander-M ballistic missile on 27 August 2026. It followed with an SJK quartz resonator marked 8.000 from the Gerbera-2 attack drone on 2 November. The Kh-69 teardown adds a 12.000 MHz crystal oscillator and a 24.000 MHz quartz oscillator.\nHUR's Kh-69 list has 39 Russian, 37 American, and six Belarusian parts, by Euromaidan Press's count. Of the list's four Chinese entries, two are SJK's.\nHUR: Eight Chinese and four US manufacturers supply parts for Russia’s upgraded Gerbera drone. One with warhead already turned up on Poland’s coast\nTrending Now\nSJK cites a weapons-quality certificate and lists drones among its markets\nHUR's portal gives no legal entity for SJK, only the brand and China as the headquarters country. Shenzhen Crystal Technology Industrial sells its crystals and oscillators under that brand, according to its company page. The page says the company was founded in 1989 and is based in Shenzhen. It lists telecommunications, computing, automotive, industrial, consumer, and medical electronics as key sectors, and names \"Aerospace, Satellites, Drones\" among its \"emerging frontiers.\" The same page says the company obtained a \"Weapon and Equipment Quality Management System\" certification in 2025, without saying whose standard it is.\nThe company said in a post dated 12 November that it was showing its products at electronica, the Munich trade fair held on 10–13 November 2026, and called the event a platform for meeting distributors. Euromaidan Press found no public statement from the company about its parts in Russian weapons.\nWhat we searched, and what we could not check\nEuromaidan Press searched the US Treasury's OFAC Sanctions List Search for \"Shenzhen Crystal Technology,\" \"Jingkexin\" (a transliteration of the company's Chinese name), and \"SJK,\" at a minimum name-match score of 80, and got similar names of other companies and people, none of them a match. On the UK Sanctions List, searches for \"Crystal\" and \"SJK\" returned no entries. Ukraine's register returned nothing for \"SJK,\" and its \"Shenzhen Crystal\" search returned one unrelated firm. The EU Sanctions Map, last updated on 17 December, found no match for \"Shenzhen Crystal,\" either in the sanctions lists or in the EU's Annex IV list of companies under export restrictions. In the EU's legal database, the asset-freeze and export-restriction regulations on Russia, in their versions of 16 November and 18 December, name neither \"SJK\" nor \"Shenzhen Crystal,\" and Russia sanctions acts published after 17 December were corrections and consolidated texts only.\nThe Federal Register, where the US Commerce Department publishes Entity List additions, has no mention of \"Shenzhen Crystal\" or \"Jingkexin.\" Searches in Chinese characters in Ukraine's register and the EU's export-restriction regulation also found nothing. Euromaidan Press did not search the Commerce Department's Consolidated Screening List directly, but the OpenSanctions database, which includes it, has no entry for the company.\nRead also\n- Ukraine catalogs Chinese Dsservo servos in two different Russian attack drones, yet none of the sanctions lists EP checked names the maker\n- Ukraine’s intelligence again names Chinese SpeedyBee parts in Russia’s Molniya drones, yet US Treasury, EU, UK, and Ukrainian sanctions lists still don’t name the brand\n- Russia’s new Dan-T missile runs on Chinese parts, Swiss microcontrollers, and US transceivers, Ukraine’s intelligence says",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

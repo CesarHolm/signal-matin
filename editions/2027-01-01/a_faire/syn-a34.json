@@ -1,0 +1,64 @@
+{
+ "id": "syn-a34",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a34.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : NPR\nRubrique : États-Unis\nDate du flux : 31/12/2026\nAuteur : Willa Rubin\nTitre d'origine : The U.S. raises tariffs on vehicles and auto parts from Canada to 35%\n\nARTICLE :\nThe U.S. raises tariffs on vehicles and auto parts from Canada to 35%\nIn a proclamation issued on New Year's Eve, President Trump said the U.S. would raise the tariff on vehicles and auto parts imported from Canada to 35%.\nTrump first threatened a higher tariff rate in a Truth Social post in August, after months of trade negotiations between the U.S. and Canada fell apart. At the time, he said they would rise to 50%.In the Dec. 31 proclamation, Trump wrote: \"Canada has been ripping us off for years, but we won't allow it to continue any longer. They want to make a Deal, and we're getting close to making one that's GREAT for the U.S.A. but, if the TARIFFS on Canada are removed, they will have no interest in being at \"the negotiating table\" any longer, and will view us, as they have for many decades, as FOOLS.\"\nThe proclamation did not specify a start date for the new tariff rate.In an email to NPR, White House spokesperson Matthew Middleton wrote, \"Today's action announcing that tariffs on Canadian passenger vehicles and auto parts will be raised to 35 percent sends a clear message: President Trump is committed to defending America's automotive industry and putting American workers first.\"\nThe U.S. already has tariffs on components used in auto manufacturing that cross the Canadian border — and in spring 2025, the Trump administration levied tariffs of 25% on certain Canadian vehicles and auto parts. Now, these additional tariffs raise the stakes for auto suppliers on both sides of the border, and ultimately, for car buyers.\nThat's because for decades, the U.S. and Canada have had deeply interwoven supply chains. \"We've had that integration since before I was born, and I ain't young,\" said Paul McCarthy, president and CEO of the Motor & Equipment Manufacturers Association (MEMA), a trade association representing vehicle suppliers.\nThe two countries signed their first auto manufacturing agreement in the 1960s, with the hope of creating a unified, globally competitive market. Over the decades, their partnership has evolved in the form of other regional trade agreements — most recently the USMCA (or as Canada calls it, the CUSMA), the agreement between the U.S., Canada and Mexico.\nThe U.S. auto industry gets many of its key metals from Canadian suppliers. \" They're really good with metallurgy, so their steel and aluminum production is highly sought after,\" said Sam Fiorani, vice president at AutoForecast Solutions, which works with auto parts suppliers. Automakers and parts suppliers use those raw materials to form finished, recognizable parts — like car doors, engines and transmissions, nuts and bolts.\nVehicle manufacturing spans all three countries. \"An engine may have some machined interior components that are from Canada, but the engine is put together in the United States, or vice versa,\" said Stephanie Brinley, an automotive analyst at Mobility Global. \"There are a lot of components that go back and forth across the borders before they're even finished parts.\"\nThe USMCA was designed to let vehicles and parts move across the border tariff-free, as long as they contain a certain percentage of North American content.\nBut over the past few years, the U.S. and Canada have used different trade laws to repeatedly tariff goods from each other, including raw steel and aluminum. Tariffs can be applied each time these parts cross the border, which adds to the expense of making cars.\nIt's been as if the USMCA was \"background noise,\" said Kathleen Claussen, professor of trade law at Georgetown University.Today, some products can be hit more than once by different tariffs as they move through the supply chain, facing what Claussen calls a \"double whammy.\"\n\"I think there's no doubt that the multiple tariff actions over the last 18 months have complicated the landscape for anyone doing business in North America whose products are affected by these actions,\" Claussen said. \"Often there is a gap between announcements and implementation, and there are details that come later and exceptions and exemptions that are materializing after further conversations. One has to be very attentive to the everyday initiatives from the White House and executive branch agencies.\"\nAll of this has created uncertainty for the auto industry, said McCarthy, the MEMA president. It can take years for the parts suppliers to adjust their supply chains, which are \"incredibly complex, high tech, and input-intensive,\" and optimized for the USMCA, he said.\nThe auto industry does not adapt to change quickly, he said: \"We joke 'five years from now' is yesterday for us. 2031? That's yesterday.\"\nTo redesign supply chains would take time and money. \"We can't just pivot,\" McCarthy said.\nBrinley, of Mobility Global, agrees, pointing out how complex cars are — they have thousands of components — and how complicated it is to put them together. \"It takes three to five years to develop a vehicle. Parts have to be designed, developed, validated, approved, tested, put together in the car, then approved and tested,\" she said.\nIndeed, broader uncertainty about how or when tariffs will be implemented has held his group's members back from investing in their own businesses, McCarthy said. In recent MEMA surveys, he said, almost half of respondents put capital expenditures on hold; about a third have done the same for research and development.\n\"The biggest thing I hear our members talking about is the need for certainty. Long-term certainty,\" McCarthy continued.\nTo be sure, tariffs aren't the only hurdle automakers — and parts suppliers — are facing. Material costs for copper and memory chips are rising, as they're in high demand by data centers.\nAuto companies have cited these rising commodity costs in their recent earnings calls. And they have been raising vehicle prices. The average vehicle transaction price recently broke a record high in the U.S., just above $51,000. A used car costs about $27,000, according to Cox Automotive.\nMeanwhile, automakers are competing with each other for a smaller pool of potential car buyers — about 1 million fewer now than before the pandemic.\nHow this new 35% tariff rate will affect American car buyers could be murky. But Stephanie Brinley foresees a domino effect. Overall, higher tariffs could mean that American dealerships order fewer of the vehicles that are subject to them. Over time, that could hurt Canada's auto manufacturing sector — and mean that fewer vehicles get made in Canada at all. \"It's hard to imagine that that would not be the outcome,\" Brinley said.\nAnd it doesn't necessarily mean that the U.S. will see a corresponding bounce in auto manufacturing.\nIn fact, analysts agree, moves like this could mean fewer vehicles will be available for sale in the U.S. And with that more limited supply, it could mean even higher car prices in the future.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

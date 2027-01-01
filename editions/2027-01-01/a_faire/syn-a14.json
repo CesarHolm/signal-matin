@@ -1,0 +1,64 @@
+{
+ "id": "syn-a14",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a14.json",
+ "limite_caracteres": 4142,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4142 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : Le Monde\nRubrique : France\nDate du flux : 01/01/2027\nAuteur : Le Monde avec AFP\nTitre d'origine : Cyberattaques en série contre les services publics : le gouvernement annonce une réunion de crise lundi\n\nARTICLE :\nFace à l’ampleur de la vague de cyberattaques subies par les services publics, les autorités ont suspendu par précaution plusieurs services en ligne, comme celui des impôts, le gouvernement prévoyant la tenue d’une réunion de crise, lundi 4 janvier.\nEn marge d’un déplacement en Guyane, le premier ministre, Sébastien Lecornu, a déclaré qu’il présiderait cette cellule interministérielle de crise « en fin de matinée » et a promis de « faire la transparence sur l’ensemble de ce qui a pu se produire ces dernières heures et ces derniers jours ».\nLe chef du gouvernement a également affirmé avoir demandé à l’Anssi, l’agence française de cybersécurité, de réévaluer, « dans les meilleurs délais », « son appréciation » sur le vote électronique, en vue des prochaines élections présidentielle et législatives. Cela concerne une soixantaine de communes équipées de machines à voter, soit environ 1,5 million d’électeurs, ainsi que les Français de l’étranger, pour les élections législatives.\nUn « même acteur malveillant » pourrait se cacher derrière les récentes cyberattaques, selon le parquet de Paris, qui a réuni, dans une même enquête, les piratages ayant visé l’Assemblée nationale, le site du cadastre, celui des permis de conduire ou encore le site d’information de Parcoursup.\n« Industrialisation des attaques »\n« La France fait face à une vague de cyberattaques d’une ampleur et d’une intensité sans précédent », avait observé mercredi M. Lecornu, incriminant les outils d’intelligence artificielle (IA) qui permettent « une industrialisation des attaques ».\nFace à ces intrusions répétées, qui peuvent mener à des vols de données personnelles comme des adresses mails ou des numéros de téléphone, le gouvernement a décidé d’interrompre certains services numériques, « le temps de corriger les failles et d’empêcher la propagation de l’attaque ».\nJeudi soir, le ministère de l’intérieur a annoncé la suspension pour trois jours de l’ensemble de ses sites ouverts au public, qui rouvriront « progressivement, dès lors que les conditions de sécurité seront réunies ». Plus tôt dans la journée, le site de France Titres (Agence nationale des titres sécurisés, ANTS), qui gère notamment les cartes d’identité, les passeports et les permis de conduire, avait été placé en maintenance après un vol de données.\nTout juste rouvert mercredi, après trois jours de fermeture à la suite d’une cyberattaque, le service de télépaiement des amendes Antai a, lui aussi, été suspendu. Selon le site d’alertes sur les fuites de données FrenchBreaches, un pirate a revendiqué « le vol de 120,4 millions de lignes de données issues du système de gestion des permis de conduire », affirmant également « détenir 70 000 scans de cartes nationales d’identité et de passeports ».\nL’ANTS a déjà été la cible à la mi-avril d’une attaque massive qui concernait près de 12 millions de particuliers et professionnels. A Bourges, le même pirate a revendiqué un piratage du site internet de la municipalité. « Salut Laurent Nuñez, c’est ici que tu as grandi ? », ironisait un message sur la page d’accueil interpellant le ministre de l’intérieur en le tutoyant, assorti d’« excuses » aux usagers et d’une promesse de ne pas divulguer ni vendre les données.\nLe site des impôts suspendu\nJeudi matin, le ministère de l’enseignement supérieur a déclaré que le site d’information de Parcoursup, distinct de la plateforme d’accès à l’enseignement supérieur sur laquelle les lycéens formulent leurs vœux, avait fait l’objet d’une cyberattaque qui n’a cependant pas concerné de données personnelles de candidats. Le site, mis à l’arrêt par précaution, devrait être de nouveau accessible dans les prochains jours.\nLe fisc a pris les devants en suspendant préventivement jeudi, et jusqu’au 4 janvier, les services du portail de l’administration pour les démarches fiscales en France, impots.gouv. Des « mesures de tolérance » sont prévues pour des démarches de paiement concernées par la fermeture, a affirmé l’administration.\nCette décision survient alors que la direction générale des finances publiques a été la cible d’un piratage, dans la nuit du 23 au 24 décembre, visant le service de consultation du plan cadastral. Selon FrenchBreaches, plus de 35 millions d’identifiants de propriétaires particuliers pourraient avoir été volés lors de la cyberattaque, tandis que Bercy déclare que « les investigations se poursuivent pour préciser le périmètre du vol ».\nJeudi soir, le site officiel de l’Assemblée nationale était toujours en maintenance après avoir subi une cyberattaque, dans la nuit de mardi à mercredi. Pendant plusieurs heures, il a affiché une page noire et le message « Defaced by 0xRuby » (« défiguré par 0xRuby »), accompagné du dessin d’un personnage aux cheveux roses.\n« Aucune information sensible concernant des députés n’a été dérobée », a déclaré l’Assemblée, reconnaissant que « des données personnelles ont cependant pu être compromises » et concernent « des personnes ayant visité l’Assemblée nationale ou participé à des évènements qui étaient organisés ». Le site elections-legislatives.fr, lié à celui de l’Assemblée, a subi la même attaque, avant d’être également mis hors ligne.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

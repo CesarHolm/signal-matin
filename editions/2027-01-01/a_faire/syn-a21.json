@@ -1,0 +1,64 @@
+{
+ "id": "syn-a21",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a21.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : franceinfo\nRubrique : France\nDate du flux : 31/12/2026\nAuteur : Lucie Rivière\nTitre d'origine : Vents violents, transports perturbés, déplacements déconseillés... A quoi faut-il s'attendre au passage de la tempête Eric le 1er janvier ?\n\nARTICLE :\nVents violents, transports perturbés, déplacements déconseillés... A quoi faut-il s'attendre au passage de la tempête Eric le 1er janvier ?\nSix départements seront en vigilance orange en raison des fortes pluies attendues, cinq pour neige et verglas et cinquante-deux à cause du vent. Les rafales pourront atteindre 130 km/h entre la Bretagne et le Cotentin.\nNouvelle année, nouvelle tempête. Après Charles, qui a fait des dégâts dans le Sud-Est en novembre, et Diane, qui s'est abattue sur la côte atlantique mi-décembre, c'est au tour d'Eric de balayer une grande partie de la France vendredi 1er janvier.\nMétéo France a ainsi placé 63 départements en vigilance orange pour le premier jour de l'année 2027. Bien qu'il s'agisse d'une \"tempête hivernale classique\", \"la prudence\" s'impose, notamment sur les principaux axes de transports, avertit l'institut de prévisions. Voici à quoi il faut s'attendre.\nUne grande partie du pays concerné\nLa tempête Eric va essentiellement toucher la moitié nord du pays, mais le Sud-Ouest et les Alpes seront également concernés. Au total, Météo-France a émis des alertes de niveau orange pour 63 départements. A partir de 6 heures, 52 départements seront placés en vigilance orange en raison des vents violents attendus.\nL'ensemble des départements de la Bretagne, des Pays de la-Loire, de la Normandie, du Centre-Val-de-Loire, de l'Ile-de-France, du Grand-Est et de la Bourgogne-Franche-Comté, à l'exception de la Saône-et-Loire, sont concernés, ainsi que la Picardie, la Charente-Maritime, les Deux-Sèvres et la Vienne.\nA partir de midi, six départements du quart sud-ouest – le Cantal, la Corrèze, la Dordogne, la Gironde, les Landes et le Lot-et-Garonne – seront par ailleurs en vigilance orange en raison du risque de fortes pluies et d'inondations.\nA la mi-journée, cinq départements seront aussi en alerte pour neige-verglas : la Savoie, la Haute-Savoie, l'Isère, les Hautes-Alpes et les Alpes-de-Haute-Provence. A partir de 20 heures, les quatre premiers seront aussi en vigilance orange en raison du risque d'avalanches.\nLa tempête Eric \"va se creuser au sud de l'Irlande la fin de nuit du réveillon et va longer les côtes de la Manche\", a détaillé Alix Roumagnac, président de Predict Services, la filiale risques de Météo-France, sur franceinfo. Elle entrera ensuite en France \"dans la journée de vendredi\" puis débutera sa traversée du pays par la Bretagne et la Normandie au lever du jour. Les \"rafales tempétueuses\" progresseront ensuite vers l'est, selon Météo-France. Le phénomène météorologique se calmera finalement \"à partir du week-end\".\nUne \"bombe météorologique\" redoutée\nCette tempête, qui va prendre plusieurs formes, est à \"prendre au sérieux\", avance Alix Roumagnac. Météo-France la qualifie de \"cyclogénèse de type explosif\", même si les médias lui préfèrent souvent l'appellation \"bombe météorologique\". Deux termes qui désignent une dépression qui s'intensifie rapidement.\nLa violence des vents est un premier point de vigilance. Le 1er janvier, des rafales de 100 à 120 km/h souffleront sur les côtes. Entre la Bretagne et le Cotentin, elles pourront même atteindre 130 km/h. Dans les terres, la vitesse du vent pourrait avoisiner les 90-100 km/h, voire 110 km/h localement, selon Météo-France.\nD'importantes pluies sont également attendues à partir de la mi-journée, tandis que de fortes chutes de neige sont à prévoir en \"moyenne montagne\" et \"à des attitudes plus basses\" dans le Massif central et dans les Alpes, selon Météo-France. Raison pour laquelle cinq départements alpins ont été placés en vigilance orange.\nLes transports fortement perturbés\nVendredi et samedi, les déplacements seront fortement perturbés à cause des conditions météorologiques. La SNCF a annulé de nombreux trains et les voyageurs sont invités à se renseigner avant de se rendre en gare.\nEn Ile-de-France, le trafic sera interrompu une partie de la journée de vendredi sur les lignes de RER C et D. Par ailleurs, aucun train ne circulera sur la ligne U des Transiliens. Le retour à la normale se fera \"progressivement\" à partir de samedi, selon la compagnie ferroviaire.\nDe nombreuses lignes de TER seront aussi suspendues au passage de la tempête. La circulation ferroviaire sera interrompue sur l'ensemble du territoire breton \"afin de garantir la sécurité des voyageurs et du personnel\".\nIl en est de même en Normandie, où la reprise progressive du trafic a été annoncée pour le samedi 2 janvier en début d'après-midi.\nDans les Hauts-de-France, le trafic sera totalement interrompu sur six axes, notamment les lignes Paris-Laon-Bauvais et Paris-Saint-Quentin.\nEn Auvergne, seuls deux trains reliant Paris-Bercy à Clermont-Ferrand ont été maintenus.\nDans la région Pays-de-la-Loire, la SNCF avertit aussi les usagers d'une interruption probable de la circulation des trains et les invite à reporter leur voyage au samedi 2 janvier.\nPour ceux qui se déplacent en avion, les perturbations sont difficiles à anticiper, mais des décollages ou atterrissages pourront être repoussés en cas de vents trop forts. \"Les opérations sur les aéroports parisiens font l'objet d'un suivi particulier afin de définir les mesures opérationnelles adaptées au fort vent de travers attendu\", a expliqué Philippe Tabarot, le ministre des Transports, sur X.\nLes services de l'Etat en alerte\nLe Premier ministre Sébastien Lecornu a appelé jeudi 31 décembre à \"la plus grande prudence\", \"notamment lors des retours de réveillon\". Sur X, le chef du gouvernement précise que l'exécutif \"suit attentivement l'évolution de la situation\" alors que \"les préfectures et les services de l'Etat sont en alerte\".\n\"Comme d'habitude, les consignes, c'est de suivre les instructions qui vont être données localement par chaque préfet\", a rappelé quant à lui le ministre de l'Intérieur, Laurent Nuñez, sur BFMTV. Il appelle les Français se trouvant dans les départements en vigilance à \"éviter tous les déplacements qui ne sont pas absolument indispensables\".\nLe ministre des Transports a particulièrement insisté sur les retours de vacances à la montagne. \"Alors que le samedi 2 janvier sera la journée la plus chargée du week-end, les chutes de neige et le verglas pourraient rendre les conditions de circulation particulièrement difficiles dans les Alpes et, dans une moindre mesure, dans le Massif central\", a écrit Philippe Tabarot sur X.\nPlusieurs élus ont annulé les traditionnels bains du Nouvel An, dans le Pas-de-Calais (Le Portel), mais aussi en Nouvelle-Aquitaine, dans le Pays basque (Biarritz et Anglet) et en Charente-Maritime (Meschers-sur-Gironde). Le maire de Perros-Guirec (Côtes-d'Armor) a précisé sur BFMTV avoir pris un arrêté interdisant la baignade sur tout le littoral pendant vingt-quatre heures. Lacanau (Gironde) a annoncé la fermeture de ses plages de mercredi après-midi à lundi matin. A Nantes, squares, parcs et jardins seront fermés le 1er janvier.\nConcernant les potentielles pannes d'électricité, Enedis a annoncé déclencher sa force d'intervention rapide et mobiliser 1 500 agents pour faire face à d'éventuels dégâts. Le gestionnaire du réseau électrique rappelle qu'il ne faut jamais toucher les fils tombés par terre ou un objet en contact avec une ligne électrique.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

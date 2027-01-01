@@ -1,0 +1,64 @@
+{
+ "id": "syn-a57",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a57.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : Al Jazeera\nRubrique : Monde\nDate du flux : 01/01/2027\nAuteur : Al Jazeera Staff\nTitre d'origine : Trump triggers Cold War-era anti-communist law to target ties to Cuba\n\nARTICLE :\nSOURCE 1 (Al Jazeera) :\nUnited States President Donald Trump has invoked a rarely used Cold War-era law to investigate individuals and organisations suspected of having ties to Cuba’s communist-led government.\nIn a presidential memorandum released by the White House on Thursday, Trump directed the US attorney general, in consultation with other senior officials, to determine whether the Communist Control Act of 1954 could be used against “persons and organizations involved with the Communist Cuban regime”.\nThe memorandum did not specify which individuals or organisations could be targeted.\nIt was addressed to the attorney general, the secretary of state, the director of national intelligence, the director of the CIA and Trump’s national security adviser.\nTrump also instructed the attorney general to prioritise enforcement of the legislation, consistent with US law and constitutional guarantees.\nIn a post on his Truth Social platform, Trump said he had signed the directive “to prevent extremist or seditious organizations operating inside the United States”, including those of foreign origin, from illegally conspiring with the Cuban government.\nThe move comes days after the US launched an attack on Cuba that Trump said was aimed at eliminating the country’s drone and missile programme, which he claimed posed a “direct threat” to the US.\nTrump said the US strikes targeted a facility in Cuba where drones and torpedoes were being stored. Numerous countries have expressed concern about the legality of Washington’s attack on the Port of Havana.\nTrump also said on Thursday that he believed the Castro family, which ruled Cuba for nearly six decades, would leave the island, the Reuters news agency reported.\nFidel Castro came to power following the 1959 Cuban revolution and was succeeded by his brother Raul, who stepped down as president in 2018 and as head of the Communist Party in 2021.\nIn a separate interview with NBC News on Thursday, Trump confirmed that he had been briefed on Israeli intelligence suggesting that drones from Cuba could target his Mar-a-Lago residence in Florida.\n“It’s not dangerous as long as we know about it,” Trump said.\nAsked why he had hosted the G20 summit in Florida in December despite having been briefed on the potential threat in 2025, Trump sidestepped the question, instead praising the venue and its proximity to the airport.\nTrump also said his administration was working to bring home US citizens stranded in Cuba, without providing further details.\nCold War-era legislation\nThe Communist Control Act, signed into law by then-US President Dwight Eisenhower in 1954 amid growing fears of communist influence in the US, outlawed the Communist Party of the United States.\nThe legislation restricts the rights of the party and its successors and extends provisions of the Internal Security Act of 1950 to individuals who knowingly join or remain members of certain organisations seeking to overthrow the government through force or violence.\nThe law has rarely been enforced and has faced legal challenges over its compatibility with constitutional protections for freedom of speech and association.\nSeveral provisions of the Internal Security Act, including those prescribing penalties for certain violations, were repealed in 1993.\n\nSOURCE 2 (Yahoo) :\nUnited States President Donald Trump has invoked a rarely used Cold War-era law to investigate individuals and organisations suspected of having ties to Cuba's communist-led government.\nIn a presidential memorandum released by the White House on Thursday, Trump directed the US attorney general, in consultation with other senior officials, to determine whether the Communist Control Act of 1954 could be used against \"persons and organizations involved with the Communist Cuban regime\".\nThe memorandum did not specify which individuals or organisations could be targeted.\nIt was addressed to the attorney general, the secretary of state, the director of national intelligence, the director of the CIA and Trump's national security adviser.\nTrump also instructed the attorney general to prioritise enforcement of the legislation, consistent with US law and constitutional guarantees.\nIn a post on his Truth Social platform, Trump said he had signed the directive \"to prevent extremist or seditious organizations operating inside the United States\", including those of foreign origin, from illegally conspiring with the Cuban government.\nThe move comes days after the US launched an attack on Cuba that Trump said was aimed at eliminating the country's drone and missile programme, which he claimed posed a \"direct threat\" to the US.\nTrump said the US strikes targeted a facility in Cuba where drones and torpedoes were being stored. Numerous countries have expressed concern about the legality of Washington's attack on the Port of Havana.\nTrump also said on Thursday that he believed the Castro family, which ruled Cuba for nearly six decades, would leave the island, the Reuters news agency reported.\nFidel Castro came to power following the 1959 Cuban revolution and was succeeded by his brother Raul, who stepped down as president in 2018 and as head of the Communist Party in 2021.\nIn a separate interview with NBC News on Thursday, Trump confirmed that he had been briefed on Israeli intelligence suggesting that drones from Cuba could target his Mar-a-Lago residence in Florida.\n\"It's not dangerous as long as we know about it,\" Trump said.\nAsked why he had hosted the G20 summit in Florida in December despite having been briefed on the potential threat in 2025, Trump sidestepped the question, instead praising the venue and its proximity to the airport.\nTrump also said his administration was working to bring home US citizens stranded in Cuba, without providing further details.\nCold War-era legislation\nThe Communist Control Act, signed into law by then-US President Dwight Eisenhower in 1954 amid growing fears of communist influence in the US, outlawed the Communist Party of the United States.\nThe legislation restricts the rights of the party and its successors and extends provisions of the Internal Security Act of 1950 to individuals who knowingly join or remain members of certain organisations seeking to overthrow the government through force or violence.\nThe law has rarely been enforced and has faced legal challenges over its compatibility with constitutional protections for freedom of speech and association.\nSeveral provisions of the Internal Security Act, including those prescribing penalties for certain violations, were repealed in 1993.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

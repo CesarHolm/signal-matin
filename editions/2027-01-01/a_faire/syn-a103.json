@@ -1,0 +1,64 @@
+{
+ "id": "syn-a103",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a103.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : The Conversation\nRubrique : Idées\nDate du flux : 31/12/2026\nAuteur : Souad Bouallala-Selmi; Stéphane Delaby; Valérie Desauziers\nTitre d'origine : Dans les salles de sport, la qualité de l’air n’est pas toujours bonne, mais des solutions existent\n\nARTICLE :\nL’ESSENTIEL\n- L’Agence de la transition écologique (Ademe) a mené deux études à Paris et à Rennes pour évaluer la qualité de l’air intérieur dans des salles de sport municipales.\n- Ces travaux mettent en évidence la présence, à des taux similaires à ceux des logements, de composés organiques volatils, mais aussi d’autres polluants émergents.\n- Les analyses ont permis d’identifier les facteurs déterminants de cette pollution et d’en tirer des recommandations pour l’atténuer.\nLa pratique sportive en salle a explosé au cours des dernières années. Si l’on sait que la pollution de l’air est souvent plus élevée à l’intérieur qu’à l’extérieur, les données manquent pour la caractériser dans les salles de sport. Pourtant, en raison de l’activité intense qui y est pratiquée, l’exposition aux polluants peut être accrue.\nC’est pourquoi l’Agence de la transition écologique (Ademe) a mené, avec des instituts de recherche, deux études sur la question, dans différents types de salles de sport et gymnases municipaux : 15 dans la ville de Paris (projet Pair’So) et 10 à Rennes (projet QAI-Sport).\nElles ont été menées avec des objectifs divers : à Paris, il s’agissait de se doter d’outils opérationnels pour appréhender la qualité de l’air tandis qu’à Rennes, l’enjeu était de mieux comprendre l’exposition des occupants aux différents polluants.\nLes deux dressent toutefois des constats proches, identifient des facteurs récurrents de pollution et formulent des pistes de solution pour atténuer les diverses sources de contamination relevées.\nUne présence de composés organiques volatils proche de celle des logements\nDans les deux cas, les premières pollutions traquées ont été les polluants chimiques organiques, à savoir les composés organiques volatils (COV) et semi-volatils (COSV), qui sont des marqueurs classiques de la qualité de l’air et proviennent en majorité des matériaux présents dans la pièce. Deux d’entre eux sont réglementés dans les établissements recevant du public, le benzène et le formaldéhyde.\nÀ Rennes, le projet QAI-Sport a permis de constater, pour les COV, des concentrations proches de celles habituellement relevées dans les logements. Cela ne signifie pas que l’exposition est équivalente : l’usage n’étant pas le même, on n’est pas exposé de la même manière à la pollution dans un lieu où l’on pratique une activité physique plus ou moins intense, impliquant une inhalation accrue, l’ingestion de poussières mises en suspension et un éventuel contact avec les surfaces (sol, équipements sportifs). L’étude parisienne a en outre établi, en comparant les niveaux de concentration entre deux saisons, que la pollution aux COV augmentait en été.\nLes études se sont également intéressées aux polluants issus de l’atmosphère extérieure comme les oxydes d’azote et l’ozone. À Paris en particulier, une présence plus forte de ces composés a été mise en évidence dans les salles situées à proximité d’axes routiers importants, notamment du périphérique.\nRead more: Le défi du recyclage des plastiques des équipements sportifs\nD’autres pollutions à surveiller\nDans le projet QAI-Sport, des analyses non ciblées ont permis de détecter au total une centaine de COV et de COSV, et ainsi de mettre en évidence la présence de polluants émergents qui ne font pas encore l’objet de réglementation et pour lesquels on ne dispose pas de valeurs toxicologiques. Ces composés méritent donc la vigilance.\nC’est notamment le cas des substances utilisées comme additifs dans les matériaux, tels que des plastifiants incorporés aux matériaux plastiques pour les rendre plus souples, ou des retardateurs de flamme intégrés aux mousses de rembourrage de certains équipements sportifs.\nSur les surfaces et dans les poussières, la présence de biocides intégrés aux équipements ou utilisés pour leur désinfection a également été détectée. Ces composés sont suspectés d’avoir un impact sur la santé, bien qu’encore insuffisamment documenté.\nEnfin, compte tenu du taux d’humidité qui peut être élevé dans les salles de sport, le projet QAI-Sport s’est aussi intéressé à la pollution microbiologique, en particulier à la mesure des bactéries et des moisissures. Les teneurs sont globalement similaires à celles de logements, mais avec, sans grande surprise, une concentration plus importante de bactéries apportées par les usagers quand les salles sont occupées.\nDes pistes de solution\nLes deux études identifient à travers ces constats une série de facteurs susceptibles d’influencer le niveau de pollution : la présence d’équipements et leur nature, l’occupation du lieu, l’âge du bâtiment, son système de ventilation, sa localisation, son mode d’entretien… Tenant compte de ces conclusions, elles tirent plusieurs recommandations, adressées aux collectivités faute d’avoir pu analyser des salles de sport privées.\nEn premier lieu, la rénovation de salles de sport anciennes apparaît indispensable pour bannir des équipements contenant des substances à présent reconnues comme toxiques : dans une salle de motricité pour jeunes enfants, un plastifiant, aujourd’hui interdit par la réglementation européenne, a ainsi été détecté.\nMais il s’agit aussi d’être vigilants dans le choix de nouveaux matériaux pour ne pas engendrer d’autres contaminations : dans l’une des salles analysées, il a ainsi été constaté qu’un tapis fabriqué à partir de caoutchouc recyclé émettait des composés organiques semi-volatils toxiques, sans doute générés par le procédé de recyclage. Aussi, des matériaux et produits de construction disposant a minima d’un étiquetage d’émission COV A+ sont à privilégier.\nUne autre voie indispensable pour atténuer la contamination dans ces espaces est le renouvellement de l’air, fondamental pour diluer les polluants intérieurs : les études ont montré que les salles bien ventilées voyaient leur contamination intérieure nettement diminuée. Il est toutefois intéressant de noter à cet égard que la localisation de la salle joue un rôle. À Paris en particulier, le renouvellement de l’air comporte le risque de faire pénétrer d’autres polluants atmosphériques (notamment des oxydes d’azote), en particulier si le système d’aération et de filtration n’est pas efficace : il a d’ailleurs été constaté que ces derniers étaient souvent peu accessibles et par conséquent mal entretenus ou pas remplacés.\nLe mode d’entretien des salles, enfin, est à considérer. Les procédés de nettoyage et de désinfection menés à des fins antibactériennes impliquent un recours à des biocides potentiellement nocifs pour la santé humaine. Une réflexion sur le dosage et les méthodes employées dans l’entretien de ces espaces est donc à mener.\nRead more: Crèches, écoles… les bâtiments publics au défi d’un nettoyage moins polluant\nJuliette Larbre, cheffe du service des laboratoires de santé environnementale à la Ville de Paris, a contribué à la rédaction de cet article.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

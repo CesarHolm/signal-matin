@@ -1,0 +1,64 @@
+{
+ "id": "syn-a4",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a4.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : The Decoder\nRubrique : IA\nDate du flux : 31/12/2026\nAuteur : Matthias Bastian\nTitre d'origine : Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"\n\nARTICLE :\nSOURCE 1 (The Decoder) :\nAnthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"\nAnthropic may have gotten lucky this week, CEO Dario Amodei says. Amodei confirmed on X that attackers failed to break into Anthropic, unlike at Google. But as he put it, \"who resists an attack and who falls prey to one can involve a lot of luck.\" Anthropic needs much stronger security, he said.\nThe company has spent the past few months moving some of its best developers into security roles. Amodei said Anthropic will step up those efforts in January, making security its \"top priority\" for the new year.\nAmodei was responding to critics who question the geopolitical advantage of building more powerful AI models if security at AI companies is too weak to stop rivals from stealing and replicating those frontier models.\nAmodei agreed that a lead over autocracies is worthless to democracies if rivals can simply steal their models and intellectual property. He urged the entire industry to invest far more in security, even if it slows down model development.\nIt's still unclear whether the attacker who breached Google stole enough to replicate its AI models. Google says the attacker took code for Gemini 4 Hydrogen and Carbon but hasn't officially said whether they also got the model weights. However, Google's silence might be telling. If the company could rule out the theft of the model weights, it would likely have said so by now.\nTHE DECODER+\nGo deeper with THE DECODER+\n- All Plus articles and our complete archive\n- No banner ads\n- Six issues of Frontier Radar a year\nPrices are in USD before tax. You may be charged in your local currency.\nAlready a subscriber? Sign in\n\nSOURCE 2 (SiliconANGLE) :\nAnthropic pledges to make cybersecurity ‘top priority’ in 2027 following AI lab breaches\nAnthropic PBC will step up its cybersecurity efforts next year to fend off attempts to steal its artificial intelligence models’ code.\n“Anthropic is making security its top priority in the new year,” Chief Executive Officer Dario Amodei wrote in a late Wednesday X post.\nAbout a day earlier, Google disclosed that hackers had stolen the code of its Gemini 4 Carbon and Gemini 4 Hydrogen large language models. The code was exfiltrated from a testing environment that the search giant’s engineers used to evaluate new algorithms. The hackers breached it using a login credential stolen from a Google staffer.\nAccording to Reuters, Anthropic was targeted by “similar” cyberattacks around the same time as the search giant. The hackers reportedly failed to access LLM code or user data.\nAt least one other major AI lab also experienced a cybersecurity incident this month. On Sunday, Paris-based Mistral AI SAS revealed that hackers had used stolen login credentials to access its network. Similarly to the Google incident, the cyberattack targeted sandboxes that Mistral used to test new models.\nAmodei wrote on X that Anthropic plans to expand upon a cybersecurity initiative he outlined in a November blog post. The effort will see the company replace third-party components of its software stack with internally developed modules. The switch is intended to reduce the risk of supply chain attacks. Those are hacking campaigns that compromise a software company and use its systems to distribute malicious updates to customers.\nAs of November, Anthropic was in the process of moving its most sensitive inference and training workloads to “highly restricted” server clusters. Amodei wrote that the company plans to move its research environments to similar clusters. Those research environments presumably include testing sandboxes like the one from which Google’s model code was stolen.\n“We’ve been reallocating some of our best capabilities staff to security over the last few months and have made a lot of progress already,” Amodei wrote in his X post. “We plan to increase this prioritization even further in January.”\nThe executive also expressed support for legislative proposals aimed at improving AI labs’ cybersecurity programs. In particular, he backed the idea of tying the amount of hardware an AI lab can use to train its models to cybersecurity compliance.\nAI labs are using their LLMs to stay ahead of hackers. According to Amodei, Claude is helping to accelerate Anthropic’s switch from external software components to internally developed alternatives. OpenAI, meanwhile, organizes periodic “internal security sprints” in which its staffers and external partners use Codex to harden its systems.\nImage: Anthropic\nA message from John Furrier, co-founder of SiliconANGLE:\nSupport our mission to keep content open and free by engaging with theCUBE community. Join theCUBE’s Alumni Trust Network, where technology leaders connect, share intelligence and create opportunities.\n- 15M+ viewers of theCUBE videos, powering conversations across AI, cloud, cybersecurity and more\n- 11.4k+ theCUBE alumni — Connect with more than 11,400 tech and business leaders shaping the future through a unique trusted-based network\nAre you an AWS customer? Support SiliconANGLE financially by buying your AWS services from our Marketplace portal page and links: https://siliconangle.com/aws-marketplace/\nAbout SiliconANGLE Media\nFounded by tech visionaries John Furrier and Dave Vellante, SiliconANGLE Media has built a dynamic ecosystem of industry-leading digital media brands that reach 15+ million elite tech professionals. Our new proprietary theCUBE AI Video Cloud is breaking ground in audience interaction, leveraging theCUBEai.com neural network to help technology companies make data-driven decisions and stay at the forefront of industry conversations.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}
