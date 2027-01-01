@@ -1,0 +1,25 @@
+{
+ "titre": "Anthropic fait de la sécurité sa « priorité absolue » après des piratages",
+ "chapo": "Après le vol de code chez Google, Dario Amodei, PDG d'Anthropic, promet de faire de la sécurité la priorité de l'entreprise en 2027, tout en reconnaissant que l'entreprise a peut-être eu de la chance.",
+ "sections": [
+  {
+   "intertitre": "Ce qui est annoncé",
+   "texte": "Dans un message publié sur X mercredi soir, le PDG d'Anthropic, Dario Amodei, a écrit que l'entreprise fait de la sécurité sa « priorité absolue » pour la nouvelle année. Selon The Decoder, il a confirmé que des attaquants n'avaient pas réussi à pénétrer chez Anthropic, contrairement à ce qui s'est produit chez Google. Il nuance toutefois : « qui résiste à une attaque et qui en est victime peut tenir beaucoup à la chance ». Anthropic, dit-il, a besoin d'une sécurité bien plus solide. Depuis plusieurs mois, l'entreprise réaffecte une partie de ses meilleurs développeurs à des postes de sécurité, avec déjà « beaucoup de progrès » ; elle doit accentuer cet effort en janvier. Selon SiliconANGLE, qui cite Reuters, Anthropic a été la cible de cyberattaques « similaires » à celles subies par Google à peu près au même moment, mais les pirates n'auraient eu accès ni au code de ses modèles ni aux données de ses utilisateurs."
+  },
+  {
+   "intertitre": "Le piratage chez Google",
+   "texte": "Environ un jour avant la publication d'Amodei, Google avait révélé que des pirates avaient dérobé le code de ses modèles de langage Gemini 4 Carbon et Gemini 4 Hydrogen. D'après SiliconANGLE, ce code a été exfiltré d'un environnement de test que les ingénieurs du groupe utilisaient pour évaluer de nouveaux algorithmes, et les pirates y sont entrés avec un identifiant volé à un employé de Google. The Decoder précise que Google reconnaît le vol du code de Gemini 4 Hydrogen et Carbon, mais n'a pas dit officiellement si les poids des modèles ont aussi été dérobés. Le média note que ce silence pourrait être révélateur : si Google pouvait exclure ce vol, il l'aurait probablement déjà dit. On ignore donc si l'attaquant a volé de quoi reproduire les modèles de Google. Un autre laboratoire n'est pas épargné : dimanche, le Français Mistral AI a indiqué que des pirates avaient utilisé des identifiants volés pour accéder à son réseau, en visant des bacs à sable de test de nouveaux modèles, comme chez Google."
+  },
+  {
+   "intertitre": "Les mesures prévues",
+   "texte": "Amodei veut prolonger une initiative décrite dans un article de blog de novembre : remplacer des composants logiciels tiers par des modules développés en interne, afin de réduire le risque d'attaques contre la chaîne d'approvisionnement, c'est-à-dire de campagnes qui compromettent un éditeur de logiciels pour diffuser des mises à jour malveillantes à ses clients. En novembre, Anthropic déplaçait ses charges d'inférence et d'entraînement les plus sensibles vers des grappes de serveurs « hautement restreintes » ; Amodei écrit que ses environnements de recherche rejoindront des grappes similaires, ce qui, selon SiliconANGLE, recouvre vraisemblablement des bacs à sable de test comme celui visé chez Google. Selon Amodei, Claude aide à accélérer ce remplacement des composants externes. SiliconANGLE rappelle qu'OpenAI organise de son côté des « sprints de sécurité internes » où ses équipes et des partenaires externes utilisent Codex pour renforcer ses systèmes."
+  },
+  {
+   "intertitre": "Un enjeu géopolitique et réglementaire",
+   "texte": "Selon The Decoder, Amodei répondait à des critiques qui doutent de l'avantage géopolitique qu'offre la construction de modèles plus puissants si la sécurité des laboratoires est trop faible pour empêcher des rivaux de voler et de reproduire ces modèles de pointe. Il admet qu'une avance sur les régimes autocratiques ne sert à rien aux démocraties si les rivaux peuvent simplement dérober les modèles et la propriété intellectuelle. Il appelle toute l'industrie à investir bien davantage dans la sécurité, même si cela ralentit le développement des modèles. Selon SiliconANGLE, il soutient aussi des propositions législatives visant à améliorer les programmes de cybersécurité des laboratoires, en particulier l'idée de lier la quantité de matériel qu'un laboratoire peut utiliser pour entraîner ses modèles au respect de règles de cybersécurité."
+  }
+ ],
+ "synthese": "Anthropic dit avoir échappé à des attaques qui ont touché Google, mais son PDG y voit en partie de la chance et promet d'intensifier en janvier l'effort de sécurité engagé depuis des mois. Il appelle toute l'industrie à investir davantage, même au prix d'un développement plus lent des modèles.",
+ "republication": "",
+ "sources_ecartees": []
+}
