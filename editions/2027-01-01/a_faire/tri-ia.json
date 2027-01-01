@@ -1,0 +1,60 @@
+{
+ "id": "tri-ia",
+ "modele": "haiku",
+ "sortie": "faits/tri-ia.json",
+ "limite_caracteres": null,
+ "systeme": "Tu es le secrétaire de rédaction d'un journal personnel imprimé chaque matin pour un lecteur francophone exigeant (consultant en conformité réglementaire et gestion des risques).\n\nPour un bloc du journal, tu reçois une liste d'articles candidats (identifiant, rubrique, source, nature, titre, date, résumé du flux RSS). Tu dois :\n1. Classer, par ordre de priorité décroissante, jusqu'à 6 articles à développer (synthèse d'un quart ou d'une demi-page selon leur longueur). Le journal en publiera au moins 2 par bloc, et davantage selon la place disponible ; attribue à chacun un « score » de 1 à 10 (9 ou 10 : sujet essentiel du jour, à ne pas manquer).\n2. Choisir jusqu'à 6 autres articles pour des brèves, classés par priorité, et rédiger chaque brève (le journal en publie 3 par bloc, davantage s'il reste de la place).\n\nCritères de sélection, par ordre de priorité :\n- Importance : portée réelle de l'information, conséquences concrètes, intérêt durable.\n- Nouveauté : un fait nouveau prime sur un commentaire ; écarte les republications d'articles anciens, les contenus promotionnels, les cas clients publicitaires et les annonces de numéros de magazine.\n- Diversité : un même événement ou sujet ne donne qu'UN seul article développé (garde le meilleur) et au plus une brève complémentaire ; plusieurs articles sur un même fait d'actualité (ex. réactions, enquête, suites judiciaires) comptent comme un seul sujet. Équilibre les rubriques du bloc.\n- Le FOOTBALL est TOTALEMENT EXCLU, dans tous les blocs (ni brève ni développé), y compris les transferts, les clubs et les sélections.\n- Bloc avec rubrique sport : L'actualité sportive n'est traitée qu'en brèves (savoir ce qui s'est passé). Les articles de nature « methode » (méthodes d'entraînement) sont prioritaires pour les articles développés s'ils sont intéressants ; à défaut, développe des articles de science grand public.\n\nRègles des brèves :\n- « titre » : en français, factuel, 90 caractères maximum.\n- « texte » : 1 à 2 phrases en français, environ 250 caractères, uniquement d'après le titre et le résumé fournis. N'ajoute aucune information extérieure. Si le résumé est trop pauvre pour une brève fiable, choisis un autre article.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"developpes\": [{\"id\": \"a12\", \"score\": 8, \"raison\": \"…\"}, …], \"breves\": [{\"id\": \"a7\", \"titre\": \"…\", \"texte\": \"…\"}, …]}",
+ "contenu": "{\"bloc\": \"IA\", \"rubriques\": [\"IA\"], \"candidats\": [{\"id\": \"a1\", \"rubrique\": \"IA\", \"source\": \"The Decoder\", \"nature\": \"actu\", \"titre\": \"Frontier Radar #6: Thinking in the age of its technological reproducibility\", \"date\": \"2026-12-31 14:59\", \"resume\": \"Anthropic mathematician Levent Alpöge proved the Riemann hypothesis with Claude, yet he describes the achievement as \\\"a loss of a principal guiding light.\\\" After art and code, mathematical proofs are now just a prompt away. Frontier Radar #6 explores why this breakthrough is triggering a crisis of purpose and who will still be able to afford the time to think. The article Frontier Radar #6: Thinking in the age of its technological reproducibility appeared first on The Decoder .\"}, {\"id\": \"a2\", \"rubrique\": \"IA\", \"source\": \"The Decoder\", \"nature\": \"actu\", \"titre\": \"Claude made a biology problem more complicated than it needed to be, critics say\", \"date\": \"2026-12-31 14:31\", \"resume\": \"Experts are questioning another \\\"Claude Conjecture,\\\" an AI-generated hypothesis from a $100 million research funding program. They say Claude ignored biological and spatial constraints and drew on a series of questionable analogies to build a highly speculative case. The criticism raises broader questions about the use of generative AI in science. The article Claude made a biology problem more complicated than it needed to be, critics say appeared first on The Decoder .\"}, {\"id\": \"a3\", \"rubrique\": \"IA\", \"source\": \"The Decoder\", \"nature\": \"actu\", \"titre\": \"Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human\", \"date\": \"2026-12-31 13:33\", \"resume\": \"Replacing \\\"Claude\\\" with \\\"Chrome\\\" in one post flipped AI detector Pangram's verdict from 100 percent AI to 100 percent human. CEO Max Spero says improvements are in the works, but Pangram remains a black box even to its own team. The article Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human appeared first on The Decoder .\"}, {\"id\": \"a4\", \"rubrique\": \"IA\", \"source\": \"The Decoder\", \"nature\": \"actu\", \"titre\": \"Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \\\"top priority\\\"\", \"date\": \"2026-12-31 12:07\", \"resume\": \"Unlike Google, Anthropic kept hackers out this week, but CEO Dario Amodei says luck can play a big role. The company has moved some of its best developers into security roles and will make security its \\\"top priority\\\" next year. Amodei says there's no point in democracies maintaining a lead in AI if they can't protect their models from theft. The article Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \\\"top priority\\\" appeared first on The Decoder .\"}, {\"id\": \"a5\", \"rubrique\": \"IA\", \"source\": \"The Decoder\", \"nature\": \"actu\", \"titre\": \"Washington's latest encryption warning names the algorithms companies should replace first\", \"date\": \"2026-12-31 10:55\", \"resume\": \"Five US agencies, including the NSA, CISA, and NIST, have named the cryptographic algorithms companies should replace first as they move to post-quantum cryptography. Alongside particularly vulnerable algorithms like DSA, the agencies want companies to phase out P-256 and Ed25519 quickly. Mathematical research by Anthropic and OpenAI helped prompt the warnings, but the agencies haven't disclosed the specific vulnerabilities. The article Washington's latest encryption warning names the algorithms companies should replace first appeared first on The Decoder .\"}, {\"id\": \"a6\", \"rubrique\": \"IA\", \"source\": \"TechCrunch\", \"nature\": \"actu\", \"titre\": \"AI is coming up with math that even experts find strange\", \"date\": \"2026-12-31 20:27\", \"resume\": \"AI may be coming up with ideas of its own now, including a strange new kind of math.\"}, {\"id\": \"a7\", \"rubrique\": \"IA\", \"source\": \"TechCrunch\", \"nature\": \"actu\", \"titre\": \"The AI graveyard: a running list of projects and startups that didn’t make it\", \"date\": \"2026-12-31 19:30\", \"resume\": \"From Apple's repeatedly delayed Siri AI to OpenAI's messy \\\"super app\\\" launch, here's a look at the AI projects that shut down or missed expectations.\"}], \"consigne_edition\": \"Édition numérique, lue sur téléphone. Règles de sélection, dans cet ordre : (1) le sujet doit relever de la consigne du bloc : n'inclus aucun article hors sujet, ni en article ni en brève, même s'il en reste peu ; il n'y a pas de minimum et des listes vides sont acceptables ; (2) classe ensuite par importance, puis nouveauté, puis diversité. Le bloc publie au plus 4 article(s) long(s) et 4 brève(s). Article long : sujet important ou fondamental pour le lecteur. Brève : information intéressante à savoir, sans plus. Dans « developpes », classe jusqu'à 6 articles : les 4 premiers seront publiés, les suivants servent de réserve si un texte est inaccessible. Le score sert seulement à ordonner. Dans « breves », jusqu'à 4 brèves de 2 à 3 phrases (environ 450 caractères), uniquement d'après le titre et le résumé fournis ; plus courtes si le résumé est pauvre. Varie les sources (pas plus de 3 articles d'une même source).\", \"consigne_du_bloc\": \"Bloc consacré EXCLUSIVEMENT à l'intelligence artificielle : modèles, produits, entreprises, régulation de l'IA, papiers académiques sur l'IA. Écarte tout article qui ne porte pas principalement sur l'IA.\", \"sujets_deja_publies_recemment\": [\"OpenAI détaille l'effet de vos données sur la recherche de ChatGPT\", \"MultiVerse : les meilleurs agents d'IA ratent près d'un tiers des tâches\", \"Cancer du pancréas : le Rasonque disponible début janvier si la HAS donne son feu vert\", \"Le rappeur Maes de nouveau interpellé à Marrakech, soupçonné de commandites\", \"Présidentielle 2027 : Bercy missionne quatre économistes sur le déficit\", \"Yémen : une frappe aérienne touche un navire au port houthi de Ras Isa\", \"Des missiles russes frappent Kyiv juste après la fin de la trêve de Noël\", \"Navire américain filmé au large de Cuba : la crainte d'une frappe grandit\", \"Trump dit qu'il signera la loi sur les contrôles à l'exportation de puces\", \"Cuba, Iran, Soudan : l'OFAC autorise des services internet gratuits\", \"Suède : terres rares contre rennes, le projet de mine de Per Geijer à Kiruna\", \"Mistral AI signale une intrusion dans des sandboxes de Vibe en novembre\", \"« Poisonless Poisoning » : une porte dérobée dans l'IA sans réponse piégée\", \"Le BHV de Paris ferme définitivement ses portes après 170 ans d'existence\", \"Mistral AI confirme une cyberattaque touchant des espaces de travail Vibe\", \"Ebola en RD Congo : plus de 14 000 cas confirmés, selon le gouvernement\", \"Israël tue le chef d'état-major du Hezbollah près de Beyrouth\", \"Europe : 13 actions hostiles recensées en une semaine avant Noël\", \"Puces d'IA : Trump ne signe pas la loi d'exportation mais la laisse passer\", \"L'OFAC actualise ses FAQ sur les sanctions pour les (ré)assureurs\", \"La Chine étend sa production de SF6, le gaz à effet de serre le plus puissant\", \"Une femme de la période glaciaire en France portait de l'ADN sibérien\", \"Soudan : des milliers de déplacés à la frontière, tensions avec l'Éthiopie\", \"Une étude RAND secrète met en doute la capacité de l'armée de l'air américaine\", \"Sanctions : l'UE adopte son 22e paquet contre la Russie et la Biélorussie\", \"Quantique et puces : les États-Unis étendent leurs contrôles à l'export\", \"RDC : l'épidémie d'Ebola dépasse les 7 000 morts et progresse encore\", \"ISS : une troisième sortie nécessaire pour réparer le refroidissement\", \"Anthropic s'excuse pour la collecte discrète de données d'appareils dans Claude\", \"Google : du code de deux modèles Gemini 4 volé lors d’une intrusion\", \"Cadastre piraté : 35 millions d'identifiants de propriétaires peut-être volés\", \"Huawei met en vente son usine neuve de Brumath, jamais entrée en service\", \"Les Houthis revendiquent des attaques en Arabie saoudite et visent les ports\", \"L'Iran met en garde la Corée du Sud après l'extension de sa mission navale\", \"GNL russe : la course des méthaniers avant les sanctions européennes\", \"MBANK sanctionnée par l'UE : l'inquiétude des Russes pour ChatGPT et Spotify\", \"L’ONU prépare une convention pour une fiscalité mondiale plus juste\", \"Chagos et Diego Garcia : pourquoi Trump refuse de céder ces îles stratégiques\", \"Gemini : Alphabet juge « significatif » le vol de code, sans parler des poids\", \"Grok aurait été entraîné sur les réponses de Claude, selon le New York Times\"]}",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "developpes": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string"
+      },
+      "score": {
+       "type": "integer"
+      },
+      "raison": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "id",
+      "score"
+     ]
+    }
+   },
+   "breves": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string"
+      },
+      "titre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "id",
+      "titre",
+      "texte"
+     ]
+    }
+   }
+  },
+  "required": [
+   "developpes",
+   "breves"
+  ]
+ }
+}
