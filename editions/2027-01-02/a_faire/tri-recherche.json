@@ -1,0 +1,60 @@
+{
+ "id": "tri-recherche",
+ "modele": "haiku",
+ "sortie": "faits/tri-recherche.json",
+ "limite_caracteres": null,
+ "systeme": "Tu es le secrétaire de rédaction d'un journal personnel imprimé chaque matin pour un lecteur francophone exigeant (consultant en conformité réglementaire et gestion des risques).\n\nPour un bloc du journal, tu reçois une liste d'articles candidats (identifiant, rubrique, source, nature, titre, date, résumé du flux RSS). Tu dois :\n1. Classer, par ordre de priorité décroissante, jusqu'à 6 articles à développer (synthèse d'un quart ou d'une demi-page selon leur longueur). Le journal en publiera au moins 2 par bloc, et davantage selon la place disponible ; attribue à chacun un « score » de 1 à 10 (9 ou 10 : sujet essentiel du jour, à ne pas manquer).\n2. Choisir jusqu'à 6 autres articles pour des brèves, classés par priorité, et rédiger chaque brève (le journal en publie 3 par bloc, davantage s'il reste de la place).\n\nCritères de sélection, par ordre de priorité :\n- Importance : portée réelle de l'information, conséquences concrètes, intérêt durable.\n- Nouveauté : un fait nouveau prime sur un commentaire ; écarte les republications d'articles anciens, les contenus promotionnels, les cas clients publicitaires et les annonces de numéros de magazine.\n- Diversité : un même événement ou sujet ne donne qu'UN seul article développé (garde le meilleur) et au plus une brève complémentaire ; plusieurs articles sur un même fait d'actualité (ex. réactions, enquête, suites judiciaires) comptent comme un seul sujet. Équilibre les rubriques du bloc.\n- Le FOOTBALL est TOTALEMENT EXCLU, dans tous les blocs (ni brève ni développé), y compris les transferts, les clubs et les sélections.\n- Bloc avec rubrique sport : L'actualité sportive n'est traitée qu'en brèves (savoir ce qui s'est passé). Les articles de nature « methode » (méthodes d'entraînement) sont prioritaires pour les articles développés s'ils sont intéressants ; à défaut, développe des articles de science grand public.\n\nRègles des brèves :\n- « titre » : en français, factuel, 90 caractères maximum.\n- « texte » : 1 à 2 phrases en français, environ 250 caractères, uniquement d'après le titre et le résumé fournis. N'ajoute aucune information extérieure. Si le résumé est trop pauvre pour une brève fiable, choisis un autre article.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"developpes\": [{\"id\": \"a12\", \"score\": 8, \"raison\": \"…\"}, …], \"breves\": [{\"id\": \"a7\", \"titre\": \"…\", \"texte\": \"…\"}, …]}",
+ "contenu": "{\"bloc\": \"Recherche & travaux d'experts\", \"rubriques\": [\"Mathématiques\", \"Économie et social\"], \"candidats\": [{\"id\": \"a69\", \"rubrique\": \"Économie et social\", \"source\": \"NBER\", \"nature\": \"actu\", \"titre\": \"Intergenerational Correlation in Mortality: The Role of Chronic Conditions -- by Dan Zeltzer, Liran Einav, Joseph Rashba, Nicholas Scott-Hearn, Ran D. Balicer\", \"date\": \"inconnue\", \"resume\": \"We study how the intergenerational transmission of chronic conditions contributes to the correlation in mortality between parents and children. Using comprehensive administrative claims data linked across generations from Israel’s largest healthcare system, we first estimate the elevation in morbidity hazard associated with family history of different chronic conditions, and the subsequent elevation in mortality hazard following the onset of each condition. We then embed these estimates into a model in order to quantify the life-expectancy reduction associated with family history of different \"}, {\"id\": \"a70\", \"rubrique\": \"Mathématiques\", \"source\": \"AMS Feature Column\", \"nature\": \"actu\", \"titre\": \"What Makes a Plot Tell a Story?\", \"date\": \"2027-01-01 12:00\", \"resume\": \"Surprise is a subversion of expectation... What Makes a Plot Tell a Story? Sara Stoudt Bucknell University In my previous post, I talked about what makes a data plot (or graph) “interesting” from a prediction point of view, but as promised, I’m back to talk about what makes a plot\"}], \"consigne_edition\": \"Édition numérique, lue sur téléphone. Règles de sélection, dans cet ordre : (1) le sujet doit relever de la consigne du bloc : n'inclus aucun article hors sujet, ni en article ni en brève, même s'il en reste peu ; il n'y a pas de minimum et des listes vides sont acceptables ; (2) classe ensuite par importance, puis nouveauté, puis diversité. Le bloc publie au plus 2 article(s) long(s) et 4 brève(s). Article long : sujet important ou fondamental pour le lecteur. Brève : information intéressante à savoir, sans plus. Dans « developpes », classe jusqu'à 4 articles : les 2 premiers seront publiés, les suivants servent de réserve si un texte est inaccessible. Le score sert seulement à ordonner. Dans « breves », jusqu'à 4 brèves de 2 à 3 phrases (environ 450 caractères), uniquement d'après le titre et le résumé fournis ; plus courtes si le résumé est pauvre. Varie les sources (pas plus de 3 articles d'une même source).\", \"consigne_du_bloc\": \"UNIQUEMENT des travaux de recherche (papiers, documents de travail, articles de revue) ou des analyses de chercheurs fondées sur leurs travaux : économie, finance, social, droit, santé publique, climat, astronomie, mathématiques. Écarte les actualités institutionnelles (discours, nominations, agendas, newsletters, appels à contributions) et la vulgarisation sans travail de recherche identifié. Brèves : uniquement les conclusions du travail, avec l'institution ou la revue, d'après le résumé fourni.\", \"sujets_deja_publies_recemment\": [\"Mistral AI signale une intrusion dans des sandboxes de Vibe en novembre\", \"« Poisonless Poisoning » : une porte dérobée dans l'IA sans réponse piégée\", \"Le BHV de Paris ferme définitivement ses portes après 170 ans d'existence\", \"Mistral AI confirme une cyberattaque touchant des espaces de travail Vibe\", \"Ebola en RD Congo : plus de 14 000 cas confirmés, selon le gouvernement\", \"Israël tue le chef d'état-major du Hezbollah près de Beyrouth\", \"Europe : 13 actions hostiles recensées en une semaine avant Noël\", \"Puces d'IA : Trump ne signe pas la loi d'exportation mais la laisse passer\", \"L'OFAC actualise ses FAQ sur les sanctions pour les (ré)assureurs\", \"La Chine étend sa production de SF6, le gaz à effet de serre le plus puissant\", \"Une femme de la période glaciaire en France portait de l'ADN sibérien\", \"Soudan : des milliers de déplacés à la frontière, tensions avec l'Éthiopie\", \"Une étude RAND secrète met en doute la capacité de l'armée de l'air américaine\", \"Sanctions : l'UE adopte son 22e paquet contre la Russie et la Biélorussie\", \"Quantique et puces : les États-Unis étendent leurs contrôles à l'export\", \"RDC : l'épidémie d'Ebola dépasse les 7 000 morts et progresse encore\", \"ISS : une troisième sortie nécessaire pour réparer le refroidissement\", \"Anthropic s'excuse pour la collecte discrète de données d'appareils dans Claude\", \"Google : du code de deux modèles Gemini 4 volé lors d’une intrusion\", \"Cadastre piraté : 35 millions d'identifiants de propriétaires peut-être volés\", \"Huawei met en vente son usine neuve de Brumath, jamais entrée en service\", \"Les Houthis revendiquent des attaques en Arabie saoudite et visent les ports\", \"L'Iran met en garde la Corée du Sud après l'extension de sa mission navale\", \"GNL russe : la course des méthaniers avant les sanctions européennes\", \"MBANK sanctionnée par l'UE : l'inquiétude des Russes pour ChatGPT et Spotify\", \"L’ONU prépare une convention pour une fiscalité mondiale plus juste\", \"Chagos et Diego Garcia : pourquoi Trump refuse de céder ces îles stratégiques\", \"Gemini : Alphabet juge « significatif » le vol de code, sans parler des poids\", \"Grok aurait été entraîné sur les réponses de Claude, selon le New York Times\", \"Budget 2027 : le Conseil constitutionnel valide l'essentiel, sauf la taxe lapin\", \"Tempête Eric : rafales jusqu'à 130 km/h et trains perturbés le 1er janvier\", \"Narcotrafiquant libéré par erreur : l'IGJ publiera ses conclusions\", \"Ormuz : six pétroliers en feu selon l'Iran, des mines contestées par Washington\", \"Papouasie : après les émeutes de décembre, une spirale de violence installée\", \"États-Unis : le filet de sécurité sociale réduit sous Trump, état des lieux\", \"Rusal : Vekselberg accuse Deripaska de détourner des profits sous sanctions\", \"Mercure : des aurores en rayons X que BepiColombo va pouvoir étudier\", \"BabyLM Challenge : les bébés apprennent toujours mieux le langage que les IA\", \"Anthropic fait de la sécurité sa « priorité absolue » après des piratages\", \"Tempête Eric : 63 départements en vigilance orange le 1er janvier\"]}",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "developpes": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string"
+      },
+      "score": {
+       "type": "integer"
+      },
+      "raison": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "id",
+      "score"
+     ]
+    }
+   },
+   "breves": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string"
+      },
+      "titre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "id",
+      "titre",
+      "texte"
+     ]
+    }
+   }
+  },
+  "required": [
+   "developpes",
+   "breves"
+  ]
+ }
+}

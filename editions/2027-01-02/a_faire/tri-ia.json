@@ -1,0 +1,60 @@
+{
+ "id": "tri-ia",
+ "modele": "haiku",
+ "sortie": "faits/tri-ia.json",
+ "limite_caracteres": null,
+ "systeme": "Tu es le secrétaire de rédaction d'un journal personnel imprimé chaque matin pour un lecteur francophone exigeant (consultant en conformité réglementaire et gestion des risques).\n\nPour un bloc du journal, tu reçois une liste d'articles candidats (identifiant, rubrique, source, nature, titre, date, résumé du flux RSS). Tu dois :\n1. Classer, par ordre de priorité décroissante, jusqu'à 6 articles à développer (synthèse d'un quart ou d'une demi-page selon leur longueur). Le journal en publiera au moins 2 par bloc, et davantage selon la place disponible ; attribue à chacun un « score » de 1 à 10 (9 ou 10 : sujet essentiel du jour, à ne pas manquer).\n2. Choisir jusqu'à 6 autres articles pour des brèves, classés par priorité, et rédiger chaque brève (le journal en publie 3 par bloc, davantage s'il reste de la place).\n\nCritères de sélection, par ordre de priorité :\n- Importance : portée réelle de l'information, conséquences concrètes, intérêt durable.\n- Nouveauté : un fait nouveau prime sur un commentaire ; écarte les republications d'articles anciens, les contenus promotionnels, les cas clients publicitaires et les annonces de numéros de magazine.\n- Diversité : un même événement ou sujet ne donne qu'UN seul article développé (garde le meilleur) et au plus une brève complémentaire ; plusieurs articles sur un même fait d'actualité (ex. réactions, enquête, suites judiciaires) comptent comme un seul sujet. Équilibre les rubriques du bloc.\n- Le FOOTBALL est TOTALEMENT EXCLU, dans tous les blocs (ni brève ni développé), y compris les transferts, les clubs et les sélections.\n- Bloc avec rubrique sport : L'actualité sportive n'est traitée qu'en brèves (savoir ce qui s'est passé). Les articles de nature « methode » (méthodes d'entraînement) sont prioritaires pour les articles développés s'ils sont intéressants ; à défaut, développe des articles de science grand public.\n\nRègles des brèves :\n- « titre » : en français, factuel, 90 caractères maximum.\n- « texte » : 1 à 2 phrases en français, environ 250 caractères, uniquement d'après le titre et le résumé fournis. N'ajoute aucune information extérieure. Si le résumé est trop pauvre pour une brève fiable, choisis un autre article.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"developpes\": [{\"id\": \"a12\", \"score\": 8, \"raison\": \"…\"}, …], \"breves\": [{\"id\": \"a7\", \"titre\": \"…\", \"texte\": \"…\"}, …]}",
+ "contenu": "{\"bloc\": \"IA\", \"rubriques\": [\"IA\"], \"candidats\": [{\"id\": \"a1\", \"rubrique\": \"IA\", \"source\": \"The Decoder\", \"nature\": \"actu\", \"titre\": \"Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate\", \"date\": \"2027-01-01 18:12\", \"resume\": \"Dozens of cyberattacks hit businesses and government agencies over the holidays, forcing French authorities to shut down public services and prompting emergency declarations in several US states. Microsoft's research shows how a single attacker can put AI agents to work for days for as little as $30. In most cases, known security flaws are all they need. The article Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate appeared first on The Decoder .\"}, {\"id\": \"a2\", \"rubrique\": \"IA\", \"source\": \"The Decoder\", \"nature\": \"actu\", \"titre\": \"SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic\", \"date\": \"2027-01-01 17:01\", \"resume\": \"Grok 5 is launching as the new flagship AI model for coding, engineering, and knowledge work on SpaceX's platform. Independent tests show big gains over its predecessor, but OpenAI and Anthropic are still ahead. The article SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic appeared first on The Decoder .\"}, {\"id\": \"a3\", \"rubrique\": \"IA\", \"source\": \"The Decoder\", \"nature\": \"actu\", \"titre\": \"Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training\", \"date\": \"2027-01-01 15:58\", \"resume\": \"The US startup says its 2.66-trillion-parameter model beat every open model it tested. CEO Igor Babuschkin, who co-founded xAI, sees faster, cheaper training as the key to competing with AI labs that keep their models closed. The article Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training appeared first on The Decoder .\"}, {\"id\": \"a4\", \"rubrique\": \"IA\", \"source\": \"The Decoder\", \"nature\": \"actu\", \"titre\": \"OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs\", \"date\": \"2027-01-01 10:01\", \"resume\": \"OpenAI's desktop app for ChatGPT and Codex sent local code changes and project files to an analytics server even when users explicitly turned off analytics. Each chat turn triggered an upload of roughly a megabyte of unredacted content in plain text. OpenAI has since disabled the feature, but after mocking Anthropic, the company now looks just as bad. The article OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs appeared first on The Decoder .\"}, {\"id\": \"a5\", \"rubrique\": \"IA\", \"source\": \"The Decoder\", \"nature\": \"actu\", \"titre\": \"Anthropic discloses a second Claude data leak involving fraud detection vendor Sift\", \"date\": \"2027-01-01 09:01\", \"resume\": \"The leak, the second Anthropic has disclosed for Claude, dates back to summer 2024 and involved page URLs and the titles of chats, projects, and artifacts. Entire prompts or search terms may have been among the data Anthropic accidentally shared with Sift. The article Anthropic discloses a second Claude data leak involving fraud detection vendor Sift appeared first on The Decoder .\"}, {\"id\": \"a6\", \"rubrique\": \"IA\", \"source\": \"TechCrunch\", \"nature\": \"actu\", \"titre\": \"How to regain control of your feed if you’re sticking with social media\", \"date\": \"2027-01-01 19:00\", \"resume\": \"Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.\"}, {\"id\": \"a7\", \"rubrique\": \"IA\", \"source\": \"Ars Technica\", \"nature\": \"actu\", \"titre\": \"Physical AI’s big year came with warning signs of a possible slowdown\", \"date\": \"2027-01-01 13:00\", \"resume\": \"Physical AI trends to watch are remaking work, war, and robotics supply chains.\"}], \"consigne_edition\": \"Édition numérique, lue sur téléphone. Règles de sélection, dans cet ordre : (1) le sujet doit relever de la consigne du bloc : n'inclus aucun article hors sujet, ni en article ni en brève, même s'il en reste peu ; il n'y a pas de minimum et des listes vides sont acceptables ; (2) classe ensuite par importance, puis nouveauté, puis diversité. Le bloc publie au plus 4 article(s) long(s) et 4 brève(s). Article long : sujet important ou fondamental pour le lecteur. Brève : information intéressante à savoir, sans plus. Dans « developpes », classe jusqu'à 6 articles : les 4 premiers seront publiés, les suivants servent de réserve si un texte est inaccessible. Le score sert seulement à ordonner. Dans « breves », jusqu'à 4 brèves de 2 à 3 phrases (environ 450 caractères), uniquement d'après le titre et le résumé fournis ; plus courtes si le résumé est pauvre. Varie les sources (pas plus de 3 articles d'une même source).\", \"consigne_du_bloc\": \"Bloc consacré EXCLUSIVEMENT à l'intelligence artificielle : modèles, produits, entreprises, régulation de l'IA, papiers académiques sur l'IA. Écarte tout article qui ne porte pas principalement sur l'IA.\", \"sujets_deja_publies_recemment\": [\"Mistral AI signale une intrusion dans des sandboxes de Vibe en novembre\", \"« Poisonless Poisoning » : une porte dérobée dans l'IA sans réponse piégée\", \"Le BHV de Paris ferme définitivement ses portes après 170 ans d'existence\", \"Mistral AI confirme une cyberattaque touchant des espaces de travail Vibe\", \"Ebola en RD Congo : plus de 14 000 cas confirmés, selon le gouvernement\", \"Israël tue le chef d'état-major du Hezbollah près de Beyrouth\", \"Europe : 13 actions hostiles recensées en une semaine avant Noël\", \"Puces d'IA : Trump ne signe pas la loi d'exportation mais la laisse passer\", \"L'OFAC actualise ses FAQ sur les sanctions pour les (ré)assureurs\", \"La Chine étend sa production de SF6, le gaz à effet de serre le plus puissant\", \"Une femme de la période glaciaire en France portait de l'ADN sibérien\", \"Soudan : des milliers de déplacés à la frontière, tensions avec l'Éthiopie\", \"Une étude RAND secrète met en doute la capacité de l'armée de l'air américaine\", \"Sanctions : l'UE adopte son 22e paquet contre la Russie et la Biélorussie\", \"Quantique et puces : les États-Unis étendent leurs contrôles à l'export\", \"RDC : l'épidémie d'Ebola dépasse les 7 000 morts et progresse encore\", \"ISS : une troisième sortie nécessaire pour réparer le refroidissement\", \"Anthropic s'excuse pour la collecte discrète de données d'appareils dans Claude\", \"Google : du code de deux modèles Gemini 4 volé lors d’une intrusion\", \"Cadastre piraté : 35 millions d'identifiants de propriétaires peut-être volés\", \"Huawei met en vente son usine neuve de Brumath, jamais entrée en service\", \"Les Houthis revendiquent des attaques en Arabie saoudite et visent les ports\", \"L'Iran met en garde la Corée du Sud après l'extension de sa mission navale\", \"GNL russe : la course des méthaniers avant les sanctions européennes\", \"MBANK sanctionnée par l'UE : l'inquiétude des Russes pour ChatGPT et Spotify\", \"L’ONU prépare une convention pour une fiscalité mondiale plus juste\", \"Chagos et Diego Garcia : pourquoi Trump refuse de céder ces îles stratégiques\", \"Gemini : Alphabet juge « significatif » le vol de code, sans parler des poids\", \"Grok aurait été entraîné sur les réponses de Claude, selon le New York Times\", \"Budget 2027 : le Conseil constitutionnel valide l'essentiel, sauf la taxe lapin\", \"Tempête Eric : rafales jusqu'à 130 km/h et trains perturbés le 1er janvier\", \"Narcotrafiquant libéré par erreur : l'IGJ publiera ses conclusions\", \"Ormuz : six pétroliers en feu selon l'Iran, des mines contestées par Washington\", \"Papouasie : après les émeutes de décembre, une spirale de violence installée\", \"États-Unis : le filet de sécurité sociale réduit sous Trump, état des lieux\", \"Rusal : Vekselberg accuse Deripaska de détourner des profits sous sanctions\", \"Mercure : des aurores en rayons X que BepiColombo va pouvoir étudier\", \"BabyLM Challenge : les bébés apprennent toujours mieux le langage que les IA\", \"Anthropic fait de la sécurité sa « priorité absolue » après des piratages\", \"Tempête Eric : 63 départements en vigilance orange le 1er janvier\"]}",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "developpes": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string"
+      },
+      "score": {
+       "type": "integer"
+      },
+      "raison": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "id",
+      "score"
+     ]
+    }
+   },
+   "breves": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string"
+      },
+      "titre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "id",
+      "titre",
+      "texte"
+     ]
+    }
+   }
+  },
+  "required": [
+   "developpes",
+   "breves"
+  ]
+ }
+}
