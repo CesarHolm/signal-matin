@@ -1,0 +1,64 @@
+{
+ "id": "syn-a2",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a2.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : The Decoder\nRubrique : IA\nDate du flux : 01/01/2027\nAuteur : Matthias Bastian\nTitre d'origine : SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic\n\nARTICLE :\nSpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic\nKey Points\n- Grok 5, SpaceXSI's new frontier AI model for coding, engineering, and knowledge work, is launching in beta on the SpaceXSI platform.\n- Grok 5 scored 60 on the Intelligence Index from independent benchmarking firm Artificial Analysis, a 25-point improvement over Grok 4.7. That puts it roughly on par with Gemini 4 Neon (59), behind Anthropic's Claude Opus 5.6 (65) and OpenAI's GPT-6.3 Astra (61).\n- The biggest gains came in coding, where Grok 5's score on a key benchmark jumped from 25 to 68 percent. Artificial Analysis also found that Grok 5 costs 52 to 89 percent less per task than its predecessor, depending on the compute setting. Standard API rates are $2 per million input tokens and $6 per million output tokens.\nSpaceXSI is rolling out Grok 5, its new flagship AI model for coding, engineering, and knowledge work. Independent tests show substantial gains over Grok 4.7, though Grok 5 still trails the leading models from OpenAI and Anthropic overall.\nAnyone willing to provide feedback can now apply for beta access to Grok 5, the new flagship AI model on SpaceXSI's platform. Enterprise customers should contact their account team directly.\nWith a 25-point jump over Grok 4.7, Grok 5 scored 60 on the Intelligence Index compiled by independent benchmarking firm Artificial Analysis. That's one point ahead of Gemini 4 Neon and one behind OpenAI's GPT-6.3 Astra. Anthropic's Claude Opus 5.6 leads the field with 65 points.\nGrok 5 came out on top in autonomous knowledge work, narrowly edging out Claude Sonnet 5.5 with an Elo rating of 1,822 on AA-Briefcase, according to Artificial Analysis. The benchmark asks AI agents to complete realistic, multistep office assignments such as preparing spreadsheets, presentations, and analyses.\nThe biggest improvement over Grok 4.7 came in coding. Grok 5 solved 68 percent of the tasks on Terminal-Bench 4.1, up from just 25 percent for its predecessor. The benchmark tests how well AI agents handle practical tasks from the command line, awarding credit only if an agent passes every test associated with a given task. Grok 5 still trails Claude Opus 5.6 (73.7 percent) but has pulled ahead of GPT-6.3 Astra (66.2 percent) and Gemini 4 Neon (65.2 percent).\nThe gap with its rivals is widest on HLE-Diamond, which tests advanced academic knowledge and multistep reasoning with 1,000 expert-level questions, some of which include images. Grok 5 scored just 60.2 percent, well behind Claude Opus 5.6 (75.9 percent), GPT-6.3 Astra (73.9 percent), and Gemini 4 Neon (71.3 percent).\nOn a separate measure of reliability, however, Grok 5 ranks among the best. Artificial Analysis recorded a hallucination rate of just 6 percent on AA-Omniscience, one of the lowest in the field.\nLike recent generations of models from OpenAI and Anthropic, Grok 5 has reportedly made significant progress in 3D. To demonstrate its coding abilities, SpaceXSI points to the browser game \"Grand Detour\", which Grok 5 refined over 18 rounds. Separate AI agents reviewed the changes, comparing successive versions in blind tests to decide which changes to keep, the company says.\nBetter performance, less transparency, and questions about research restrictions\nGrok 5 uses a looped transformer architecture with 1.8 trillion parameters and was trained on 100 trillion tokens, according to its developers. The idea behind looped transformers is to improve performance and efficiency by passing internal representations through the same layers multiple times before generating each new token.\nOpenAI reportedly uses a similar technique called \"Recurrent Depth\" in its flagship Astra model. Critics argue that the approach shifts some of the model's reasoning from readable text into internal numerical representations, making it invisible to human reviewers. Anthropic may be using the technique as well, though that hasn't been confirmed.\nAccording to the UK's AI Security Institute, the reliability of chain-of-thought monitoring for leading AI models is declining faster than expected. Alternative approaches, such as examining a model's internal states, can't yet fully make up for that loss of transparency.\nDespite founder Elon Musk's well-known reputation for believing AI could destroy humanity, SpaceXSI says nothing about how easily Grok 5's reasoning can be monitored through its chain of thought. The company says it will \"share more detail on our safety evaluations in the upcoming Grok 5 model card.\"\nBut SpaceXSI does single out cybersecurity as a particular concern. \"Greater cybersecurity capability also warrants special care, so we deploy Grok 5 with dedicated safeguards designed to limit offensive misuse.\"\nThere's no mention of restrictions on machine learning research like those Anthropic introduced for Opus. Anthropic worries that individuals could use its models to push AI development forward faster than safety measures and agreed-upon rules can keep pace.\nGrok 5 currently leads FrontierRSI v1.2, a benchmark that tests the research and engineering skills needed to improve language models and the systems used to train and run them. It scored 83.44 out of a possible 150 points, narrowly edging out OpenAI's GPT-6.3 Astra at 80.41.\nBoth models finished well ahead of Anthropic's Claude Opus 5.6 (63.45 points), which is subject to deliberate restrictions, and Google's Gemini 4 Neon (53.76 points). It's unclear whether Google imposes similar restrictions.\nGrok 5 costs up to 89 percent less per task than its predecessor\nSpaceXSI is making cost efficiency a central part of its pitch for Grok 5. The standard API rates are $2 per million input tokens and $6 per million output tokens. Reusing cached content costs just $0.20 per million tokens, bringing the discount from 75 to 90 percent, according to Artificial Analysis. During the beta, SpaceXSI is offering half-price access and considerably higher usage limits.\nAcross all four compute settings, from low and medium to high and max, Grok 5 outscored Grok 4.7 by 20 to 26 points on the Intelligence Index while costing 52 to 89 percent less per task, Artificial Analysis found.\nThere's also little incentive to use the highest compute setting based on the overall benchmark results. Grok 5 scored 60 on both \"high\" and \"max,\" but the average cost per task fell from $6.97 on \"max\" to $2.98 on \"high,\" a savings of 57 percent. Overall, Grok 5 matches Chinese models on price while outperforming them.\nArtificial Analysis currently lists a 500,000-token context window for Grok 5, with rates doubling at 256,000 tokens. SpaceXSI says it will expand the context window to 1 million tokens after the beta, at three times the standard rate.\nWas Grok 5 distilled primarily from Claude?\nSemiAnalysis publisher Dylan Patel disputes speculation that Grok 5 may have been distilled primarily from Anthropic models. He points to the markedly different strengths of Grok 5 and Claude Opus 5.6 across the various fields covered by GDPx, a benchmark for knowledge work. Grok 5 also feels different to use, he says.\nPatel says his own analysis of the two models' error patterns also revealed striking differences in the kinds of mistakes they make. SemiAnalysis introduced GDPx, its benchmark for knowledge work, in November.\nTHE DECODER+\nGo deeper with THE DECODER+\n- All Plus articles and our complete archive\n- No banner ads\n- Six issues of Frontier Radar a year\nPrices are in USD before tax. You may be charged in your local currency.\nAlready a subscriber? Sign in",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

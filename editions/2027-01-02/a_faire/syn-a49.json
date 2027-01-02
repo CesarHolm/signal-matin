@@ -1,0 +1,64 @@
+{
+ "id": "syn-a49",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a49.json",
+ "limite_caracteres": 2611,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 2611 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : South China Morning Post\nRubrique : Chine\nDate du flux : 01/01/2027\nAuteur : Liu Zhen\nTitre d'origine : How the US Porcupine Act will fast-track Taiwan arms sales and allied transfers\n\nARTICLE :\nSOURCE 1 (South China Morning Post) :\nBipartisan legislation signed into law by US President Donald Trump on December 30 is expected to add further tension to the already fragile relationship between Beijing and Washington over the issue of arms sales to Taiwan. The Providing Our Regional Companions Upgraded Protection in Nefarious Environments (Porcupine) Act essentially grants Taiwan the same top-tier treatment for US arms transfers enjoyed by Washington’s closest allies. The bipartisan bill was introduced by US senators on May...\n\nSOURCE 2 (The Defense Post) :\nThe United States has given Taiwan the faster congressional review for arms sales that NATO members and close US allies receive, after the president signed the PORCUPINE Act.\nPresident Donald Trump signed the bill, S. 1744, on Wednesday as one of 103 congressional bills listed by the White House.\nThe law amends the Arms Export Control Act to add Taiwan to a group of recipients, including NATO members, Japan, Australia, South Korea, Israel, and New Zealand, that face shorter certification and reporting periods.\nQualifying sales to Taiwan now need 15 days’ notice to Congress instead of the standard 30 days, according to the bill’s official summary.\nDefense Capability Exchange · By The Defense PostBuyers are looking for what you make.Claim your company to get your leads: Confidential introductions to primes, government buyers and partners.Claim your company\nThat group also faces higher dollar thresholds before notice is required, such as $25 million instead of $14 million for major defense equipment, under the act.\nThe law also removes the need for presidential consent when a foreign country or organization transfers US-sold defense articles or services to Taiwan.\nState Department Review\nThe law requires the secretary of state to assess within 90 days whether to set up an expedited process for third-party transfers to Taiwan from NATO members, Japan, Australia, South Korea, New Zealand, and Israel.\nThe assessment must weigh deciding licensing requests tied to government-to-government agreements within 15 days and all other requests within 30 days.\nThe final text is softer than the version introduced in May 2025, which would have required the State Department to establish such a process outright.\nThe law states that it does not alter US policy toward Taiwan under the Taiwan Relations Act, and it expires seven years after enactment.\nBipartisan Support\nRepublican Senator Pete Ricketts of Nebraska introduced the bill with Democratic Senator Chris Coons of Delaware, and it cleared the House by voice vote on December 16, a year after passing the Senate by unanimous consent.\n“The PORCUPINE Act makes it easier for us to send arms to Taiwan and deter threats from Communist China,” Ricketts said after the House vote.\nThe signing follows Taiwan’s rejection of a message attributed to Trump saying Taiwan “is China”, sent to Republican lawmakers over the Christmas holidays.\nOutgoing Representative Young Kim, on a visit to Taiwan on Tuesday, pointed to the legislation as evidence that US policy toward Taiwan had not changed, the Taipei Times reported.\nThe secretary of state must brief Congress on the outcome of the transfer assessment within 180 days of enactment.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

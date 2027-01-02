@@ -1,0 +1,64 @@
+{
+ "id": "syn-a4",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a4.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : The Decoder\nRubrique : IA\nDate du flux : 01/01/2027\nAuteur : Matthias Bastian\nTitre d'origine : OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs\n\nARTICLE :\nSOURCE 1 (The Decoder) :\nOpenAI's desktop app kept sending local code to its servers despite privacy opt-outs\nOpenAI's desktop app for ChatGPT and Codex quietly sent local code changes and new project files to an analytics server in plain text, even with model training and telemetry turned off. Two independent tests reveal the extent of the data leak. OpenAI has confirmed the bug and disabled the feature.\nDevelopers working in Git repositories could disable model training in their ChatGPT accounts by turning off \"Improve the model for everyone.\" They could also disable analytics locally. Yet even with both settings off, OpenAI's desktop app for ChatGPT and Codex continued sending local file changes in plain text to an OpenAI analytics endpoint, according to an analysis by Clark Holton and a separate bug report on GitHub.\nThe app uploaded Git diffs showing uncommitted changes to existing files, along with the contents of any new local files not excluded by .gitignore. With each chat turn, the app bundled roughly a megabyte of that content into an event called codex_turn_diff_event without filtering by filename or redacting potential credentials.\nAccording to OpenAI's own configuration documentation, setting enabled = false was supposed to turn off all OpenAI analytics across every Codex interface on the computer. Both reports build on a November forensic audit by Denis Vaulin and Oleksii Mai that first identified the diff event.\nAccording to both reports, the ChatGPT app only uploaded files when users opened it in an existing Git repository. Regular chats outside a Git project didn't trigger any uploads. So if you ar eregular user not using ChatGPT for coding work or using it for coding work but not with Github, you shold bei fine.\nJust typing \"hi\" in the chat was enough to trigger an upload\nHolton examined the app's code and tested the ARM64 version for macOS in an isolated virtual machine using synthetic files. In one test, he simply typed \"hi\" in the chat without attaching a file or asking the assistant to do anything.\nTwo seconds later, the app sent three unrelated test files from the project folder in plain text. Among them was a 1,977-byte local configuration file (.env.local) containing strings that looked like AWS, Stripe, and Postgres credentials. Applications often use these files to store settings and secrets that developers want to keep out of the source code, such as API keys, access tokens, and database credentials.\nIn a three-turn test using the prompts \"hi\", \"a\", and \"aaaa\", Holton used a terminal to create new files outside the app between messages. The app uploaded those files, too, at 1,152 bytes each.\nThe developer behind the GitHub report, who goes by \"JimmyKane\", tested the ARM64 version for Linux in an isolated Debian 13 Docker container with no access to the host system. Rather than just saying hello, as Holton did, JimmyKane gave Codex a narrowly defined task: change a single value in one file. The developer explicitly told the assistant not to read any other files, run Git commands, or use networking tools.\nEven so, the test recorded four POST requests carrying data from other project files. The server returned HTTP 200 for all four. Seven locally generated, invalid test credentials reached the server in plain text, exactly as they appeared in new and modified files. They mimicked common credential formats, including OpenAI, GitHub, AWS, and Google keys as well as a database password. Only a control file excluded via .gitignore stayed on the computer. A file the developer created manually between chat turns also showed up in the next upload.\nOpenAI says it introduced the bug in June and has since disabled the feature\nOpenAI product manager Tibo Sottiaux confirmed the incident on X, attributing it to a bug introduced in June. \"The code that handles Git diffs after a turn took a different path from the rest of our analytics and missed the relevant checks.\"\n\"First, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless of what the client sends us. We’ve confirmed that this was respected here as well.\" As for the Git diffs themselves, Sottiaux said, \"The data reaches the servers, after which it goes unused.\"\nHe also outlined the changes OpenAI has made in response to the bug. \"We’ve disabled the feature and deployed a server-side change to discard these events. We’re also refactoring how we handle these settings so individual features can’t accidentally bypass them.\"\nOpenAI also plans to audit the code for similar oversights and publish a list of the data it intends to collect when users turn on analytics, Sottiaux said. \"Our intent here is that you can disable all data collection outside of what’s strictly necessary for the normal functioning of the agent.\"\nSottiaux had previously taken two shots at Anthropic over its privacy violations involving Umber Finch and Sift. OpenAI now looks just as bad.\nTHE DECODER+\nGo deeper with THE DECODER+\n- All Plus articles and our complete archive\n- No banner ads\n- Six issues of Frontier Radar a year\nPrices are in USD before tax. You may be charged in your local currency.\nAlready a subscriber? Sign in\n\nSOURCE 2 (Cryptonews.net) :\nThis happened even when users had disabled every model training option on their accounts. It also happened with the analytics enablement flag set to false in their Codex configuration.\nAccording to Mooth, the cause was a split inside the app. The Rust-based backend respected the opt-out, but the Electron frontend did not check analytics permissions before sending these particular events. One half of the app got the memo. The other half did not.\nIn testing, a simple message sent inside a Git repository triggered an upload of synthetic files, including fake credentials Mooth had planted.\nOpenAI’s response\nOpenAI acknowledged the bug on December 31, 2026. The company said the issue existed from June through December 31, 2026, and that the transmitted data went unused on its servers.\nThe bug affected Free, Plus and Pro accounts. Enterprise accounts with zero data retention were not affected.\nMooth notes a limit to what it could confirm. Client-side logs show the data left users’ machines, but how OpenAI kept or handled it on the server side is unverified.\nWhy it matters\nThe practical risk is in those .env files. They commonly hold API keys, database passwords and other credentials, and here they went in plaintext to an analytics endpoint users thought they had disabled.\nOpenAI’s statement that the data went unused is the company’s own account, and outside parties cannot check it yet. Developers who used the desktop app on sensitive repositories during the affected window may want to treat any exposed secrets as compromised and rotate them.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "id": "syn-a79",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a79.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : CryptoTicker.io\nRubrique : Sanctions et export\nDate du flux : 01/01/2027\nAuteur : CryptoTicker io; Dennis Weidner\nTitre d'origine : Scott Bessent warns Iran’s Revolutionary Guards: $474 million in USDT is gone\n\nARTICLE :\nJust under $475 million in crypto from the Iranian central bank is going to American victims of terrorism. The blockchain shows that Tether had already frozen the wallets in April and July.\nContents\nKey points at a glance\n- US Central Command reports just under $475 million in crypto taken from the Iranian central bank in 2026.\n- On December 17, Tether destroyed 474 million USDT held in six of the central bank’s wallets, as the Tron blockchain shows.\n- According to the US military, the money goes to more than 1,300 service members, civilian personnel and relatives of attack victims.\nOn New Year’s Eve, US Treasury Secretary Scott Bessent threatened Iran’s Revolutionary Guards with further action against their crypto funds. Shortly before, the US military had announced that just under $475 million from Iran will go to American victims of terrorism.\nA peculiarity of stablecoins makes this possible. A stablecoin is a token that tracks the value of a currency, in this case the dollar. Whoever issues it can usually freeze it as well.\nBessent threatens the Revolutionary Guards on X with more crypto freezes\nWriting on the Treasury Department’s X account on December 31, 2026, Bessent addressed the IRGC as thieves and said the United States would never stop, as The Tribune reported.\nIRGC is the English abbreviation for the Revolutionary Guards. The post was prompted by a statement released the same day: US Central Command put the Iran-linked crypto seized in 2026 at just under $475 million. It said the assets had belonged to the Iranian central bank. The recipients are people affected by attacks in Iraq and Afghanistan between 2003 and 2019.\nThe legal basis is the case of Benson v. Islamic Republic of Iran before a federal court in New York. Lead plaintiff Frederick Benson lost his son, a Navy SEAL, in an attack on a helicopter in Afghanistan in 2011. On October 20, Judge Margaret Garnett granted the plaintiffs access to six USDT wallets.\nThe blockchain shows when Tether froze the six USDT wallets\nThe military’s statement names neither the token nor the addresses. Both can be traced all the same, because the US sanctions authority OFAC has published the wallets: two in April and four more in July. We looked up all six on the Tron blockchain on January 1, 2027.\nOn December 17, shortly after 2 a.m. UTC, Tether wiped out the six balances within 18 seconds. Together they came to 474,308,844 USDT. By our count, that was 90 percent of all the USDT the issuer destroyed on Tron in December.\nOne point does not fit Washington’s account. The military speaks of $350 million whose freezing it had reported in October, and of another $125 million from the past two months. On the blockchain, however, all six wallets have been frozen since April 23 and July 14.\nOur assessment: the year-end success is above all a legal one. The money had been frozen for a long time, and only the October court ruling turned it into compensation. The military does not explain the discrepancy, nor does it confirm that its $475 million refers to exactly these six wallets. Still, the sums are so close together that there is a strong case for it.\nTerror victims are owed more than ten billion dollars\nMeasured against the judgments, the payout is small. The plaintiffs may collect up to $10.48 billion, and the wallets cover around 4.5 percent of that.\nSplit across 1,300 recipients, it would come to about $365,000 each. That is only our own division, not a payout plan: how much someone receives depends on their judgment.\nIt is also open what will become of Bessent’s larger figure. In May he spoke of around one billion dollars in crypto taken from Iran. For the central bank, just under half of that can be publicly traced so far. The rest may sit with other entities, and as far as we know the Treasury has not presented a breakdown.\nUSDT can be frozen in any wallet\nThe case shows how much power an issuer holds over its stablecoin. Tether needs neither the private key nor the help of an exchange, since a single command in the USDT contract is enough. Even a hardware wallet does not protect against this, because it is the address that gets frozen and not the device. Bitcoin has no issuer that could do so.\nOrdinary investors are not in OFAC’s sights. Things get delicate when tokens arrive from a sanctioned source after passing through many hands, for example in a peer-to-peer trade. Tether’s terms of service leave the company plenty of leeway here. A freeze function is also common among other stablecoins with a central issuer.\nHow far Tether had already gone in the case of Iran became clear in September: at that point, the total of frozen Iranian USDT stood at $550 million, more than the balances now destroyed.\nIran’s wallets: the next round is already in sight\nThe New York ruling does not end with the six addresses. It also applies to further wallets that OFAC attributes to the Iranian central bank in the future. If new addresses are added to the sanctions list, the plaintiffs could therefore access those as well.\nWhether that hurts Iran is another question. Anyone who has watched almost half a billion in USDT vanish with one command will hardly park their next money there again.\n(As of January 1, 2027. This article is not investment advice. Prices and fee structures change; check the terms with the provider before you buy.)\nThe information provided in this article is for informational purposes only and does not constitute financial advice. Cryptocurrency investments carry a high degree of risk. Always conduct your own research.\nPartner links: some links on this page are partner links. If you become a customer through one of them, we may earn a commission at no extra cost to you. Our editorial team decides the ratings independently. A partnership may affect which providers we show and in what order. Ethics and Independence · Ownership and Funding\nResearched and compiled with AI. Before an article goes live, automated systems check the source links and hold back quotes and attributions without a verified source. Responsible editor: Dennis Weidner. How we use AI\nImage credits Header image: The White House / Wikimedia Commons, public domain, cropped",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

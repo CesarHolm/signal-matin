@@ -1,0 +1,64 @@
+{
+ "id": "syn-a95",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a95.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : The Conversation\nRubrique : Idées\nDate du flux : 01/01/2027\nAuteur : Alan Cooper; Jeffrey I Rose; Lee Arnold; Roman Garba\nTitre d'origine : Il y a 100 000 ans, des humains gagnaient l’Arabie, avant de s’y éteindre\n\nARTICLE :\nL’ESSENTIEL\n- Des outils de pierre découverts dans le sud d’Oman montrent que des groupes d'Homo sapiens ont quitté l’Afrique il y a 110 000 à 95 000 ans, bien avant la grande migration qui a donné naissance aux populations actuelles hors d’Afrique.\n- Ces populations ont emprunté deux routes pour gagner l’Arabie, par le Sinaï et par le détroit de Bab el-Mandeb. Le réchauffement puis l’assèchement du climat les auraient isolées et conduites à disparaître.\n- Leur éventuelle trace génétique subsisterait chez les Néandertaliens : ces premiers migrants se seraient mélangés avec eux, sans laisser d’ascendance détectable dans les populations humaines actuelles.\nLe déplacement des humains modernes hors d’Afrique est l’un des chapitres les plus importants, mais aussi les moins compris, de l’histoire humaine. Les populations qui vivent aujourd’hui hors d’Afrique descendent d’un groupe qui s’est répandu rapidement à travers l’Eurasie il y a environ 50 000 ans, peu après s’être mélangé génétiquement avec les Néandertaliens.\nPourtant, Homo sapiens avait atteint l’Asie occidentale (le Moyen-Orient) bien avant cela, dès environ 180 000 ans.\nUn mystère central demeure : pourquoi ces groupes plus anciens n’ont-ils laissé aucune ascendance détectable chez les populations actuelles ? Où et pourquoi ont-ils disparu ?\nNotre nouvelle étude, publiée dans Science, utilise des méthodes de datation avancées pour suivre l’une de ces énigmatiques expansions hors d’Afrique. Ces populations utilisaient une technologie d’outils de pierre caractéristique, appelée Levallois nubien.\nDes outils caractéristiques venus d’Afrique de l’Est\nLa méthode nubienne est apparue dans la vallée du Nil à un moment donné après 150 000 ans. Ses artisans préparaient un nucléus de pierre selon une séquence d’étapes bien définie, de sorte qu’un seul coup planifié détachait un éclat long et pointu.\nTrouver des outils nubiens hors d’Afrique suggère que les populations qui les fabriquaient avaient voyagé au-delà du continent. De fait, des outils produits avec cette technologie ont été découverts du désert du Néguev, au Levant, jusqu’au sud de l’Arabie, notamment sur des centaines de sites dans la région du Dhofar, dans le sud d’Oman.\nLa plupart des sites nubiens sont des dispersions d’outils à la surface du désert. Là, les artefacts de différentes époques se mélangent, si bien que nous ne pouvons pas les dater précisément.\nNous avons travaillé sur des outils nubiens enfouis et non perturbés, découverts dans des sédiments stratifiés sur trois sites du plateau du Nejd, dans le Dhofar.\nDes outils scellés dans les sédiments\nNous avons daté les couches de sédiments avec une méthode qui mesure depuis combien de temps des grains de sable ont été exposés pour la dernière fois à la lumière du soleil. Huit échantillons ont donné des âges compris entre environ 107 000 et 95 000 ans.\nLa mesure des grains un par un n’a montré aucun signe de mélange avec des grains plus jeunes ou plus anciens. En examinant les sédiments au microscope, nous avons pu voir que le sol s’était durci sous l’effet de l’évaporation de l’eau après l’enfouissement des outils, les cimentant sur place.\nModélisés avec deux âges publiés précédemment pour un site voisin, ces résultats situent les outils nubiens du Dhofar entre environ 109 000 et 95 000 ans.\nUne piste hors d’Afrique\nSur le site de Dimona South, dans le désert du Néguev, des outils nubiens enfouis datent de la même grande période. Certains chercheurs ont suggéré que la méthode nubienne avait pu être inventée séparément dans la vallée du Nil, au Levant et en Arabie.\nCela signifierait que les groupes du Néguev et du Dhofar ont chacun développé la même séquence d’étapes définie à peu près au même moment, alors que les populations du nord-est de l’Afrique utilisaient déjà cette technologie.\nCependant, les sites nubiens hors d’Afrique sont isolés et ne montrent aucun signe de technologie antérieure. Dans le Dhofar, des prospections ayant cartographié plus de 250 sites du Paléolithique moyen n’en ont trouvé aucun plus ancien que le nubien, et les autres façons de façonner les nucléus utilisées ailleurs à l’époque y sont rares ou absentes.\nAinsi, les sites nubiens du sud du Levant et du sud de l’Arabie semblent enregistrer les pistes de populations qui ont quitté le nord-est de l’Afrique par deux routes : par la péninsule du Sinaï et par le détroit de Bab el-Mandeb, toutes deux il y a environ 110 000 ans.\nLes populations de la route du sud ont pu traverser pendant une brève fenêtre de bas niveau marin, quand le détroit formait une série de courts sauts de moins de cinq kilomètres, avec la terre toujours en vue.\nRead more: Préhistoire : pourquoi Homo sapiens a délaissé les lacs de l’« Arabie verte »\nAsséchés et pris au piège\nÀ l’époque où les artisans nubiens vivaient dans le Dhofar, un climat plus humide créait des prairies ouvertes. Les populations se rendaient sur des affleurements rocheux où elles façonnaient des nucléus, dont elles détachaient des pointes et en emportaient la plupart pour les utiliser ailleurs.\nQuand l’intervalle humide a pris fin et que la région s’est asséchée, l’outillage nubien a disparu. Les outils de pierre plus tardifs du Dhofar sont miniaturisés, et aucune étape intermédiaire entre eux et le nubien n’a été trouvée : nous ne savons donc pas encore comment l’un a cédé la place à l’autre.\nGéographiquement, le Dhofar était pris au piège. Au nord s’étendait le Rub’ al Khali, le désert géant d’Arabie, où une prospection récente du vaste intérieur n’a trouvé ni artefacts ni pierre propre à la fabrication d’outils, malgré d’abondantes traces d’anciens lacs.\nAu nord-est, la plaine de Jiddat al Harassis s’étend sur 300 km sans chenaux de drainage ni sources. Une population coupée du monde dans ce coin d’Arabie, sans nouveaux arrivants d’Afrique, aurait été vulnérable à l’extinction.\nDes signaux génétiques d’une expansion enrayée\nLes génomes néandertaliens portent de l’ADN issu de mélanges avec les premiers humains modernes à plusieurs moments de l’histoire. Les généticiens ont daté le flux de gènes le plus récent des humains modernes vers les Néandertaliens d’environ 120 000 à 100 000 ans, et ont noté que cela correspond aux preuves de la présence d’humains modernes au Levant et en Arabie à cette époque.\nL’expansion nubienne recoupe cette fenêtre. Si les artisans nubiens faisaient partie des populations impliquées dans ce mélange, la seule trace génétique connue de cette première expansion des humains modernes a en réalité survécu chez les Néandertaliens.\nLes outils nubiens ont continué à être utilisés dans la vallée du Nil, où ils sont apparus, pendant des dizaines de milliers d’années après leur disparition du Dhofar, alors même que la méthode était relativement coûteuse quant à la quantité de pierre à retirer pour créer les outils.\nNotre travail suggère que, pour réussir, les premiers humains dans des lieux comme l’Arabie avaient besoin d’un accès durable aux bonnes sources de pierre, ainsi qu’à l’eau. Un outillage moins coûteux aurait desserré l’un de ces liens, préparant le terrain à une installation plus durable et de plus grande ampleur en Eurasie.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

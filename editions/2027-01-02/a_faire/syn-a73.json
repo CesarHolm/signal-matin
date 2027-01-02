@@ -1,0 +1,64 @@
+{
+ "id": "syn-a73",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a73.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : Georgia Today\nRubrique : Sanctions et export\nDate du flux : 01/01/2027\nAuteur : Ana Dumbadze\nTitre d'origine : EU imposes full ban on Russian liquefied natural gas imports\n\nARTICLE :\nSOURCE 1 (Georgia Today) :\nThe European Union has completely banned imports of Russian liquefied natural gas (LNG) as of January 1, 2027, marking a major milestone in the bloc’s efforts to end its dependence on Russian energy.\nThe measure extends to existing long-term supply contracts, which had previously been granted a transitional period. Imports under short-term contracts were already prohibited on April 25, 2026.\nThe ban was introduced as part of the EU’s 19th sanctions package against Russia, adopted in October 2025, and reinforced by legislation approved in January 2026.\nHowever, the restrictions do not yet mean a complete halt to Russian natural gas supplies to Europe. Imports of Russian pipeline gas under eligible long-term contracts will remain permitted until September 30, 2027, with a possible extension until November 1 in the event of difficulties meeting gas storage targets.\nBefore the ban took full effect, Russia remained the EU’s second-largest LNG supplier after the United States, accounting for approximately 15% of the bloc’s LNG imports.\nThe decision forms part of the EU’s broader strategy to strengthen its energy security, diversify supply sources and reduce Moscow’s fossil fuel revenues amid Russia’s ongoing war against Ukraine.\nBrussels aims to eliminate its remaining dependence on Russian natural gas by the end of 2027.\n\nSOURCE 2 (https://www.irishsun.com/) :\nXinhua\n                \n01 Jan 2027, 22:15 GMT+10\n            \nAs global gas trade flows shift, Europe's next test will be whether it can keep energy affordable while avoiding excessive reliance on another major supplier.\nBRUSSELS, Jan. 1 (Xinhua) -- The European Union's (EU) full ban on imports of Russian liquefied natural gas (LNG) took effect on Friday, nearly five years after the bloc launched an ambitious drive to end its dependence on Russian fossil fuels.\nWith Europe's gas storage sites barely half full and much of the winter still ahead, the ban raises questions about how the bloc will secure alternative supplies, at what cost and from whom.\nWHAT IS THE BAN AND WHY DID THE EU IMPOSE IT?\nThe ban prohibits imports of Russian LNG under existing long-term contracts. Imports under short-term contracts were banned on April 25, 2026.\nThe measure was included in the EU's 19th package of sanctions against Russia, adopted in October 2025, and subsequently incorporated into a broader regulation phasing out Russian natural gas imports.\nFollowing the escalation of the Ukraine crisis in February 2022, the EU launched its REPowerEU plan to reduce its vulnerability to disruptions in Russian energy supplies and curb Moscow's revenues from fossil fuel exports.\nThe ban leaves one major supply route open. Russian pipeline gas can still reach EU consumers under existing long-term contracts, primarily through the TurkStream pipeline.\nWILL THE BAN TRIGGER A WINTER ENERGY CRUNCH?\nEven as European buyers stepped up purchases of Russian LNG ahead of the ban, rising demand for heating and power generation continued to drain the bloc's gas reserves.\nEU gas storage facilities were 54.44 percent full on Dec. 31, down from around 70 percent on Nov. 20, according to figures from Gas Infrastructure Europe and the European Commission.\nLow inventories after the 2025-2026 winter and higher gas prices amid the Middle East conflict hampered Europe's efforts to replenish its gas reserves, according to the EU Agency for the Cooperation of Energy Regulators (ACER).\nDespite lower inventories, the European Commission said that the EU was prepared for winter, citing the flexibility of its gas system to accommodate substantial additional LNG imports.\nHowever, greater import capacity does not protect against price volatility. Much will depend on how cold the winter gets and how much LNG is available on global markets.\nACER warned that Europe would continue to compete for spot LNG cargoes during the heating season, as tight LNG supplies could drive up prices.\nCAN EUROPE REALLY WEAN ITSELF OFF RUSSIAN GAS?\nRussian gas imports to the EU fell from more than 150 billion cubic meters in 2021 to 36 billion cubic meters in 2025, with Russia's share of the bloc's gas imports dropping from around 45 percent to roughly 13 percent, data from the EU showed.\nBut the picture varies sharply across the bloc. Hungary remained the EU's largest importer of Russian pipeline gas, while Slovakia's imports rose by 40 percent from January to October 2026 compared with the same period in 2025, according to a December report by the Helsinki-based Centre for Research on Energy and Clean Air (CREA).\nCREA estimated that replacing all Russian pipeline gas imports through alternative routes during that period would have cost Hungary 20 percent more and Slovakia 14 percent more.\nMeanwhile, Europe's search for alternatives has raised concerns about a new dependence on the United States, which already supplied 63.2 percent of the EU's LNG imports in the second quarter of 2026, Eurostat data showed.\nAna Maria Jaller-Makarewicz, an analyst at the Institute for Energy Economics and Financial Analysis, estimated that the U.S. share could reach 75 to 80 percent by 2030 if the EU fulfills all its U.S. LNG supply deals and its efforts to reduce gas demand falter.\nWHAT COMES NEXT?\nThe EU is scheduled to ban Russian pipeline gas imports under long-term contracts on Sept. 30, 2027. The deadline could be extended to Nov. 1 for countries deemed by the European Commission to be at risk of missing their gas storage targets.\nAs Europe prepares to refill its storage facilities after winter, American exporters are eyeing a larger share of the market. U.S. Ambassador to Belgium Bill White said last week that an estimated 45 billion U.S. dollars' worth of American LNG could enter Europe through Belgium over the next 13 years.\nMoscow is looking for buyers elsewhere. Russian Deputy Prime Minister Alexander Novak said that LNG previously supplied to Europe would be redirected to other markets starting in 2027.\nTHE HAGUE, Netherlands: The U.S. military action against Cuba has raised serious questions about Washington's legal authority to use...\nMOSCOW, Russia: Russian President Vladimir Putin has admitted that a Russian cruise missile entered Finnish airspace last week because...\nAs global gas trade flows shift, Europe's next test will be whether it can keep energy affordable while avoiding excessive reliance...\nDharamshala (Himachal Pradesh) [India], January 1 (ANI): European lawmakers have criticised China's objections to the enthronement...",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

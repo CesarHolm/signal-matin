@@ -1,0 +1,64 @@
+{
+ "id": "syn-a92",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a92.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Format : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nSource : The Conversation\nRubrique : Idées\nDate du flux : 01/01/2027\nAuteur : Alec Moore\nTitre d'origine : Un des requins les plus rares du monde redécouvert sur YouTube après 100 ans de mystère\n\nARTICLE :\nL’ESSENTIEL\n- Connu par un seul spécimen de 1902, ce requin a été filmé vivant à Oman et au Koweït.\n- Les vidéos de pêcheurs et de plongeurs révèlent ses regroupements, ses plages en eau peu profonde et ses récifs coralliens.\n- Ces localisations précises peuvent guider des mesures de conservation ciblées pour l’un des requins les plus rares du monde.\nBeaucoup de gens, peut-être la plupart, peuvent citer quelques espèces de requins. Le grand requin blanc. Le requin-tigre. Le requin-baleine.\nMais, qui a entendu parler du requin à pointes noires à dents lisses ?\nPas grand monde, et pour une bonne raison. Pendant environ 100 ans, cette espèce (Carcharhinus leiodon) n’a été connue de la science que par un seul spécimen, prélevé dans le sud de l’Arabie (ce qui correspond aujourd’hui à l’est du Yémen, dans le sud de la péninsule Arabique) en 1902. Mais en 2008, cette espèce est apparue de façon inattendue au Koweït (dans le nord-ouest du golfe Persique), à 2 500 km de l’endroit où elle avait été trouvée à l’origine.\nJ’ai eu la chance de diriger cette « redécouverte » avec des collègues experts, pendant mon doctorat,une découverte pas entièrement heureuse. Tous les spécimens, y compris ceux arrivés au compte-gouttes pendant les quelques années suivantes, ont été trouvés morts, sur des marchés aux poissons. On ne savait pas exactement où elle vivait, quel habitat elle utilisait, ni quel était son comportement.\nAvec des pêches de requins intensives dans la région, et le fort déclin des populations de requins à l’échelle mondiale, il était tout à fait plausible qu’elle disparaisse pour toujours. Ce risque est accru parce que, fait inhabituel, l’espèce n’avait été signalée que dans deux petites zones, distantes de milliers de kilomètres, et nulle part ailleurs sur la planète. L’énigmatique requin à dents lisses avait-il pu s’éteindre ? Pendant plus d’une décennie, il n’y a eu aucun nouveau signalement, et les scientifiques ne l’avaient jamais vu vivant.\nJusqu’à ce que je regarde sur YouTube.\nUne découverte remarquable\nMe sentant personnellement impliqué dans le sort de cette espèce, et frustré de ne pas pouvoir facilement faire du travail de terrain à des milliers de kilomètres de là, je me suis mis à fouiller YouTube. Et un jour, je suis tombé dessus. Sur une plage de sable à Oman (dans le sud-est de la péninsule Arabique), un pêcheur amateur filmait sa capture d’un requin « à pointes noires », avant de le remettre vivant à l’eau.\nJ’en suis resté bouche bée. C’était manifestement un requin à dents lisses.\nEt ce n’était qu’un début. En fouillant davantage sur YouTube et Instagram, j’ai trouvé d’autres vidéos, toutes montrant des requins à dents lisses, filmées avec des téléphones depuis le haut de falaises ou sous l’eau par des plongeurs et des pêcheurs au harpon. Et pas seulement à Oman : soupçonnant qu’il pouvait exister des images semblables pour le Koweït, je les ai bientôt retrouvées aussi.\nElles ont révélé des détails inédits sur la vie du requin à dents lisses : le plus spectaculaire, des regroupements comptant jusqu’à 20 individus ; et une forte association avec l’habitat des plages en eau peu profonde à Oman, et avec les récifs coralliens au Koweït.\nRead more: L’un des derniers refuges du requin ange de mer révélé grâce à des pêcheurs corses\nVous vous demanderez peut-être comment nous avons pu identifier le requin à dents lisses avec autant d’assurance, à partir d’images de réseaux sociaux loin d’être idéales, et parfois granuleuses ? Dans les mers chaudes du monde, il existe un certain nombre de requins du type « à pointes noires », appartenant au genre Carcharhinus. Si vous avez fait de la plongée avec masque et tuba sur les récifs coralliens des Maldives ou de la Grande Barrière de corail, en Australie, vous avez peut-être vu le requin à pointes noires (C. melanopterus), aux motifs sombres bien marqués. Mais la plupart des espèces à pointes noires ne sont pas aussi distinctives, et certaines sont notoirement difficiles à identifier.\nNous nous sommes reportés à la description scientifique formelle et détaillée de cette espèce et nous nous sommes appuyés sur la combinaison unique de caractéristiques qui distingue le requin à dents lisses des espèces semblables. L’examen minutieux, image par image, des vidéos a révélé ces traits essentiels : par exemple, une bande noire caractéristique sur le dessus de la queue, des pointes noires à toutes les nageoires, un museau en pointe émoussée et une teinte jaune verdâtre du corps.\nNous avons donc trouvé des vidéos d’un requin rare, et publié nos résultats dans une revue scientifique. Et alors ? Que pouvons-nous réellement faire de ces nouvelles informations ?\nDes images en ligne aux preuves pour la conservation\nComme nous savons désormais exactement où et quand les requins à dents lisses peuvent être trouvés, et dans quel type d’habitat, nous sommes bien mieux placés pour aider à les protéger. Les pêches commerciales qui ciblent les requins ou les capturent comme « prises accessoires » sont la principale menace pour des espèces comme celle-ci. Nos nouvelles informations pourraient donc aider les autorités compétentes à mettre en place des mesures de conservation ciblées, par exemple en restreignant l’utilisation des engins de pêche présentant le risque le plus élevé aux endroits précis et aux périodes de l’année où l’on sait que le requin à dents lisses est présent.\nPlus largement, nous espérons que cela inscrira durablement le requin à dents lisses sur la carte. Un programme mondial en cours cartographie toutes les zones importantes pour les requins et les raies du monde (Isras, de l’anglais Important Shark and Ray Areas), pour aider à informer les gouvernements quant aux priorités spatiales. Pourtant, le requin à dents lisses, bien qu’il soit l’un des requins les plus rares du monde et qu’il contribue à des points chauds de biodiversité uniques dans les eaux arabiques, est actuellement absent de la cartographie des Isras, ce qui peut accroître son risque d’extinction. Nos nouvelles données, recueillies sur YouTube et les réseaux sociaux, plaident de façon convaincante pour un réexamen urgent.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}

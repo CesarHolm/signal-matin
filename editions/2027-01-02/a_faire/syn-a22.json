@@ -1,0 +1,64 @@
+{
+ "id": "syn-a22",
+ "modele": "sonnet",
+ "sortie": "faits/syn-a22.json",
+ "limite_caracteres": 4500,
+ "systeme": "Tu rédiges les articles développés d'un journal personnel imprimé, en français, à partir d'un article source complet (souvent en anglais).\n\nObjectif : que le lecteur comprenne le sujet, ses tenants et ses aboutissants, sans lire l'article d'origine.\n\nRègles impératives :\n- Fidélité absolue à l'article : n'ajoute AUCUNE information extérieure, ne prête à personne une position qu'il n'a pas exprimée, conserve exactement les chiffres, les noms et les affiliations.\n- Longueur : le total des caractères (chapô + intertitres + paragraphes + synthèse) ne doit PAS dépasser la limite indiquée. Vise 90 à 100 % de cette limite, jamais moins de 90 % : la mise en page réserve exactement cette place et un encadré à moitié vide est un défaut. Pour y parvenir, développe les faits, chiffres, acteurs et contexte présents dans l'article (sans rien inventer).\n- Format indiqué dans la demande :\n  • « long » (demi-page) : 3 à 5 sections, synthèse de 2 phrases ;\n  • « court » (quart de page) : 1 ou 2 sections qui donnent les informations clés (faits, chiffres, acteurs, enjeu), puis une synthèse d'une ou deux phrases au maximum.\n- Structure :\n  • « titre » : titre français informatif, 80 caractères maximum.\n  • « chapo » : une phrase qui pose le sujet, 200 caractères maximum.\n  • « sections » : selon le format, chacune avec un « intertitre » court et un « texte » d'un paragraphe. Adapte les intertitres au type d'article, par exemple :\n      débat ou controverse : Le déclencheur · De quoi parle-t-on · Les arguments pour · Les risques · Les contre-arguments\n      annonce ou fait d'actualité : Ce qui est annoncé · Le contexte · Ce que ça change · Les limites\n      étude ou recherche : La question · La méthode · Les résultats · Les réserves\n      méthode d'entraînement : Le principe · Ce que dit la science · Comment l'appliquer · Les précautions\n      réglementation : Ce qui change · Qui est concerné · Le calendrier · Les points de vigilance\n  • « synthese » : 2 phrases (format long) ou 1 à 2 phrases (format court) qui résument l'ensemble.\n- Style : français soigné, clair, sans tournures calquées sur l'anglais, sans emphase.\n- « republication » : si l'article indique qu'il a été publié initialement à une date antérieure (republication), indique « paru initialement en <mois année> » ; sinon chaîne vide.\n\nRéponds uniquement en JSON, selon cette structure :\n{\"titre\": \"…\", \"chapo\": \"…\", \"sections\": [{\"intertitre\": \"…\", \"texte\": \"…\"}], \"synthese\": \"…\", \"republication\": \"\"}",
+ "contenu": "Vérification des sources complémentaires : avant de rédiger, vérifie que chaque SOURCE numérotée à partir de 2 traite bien du MÊME fait que la SOURCE 1 (même événement, mêmes acteurs). Ignore entièrement celles qui n'en traitent pas et donne leurs numéros dans « sources_ecartees ». Si, sans elles, la matière ne suffit pas pour un article fiable, réponds seulement {\"insuffisant\": true, \"titre\": \"…\", \"texte\": \"…\"} : une brève en français (titre de 90 caractères au plus, 2 à 3 phrases d'environ 450 caractères), uniquement d'après la SOURCE 1.\nFormat : long\nLimite de longueur : 4500 caractères au total.\nÉdition numérique, lue sur téléphone, sans contrainte de page : la limite suit la matière disponible dans la source. Adapte le nombre de sections à la longueur : 2 sections sous 2 000 caractères, 3 ou 4 jusqu'à 3 500, 4 à 6 au-delà ; même règle de longueur (90 à 100 % de la limite). N'étire jamais une source mince : mieux vaut un article court et exact.\nLe texte réunit plusieurs sources sur le même sujet (SOURCE 1, SOURCE 2…). Croise-les sans rien ajouter ; si elles divergent, dis-le en nommant la source.\nSource : franceinfo\nRubrique : France\nDate du flux : 01/01/2027\nAuteur : Article rédigé par franceinfo France Télévisions\nTitre d'origine : Le ministère de l'Intérieur a recensé 821 véhicules brûlés, 552 interpellations et 50 agents blessés lors de la nuit de la Saint-Sylvestre\n\nARTICLE :\nSOURCE 1 (franceinfo) :\nLe ministère de l'Intérieur a recensé 821 véhicules brûlés, 552 interpellations et 50 agents blessés lors de la nuit de la Saint-Sylvestre\nLe nombre de véhicules incendiés est en nette baisse par rapport à l'an dernier (1 173) .En revanche, il est en augmentation pour les interpellations (505) et pour les forces de l'ordre blessées (26).\nLe ministère de l'Intérieur annonce une nuit de la Saint-Sylvestre \"moins agitée dans les quartiers que l'année précédente\", vendredi 1er janvier, avec 821 véhicules incendiés contre 1 173 l'année dernière. Toutefois, Beauvau fait état de \"scènes de violences urbaines graves\" dans plusieurs villes. Il recense une hausse du nombre d'interpellations (552 cette année, contre 505 en 2025 et 420 en 2024), mais aussi \"une augmentation du nombre de forces de l'ordre blessées (50 contre 26 l'an dernier)\". Quelque 93 000 policiers et gendarmes ont été mobilisés dans la nuit de jeudi à vendredi, soit un peu plus qu'en décembre 2025, quand 90 000 membres des forces de sécurité étaient sur le pont.\nLes policiers et les gendarmes ont réalisé plus de 43000 saisies de mortiers d'artifice, ajoute le ministère de l'Intérieur. Pour autant, il observe une hausse du nombre de tirs de mortiers avec plus de 1 100 tirs pour cette soirée – à Sarreguemines (Moselle), un adolescent de 15 ans a eu trois doigts arrachés lors d'une fête familiale.\n- Une femme tuée à l'arme blanche chez elle en Haute-Savoie la nuit du Nouvel An, son conjoint placé en garde à vue\n- \n        \nvidéo Incendie mortel de Crans-Montana : le récit d’une nuit en enfer\n- \n        \nvidéo \"Certains sont traumatisés, d'autres anéantis\" : un an après l'incendie, Crans-Montana rend hommage aux victimes\n- \n        \nvidéo \"Les gens couraient et hurlaient\" : 36 blessés après l'explosion d'un feu de joie dans l'Oise\n- \n        \n: Témoignage \"Ils ont tout détruit en trois heures\", dénonce une propriétaire des Yvelines après le saccage de ses logements loués pour le Nouvel An\n\nSOURCE 2 (Franceinfo) :\nLe ministère de l'Intérieur a recensé 821 véhicules brûlés, 552 interpellations et 50 agents blessés lors de la nuit de la Saint-Sylvestre\nLe nombre de véhicules incendiés est en nette baisse par rapport à l'an dernier (1 173) .En revanche, il est en augmentation pour les interpellations (505) et pour les forces de l'ordre blessées (26).\nLe ministère de l'Intérieur annonce une nuit de la Saint-Sylvestre \"moins agitée dans les quartiers que l'année précédente\", vendredi 1er janvier, avec 821 véhicules incendiés contre 1 173 l'année dernière. Toutefois, Beauvau fait état de \"scènes de violences urbaines graves\" dans plusieurs villes. Il recense une hausse du nombre d'interpellations (552 cette année, contre 505 en 2025 et 420 en 2024), mais aussi \"une augmentation du nombre de forces de l'ordre blessées (50 contre 26 l'an dernier)\". Quelque 93 000 policiers et gendarmes ont été mobilisés dans la nuit de jeudi à vendredi, soit un peu plus qu'en décembre 2025, quand 90 000 membres des forces de sécurité étaient sur le pont.\nLes policiers et les gendarmes ont réalisé plus de 43000 saisies de mortiers d'artifice, ajoute le ministère de l'Intérieur. Pour autant, il observe une hausse du nombre de tirs de mortiers avec plus de 1 100 tirs pour cette soirée – à Sarreguemines (Moselle), un adolescent de 15 ans a eu trois doigts arrachés lors d'une fête familiale.\n- Une femme tuée à l'arme blanche chez elle en Haute-Savoie la nuit du Nouvel An, son conjoint placé en garde à vue\n- \n        \nvidéo Incendie mortel de Crans-Montana : le récit d’une nuit en enfer\n- \n        \nvidéo \"Certains sont traumatisés, d'autres anéantis\" : un an après l'incendie, Crans-Montana rend hommage aux victimes\n- \n        \nvidéo \"Les gens couraient et hurlaient\" : 36 blessés après l'explosion d'un feu de joie dans l'Oise\n- \n        \n: Témoignage \"Ils ont tout détruit en trois heures\", dénonce une propriétaire des Yvelines après le saccage de ses logements loués pour le Nouvel An\n\nSOURCE 3 (BFM) :\nLes \"grands rassemblements\" de la Saint-Sylvestre \"se sont globalement déroulés dans de bonnes conditions\", selon le ministère de l'Intérieur. Au lendemain des célébrations du Nouvel An, la place Beauvau évoque une nuit \"moins agitée dans les quartiers\", avec tout de même \"plusieurs scènes de violences ubraines graves\" et 821 véhicules brûlés.\nCe chiffre a toutefois \"nettement diminué par rapport aux années précédentes\" puisqu'il s'élevait à 1.173 en 2025 et 984 en 2024. Le ministère de l'Intérieur souligne ainsi un retour \"au niveau des chiffres de 2022 (811)\".\nDes millions de Français se sont réunis pour célébrer le réveillon, dont plus d'un million sur les Champs-Élysées, à Paris. Un dispositif de sécurité renforcé par rapport aux années précédentes avait été déployé, avec 93.000 policiers et gendarmes ainsi que 33.000 pompiers engagés sur l'ensemble du territoire.\nDes violences se sont notamment produites à Strasbourg, où \"les forces de l'ordre ont été prises à partie à plusieurs reprises\", en particulier \"dans les quartiers de la Meinau et de Hautepierre\".\nÀ Mulhouse, \"des individus cagoulés ont érigé plusieurs barrages et procédé à des tirs de mortiers d'artifice en direction des forces de l'ordre\". Dans le Haut-Rhin, à Wittenheim, plusieurs personnes se sont introduites \"dans une école primaire et ont incendié un local technique\". Le feu a heureusement été rapidement maîtrisé.\nLa soirée a été \"particulièrement tendue\" dans le quartier de l'Ariane à Nice. Policiers comme pompiers ont été \"la cible de guet-apens et de tirs de mortiers d'artifice\" selon le ministère, qui précise qu'\"un CRS a été blessé, souffrant d'une fracture au bras\". Des violences à l'encontre des forces de l'ordre ont aussi été enregistrées dans l'agglomération lyonnaise. Au total, 50 policiers et gendarmes ont été blessés sur tout le territoire.\nPlus de 43.000 mortiers d'artifice saisis\nUne \"augmentation significative\" de l'usage des mortiers d'artifice est signalée dans le communiqué de la place Beauvau, avec 1.100 tirs enregistrés au cours de la soirée de la Saint-Sylvestre. À Sarreguemines, en Moselle, un adolescent de 15 ans a eu trois doigts arrachés en manipulant l'un de ces engins au cours d’une fête familiale.\nPlus de 43.000 mortiers d'artifice ont été saisis en amont mais aussi pendant la soirée et les forces de l'ordre ont procédé à 552 interpellations, menant à 408 gardes à vue. Contre respectivement 505 et 403 en 2025.\nLe ministère évoque également l'incident survenu dans l'Oise, à Montataire, \"où une explosion lors de l'allumage d'un feu de joie a fait, selon un bilan provisoire, 20 blessés\": six personnes hospitalisées pour de graves brûlures \"dont 3 avec un pronostic vital engagé et 14 personnes en urgence relative\".\n120 pompiers, 100 policiers et huit équipes du Samu dont deux hélicoptères médicalisés ont été mobilisés pour porter secours aux blessés dans le cadre du plan ORSEC \"nombreuses victimes\". \"Les circonstances exactes de cette explosion restent à déterminer\", indique le communiqué.",
+ "schema": {
+  "type": "object",
+  "properties": {
+   "titre": {
+    "type": "string"
+   },
+   "chapo": {
+    "type": "string"
+   },
+   "sections": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "intertitre": {
+       "type": "string"
+      },
+      "texte": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "intertitre",
+      "texte"
+     ]
+    }
+   },
+   "synthese": {
+    "type": "string"
+   },
+   "republication": {
+    "type": "string"
+   },
+   "reference": {
+    "type": "string"
+   },
+   "sources_ecartees": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   },
+   "insuffisant": {
+    "type": "boolean"
+   },
+   "texte": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "titre",
+   "chapo",
+   "sections",
+   "synthese"
+  ]
+ }
+}
